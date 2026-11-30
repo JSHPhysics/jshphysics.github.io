@@ -168,6 +168,20 @@
       "tags": ["GCSE", "A-Level", "Quantum", "Light"]
     },
     {
+      "title": "Particle Accelerators",
+      "url": "https://jshphysics.github.io/particle-accelerators/",
+      "section": "simulations",
+      "category": "Particles",
+      "description": "A cyclotron and a drift-tube accelerator to run and take apart. Follow one ion through each machine and see the fields and the force on it at every stage: the magnetic force inside a dee, the electric force in a gap, and nothing at all inside a drift tube.",
+      "pedagogy": "Accelerators are usually taught from one flat textbook diagram, which hides the two things students get wrong: that a hollow electrode shields the ion from the electric field, and that the supply reverses while the ion is shielded. Here both machines come apart, so the hollow dees and tubes can be seen, and the + and − on every electrode swap in front of the student while the ion is inside. Stepping the drift-tube model one gap or tube at a time puts the values of E = V/d and F = EQ next to the arrows, and changing the frequency or the particle shows what falling out of step looks like on a graph of the supply against time.",
+      "image": "particle-accelerators.png",
+      "tags": [
+        "A-Level",
+        "Particles",
+        "Fields"
+      ]
+    },
+    {
       "title": "Distance–Time Graphs",
       "url": "https://jshphysics.github.io/lessons/distance-time-graphs/",
       "section": "lessons",

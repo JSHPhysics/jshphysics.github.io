@@ -1,0 +1,648 @@
+/* Styles for the drift-tube accelerator section. Everything here starts with
+   dt- so it cannot disturb the cyclotron above it. Shared pieces (the card,
+   chips, sliders, questions) use the page's existing styles. */
+
+/* ---------- page heading, added above the cyclotron ---------- */
+
+.dt-pagehead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 18px;
+  margin: 0 0 10px;
+}
+
+.dt-pagehead h1 {
+  margin: 0;
+  font-family: "Fraunces", Georgia, serif;
+  font-weight: 600;
+  font-size: 30px;
+  line-height: 1.1;
+  color: var(--anatomy-strong);
+}
+
+.dt-pagehead p {
+  margin: 0;
+  font-size: 13.5px;
+  color: var(--anatomy-text);
+}
+
+.dt-pagehead nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-left: auto;
+}
+
+.dt-jump {
+  display: inline-flex;
+  align-items: center;
+  min-height: 34px;
+  padding: 4px 12px;
+  border: 1px solid var(--anatomy-mid);
+  border-radius: 6px;
+  color: var(--anatomy-strong);
+  font: 500 13px "IBM Plex Sans", system-ui, sans-serif;
+  text-decoration: none;
+}
+
+.dt-jump:focus-visible {
+  outline: 2px solid var(--cy-accent);
+  outline-offset: 2px;
+}
+
+/* The cyclotron keeps to one screen with the page heading above it. */
+#cyclotron .iso-plate .iso-svg {
+  max-height: calc(100vh - 236px);
+}
+
+.dt-root {
+  margin-top: 40px;
+  padding-top: 10px;
+  border-top: 1px solid var(--anatomy-mid);
+  scroll-margin-top: 8px;
+}
+
+/* ---------- parts with their own look ---------- */
+
+.dt-glass {
+  fill: var(--anatomy-hi);
+  fill-opacity: 0.07;
+  stroke: none;
+}
+
+.dt-glass-edge {
+  fill: none;
+  stroke: var(--anatomy-mid);
+  stroke-width: 0.8;
+  stroke-linejoin: round;
+}
+
+.dt-shine {
+  fill: none;
+  stroke: var(--anatomy-face);
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  opacity: 0.8;
+}
+
+.dt-target {
+  fill: var(--anatomy-mid);
+  stroke: var(--anatomy-hi);
+  stroke-width: 0.7;
+  stroke-linejoin: round;
+}
+
+.dt-cable .iso-line {
+  stroke-width: 1.3;
+}
+
+/* Charge wash over the tubes and bars: red positive, blue negative. */
+.dt-tint {
+  stroke: none;
+  pointer-events: none;
+  fill: var(--cy-minus);
+  fill-opacity: 0.34;
+  transition: fill 140ms linear;
+}
+
+.dt-lamp {
+  stroke: var(--anatomy-hi);
+  stroke-width: 0.6;
+  fill: var(--cy-minus);
+  transition: fill 140ms linear;
+}
+
+.dt-root[data-dt-sign="plus"] .dt-tint[data-dt-bar="B"],
+.dt-root[data-dt-sign="minus"] .dt-tint[data-dt-bar="A"],
+.dt-root[data-dt-sign="plus"] .dt-lamp[data-dt-bar="B"],
+.dt-root[data-dt-sign="minus"] .dt-lamp[data-dt-bar="A"] {
+  fill: var(--cy-plus);
+}
+
+.dt-root[data-dt-charge="off"] .dt-tint,
+.dt-root[data-dt-charge="off"] .dt-badge {
+  display: none;
+}
+
+/* A + or - badge on every charged part, in the same red or blue. */
+.dt-badge {
+  pointer-events: none;
+}
+
+.dt-badge circle {
+  fill: var(--cy-minus);
+  stroke: var(--anatomy-card);
+  stroke-width: 0.8;
+  transition: fill 140ms linear;
+}
+
+.dt-badge path {
+  fill: none;
+  stroke: #ffffff;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+}
+
+.dt-badge-upright {
+  display: none;
+}
+
+.dt-root[data-dt-sign="plus"] .dt-badge[data-dt-bar="B"] circle,
+.dt-root[data-dt-sign="minus"] .dt-badge[data-dt-bar="A"] circle {
+  fill: var(--cy-plus);
+}
+
+.dt-root[data-dt-sign="plus"] .dt-badge[data-dt-bar="B"] .dt-badge-upright,
+.dt-root[data-dt-sign="minus"] .dt-badge[data-dt-bar="A"] .dt-badge-upright {
+  display: inline;
+}
+
+/* The colour key inside each card. Used by both machines. */
+.acc-key {
+  position: absolute;
+  z-index: 2;
+  top: 46px;
+  left: 14px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 12px;
+  margin: 0;
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--anatomy-strong);
+  pointer-events: none;
+}
+
+.acc-key span {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.acc-key i {
+  display: inline-grid;
+  place-items: center;
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  background: var(--cy-minus);
+  color: #ffffff;
+  font: 600 12px/1 "IBM Plex Mono", ui-monospace, monospace;
+  font-style: normal;
+}
+
+.acc-key i[data-key="plus"] {
+  background: var(--cy-plus);
+}
+
+/* The parts that are lifted away to show the inside. */
+[data-dt-move] {
+  transition: opacity 380ms ease;
+}
+
+.dt-root[data-dt-view="inside"] [data-dt-move="lids"],
+.dt-root[data-dt-view="inside"] [data-dt-move="glass"],
+.dt-root[data-dt-view="inside"] [data-dt-move="nearPlate"] {
+  opacity: 0;
+}
+
+/* ---------- the live layer ---------- */
+
+.dt-live {
+  pointer-events: none;
+}
+
+.dt-field {
+  fill: none;
+  stroke: var(--anatomy-hi);
+  stroke-width: 0.9;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.dt-arrow {
+  fill: none;
+  stroke-width: 1.9;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.dt-velocity {
+  stroke: var(--cy-velocity);
+}
+
+.dt-force {
+  stroke: var(--cy-force);
+}
+
+.dt-ion circle {
+  fill: var(--cy-ion);
+  stroke: var(--anatomy-card);
+  stroke-width: 1;
+}
+
+.dt-ion path {
+  fill: none;
+  stroke: var(--cy-ion-ink);
+  stroke-width: 1.3;
+  stroke-linecap: round;
+}
+
+.dt-pin {
+  cursor: pointer;
+}
+
+.dt-pin circle {
+  fill: var(--anatomy-card);
+  stroke: var(--anatomy-hi);
+  stroke-width: 0.9;
+}
+
+.dt-pin text {
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-size: 9px;
+  font-weight: 500;
+  text-anchor: middle;
+  dominant-baseline: central;
+  fill: var(--anatomy-strong);
+  pointer-events: none;
+}
+
+.dt-pin-on circle {
+  fill: var(--cy-accent);
+  stroke: var(--cy-accent);
+}
+
+.dt-pin-on text {
+  fill: var(--anatomy-card);
+}
+
+/* ---------- legend keys ---------- */
+
+.legend i[data-key="dt-field"] {
+  height: 3px;
+  background: var(--anatomy-hi);
+}
+
+/* ---------- layout: the model fills the screen ---------- */
+
+.dt-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 2px 16px;
+  margin: 0 0 6px;
+}
+
+.dt-parthead {
+  margin: 0;
+  font-family: "Fraunces", Georgia, serif;
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 1.15;
+  color: var(--anatomy-strong);
+}
+
+#cyclotron .iso-plate {
+  position: relative;
+}
+
+.dt-root .dt-figure .iso-plate {
+  position: relative;
+  padding: 26px 8px 8px;
+}
+
+/* Header, card and both control rows fit in one screen. */
+.dt-root .iso-plate .iso-svg {
+  max-height: calc(100vh - 204px);
+  min-height: 240px;
+}
+
+/* ---------- the two readouts inside the card ---------- */
+
+.dt-info,
+.dt-facts {
+  position: absolute;
+  z-index: 2;
+  background: color-mix(in srgb, var(--anatomy-card) 90%, transparent);
+  border: 1px solid var(--anatomy-mid);
+}
+
+.dt-info {
+  top: 30px;
+  right: 10px;
+  width: min(350px, 37%);
+  padding: 8px 11px 8px;
+  border-left: 3px solid var(--cy-force);
+}
+
+.dt-info h3 {
+  margin: 0 0 1px;
+  font-family: var(--anatomy-mono);
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--anatomy-muted);
+}
+
+.dt-stage-title {
+  margin: 0 0 2px;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--anatomy-strong);
+}
+
+.dt-stage-text {
+  margin: 0 0 4px;
+  font-size: 12.5px;
+  line-height: 1.38;
+  color: var(--anatomy-text);
+}
+
+.dt-info .numbers {
+  font-size: 12px;
+}
+
+.dt-info .numbers th,
+.dt-info .numbers td {
+  padding: 2px 0;
+}
+
+.dt-info .numbers tr:last-child th,
+.dt-info .numbers tr:last-child td {
+  border-bottom: 0;
+}
+
+.dt-info .numbers th math {
+  margin-left: 0.4em;
+}
+
+.dt-facts {
+  left: 10px;
+  bottom: 10px;
+  display: grid;
+  grid-template-columns: repeat(3, auto);
+  gap: 5px 16px;
+  margin: 0;
+  padding: 7px 11px;
+}
+
+.dt-fact dt {
+  font-family: var(--anatomy-mono);
+  font-size: 9.5px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--anatomy-muted);
+}
+
+.dt-fact dd {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--anatomy-strong);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+/* ---------- the control rows ---------- */
+
+.dt-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 14px;
+  margin-top: 7px;
+}
+
+.dt-group {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.dt-slider {
+  display: inline-grid;
+  grid-template-columns: auto minmax(90px, 150px) 62px;
+  align-items: center;
+  gap: 7px;
+  font-size: 13px;
+  color: var(--anatomy-text);
+}
+
+.dt-slider input {
+  width: 100%;
+  accent-color: var(--cy-accent);
+}
+
+.dt-slider output {
+  font-family: var(--anatomy-mono);
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+}
+
+.dt-more {
+  margin-top: 18px;
+  max-width: 860px;
+}
+
+.dt-root sup {
+  font-size: 0.72em;
+  line-height: 0;
+}
+
+/* Narrow screens: the readouts drop under the card. */
+@media (max-width: 760px) {
+  .dt-info,
+  .dt-facts {
+    position: static;
+    width: auto;
+    margin-top: 8px;
+  }
+}
+
+/* ---------- the chart ---------- */
+
+.dt-ch-axis {
+  fill: none;
+  stroke: var(--anatomy-hi);
+  stroke-width: 1;
+}
+
+.dt-ch-grid {
+  fill: none;
+  stroke: var(--anatomy-faint);
+  stroke-width: 1;
+}
+
+.dt-ch-supply {
+  fill: none;
+  stroke: var(--anatomy-strong);
+  stroke-width: 1.5;
+  stroke-linejoin: round;
+}
+
+.dt-ch-energy {
+  fill: none;
+  stroke: var(--cy-force);
+  stroke-width: 1.8;
+  stroke-linejoin: round;
+}
+
+.dt-ch-band {
+  stroke: none;
+  fill: var(--cy-velocity);
+  fill-opacity: 0.3;
+}
+
+.dt-ch-band[data-way="back"] {
+  fill: var(--cy-force);
+  fill-opacity: 0.38;
+}
+
+.dt-ch-cursor {
+  fill: none;
+  stroke: var(--cy-accent);
+  stroke-width: 1.2;
+}
+
+.dt-ch-text {
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-size: 10.5px;
+  fill: var(--anatomy-text);
+}
+
+.legend i[data-key="dt-speeding"] {
+  background: var(--cy-velocity);
+  opacity: 0.45;
+}
+
+.legend i[data-key="dt-slowing"] {
+  background: var(--cy-force);
+  opacity: 0.5;
+}
+
+.dt-chart-caption {
+  margin: 8px 0 0;
+}
+
+@media (max-width: 860px) {
+  .dt-pagehead nav {
+    margin-left: 0;
+  }
+
+}
+
+/* ---------- the cyclotron: sign badges and the side view ---------- */
+
+.acc-key i[data-key="ion"] {
+  background: var(--cy-ion);
+  color: var(--cy-ion-ink);
+}
+
+.cy-sign {
+  pointer-events: none;
+}
+
+.cy-sign circle {
+  fill: var(--cy-minus);
+  stroke: var(--anatomy-card);
+  stroke-width: 1;
+}
+
+.cy-sign[data-sign="plus"] circle {
+  fill: var(--cy-plus);
+}
+
+.cy-sign path {
+  fill: none;
+  stroke: #ffffff;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+}
+
+.cy-sign .cy-sign-upright {
+  display: none;
+}
+
+.cy-sign[data-sign="plus"] .cy-sign-upright {
+  display: inline;
+}
+
+/* The side view takes the place of the main drawing while it is on. */
+.iso-stage > svg.cy-side {
+  display: none;
+}
+
+.iso-stage[data-side="on"] > svg:not(.cy-side) {
+  display: none;
+}
+
+.iso-stage[data-side="on"] > svg.cy-side {
+  display: block;
+}
+
+.cs-iron {
+  fill: var(--anatomy-shade-1);
+  stroke: var(--anatomy-hi);
+  stroke-width: 1;
+  stroke-linejoin: round;
+}
+
+.cs-coil {
+  fill: var(--anatomy-shade-2);
+  stroke: var(--anatomy-mid);
+  stroke-width: 1;
+}
+
+.cs-thin {
+  fill: none;
+  stroke: var(--anatomy-lo);
+  stroke-width: 0.8;
+}
+
+.cs-chamber {
+  fill: var(--anatomy-face);
+  stroke: var(--anatomy-mid);
+  stroke-width: 1;
+}
+
+.cs-field {
+  fill: none;
+  stroke: var(--anatomy-mid);
+  stroke-width: 1.3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.cs-dee {
+  fill: none;
+  stroke: var(--anatomy-hi);
+  stroke-width: 3;
+  stroke-linejoin: round;
+}
+
+.cs-pole {
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 34px;
+  font-weight: 600;
+  text-anchor: middle;
+  fill: var(--anatomy-strong);
+}
+
+.cs-label {
+  font-family: "IBM Plex Sans", system-ui, sans-serif;
+  font-size: 12.5px;
+  text-anchor: middle;
+  fill: var(--anatomy-text);
+}
+
+.cs-label.cs-left {
+  text-anchor: start;
+}
+
+.cs-label.cs-right {
+  text-anchor: end;
+}
