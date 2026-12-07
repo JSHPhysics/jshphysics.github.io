@@ -218,7 +218,8 @@ async function answerChecks(page, label) {
   for (const id of choiceIds) {
     const question = await page.evaluate(function (i) { return window.nn.findQuestion(i); }, id);
     const block = page.locator('[data-qid="' + id + '"]');
-    await block.locator("[data-choice]").nth(question.correct).click();
+    // Options are shown shuffled; data-choice is the option's index in the topic file
+    await block.locator("[data-choice=\"" + question.correct + "\"]").click();
     const feedback = await readFeedback(block);
     if (feedback === "Correct") {
       choiceOk += 1;

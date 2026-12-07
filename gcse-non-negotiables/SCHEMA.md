@@ -319,7 +319,14 @@ nothing is ever lost during a rewrite.
 
 - Ids are global, like type question ids. Use `<topic>-<section>-q<n>`.
 - `numeric` is checked like a type question (2% tolerance, ×10 and sign
-  nudges). `choice` is checked on tap. `written` and `draw` without `check`
+  nudges). `choice` is checked on tap.
+- `choice` options are shown in a shuffled order, seeded by the question
+  id, so the order is the same for every student, on every visit and in
+  the printed booklet (`choiceOrder()` in `app.js`). `correct` is still
+  the index in the file. Write options so that none refers to another by
+  position ("both of the above"). A question whose options are letter
+  labels ("A", "B — …") keeps the file's order automatically; any other
+  question can opt out with `"shuffle": false`. `written` and `draw` without `check`
   are self-marked against the model answer. `draw` with `check: true`
   compares the student's points with `answerGraph.series[0].points`.
 - `tags: ["H"]` badges a question and hides it under the Foundation filter;

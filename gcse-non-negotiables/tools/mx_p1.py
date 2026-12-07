@@ -360,7 +360,7 @@ section_a5 = section(
                     ewau(r"E = m c^2", r"E = 1.2 \times 10^{-29} \times (3.0 \times 10^{8})^2", r"1.1 \times 10^{-12}", "J (1.08)"), tolerance=0.03),
             numeric("mx-a5-q3", "France generates about 61 GW from nuclear power and the UK about 5.6 GW. Calculate the ratio of France's nuclear power to the UK's, to 2 significant figures.", 11, "",
                     "$61 \\div 5.6$.",
-                    [r"ratio $= 61 \div 5.6 = 10.9 = 11$ (2 s.f.) — the June 2025 scheme (Q4(d)) gave the second mark for \"evaluation to 2 s.f.\""], tolerance=0.05),
+                    [r"ratio $= 61 \div 5.6 = 10.9 = 11$ (2 s.f.). In June 2025 (Q4(d)) the mark scheme gave the second mark for rounding the answer to 2 s.f."], tolerance=0.05),
             numeric("mx-a5-q5", "A beta particle (mass $9.1 \\times 10^{-31}$ kg) leaves a nucleus at $4.0 \\times 10^{6}$ m/s. Calculate its kinetic energy.", 7.3e-18, "J",
                     "$\\tfrac{1}{2} m v^2$ with the powers of ten kept.",
                     ewau(r"KE = \tfrac{1}{2} m v^2", r"KE = \tfrac{1}{2} \times 9.1 \times 10^{-31} \times (4.0 \times 10^{6})^2", r"7.3 \times 10^{-18}", "J (7.28)")),

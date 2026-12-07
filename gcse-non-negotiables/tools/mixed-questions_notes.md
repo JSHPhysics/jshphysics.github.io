@@ -265,7 +265,27 @@ sum (3.6 × 10⁴ s ÷ 3600 = 10 h) was checked by hand.
 **Rule for these pages from now on:** a choice option states the answer
 only. Reasons, mark-scheme notes and corrections go in the explanation.
 
-Open point for the author: across the whole GCSE site the correct
-option is B on 398 of 530 choice questions (11 of 12 on these two
-pages), and the app does not shuffle options, so position gives the
-answer away as well. Not changed here.
+Options are now shuffled by the app (same day; see the session log in
+`CLAUDE.md`), so the position of the right answer no longer gives it
+away.
+
+### 2026-12-07 — nothing assumes the student has read a mark scheme
+
+The author's rule (now a standing rule in `CLAUDE.md`): students have
+not read the mark schemes or the examiners' reports, so a question must
+never nudge at them. A mention says in full what the source said.
+
+| Reference | Change |
+|---|---|
+| `springs-forces-energy / mx-b3-q2` | was "A 2025 free-body diagram … scored one mark of two because…"; now describes the diagram (5 N block, two equal arrows through the centre), says it scores one of two and asks what is missing. Options re-set: a different colour for each arrow / the label 5 N on both arrows / a third arrow for the resultant / a longer arrow for the weight. Correct index unchanged (1) |
+| `springs-forces-energy / mx-b3-q3` | explanation was only "2025 Q8(a)(i)."; now gives the reason, then says the question was set in June 2025 |
+| `upthrust-density-moments / mx-b4-q3` | was "On the 2025 marking, this… gave zero / took one mark off…"; now states the tariff (4 marks, four stages) and asks how many marks the answer scores: 0 / 3 / 4 / 2. Correct index unchanged (1). The explanation cites the June 2025 examiners' report, which is the source the Topic 15 page gives for "3 of 4" (`fm-t6-q4`) |
+| `mx-a5-q3`, `mx-b5-q3` walkthroughs | "the June 2025 scheme … gave the second mark for…" and "its own mark … (June 2025 2H Q2(b))" rewritten as full sentences |
+| `mx-b1-q3`, `mx-b2-q2`, `mx-b4-q2`, `mx-b4-q4`, `mx-b5-q1d`, `mx-b5-q2`, `mx-b6-q2`, `mx-b7-q1b`, `mx-b7-q3`, `mx-b8-q3` model answers | bracketed tags such as "(2023: a mark for 'use of numerical data')", "the 2025 scheme's first phrase", "ignored in 2023", "both credited in the 2023 indicative content", "Marked by levels: Level 3 needs…" rewritten as sentences that say what the mark scheme did |
+
+No number or id changed. `mx-b3-q2` and `mx-b4-q3` have new stems and
+options, so they are the two to read. Both pages pass `check_topic.js`
+on both tiers. No separate-agent blind check was run. The claim about
+the 5 N label comes from the text the page already had; it was not
+re-read against the question database, which is not reachable from
+this session.

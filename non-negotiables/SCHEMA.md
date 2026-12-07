@@ -1,13 +1,13 @@
-# The Non-negotiables — topic file schema and style guide
+# The GCSE Non-negotiables — topic file schema and style guide
 
 Every topic is one JSON file in `data/`. The app loads `data/manifest.json`
 and then each topic file it lists. A topic file contains calculation
 **types**; each type has one **worked example** and six **practice questions**.
 
-"Non-negotiable" means a straightforward calculation that every A-level
-physics student must be able to do without thinking: pick the equation,
-substitute, rearrange if needed, evaluate, give the unit. Nothing multi-stage
-beyond two steps, no extended "explain" parts, no data analysis.
+"Non-negotiable" means a calculation that every Edexcel GCSE Physics (1PH0)
+student must be able to do without thinking: pick the equation from the
+equation sheet (or recall it), substitute, rearrange if needed, evaluate,
+give the unit. Nothing beyond two steps, no extended "explain" parts.
 
 ## File layout
 
@@ -17,6 +17,7 @@ beyond two steps, no extended "explain" parts, no data analysis.
   "title": "Kinematics",
   "subtitle": "SUVAT, projectiles and motion graphs",
   "order": 20,
+  "figure": "kinematics",
   "types": [ ...calculation types... ]
 }
 ```
@@ -34,14 +35,14 @@ beyond two steps, no extended "explain" parts, no data analysis.
 
 ```json
 {
-  "id": "suvat-one-equation",
-  "name": "Using a single SUVAT equation",
-  "equations": ["v = u + at", "s = ut + ½at²", "v² = u² + 2as", "s = ½(u + v)t"],
-  "boards": ["AQA", "OCR A", "OCR B", "Edexcel", "WJEC"],
-  "method": "List s, u, v, a, t. Cross out the one you don't know and aren't asked for; pick the equation without it. Take the direction of initial motion as positive.",
+  "id": "acceleration",
+  "name": "Acceleration from a change in velocity",
+  "equations": ["a = (v − u) / t"],
+  "boards": ["Foundation", "Higher"],
+  "method": "Acceleration is the change in velocity divided by the time it takes. Work out v − u first, then divide by t. Keep the units: m/s divided by s gives m/s².",
   "commonErrors": [
-    "Forgetting that a = −9.81 m s⁻² when 'up' is positive",
-    "Using v² = u² + 2as and forgetting to square-root at the end"
+    "Dividing the final velocity by the time instead of the change in velocity",
+    "Forgetting to convert minutes to seconds before dividing"
   ],
   "worked": { ...worked example... },
   "practice": [ ...exactly six practice questions... ]
@@ -51,9 +52,9 @@ beyond two steps, no extended "explain" parts, no data analysis.
 - `id` — kebab-case, unique within the file.
 - `name` — what a teacher would call this skill, under ~60 characters.
 - `equations` — the equation(s) the type uses, as plain text (see Notation).
-- `boards` — which boards examine this type. Use the full list for core
-  content; narrow it only for genuinely board-specific content.
-  Valid values: `"AQA"`, `"OCR A"`, `"OCR B"`, `"Edexcel"`, `"WJEC"`.
+- `boards` — the tiers this type is examined at. Foundation content (which
+  Higher students also sit) is `["Foundation", "Higher"]`; Higher-only
+  content is `["Higher"]`. Valid values: `"Foundation"`, `"Higher"`.
 - `method` — two or three sentences: how to recognise the type and the
   recipe for doing it.
 - `commonErrors` — two to four one-line pitfalls.
@@ -62,16 +63,15 @@ beyond two steps, no extended "explain" parts, no data analysis.
 
 ```json
 {
-  "id": "suvat-one-equation-w",
-  "question": "A car accelerates uniformly from 4.0 m s⁻¹ to 16 m s⁻¹ over a distance of 60 m. Calculate its acceleration.",
+  "id": "acceleration-w",
+  "question": "A car speeds up from 4 m/s to 16 m/s in 6 s. Calculate its acceleration.",
   "steps": [
-    "Known: u = 4.0 m s⁻¹, v = 16 m s⁻¹, s = 60 m. Unknown: a. Not needed: t.",
-    "The equation without t is v² = u² + 2as.",
-    "Rearrange: a = (v² − u²) / 2s",
-    "a = (16² − 4.0²) / (2 × 60) = (256 − 16) / 120 = 240 / 120",
-    "a = 2.0 m s⁻²"
+    "Known: u = 4 m/s, v = 16 m/s, t = 6 s. Unknown: a.",
+    "a = (v − u) / t",
+    "a = (16 − 4) / 6 = 12 / 6",
+    "a = 2 m/s²"
   ],
-  "answer": { "value": 2.0, "unit": "m s⁻²" }
+  "answer": { "value": 2, "unit": "m/s²" }
 }
 ```
 
@@ -83,17 +83,17 @@ beyond two steps, no extended "explain" parts, no data analysis.
 
 ```json
 {
-  "id": "suvat-one-equation-p1",
-  "question": "A ball is thrown vertically upwards at 12 m s⁻¹. Calculate the maximum height it reaches. Take g = 9.81 m s⁻².",
-  "hint": "At the top, v = 0. You know u, v and a and want s.",
+  "id": "acceleration-p5",
+  "question": "A ball is thrown straight up at 12 m/s. Calculate how high it rises before it stops. Take g = 10 m/s².",
+  "hint": "At the top v = 0. Use v² − u² = 2 × a × x with a = −10 m/s².",
   "walkthrough": [
-    "u = 12 m s⁻¹, v = 0, a = −9.81 m s⁻², find s.",
-    "v² = u² + 2as → s = (v² − u²) / 2a",
-    "s = (0 − 144) / (2 × −9.81) = −144 / −19.62",
-    "s = 7.3 m"
+    "u = 12 m/s, v = 0, a = −10 m/s², find x.",
+    "v² − u² = 2 × a × x → x = (v² − u²) / (2 × a)",
+    "x = (0 − 144) / (2 × −10) = −144 / −20",
+    "x = 7.2 m"
   ],
-  "answer": { "value": 7.34, "unit": "m" },
-  "boards": ["AQA", "OCR A", "OCR B", "Edexcel", "WJEC"]
+  "answer": { "value": 7.2, "unit": "m" },
+  "boards": ["Higher"]
 }
 ```
 
@@ -104,48 +104,64 @@ beyond two steps, no extended "explain" parts, no data analysis.
   question: which equation, which quantity is zero, what to rearrange.
 - `walkthrough` — three to six lines of working, same style as the worked
   example `steps`.
-- `answer.value` — a JSON number (never a string) holding the answer to
-  **three significant figures** (or more if the question's data justify it).
-  The app checks a student's entry against this with a 2% tolerance by
-  default, so a student rounding to 2 s.f. is still marked correct.
+- `answer.value` — a JSON number (never a string). GCSE answers are usually
+  exact or tidy (choose data so they are); otherwise give three significant
+  figures. The app checks a student's entry against this with a 2%
+  tolerance by default, so a student rounding to 2 s.f. is still marked
+  correct.
   Add `"tolerance": 0.05` (fraction) only where rounding in intermediate
   steps legitimately produces a wider spread.
 - `answer.unit` — plain text unit (see Notation). Use `""` for dimensionless.
 - `boards` — optional on a question; defaults to the type's `boards`.
-  Add it only when a particular question is narrower than the type.
+  Add `["Higher"]` on a question in a Foundation type only when that one
+  question needs Higher-only content (a rearrangement Foundation students
+  are not expected to do, or a Higher-only equation).
 
 Six practice questions must progress: p1–p2 direct substitution, p3–p4 need
-a rearrangement or a unit conversion (mm, kN, μs, kWh …), p5–p6 are two-step
-(e.g. find one quantity then use it, or combine two equations). All six use
-different contexts and different numbers; none reuses the worked example's
-numbers.
+a rearrangement or a unit conversion (cm to m, g to kg, minutes to seconds,
+km/h to m/s, kJ, mA …), p5–p6 are two-step (find one quantity then use it,
+or combine two equations). All six use different contexts and different
+numbers; none reuses the worked example's numbers. GCSE students meet
+numbers in context: use everyday, realistic values (a 60 kg cyclist, a 2 kW
+kettle, a 1.5 V cell), and avoid standard form except where the physics
+needs it (speed of light, atomic scales).
 
 ## Notation (plain text, no LaTeX, no HTML)
 
-- Multiplication: `×`. Division in-line: `/`. Powers of ten: `3.0 × 10⁸`.
-- Superscripts and subscripts with Unicode: `m s⁻¹`, `m s⁻²`, `kg m⁻³`, `v²`,
-  `½mv²`, `E = mc²`, `N₀`, `λ`, `ω`, `Δ`, `θ`, `ε₀`, `μ₀`, `π`, `√`.
-- Units with a space between unit and value and a space between unit parts:
-  `9.81 m s⁻²`, `2.4 × 10⁻³ kg`, `1.6 × 10⁻¹⁹ C`, `50 Ω`, `3.0 kΩ`, `°C`, `K`.
-- Angles in degrees unless the quantity is angular velocity or phase.
-- UK English: `metre`, `centre`, `analyse`, `programme` (for a plan).
+GCSE papers and the Edexcel equation sheet use slash units and words, and
+so do we:
 
-## Standard constants (students are assumed to have these on a data sheet;
-do not repeat them in the question unless a non-standard value is used)
+- Units with a slash: `m/s`, `m/s²`, `kg/m³`, `N/kg`, `J/kg °C`, `J/kg`,
+  `W`, `Ω`, `kWh`. Never `m s⁻¹`. A space between value and unit: `15 m/s`,
+  `4200 J/kg °C`, `0.5 A`, `230 V`, `12 Ω`, `50 Hz`.
+- Multiplication: `×`. Division in-line: `/`. Squares with Unicode: `v²`,
+  `x²`, `m/s²`. Standard form, where unavoidable: `3 × 10⁸ m/s`.
+- Equations in Edexcel's symbol form, e.g. `F = m × a`, `W = m × g`,
+  `KE = ½ × m × v²`, `GPE = m × g × h`, `v² − u² = 2 × a × x`,
+  `a = (v − u) / t`, `P = I × V`, `E = Q × V`, `V = I × R`, `p = m × v`,
+  `F = (mv − mu) / t`, `ρ = m / V`, `ΔQ = m × c × Δθ`, `Q = m × L`,
+  `v = f × λ`, `F = k × x`, `E = ½ × k × x²`, `M = F × d`, `p = F / A`,
+  `P = h × ρ × g`, `P₁V₁ = P₂V₂`, `V_p / V_s = N_p / N_s`,
+  `V_p × I_p = V_s × I_s`, `F = B × I × l`,
+  `efficiency = useful energy output / total energy input`. Write the
+  multiplication signs out as Edexcel does; the typesetter handles them.
+- Edexcel's symbols: `x` for distance, `W` for weight (and for work done —
+  say which in the method), `E` for energy, `Q` for charge (and for
+  thermal energy in `ΔQ = mcΔθ`).
+- Greek and special characters: `ρ`, `λ`, `θ`, `Δ`, `Ω`, `°C`, `μ`, `½`, `π`.
+- UK English: `metre`, `centre`, `kilogram`.
+
+## Standard values (students are told these; do not repeat them in the
+question unless a different value is used)
 
 ```
-g = 9.81 m s⁻²            c = 3.00 × 10⁸ m s⁻¹        e = 1.60 × 10⁻¹⁹ C
-h = 6.63 × 10⁻³⁴ J s      G = 6.67 × 10⁻¹¹ N m² kg⁻²  k = 1.38 × 10⁻²³ J K⁻¹
-R = 8.31 J mol⁻¹ K⁻¹      N_A = 6.02 × 10²³ mol⁻¹     ε₀ = 8.85 × 10⁻¹² F m⁻¹
-μ₀ = 4π × 10⁻⁷ H m⁻¹      σ = 5.67 × 10⁻⁸ W m⁻² K⁻⁴   m_e = 9.11 × 10⁻³¹ kg
-m_p = 1.67 × 10⁻²⁷ kg     m_n = 1.67 × 10⁻²⁷ kg       u = 1.66 × 10⁻²⁷ kg
-1 u = 931.5 MeV/c²        1 eV = 1.60 × 10⁻¹⁹ J       Wien: 2.90 × 10⁻³ m K
-1 AU = 1.50 × 10¹¹ m      1 ly = 9.46 × 10¹⁵ m        1 pc = 3.09 × 10¹⁶ m
-Earth: M = 5.97 × 10²⁴ kg, R = 6.37 × 10⁶ m           Sun: M = 1.99 × 10³⁰ kg
+g = 10 N/kg (= 10 m/s²)            speed of light = 3 × 10⁸ m/s
 ```
 
-Use exactly these values in walkthroughs so the stored answer matches what
-a student with a standard data sheet will get.
+Everything else a question needs is stated in the question text: speed of
+sound (340 m/s), density of water (1000 kg/m³), specific heat capacity of
+water (4200 J/kg °C), mains voltage (230 V), and so on. Use g = 10 N/kg
+in every walkthrough so stored answers match what a student gets.
 
 ## Verification rule
 
@@ -164,8 +180,8 @@ an area, an intercept, or the value at a marked point.
 
 ```json
 "graph": {
-  "x": { "label": "t / s", "min": 0, "max": 12, "step": 2 },
-  "y": { "label": "v / m s⁻¹", "min": 0, "max": 30, "step": 5 },
+  "x": { "label": "time in s", "min": 0, "max": 12, "step": 2 },
+  "y": { "label": "velocity in m/s", "min": 0, "max": 30, "step": 5 },
   "series": [
     { "kind": "line", "points": [[0, 0], [6, 30], [9, 30], [12, 0]] },
     { "kind": "dashed", "points": [[6, 0], [6, 30]] }
@@ -177,9 +193,9 @@ an area, an intercept, or the value at a marked point.
 }
 ```
 
-- `x`, `y` — `label` uses the "quantity / unit" convention and plain-text
-  notation (`v / m s⁻¹`, `r / 10⁶ m`, `ln (A / Bq)`); it is typeset with
-  KaTeX. `step` must divide `max − min` exactly, with at most 20 major
+- `x`, `y` — `label` uses the GCSE convention "quantity in unit"
+  (`velocity in m/s`, `time in s`, `extension in cm`, `activity in Bq`), as
+  Edexcel papers print it; it is typeset with KaTeX. `step` must divide `max − min` exactly, with at most 20 major
   divisions. Optional `minor` sets minor divisions per major step (default
   5 when there are ≤ 6 majors, 2 when ≤ 12, else 1).
 - `series[].kind` — `line` (straight segments between the points), `curve`
@@ -205,3 +221,140 @@ Rules for graph questions:
 - All points lie inside the axis ranges.
 - Keep a plotted curve to the physical shape (an exponential decay must
   come from an exponential, computed in the script, not sketched).
+
+## Revision content: bands, sections and key facts
+
+Since November 2026 the GCSE site follows the Edexcel 1PH0 specification
+one topic per page (Topics 3 and 8 merged; Topic 1 kept as "key
+concepts"), and a topic file may carry revision notes around its
+calculation types. All of it is optional: a file with only `types`
+renders exactly as before, which is what the A-level site does.
+
+```json
+{
+  "id": "motion-and-forces",
+  "title": "Motion and forces",
+  "subtitle": "…",
+  "spec": "Topic 2",
+  "order": 20,
+  "figure": "motion-graph",
+  "lede": "One paragraph under the progress line (HTML, TeX between $…$).",
+  "howto": ["How to use this topic, one line per step."],
+  "bands": [
+    { "id": "nn", "prefix": "N", "title": "The non-negotiables", "blurb": "…" },
+    { "id": "tricky", "prefix": "T", "title": "The tricky bits", "blurb": "…" }
+  ],
+  "sections": [ …see below… ],
+  "facts": [ { "q": "Unit of momentum?", "a": "kg m/s", "section": "momentum" } ],
+  "types": [ …calculation types, unchanged… ]
+}
+```
+
+- `spec` — the Edexcel topic, shown as a kicker on the card and cover.
+- `placeholder` — a sentence shown instead of content while a topic has
+  neither sections nor types (the topic still appears on the home grid).
+- `bands` — headings the sections are grouped under, in order. Sections
+  are numbered within their band with the band's `prefix`: N1, N2 … T1, T2.
+- `facts` — the flashcards shown as the last band, "Key facts". `section`
+  is the id of the section the card belongs to (used when a section is
+  hidden by the tier filter, and for later tooling).
+- `factsBlurb` — optional one-paragraph intro under the "Key facts" heading;
+  a default is used when it is absent.
+
+### Section
+
+```json
+{
+  "id": "vt-graphs",
+  "band": "nn",
+  "title": "Velocity–time graphs",
+  "spec": "2.10",
+  "tags": ["H"],
+  "equations": ["\\text{acceleration} = \\text{gradient}", "\\text{distance} = \\text{area}"],
+  "blurb": "One sentence under the equations.",
+  "checklist": ["Find an acceleration from the gradient", "Find a distance from the area"],
+  "parts": [ … ]
+}
+```
+
+- `id` — kebab-case, unique among the file's sections and types.
+- `tags` — `"H"` for Higher-tier only, `"P"` for separate Physics only
+  (not Combined Science). Shown as badges. On this site an `H` tag also
+  hides the section when the Foundation filter is on.
+- `equations` — TeX (no dollars), shown as the formula strip.
+- `checklist` — the "can you…" lines of the traffic-light self-check and
+  of the printed checklist.
+
+Text in sections is **HTML with TeX between `$…$` (inline) or `$$…$$`
+(display)** — the opposite convention to the calculation types, which use
+plain text. Use `<table class="tbl">` for tables, `<ol class="list">` for
+numbered steps, and `<figure class="diagram">` around an inline SVG.
+
+### Parts, in the order they appear
+
+| kind       | fields                                                     | shows as                                   |
+|------------|------------------------------------------------------------|--------------------------------------------|
+| `explain`  | `title`, `html`, optional `tone: "warn"`, `graph`, `after` | an Explanation box (or a "Careful" box)    |
+| `worked`   | `title`, `question`, `steps[]`, optional `graph`           | a worked example revealed step by step     |
+| `types`    | `ids[]`, optional `title`, `intro`                         | the named calculation types as nested cards, numbered N3.1, N3.2 … |
+| `practice` | `title`, optional `intro`, `questions[]`                   | section questions (below)                  |
+| `facts`    | `title`, `items[{q, a}]`                                   | a flip-card grid inside the section        |
+
+Each calculation type may be embedded by at most one section; types no
+section embeds are shown after the sections in a "Calculations" band, so
+nothing is ever lost during a rewrite.
+
+### Section questions
+
+```json
+{ "id": "t2-n6-q1", "type": "numeric", "text": "…", "answer": { "value": 2, "unit": "m/s²" },
+  "hint": "…", "walkthrough": ["…"], "tags": ["H"] }
+{ "id": "t2-n6-q2", "type": "choice", "text": "…", "options": ["…", "…"], "correct": 1, "explain": "…" }
+{ "id": "t2-n6-q3", "type": "written", "text": "…", "model": "<ul><li>…</li></ul>", "lines": 3 }
+{ "id": "t2-n6-q4", "type": "draw", "text": "…", "grid": { …axes… }, "model": "…",
+  "check": true, "answerGraph": { …graph… } }
+{ "id": "t2-n6-q5", "type": "group", "text": "stem", "graph": { … },
+  "parts": [ { "id": "t2-n6-q5a", "label": "a", "type": "numeric", … } ] }
+```
+
+- Ids are global, like type question ids. Use `<topic>-<section>-q<n>`.
+- `numeric` is checked like a type question (2% tolerance, ×10 and sign
+  nudges). `choice` is checked on tap.
+- `choice` options are shown in a shuffled order, seeded by the question
+  id, so the order is the same for every student, on every visit and in
+  the printed booklet (`choiceOrder()` in `app.js`). `correct` is still
+  the index in the file. Write options so that none refers to another by
+  position ("both of the above"). A question whose options are letter
+  labels ("A", "B — …") keeps the file's order automatically; any other
+  question can opt out with `"shuffle": false`. `written` and `draw` without `check`
+  are self-marked against the model answer. `draw` with `check: true`
+  compares the student's points with `answerGraph.series[0].points`.
+- `tags: ["H"]` badges a question and hides it under the Foundation filter;
+  `boards` works as on types if finer control is needed.
+- Model answers for explain questions should be mark-scheme style: one
+  `<li>` per scoring point, or a `<table class="tbl">` with one row per mark.
+
+Section content is validated by `tools/validate.py` (ids, band ids,
+part kinds, answer types, graph axes, embedded type ids) and the manifest
+builder checks that question ids are unique across the whole site.
+
+### Sub-topics (a merged page)
+
+A topic that covers two specification topics on one page (Topics 3 and 8)
+declares them:
+
+```json
+"subtopics": [
+  {"id": "3", "label": "Topic 3", "title": "Conservation of energy"},
+  {"id": "8", "label": "Topic 8", "title": "Energy — forces doing work"}
+]
+```
+
+and each section may say which it belongs to with `"subtopic": ["3"]`,
+`["8"]` or `["3", "8"]`; a section without the field shows under every
+choice. The page then has a "Show: Both · Topic 3 · Topic 8" picker under
+the lede; the choice is remembered per topic (`<prefix>subtopic`). Hidden
+sections take their embedded calculation types, their flashcards and their
+share of the progress count with them, and the booklet prints what is
+shown. Section numbers run over the visible sections, as they do under the
+tier filter.

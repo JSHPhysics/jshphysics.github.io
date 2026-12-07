@@ -1523,14 +1523,94 @@
     return html;
   }
 
+  /* ---------------------------------------------------------------------
+     Multiple choice: the order the options are shown in
+
+     The topic files nearly always store the right option second, so the
+     options are shown in a shuffled order. The shuffle is seeded by the
+     question id: every student, every visit and the printed booklet get
+     the same order for a question, and different questions get different
+     orders. The stored data is not touched: `question.correct` and the
+     `data-choice` attribute are still the option's index in the file.
+     --------------------------------------------------------------------- */
+
+  // Turn a string into a 32-bit number (FNV-1a hash)
+  function hashText(text) {
+    let hash = 2166136261;
+    for (let index = 0; index < text.length; index += 1) {
+      hash = hash ^ text.charCodeAt(index);
+      hash = Math.imul(hash, 16777619);
+    }
+    return hash >>> 0;
+  }
+
+  // A small repeatable random-number generator (mulberry32): the same seed
+  // always gives the same run of numbers between 0 and 1
+  function seededRandom(seed) {
+    let state = seed >>> 0;
+    return function () {
+      state = (state + 0x6D2B79F5) >>> 0;
+      let value = state;
+      value = Math.imul(value ^ (value >>> 15), value | 1);
+      value = value ^ (value + Math.imul(value ^ (value >>> 7), value | 61));
+      value = (value ^ (value >>> 14)) >>> 0;
+      return value / 4294967296;
+    };
+  }
+
+  // True when an option is itself a letter label, such as "A" or
+  // "B — the equation is written in the parts of the winch". Those name
+  // things in the question (magnet A, answer B), and shuffling would put
+  // "A" beside the letter C.
+  function optionIsLetterLabel(option) {
+    return /^[A-D](\s*[—–-]\s|\s*$)/.test(String(option));
+  }
+
+  // The order to show a question's options in: a list of their indices in
+  // the topic file. A question keeps the file's order when it says
+  // `"shuffle": false` or when its options are letter labels.
+  function choiceOrder(question) {
+    const order = [];
+    question.options.forEach(function (option, optionIndex) {
+      order.push(optionIndex);
+    });
+
+    if (question.shuffle === false) {
+      return order;
+    }
+    if (question.options.some(optionIsLetterLabel)) {
+      return order;
+    }
+
+    // Fisher-Yates shuffle, driven by the question's own id
+    const random = seededRandom(hashText(String(question.id)));
+    for (let last = order.length - 1; last > 0; last -= 1) {
+      const pick = Math.floor(random() * (last + 1));
+      const held = order[last];
+      order[last] = order[pick];
+      order[pick] = held;
+    }
+    return order;
+  }
+
+  // The letter (A, B, C…) shown beside the correct option after shuffling
+  function correctLetter(question) {
+    const position = choiceOrder(question).indexOf(question.correct);
+    return String.fromCharCode(65 + position);
+  }
+
   function renderChoiceControls(question, correct) {
     let html = "";
     html += "<div class=\"choices\" role=\"group\" aria-label=\"Options\">";
-    question.options.forEach(function (option, optionIndex) {
+    // Options go out in their shuffled order. `position` is where the
+    // option sits on the page (it sets the letter); `optionIndex` is its
+    // index in the topic file (it is what the marking compares).
+    choiceOrder(question).forEach(function (optionIndex, position) {
+      const option = question.options[optionIndex];
       const isAnswer = optionIndex === question.correct;
       const marked = correct && isAnswer ? " chosen right" : "";
       html += "<button type=\"button\" class=\"choice" + marked + "\" data-choice=\"" + optionIndex + "\" aria-pressed=\"" + (correct && isAnswer ? "true" : "false") + "\">" +
-        "<span class=\"letter\">" + String.fromCharCode(65 + optionIndex) + "</span><span class=\"choice-text\">" + prose(option) + "</span></button>";
+        "<span class=\"letter\">" + String.fromCharCode(65 + position) + "</span><span class=\"choice-text\">" + prose(option) + "</span></button>";
     });
     html += "</div>";
 
@@ -1544,7 +1624,7 @@
     html += "<div class=\"panels\">";
     html += hintPanelHtml(question);
     html += "<div class=\"panel answer\" data-panel=\"answer\"><div class=\"inner\"><div class=\"box\"><span class=\"kicker\">Answer: " +
-      String.fromCharCode(65 + question.correct) + "</span>" + prose(question.explain) + "</div></div></div>";
+      correctLetter(question) + "</span>" + prose(question.explain) + "</div></div></div>";
     html += "</div>";
     return html;
   }
@@ -2437,8 +2517,10 @@
 
     if (question.type === "choice") {
       html += "<div class=\"p-options\">";
-      question.options.forEach(function (option, optionIndex) {
-        html += "<span>☐ " + String.fromCharCode(65 + optionIndex) + ". " + prose(option) + "</span>";
+      // Same shuffled order as on screen, so the letters in the answer
+      // section of the booklet match
+      choiceOrder(question).forEach(function (optionIndex, position) {
+        html += "<span>☐ " + String.fromCharCode(65 + position) + ". " + prose(question.options[optionIndex]) + "</span>";
       });
       html += "</div>";
     }
@@ -2488,7 +2570,7 @@
         html += "</ol>";
       }
     } else if (question.type === "choice") {
-      html += String.fromCharCode(65 + question.correct) + " — " + prose(question.options[question.correct]);
+      html += correctLetter(question) + " — " + prose(question.options[question.correct]);
       if (mode === "full") {
         html += "<div class=\"p-why\">" + prose(question.explain) + "</div>";
       }

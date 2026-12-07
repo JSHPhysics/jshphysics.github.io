@@ -299,7 +299,7 @@
               "id": "mx-b1-q3",
               "type": "written",
               "text": "On a cooling curve the flat section is much longer than the sloping section before it. Explain why, using the words latent heat and specific heat capacity. (3)",
-              "model": "<ul><li>The flat section is the <b>change of state</b> (freezing), and the <b>specific heat capacity is much less than the specific latent heat</b> — quote both values (e.g. 2100 J/kg °C against 180 000 J/kg) — so the sloping section needs <b>less energy</b> than the flat one (June 2025 2H Q5(e): one mark for the comparison, one for the values).</li><li>Energy is transferred <b>from the substance to the surroundings</b> at about the <b>same rate</b> throughout…</li><li>…so transferring the larger amount of energy takes a <b>longer time</b>.</li></ul>",
+              "model": "<ul><li>The flat section is the <b>change of state</b> (freezing), and the <b>specific heat capacity is much less than the specific latent heat</b> — quote both values (e.g. 2100 J/kg °C against 180 000 J/kg) — so the sloping section needs <b>less energy</b> than the flat one. In June 2025 (2H Q5(e)) the mark scheme gave one mark for the comparison and one for the values.</li><li>Energy is transferred <b>from the substance to the surroundings</b> at about the <b>same rate</b> throughout…</li><li>…so transferring the larger amount of energy takes a <b>longer time</b>.</li></ul>",
               "lines": 3
             }
           ]
@@ -406,7 +406,7 @@
               "id": "mx-b2-q2",
               "type": "written",
               "text": "A graph shows atmospheric pressure falling from 100 kPa at sea level to 50 kPa at 5.5 km and 26 kPa at 10 km. Describe the relationship and explain it. (4)",
-              "model": "<ul><li>As height increases the pressure <b>decreases</b>.</li><li>The relationship is <b>non-linear</b> (the line is curved, not straight; doubling the height does not halve the pressure): quote <b>two pairs</b> of values — 100 kPa at 0 km, 50 kPa at 5.5 km, 26 kPa at 10 km — the fall per km gets smaller (2023: a mark for 'use of numerical data', at least two pairs).</li><li>Higher up there is <b>less air above</b>, so a <b>smaller weight of air</b> presses down.</li><li>The air higher up is also <b>less dense</b> — its particles are further apart because less air presses on it — so each extra kilometre of height removes less weight.</li></ul>",
+              "model": "<ul><li>As height increases the pressure <b>decreases</b>.</li><li>The relationship is <b>non-linear</b> (the line is curved, not straight; doubling the height does not halve the pressure): quote <b>two pairs</b> of values — 100 kPa at 0 km, 50 kPa at 5.5 km, 26 kPa at 10 km — the fall per km gets smaller. In June 2023 the mark scheme gave a mark for using numerical data, with at least two pairs of values.</li><li>Higher up there is <b>less air above</b>, so a <b>smaller weight of air</b> presses down.</li><li>The air higher up is also <b>less dense</b> — its particles are further apart because less air presses on it — so each extra kilometre of height removes less weight.</li></ul>",
               "lines": 4
             },
             {
@@ -620,15 +620,15 @@
             {
               "id": "mx-b3-q2",
               "type": "choice",
-              "text": "A 2025 free-body diagram of a block on a spring scored one mark of two because…",
+              "text": "A 5 N block hangs at rest from a spring. A student draws its free-body diagram as two arrows of equal length through the centre of the block, one up and one down. The diagram is worth two marks and scores one. What is missing?",
               "options": [
-                "the arrows were the wrong colour",
-                "the arrows were not labelled 5 N",
-                "it showed only the weight",
-                "the block was too small"
+                "a different colour for each arrow",
+                "the label 5 N on both arrows",
+                "a third arrow for the resultant force",
+                "a longer arrow for the weight"
               ],
               "correct": 1,
-              "explain": "The label on both arrows was the second mark. The diagram is two vectors of equal length through the centre."
+              "explain": "Two vectors of equal length through the centre is the diagram. In June 2025 the mark scheme gave the second mark for the label 5 N on both arrows."
             },
             {
               "id": "mx-b3-q3",
@@ -641,7 +641,7 @@
                 "They are not really identical"
               ],
               "correct": 1,
-              "explain": "2025 Q8(a)(i)."
+              "explain": "A spring has weight of its own, and hung vertically that weight stretches it. This question was set in June 2025 (2H Q8(a)(i))."
             }
           ]
         }
@@ -756,27 +756,27 @@
               "id": "mx-b4-q2",
               "type": "written",
               "text": "Explain why the newton-meter reading is smaller when the stone is in water than in air. (3)",
-              "model": "<ul><li>In the water there is an <b>upthrust</b> on the stone, so the stone has an <b>apparent loss in weight</b> (the meter reads weight − upthrust) — the 2025 scheme's first phrase.</li><li>The upthrust equals the <b>weight of water displaced</b> by the stone.</li><li>Water is <b>much more dense than air</b>, so the water displaced weighs far more than the air displaced did — the upthrust in air is negligible.</li></ul>",
+              "model": "<ul><li>In the water there is an <b>upthrust</b> on the stone, so the stone has an <b>apparent loss in weight</b> (the meter reads weight − upthrust). In June 2025 'apparent loss in weight' was the first point on the mark scheme.</li><li>The upthrust equals the <b>weight of water displaced</b> by the stone.</li><li>Water is <b>much more dense than air</b>, so the water displaced weighs far more than the air displaced did — the upthrust in air is negligible.</li></ul>",
               "lines": 3
             },
             {
               "id": "mx-b4-q3",
               "type": "choice",
-              "text": "In the worked example's chain a student uses the reading in the liquid (6.0 N) as the upthrust instead of the loss in weight (2.0 N). On the 2025 marking, this…",
+              "text": "A four-stage upthrust calculation is worth 4 marks. A student uses the reading in the liquid (6.0 N) as the upthrust instead of the loss in weight (2.0 N), then does the other three stages correctly with that value. How many marks does the answer score?",
               "options": [
-                "gave zero",
-                "took one mark off",
-                "gave full marks",
-                "took two marks off"
+                "0",
+                "3",
+                "4",
+                "2"
               ],
               "correct": 1,
-              "explain": "Each stage is marked, so the wrong upthrust lost one mark and the error was carried forward through the other three stages."
+              "explain": "Each stage is marked, so the wrong upthrust loses one mark and the error is carried forward through the other three stages. The June 2025 examiners' report said that students who made this mistake lost one mark, with the rest carried forward (3 of 4)."
             },
             {
               "id": "mx-b4-q4",
               "type": "written",
               "text": "A ball floats in fresh water and then in sea water. Compare the upthrust on the ball in the two liquids, and explain why less of the ball is under the surface in the sea water. (3)",
-              "model": "<ul><li>The upthrust is the <b>same</b> in both: the ball floats, so in each liquid the upthrust <b>equals the ball's weight</b> (= the weight of liquid displaced).</li><li>Sea water is <b>more dense</b> than fresh water…</li><li>…so a <b>smaller volume</b> of sea water has the same weight as the ball: less needs to be displaced, so less of the ball is below the surface (June 2023 Q6(c)).</li></ul>",
+              "model": "<ul><li>The upthrust is the <b>same</b> in both: the ball floats, so in each liquid the upthrust <b>equals the ball's weight</b> (= the weight of liquid displaced).</li><li>Sea water is <b>more dense</b> than fresh water…</li><li>…so a <b>smaller volume</b> of sea water has the same weight as the ball: less needs to be displaced, so less of the ball is below the surface. This question was set in June 2023 (Q6(c)).</li></ul>",
               "lines": 3
             }
           ]
@@ -882,7 +882,7 @@
                   "id": "mx-b5-q1d",
                   "type": "written",
                   "text": "Give two reasons why the motor is less than 100 % efficient. (2)",
-                  "model": "<ul><li>There is <b>friction</b> in the motor's bearings, so energy is transferred to the thermal store of the motor.</li><li>The current in the motor's wires has a <b>heating</b> effect (electrical heating), so energy is transferred to the surroundings as well as to the mass. (June 2024 2H Q7(d): friction (1), heating (1); sound is ignored.)</li></ul>",
+                  "model": "<ul><li>There is <b>friction</b> in the motor's bearings, so energy is transferred to the thermal store of the motor.</li><li>The current in the motor's wires has a <b>heating</b> effect (electrical heating), so energy is transferred to the surroundings as well as to the mass. In June 2024 (2H Q7(d)) the mark scheme gave one mark for friction and one for heating, and ignored sound.</li></ul>",
                   "lines": 2,
                   "label": "d"
                 }
@@ -892,7 +892,7 @@
               "id": "mx-b5-q2",
               "type": "written",
               "text": "Devise an experiment to investigate how the efficiency of a pulley system depends on the weight being lifted. You have a spring balance, a metre rule, the pulley system and metal cubes. Include how you will use your measurements. (6)",
-              "model": "<p><b>6 marks</b> — one mark per row below, any 6 of the 7.</p><table class='tbl'><tr><th>Point</th><th>For</th><th>What you need to write</th></tr><tr><td><b>1</b></td><td>Variables</td><td>Independent: the weight lifted (number of cubes); dependent: the efficiency; control: the same pulley, the same height lifted, pulling steadily.</td></tr><tr><td><b>2</b></td><td>Relationship</td><td>Efficiency = useful work ÷ total work = (weight × height) ÷ (pulling force × rope pulled).</td></tr><tr><td><b>3</b></td><td>Change</td><td>Lift one cube, then two, three … (weigh each load with the spring balance).</td></tr><tr><td><b>4</b></td><td>Measure</td><td>Height the load rises and length of rope pulled, with the metre rule; the pulling force, with the spring balance in the rope; the load's weight.</td></tr><tr><td><b>5</b></td><td>Use</td><td>Calculate useful work = weight × height and total work = force × rope length for each load; efficiency = useful ÷ total; plot efficiency against weight.</td></tr><tr><td><b>6</b></td><td>Accuracy</td><td>Pull slowly and steadily (constant speed, so the balance reads the force); read the balance at eye level; measure heights from the same reference point.</td></tr><tr><td><b>7</b></td><td>Repeat</td><td>Repeat each load three times and take a mean efficiency.</td></tr></table><ul><li>Any six of the seven points; the 2023 question asked for how the measurements are used, so the Use row is essential.</li></ul>",
+              "model": "<p><b>6 marks</b> — one mark per row below, any 6 of the 7.</p><table class='tbl'><tr><th>Point</th><th>For</th><th>What you need to write</th></tr><tr><td><b>1</b></td><td>Variables</td><td>Independent: the weight lifted (number of cubes); dependent: the efficiency; control: the same pulley, the same height lifted, pulling steadily.</td></tr><tr><td><b>2</b></td><td>Relationship</td><td>Efficiency = useful work ÷ total work = (weight × height) ÷ (pulling force × rope pulled).</td></tr><tr><td><b>3</b></td><td>Change</td><td>Lift one cube, then two, three … (weigh each load with the spring balance).</td></tr><tr><td><b>4</b></td><td>Measure</td><td>Height the load rises and length of rope pulled, with the metre rule; the pulling force, with the spring balance in the rope; the load's weight.</td></tr><tr><td><b>5</b></td><td>Use</td><td>Calculate useful work = weight × height and total work = force × rope length for each load; efficiency = useful ÷ total; plot efficiency against weight.</td></tr><tr><td><b>6</b></td><td>Accuracy</td><td>Pull slowly and steadily (constant speed, so the balance reads the force); read the balance at eye level; measure heights from the same reference point.</td></tr><tr><td><b>7</b></td><td>Repeat</td><td>Repeat each load three times and take a mean efficiency.</td></tr></table><ul><li>Any six of the seven points. The June 2023 question this is modelled on asked how the measurements are used, so the Use row is essential.</li></ul>",
               "lines": 7
             },
             {
@@ -910,7 +910,7 @@
                 "<b>Equation:</b> $P = E \\div t$",
                 "<b>Working:</b> $P = 2310 \\div 6.0$",
                 "<b>Answer:</b> $= 385 = 390$",
-                "<b>Units:</b> W — write 385 W then 390 W: the 2 s.f. line is its own mark, given for rounding whatever you got (June 2025 2H Q2(b))"
+                "<b>Units:</b> W. Write 385 W, then 390 W: in June 2025 (2H Q2(b)) the mark scheme gave a separate mark for rounding to 2 s.f., whatever value was rounded"
               ]
             }
           ]
@@ -1029,7 +1029,7 @@
               "id": "mx-b6-q2",
               "type": "written",
               "text": "Explain how regenerative braking increases the distance an electric car can travel on one charge. (3)",
-              "model": "<ul><li>When the car brakes, its <b>kinetic energy</b> is transferred to the motor, which runs as a <b>generator</b> (induction)…</li><li>…so energy that would <b>otherwise be wasted</b> (heating the brakes) is transferred electrically to the <b>chemical store of the battery</b> (June 2023 2H Q8(c): kinetic store (1) → chemical store (1)).</li><li>The battery therefore has <b>more energy</b> after braking than it would with friction brakes, so the car can travel further before it needs charging.</li></ul>",
+              "model": "<ul><li>When the car brakes, its <b>kinetic energy</b> is transferred to the motor, which runs as a <b>generator</b> (induction)…</li><li>…so energy that would <b>otherwise be wasted</b> (heating the brakes) is transferred electrically to the <b>chemical store of the battery</b> In June 2023 (2H Q8(c)) the mark scheme gave one mark for the kinetic store and one for the chemical store.</li><li>The battery therefore has <b>more energy</b> after braking than it would with friction brakes, so the car can travel further before it needs charging.</li></ul>",
               "lines": 3
             },
             {
@@ -1105,7 +1105,7 @@
                   "id": "mx-b7-q1b",
                   "type": "written",
                   "text": "Explain why the wheel is harder to turn when the lamp is switched on. (2)",
-                  "model": "<ul><li>With the lamp connected a <b>current flows</b> in the coil, and the current has its own <b>magnetic field</b>.</li><li>The current's <b>magnetic field interacts with the magnet's field</b>, giving a <b>force that opposes the motion</b> (a force against the turning), so more work must be done to keep the dynamo turning — the extra work is the energy transferred to the lamp. (Do not say the resistance is greater — ignored in 2023.)</li></ul>",
+                  "model": "<ul><li>With the lamp connected a <b>current flows</b> in the coil, and the current has its own <b>magnetic field</b>.</li><li>The current's <b>magnetic field interacts with the magnet's field</b>, giving a <b>force that opposes the motion</b> (a force against the turning), so more work must be done to keep the dynamo turning — the extra work is the energy transferred to the lamp. Do not say the resistance is greater: in June 2023 the mark scheme ignored that answer.</li></ul>",
                   "lines": 2,
                   "label": "b",
                   "tags": [
@@ -1192,7 +1192,7 @@
               "id": "mx-b7-q3",
               "type": "written",
               "text": "A coil of wire attached to a cone sits in a magnetic field. Compare how it works as a loudspeaker with how it works as a microphone. (4)",
-              "model": "<ul><li><b>Loudspeaker</b>: an alternating <b>current</b> in the coil produces a <b>changing magnetic field</b> around it → the two fields interact: a <b>force</b> on the coil that <b>changes direction</b> (motor effect) → the coil and cone <b>move</b> back and forth → the cone pushes the air: <b>sound</b>.</li><li><b>Microphone</b>: <b>sound</b> makes the cone and coil <b>move</b> in the field → the coil cuts field lines → a <b>pd is induced</b> → an alternating <b>current</b> with the same frequency as the sound.</li><li>Both use the same parts — a coil, a magnet, a cone — and in both the <b>frequency and amplitude</b> of the current match the frequency and amplitude of the sound (both credited in the 2023 indicative content).</li><li>The direction of transfer is opposite: electrical → sound in the loudspeaker (motor effect), sound → electrical in the microphone (induction).</li></ul>",
+              "model": "<ul><li><b>Loudspeaker</b>: an alternating <b>current</b> in the coil produces a <b>changing magnetic field</b> around it → the two fields interact: a <b>force</b> on the coil that <b>changes direction</b> (motor effect) → the coil and cone <b>move</b> back and forth → the cone pushes the air: <b>sound</b>.</li><li><b>Microphone</b>: <b>sound</b> makes the cone and coil <b>move</b> in the field → the coil cuts field lines → a <b>pd is induced</b> → an alternating <b>current</b> with the same frequency as the sound.</li><li>Both use the same parts — a coil, a magnet, a cone — and in both the <b>frequency and amplitude</b> of the current match the frequency and amplitude of the sound. In June 2023 the mark scheme credited both points.</li><li>The direction of transfer is opposite: electrical → sound in the loudspeaker (motor effect), sound → electrical in the microphone (induction).</li></ul>",
               "lines": 4,
               "tags": [
                 "P"
@@ -1312,7 +1312,7 @@
               "id": "mx-b8-q3",
               "type": "written",
               "text": "Describe how to find the specific heat capacity of a metal block using an electric heater, a joulemeter, a balance, a thermometer and a stopwatch. (6)",
-              "model": "<p><b>6 marks</b> — one mark per row.</p><table class='tbl'><tr><th>Point</th><th>For</th><th>What you need to write</th></tr><tr><td><b>1</b></td><td>Mass</td><td>Measure the mass of the block with the balance.</td></tr><tr><td><b>2</b></td><td>Set-up</td><td>Put the immersion heater in one hole of the block and the thermometer in the other (a drop of oil for contact); lag the block.</td></tr><tr><td><b>3</b></td><td>Energy</td><td>Connect the heater through the joulemeter; record the initial temperature; switch on and time the heating; read the energy supplied from the joulemeter (or $E = IVt$ with an ammeter and voltmeter).</td></tr><tr><td><b>4</b></td><td>Temperature</td><td>Record the final temperature; $\\Delta\\theta$ = final − initial.</td></tr><tr><td><b>5</b></td><td>Calculate</td><td>$c = \\Delta Q \\div (m \\Delta\\theta)$ — or plot temperature against energy and use the gradient.</td></tr><tr><td><b>6</b></td><td>Accuracy</td><td>Lag the block to reduce energy transferred to the surroundings; wait for the highest reading after switching off; repeat.</td></tr></table><ul><li>Marked by levels: Level 3 needs the temperature change, the energy supplied and how $c$ is found from them.</li></ul>",
+              "model": "<p><b>6 marks</b> — one mark per row.</p><table class='tbl'><tr><th>Point</th><th>For</th><th>What you need to write</th></tr><tr><td><b>1</b></td><td>Mass</td><td>Measure the mass of the block with the balance.</td></tr><tr><td><b>2</b></td><td>Set-up</td><td>Put the immersion heater in one hole of the block and the thermometer in the other (a drop of oil for contact); lag the block.</td></tr><tr><td><b>3</b></td><td>Energy</td><td>Connect the heater through the joulemeter; record the initial temperature; switch on and time the heating; read the energy supplied from the joulemeter (or $E = IVt$ with an ammeter and voltmeter).</td></tr><tr><td><b>4</b></td><td>Temperature</td><td>Record the final temperature; $\\Delta\\theta$ = final − initial.</td></tr><tr><td><b>5</b></td><td>Calculate</td><td>$c = \\Delta Q \\div (m \\Delta\\theta)$ — or plot temperature against energy and use the gradient.</td></tr><tr><td><b>6</b></td><td>Accuracy</td><td>Lag the block to reduce energy transferred to the surroundings; wait for the highest reading after switching off; repeat.</td></tr></table><ul><li>Six-mark questions are marked in three levels. The top level needs the temperature change, the energy supplied and how $c$ is found from them.</li></ul>",
               "lines": 8
             }
           ]
