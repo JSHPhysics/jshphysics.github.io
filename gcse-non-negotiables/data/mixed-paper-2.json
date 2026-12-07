@@ -47,7 +47,7 @@
         {
           "kind": "worked",
           "title": "A trolley, a runway and a staircase",
-          "question": "A trolley is lifted onto a runway 0.30 m high and gains 4.8 J of gravitational potential energy. (a) Show that the mass of the trolley is about 1.6 kg. (b) Calculate the speed the trolley would have at the bottom of the runway if all the GPE became kinetic energy. (c) The measured speed is 2.1 m/s. Suggest why. (d) A student of mass 52 kg runs up a 3.0 m staircase in 4.0 s; calculate her power. ($g = 10$ N/kg; 9 marks)",
+          "question": "A trolley is lifted onto a runway 0.30 m high and gains 4.8 J of gravitational potential energy.<span class='qpart'><span class='qpart-label'>(a)</span> Show that the mass of the trolley is about 1.6 kg.</span><span class='qpart'><span class='qpart-label'>(b)</span> Calculate the speed the trolley would have at the bottom of the runway if all the GPE became kinetic energy.</span><span class='qpart'><span class='qpart-label'>(c)</span> The measured speed is 2.1 m/s. Suggest why.</span><span class='qpart'><span class='qpart-label'>(d)</span> A student of mass 52 kg runs up a 3.0 m staircase in 4.0 s; calculate her power.</span><span class='qpart-marks'>($g = 10$ N/kg; 9 marks)</span>",
           "steps": [
             "(a) Stage 1, Topic 3: $\\Delta GPE = m g \\Delta h$, so $m = \\Delta GPE \\div (g \\Delta h) = 4.8 \\div (10 \\times 0.30) = 1.6$ kg.",
             "(b) <b>The join</b>: the GPE <i>is</i> the KE at the bottom — 4.8 J hands over. $KE = \\tfrac{1}{2} m v^2$, so $v^2 = 2 KE \\div m = 2 \\times 4.8 \\div 1.6 = 6.0$.",
@@ -162,7 +162,7 @@
         {
           "kind": "worked",
           "title": "A block of wax",
-          "question": "3.0 kg of liquid wax (density 800 kg/m³) is left to cool; the graph shows its temperature. Specific latent heat of fusion of wax = 180 000 J/kg; specific heat capacity of solid wax = 2100 J/kg °C. (a) Calculate the volume of the liquid wax. (b) State how the volume changes as the wax solidifies (solid density 920 kg/m³). (c) Calculate the energy transferred to the surroundings while the wax freezes. (d) Calculate the energy transferred as the solid cools from 70 °C to 40 °C, and use the two values to explain the shape of the graph. (9 marks)",
+          "question": "3.0 kg of liquid wax (density 800 kg/m³) is left to cool; the graph shows its temperature. Specific latent heat of fusion of wax = 180 000 J/kg; specific heat capacity of solid wax = 2100 J/kg °C.<span class='qpart'><span class='qpart-label'>(a)</span> Calculate the volume of the liquid wax.</span><span class='qpart'><span class='qpart-label'>(b)</span> State how the volume changes as the wax solidifies (solid density 920 kg/m³).</span><span class='qpart'><span class='qpart-label'>(c)</span> Calculate the energy transferred to the surroundings while the wax freezes.</span><span class='qpart'><span class='qpart-label'>(d)</span> Calculate the energy transferred as the solid cools from 70 °C to 40 °C, and use the two values to explain the shape of the graph.</span><span class='qpart-marks'>(9 marks)</span>",
           "steps": [
             "(a) $V = m \\div \\rho = 3.0 \\div 800 = 3.75 \\times 10^{-3}$ m³ (0.00375 m³ — keep the figures).",
             "(b) The solid is denser, so the same 3.0 kg occupies a <b>smaller volume</b> ($3.0 \\div 920 = 3.26 \\times 10^{-3}$ m³): the particles pack closer in the solid.",
@@ -330,7 +330,7 @@
         {
           "kind": "worked",
           "title": "The skate and the mountain",
-          "question": "(a) An ice skater of weight 600 N stands on one blade with an area of $2.0 \\times 10^{-5}$ m². Calculate the pressure on the ice. (b) Atmospheric pressure is 101 kPa at sea level and 70 kPa at 3000 m. Calculate the percentage decrease. (c) Explain, using the particle model, why the air at 3000 m is less dense than at sea level. (7 marks)",
+          "question": "<span class='qpart'><span class='qpart-label'>(a)</span> An ice skater of weight 600 N stands on one blade with an area of $2.0 \\times 10^{-5}$ m². Calculate the pressure on the ice.</span><span class='qpart'><span class='qpart-label'>(b)</span> Atmospheric pressure is 101 kPa at sea level and 70 kPa at 3000 m. Calculate the percentage decrease.</span><span class='qpart'><span class='qpart-label'>(c)</span> Explain, using the particle model, why the air at 3000 m is less dense than at sea level.</span><span class='qpart-marks'>(7 marks)</span>",
           "steps": [
             "(a) $P = F \\div A = 600 \\div (2.0 \\times 10^{-5}) = 3.0 \\times 10^{7}$ Pa — a huge pressure from a small area, which is why the blade bites into the ice.",
             "(b) Change $= 70 - 101 = -31$ kPa; percentage $= -31 \\div 101 \\times 100 = -31$ % (a 31 % decrease; divide by the <i>original</i> value).",
@@ -456,7 +456,7 @@
         {
           "kind": "worked",
           "title": "The spring and the block",
-          "question": "The graph shows the weight hung on a spring against its extension. (a) Calculate the energy stored at an extension of 20 cm. (b) Calculate the spring constant and give its unit. (c) A 4.0 N block hangs at rest from the spring; describe the free-body diagram. (7 marks)",
+          "question": "The graph shows the weight hung on a spring against its extension.<span class='qpart'><span class='qpart-label'>(a)</span> Calculate the energy stored at an extension of 20 cm.</span><span class='qpart'><span class='qpart-label'>(b)</span> Calculate the spring constant and give its unit.</span><span class='qpart'><span class='qpart-label'>(c)</span> A 4.0 N block hangs at rest from the spring; describe the free-body diagram.</span><span class='qpart-marks'>(7 marks)</span>",
           "steps": [
             "(a) Area of the triangle to 20 cm: $E = \\tfrac{1}{2} F x = \\tfrac{1}{2} \\times 8.0 \\times 0.20 = 0.80$ J (extension in metres).",
             "(b) $k = F \\div x = 8.0 \\div 0.20 = 40$ N/m (or $E = \\tfrac{1}{2} k x^2$: $0.80 = \\tfrac{1}{2} \\times k \\times 0.20^2$ gives the same).",
@@ -671,7 +671,7 @@
         {
           "kind": "worked",
           "title": "A block, a liquid and a lever",
-          "question": "A metal block weighs 8.0 N in air and 6.0 N when fully submerged in a liquid of density 1250 kg/m³ ($g = 10$ N/kg). (a) Calculate the density of the block. (b) The block is then hung 0.10 m from the pivot of a lever; calculate the effort needed 0.40 m from the pivot on the other side to balance it. (6 marks)",
+          "question": "A metal block weighs 8.0 N in air and 6.0 N when fully submerged in a liquid of density 1250 kg/m³ ($g = 10$ N/kg).<span class='qpart'><span class='qpart-label'>(a)</span> Calculate the density of the block.</span><span class='qpart'><span class='qpart-label'>(b)</span> The block is then hung 0.10 m from the pivot of a lever; calculate the effort needed 0.40 m from the pivot on the other side to balance it.</span><span class='qpart-marks'>(6 marks)</span>",
           "steps": [
             "(a) Upthrust $= 8.0 - 6.0 = 2.0$ N = weight of liquid displaced; mass of liquid displaced $= 0.20$ kg; $V = 0.20 \\div 1250 = 1.6 \\times 10^{-4}$ m³ — the block's volume.",
             "Mass of the block $= 8.0 \\div 10 = 0.80$ kg; $\\rho = m \\div V = 0.80 \\div (1.6 \\times 10^{-4}) = 5000$ kg/m³.",
@@ -810,7 +810,7 @@
         {
           "kind": "worked",
           "title": "The pulley",
-          "question": "A pulley system lifts a crate 2.5 m. The useful work done on the crate is 4000 J. The system is 60 % efficient. (a) Calculate the weight of the crate. (b) Calculate the total work done by the person pulling the rope. (c) The person pulls 10 m of rope; calculate the force they pull with. (d) The lift takes 16 s; calculate the useful power. (7 marks)",
+          "question": "A pulley system lifts a crate 2.5 m. The useful work done on the crate is 4000 J. The system is 60 % efficient.<span class='qpart'><span class='qpart-label'>(a)</span> Calculate the weight of the crate.</span><span class='qpart'><span class='qpart-label'>(b)</span> Calculate the total work done by the person pulling the rope.</span><span class='qpart'><span class='qpart-label'>(c)</span> The person pulls 10 m of rope; calculate the force they pull with.</span><span class='qpart'><span class='qpart-label'>(d)</span> The lift takes 16 s; calculate the useful power.</span><span class='qpart-marks'>(7 marks)</span>",
           "steps": [
             "(a) $W = F d$, so $F = W \\div d = 4000 \\div 2.5 = 1600$ N.",
             "(b) Join: 4000 J is the useful energy. Total $=$ useful ÷ efficiency $= 4000 \\div 0.60 = 6700$ J (6667; about 2700 J wasted against friction in the pulleys and lifting the lower pulley block).",
@@ -941,7 +941,7 @@
         {
           "kind": "worked",
           "title": "The electric car",
-          "question": "An electric car of mass 1200 kg travels at 16 m/s. Its battery stores 36 kWh ($1.3 \\times 10^{8}$ J) and its motor has an average power of 18 kW. The charger supplies 32 A at 230 V and the maker claims a full charge takes 'under 5 hours'. (a) Calculate the car's kinetic energy. (b) Calculate how long the battery can run the motor, in hours. (c) Comment on the charging claim. (d) Calculate the charge that flows during the charge. (9 marks)",
+          "question": "An electric car of mass 1200 kg travels at 16 m/s. Its battery stores 36 kWh ($1.3 \\times 10^{8}$ J) and its motor has an average power of 18 kW. The charger supplies 32 A at 230 V and the maker claims a full charge takes 'under 5 hours'.<span class='qpart'><span class='qpart-label'>(a)</span> Calculate the car's kinetic energy.</span><span class='qpart'><span class='qpart-label'>(b)</span> Calculate how long the battery can run the motor, in hours.</span><span class='qpart'><span class='qpart-label'>(c)</span> Comment on the charging claim.</span><span class='qpart'><span class='qpart-label'>(d)</span> Calculate the charge that flows during the charge.</span><span class='qpart-marks'>(9 marks)</span>",
           "steps": [
             "(a) $KE = \\tfrac{1}{2} m v^2 = \\tfrac{1}{2} \\times 1200 \\times 16^2 = 153\\,600$ J $= 150$ kJ — give it in the unit the question asks for (June 2023 2H Q8(a): 'in kJ'; 153 600 scored 1 of 2). About 0.1 % of the battery.",
             "(b) $t = E \\div P = 1.3 \\times 10^{8} \\div 18\\,000 = 7200$ s $= 2.0$ hours.",
@@ -1073,7 +1073,7 @@
         {
           "kind": "worked",
           "title": "The toothbrush charger",
-          "question": "An electric toothbrush is charged through a transformer with 1150 turns on its primary, connected to 230 V a.c.; its secondary gives 12 V. A diode connects the secondary to the rechargeable battery. (a) Explain how a pd is induced in the secondary coil. (b) Calculate the number of turns on the secondary. (c) Explain why the diode is needed. (d) The primary current is 0.050 A; calculate the secondary current, assuming no energy is wasted. (9 marks)",
+          "question": "An electric toothbrush is charged through a transformer with 1150 turns on its primary, connected to 230 V a.c.; its secondary gives 12 V. A diode connects the secondary to the rechargeable battery.<span class='qpart'><span class='qpart-label'>(a)</span> Explain how a pd is induced in the secondary coil.</span><span class='qpart'><span class='qpart-label'>(b)</span> Calculate the number of turns on the secondary.</span><span class='qpart'><span class='qpart-label'>(c)</span> Explain why the diode is needed.</span><span class='qpart'><span class='qpart-label'>(d)</span> The primary current is 0.050 A; calculate the secondary current, assuming no energy is wasted.</span><span class='qpart-marks'>(9 marks)</span>",
           "steps": [
             "(a) The <b>alternating</b> current in the primary produces a <b>changing magnetic field</b> in the iron core; the changing field passes through the secondary coil; a <b>changing field through a coil induces a pd</b> across it [H].",
             "(b) $V_p \\div V_s = N_p \\div N_s$: $230 \\div 12 = 1150 \\div N_s$, so $N_s = 1150 \\times 12 \\div 230 = 60$ turns [H, P].",
@@ -1229,7 +1229,7 @@
         {
           "kind": "worked",
           "title": "The heater in the water",
-          "question": "A 12 V immersion heater draws 4.0 A for 5.0 minutes in 0.40 kg of water ($c = 4200$ J/kg °C). (a) Calculate the energy supplied. (b) Calculate the expected temperature rise. (c) The measured rise is 7.5 °C; calculate the value of c this gives and explain why it differs from 4200. (7 marks)",
+          "question": "A 12 V immersion heater draws 4.0 A for 5.0 minutes in 0.40 kg of water ($c = 4200$ J/kg °C).<span class='qpart'><span class='qpart-label'>(a)</span> Calculate the energy supplied.</span><span class='qpart'><span class='qpart-label'>(b)</span> Calculate the expected temperature rise.</span><span class='qpart'><span class='qpart-label'>(c)</span> The measured rise is 7.5 °C; calculate the value of c this gives and explain why it differs from 4200.</span><span class='qpart-marks'>(7 marks)</span>",
           "steps": [
             "(a) $t = 5.0 \\times 60 = 300$ s; $E = IVt = 4.0 \\times 12 \\times 300 = 14\\,400$ J.",
             "(b) Join: 14 400 J into the water. $\\Delta\\theta = \\Delta Q \\div (mc) = 14\\,400 \\div (0.40 \\times 4200) = 8.6$ °C (8.57).",

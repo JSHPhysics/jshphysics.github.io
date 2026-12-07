@@ -220,3 +220,20 @@ both reports: the freezing-motion 2-marker (2025 Q5(b)), "pressure is the
 same" on a smaller window (2023 Q4(a)(iii)), the GPE experiment (2024
 Q7(b)), the momentum-and-energy collision 6-marker's energy half (1H 2024
 Q9(c)), Δv = fΔλ as the accepted alternative (1H 2025 Q5(b)(iii)).
+
+### 2026-12-07 — lettered parts on their own lines
+
+The author found the multi-part questions on both pages hard to read:
+each worked example's question was one paragraph with "(a) … (b) … (c) …"
+run together. `lay_out_parts()` in `build_mixed_questions.py` now splits
+every worked example's question at its part labels when the page is
+built: the stem, then one line per part with the letter hanging in the
+margin, then the marks bracket on a line of its own (`.qpart`,
+`.qpart-label`, `.qpart-marks` in `css/sections.css`, copied to
+`non-negotiables/`). Fourteen of the fifteen worked examples changed
+(`thermal-balance` has no lettered parts). No wording, number or id
+changed, and the modules still hold each question as one string, so a
+new blend gets the layout without doing anything. The practice groups
+already showed their parts as separate cards. Both pages pass
+`check_topic.js` on both tiers; the A-level site was loaded once
+(`circular-shm`) and passes.

@@ -1346,3 +1346,32 @@ figure.diagram figcaption {
   min-width: 0;
   overflow-x: auto;
 }
+
+/* Lettered parts of a multi-part question, one per line: the letter
+   hangs in the margin and the text of the part wraps beside it. Written
+   by lay_out_parts() in tools/build_mixed_questions.py. */
+.qpart {
+  display: block;
+  position: relative;
+  margin-top: 0.55em;
+  padding-left: 2.1em;
+}
+
+.qpart-label {
+  position: absolute;
+  left: 0;
+  top: 0;
+  font-weight: 600;
+}
+
+.qpart-marks {
+  display: block;
+  margin-top: 0.55em;
+  text-align: right;
+  color: var(--ink-2);
+}
+
+/* No gap above the first part when the question has no stem */
+.qpart:first-child {
+  margin-top: 0;
+}

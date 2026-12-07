@@ -47,7 +47,7 @@
         {
           "kind": "worked",
           "title": "A trolley, a runway and a staircase",
-          "question": "A trolley is lifted onto a runway 0.30 m high and gains 4.8 J of gravitational potential energy. (a) Show that the mass of the trolley is about 1.6 kg. (b) Calculate the speed the trolley would have at the bottom of the runway if all the GPE became kinetic energy. (c) The measured speed is 2.1 m/s. Suggest why. (d) A student of mass 52 kg runs up a 3.0 m staircase in 4.0 s; calculate her power. ($g = 10$ N/kg; 9 marks)",
+          "question": "A trolley is lifted onto a runway 0.30 m high and gains 4.8 J of gravitational potential energy.<span class='qpart'><span class='qpart-label'>(a)</span> Show that the mass of the trolley is about 1.6 kg.</span><span class='qpart'><span class='qpart-label'>(b)</span> Calculate the speed the trolley would have at the bottom of the runway if all the GPE became kinetic energy.</span><span class='qpart'><span class='qpart-label'>(c)</span> The measured speed is 2.1 m/s. Suggest why.</span><span class='qpart'><span class='qpart-label'>(d)</span> A student of mass 52 kg runs up a 3.0 m staircase in 4.0 s; calculate her power.</span><span class='qpart-marks'>($g = 10$ N/kg; 9 marks)</span>",
           "steps": [
             "(a) Stage 1, Topic 3: $\\Delta GPE = m g \\Delta h$, so $m = \\Delta GPE \\div (g \\Delta h) = 4.8 \\div (10 \\times 0.30) = 1.6$ kg.",
             "(b) <b>The join</b>: the GPE <i>is</i> the KE at the bottom — 4.8 J hands over. $KE = \\tfrac{1}{2} m v^2$, so $v^2 = 2 KE \\div m = 2 \\times 4.8 \\div 1.6 = 6.0$.",
@@ -162,7 +162,7 @@
         {
           "kind": "worked",
           "title": "The skier",
-          "question": "A skier of mass 64 kg starts from rest at the top of a slope and loses 32 000 J of gravitational potential energy on the way down. (a) Calculate the height of the slope. (b) Calculate the speed at the bottom if no energy were dissipated. (c) Her actual speed at the bottom is 25 m/s; calculate the energy dissipated and say where it went. ($g = 10$ N/kg; 6 marks)",
+          "question": "A skier of mass 64 kg starts from rest at the top of a slope and loses 32 000 J of gravitational potential energy on the way down.<span class='qpart'><span class='qpart-label'>(a)</span> Calculate the height of the slope.</span><span class='qpart'><span class='qpart-label'>(b)</span> Calculate the speed at the bottom if no energy were dissipated.</span><span class='qpart'><span class='qpart-label'>(c)</span> Her actual speed at the bottom is 25 m/s; calculate the energy dissipated and say where it went.</span><span class='qpart-marks'>($g = 10$ N/kg; 6 marks)</span>",
           "steps": [
             "(a) $\\Delta h = \\Delta GPE \\div (m g) = 32\\,000 \\div (64 \\times 10) = 50$ m.",
             "(b) Join: $KE = 32\\,000$ J. $v^2 = 2 KE \\div m = 2 \\times 32\\,000 \\div 64 = 1000$, so $v = 32$ m/s (31.6).",
@@ -292,7 +292,7 @@
         {
           "kind": "worked",
           "title": "The kick",
-          "question": "A football of mass 0.45 kg is kicked from rest and leaves the boot at 30 m/s. (a) Calculate its momentum. (b) The boot is in contact with the ball for 0.0060 s; calculate the average force on the ball. (c) Calculate the ball's kinetic energy. (d) The ball then hits a stationary 0.45 kg ball and they move off together; calculate their speed. (9 marks)",
+          "question": "A football of mass 0.45 kg is kicked from rest and leaves the boot at 30 m/s.<span class='qpart'><span class='qpart-label'>(a)</span> Calculate its momentum.</span><span class='qpart'><span class='qpart-label'>(b)</span> The boot is in contact with the ball for 0.0060 s; calculate the average force on the ball.</span><span class='qpart'><span class='qpart-label'>(c)</span> Calculate the ball's kinetic energy.</span><span class='qpart'><span class='qpart-label'>(d)</span> The ball then hits a stationary 0.45 kg ball and they move off together; calculate their speed.</span><span class='qpart-marks'>(9 marks)</span>",
           "steps": [
             "(a) $p = m v = 0.45 \\times 30 = 13.5$ kg m/s [H].",
             "(b) $F = \\Delta(mv) \\div t = 13.5 \\div 0.0060 = 2250$ N (the change is the full 13.5 kg m/s because it started from rest) [H].",
@@ -434,7 +434,7 @@
         {
           "kind": "worked",
           "title": "A car braking",
-          "question": "A car of mass 1200 kg travels at 20 m/s. The driver's reaction time is 0.70 s and the brakes exert a constant force of 6000 N. (a) Calculate the thinking distance. (b) Calculate the car's kinetic energy. (c) Calculate the braking distance. (d) State the stopping distance. (e) Explain what would happen to the braking distance at 40 m/s. (8 marks)",
+          "question": "A car of mass 1200 kg travels at 20 m/s. The driver's reaction time is 0.70 s and the brakes exert a constant force of 6000 N.<span class='qpart'><span class='qpart-label'>(a)</span> Calculate the thinking distance.</span><span class='qpart'><span class='qpart-label'>(b)</span> Calculate the car's kinetic energy.</span><span class='qpart'><span class='qpart-label'>(c)</span> Calculate the braking distance.</span><span class='qpart'><span class='qpart-label'>(d)</span> State the stopping distance.</span><span class='qpart'><span class='qpart-label'>(e)</span> Explain what would happen to the braking distance at 40 m/s.</span><span class='qpart-marks'>(8 marks)</span>",
           "steps": [
             "(a) Thinking distance $= v t = 20 \\times 0.70 = 14$ m.",
             "(b) $KE = \\tfrac{1}{2} m v^2 = \\tfrac{1}{2} \\times 1200 \\times 20^2 = 240\\,000$ J.",
@@ -569,7 +569,7 @@
         {
           "kind": "worked",
           "title": "Red light into water",
-          "question": "Red light has a frequency of $4.6 \\times 10^{14}$ Hz and travels at $3.0 \\times 10^{8}$ m/s in air. In water its wavelength is 490 nm. (a) Calculate its wavelength in air. (b) Calculate its speed in water. (c) State what happens to its frequency as it enters the water. (6 marks)",
+          "question": "Red light has a frequency of $4.6 \\times 10^{14}$ Hz and travels at $3.0 \\times 10^{8}$ m/s in air. In water its wavelength is 490 nm.<span class='qpart'><span class='qpart-label'>(a)</span> Calculate its wavelength in air.</span><span class='qpart'><span class='qpart-label'>(b)</span> Calculate its speed in water.</span><span class='qpart'><span class='qpart-label'>(c)</span> State what happens to its frequency as it enters the water.</span><span class='qpart-marks'>(6 marks)</span>",
           "steps": [
             "(a) $\\lambda = v \\div f = 3.0 \\times 10^{8} \\div (4.6 \\times 10^{14}) = 6.5 \\times 10^{-7}$ m $= 650$ nm.",
             "(b) Join: the frequency is the same in water. $v = f \\lambda = 4.6 \\times 10^{14} \\times 490 \\times 10^{-9}$.",
@@ -690,7 +690,7 @@
         {
           "kind": "worked",
           "title": "Fluorine-18 and the Sun",
-          "question": "(a) The graph shows the decay of fluorine-18. Use it to find the half-life, and the percentage remaining after 275 min. (b) The Sun transfers $3.9 \\times 10^{26}$ J of energy every second by fusion. Use $E = mc^2$ with $c = 3.0 \\times 10^8$ m/s to calculate the mass lost each second, with its unit. (6 marks)",
+          "question": "<span class='qpart'><span class='qpart-label'>(a)</span> The graph shows the decay of fluorine-18. Use it to find the half-life, and the percentage remaining after 275 min.</span><span class='qpart'><span class='qpart-label'>(b)</span> The Sun transfers $3.9 \\times 10^{26}$ J of energy every second by fusion. Use $E = mc^2$ with $c = 3.0 \\times 10^8$ m/s to calculate the mass lost each second, with its unit.</span><span class='qpart-marks'>(6 marks)</span>",
           "steps": [
             "(a) 100 % → 50 % takes 110 min: half-life = <b>110 min</b> (check: 50 % → 25 % at 220 min).",
             "275 min is 2.5 half-lives; reading the curve at 275 min gives about <b>18 %</b> (two half-lives would be 25 %, three 12.5 %).",
