@@ -237,3 +237,35 @@ new blend gets the layout without doing anything. The practice groups
 already showed their parts as separate cards. Both pages pass
 `check_topic.js` on both tiers; the A-level site was loaded once
 (`circular-shm`) and passes.
+
+### 2026-12-07 — multiple-choice options no longer give their reasons
+
+The author pointed out that the right option on several multiple-choice
+questions spelled out its own reasoning ("too large — Δh is the vertical
+height…", "…because t must be in seconds"), which gave the answer away.
+The reasoning now sits in the "Why?" explanation, shown after the
+student has chosen. Changed in `mx_p1.py` / `mx_p2.py`:
+
+| Reference | Change |
+|---|---|
+| `join / mx-m1-q2` and `mx-j2-q2` | options are plain actions ("Carry the wrong value forward and show the working"); the error-carried-forward reason moved to the explanation |
+| `join / mx-m1-q3` and `mx-j2-q3` | "because t must be in seconds" moved to the explanation |
+| `gpe-ke-speed / mx-a1-q3` | option is "too large"; the vertical-height reason moved to the explanation |
+| `springs-forces-energy / mx-b3-q2` | option is "the arrows were not labelled 5 N"; "the label on both arrows was the second mark" moved to the explanation |
+| `upthrust-density-moments / mx-b4-q3` | option is "took one mark off"; the carried-forward detail moved to the explanation |
+| `electrical-energy-store / mx-b6-q3` | stem now ends "Comparing the two gives…" and all four options have the same shape, a time and a verdict (6 h / 10 h / 1 h / 36 h); the wasted-energy point moved to the explanation |
+
+No correct index, id or number changed. The other six choice questions
+(`mx-a4-q1c`, `mx-a6-q2`, `mx-b2-q1c`, `mx-b3-q3`) had no reasoning in
+their options and were left. Both pages pass `check_topic.js` on both
+tiers. No separate-agent blind check was run: `mx-b6-q3` is the only
+question whose options were rewritten rather than trimmed, and its one
+sum (3.6 × 10⁴ s ÷ 3600 = 10 h) was checked by hand.
+
+**Rule for these pages from now on:** a choice option states the answer
+only. Reasons, mark-scheme notes and corrections go in the explanation.
+
+Open point for the author: across the whole GCSE site the correct
+option is B on 398 of 530 choice questions (11 of 12 on these two
+pages), and the app does not shuffle options, so position gives the
+answer away as well. Not changed here.

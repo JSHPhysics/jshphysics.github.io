@@ -113,13 +113,13 @@
               "type": "choice",
               "text": "In a chain calculation, stage 1 gives a wrong energy. What should you do in stage 2?",
               "options": [
-                "Stop — no more marks are available",
-                "Use the wrong value, show the working, and label the stage: error carried forward lets stage 2 score",
+                "Stop the calculation there",
+                "Carry the wrong value forward and show the working",
                 "Guess a better value",
                 "Leave stage 2 blank"
               ],
               "correct": 1,
-              "explain": "Mark schemes give a mark per stage."
+              "explain": "Mark schemes give a mark per stage. With the working shown and the stage labelled, error carried forward lets stage 2 score."
             },
             {
               "id": "mx-j2-q3",
@@ -127,12 +127,12 @@
               "text": "A heater of power 60 W runs for 5.0 minutes before its energy goes into $\\Delta Q = mc\\Delta\\theta$. The join needs…",
               "options": [
                 "$E = 60 \\times 5.0 = 300$ J",
-                "$E = 60 \\times 300 = 18\\,000$ J, because t must be in seconds",
+                "$E = 60 \\times 300 = 18\\,000$ J",
                 "$E = 60 \\div 5.0$ J",
                 "no conversion"
               ],
               "correct": 1,
-              "explain": "Minutes to seconds at the join."
+              "explain": "Minutes to seconds at the join: $t$ must be in seconds, so 5.0 minutes is 300 s."
             }
           ]
         }
@@ -623,12 +623,12 @@
               "text": "A 2025 free-body diagram of a block on a spring scored one mark of two because…",
               "options": [
                 "the arrows were the wrong colour",
-                "the arrows were not labelled 5 N — the label on both arrows was the second mark",
+                "the arrows were not labelled 5 N",
                 "it showed only the weight",
                 "the block was too small"
               ],
               "correct": 1,
-              "explain": "Two vectors, equal length, through the centre."
+              "explain": "The label on both arrows was the second mark. The diagram is two vectors of equal length through the centre."
             },
             {
               "id": "mx-b3-q3",
@@ -765,12 +765,12 @@
               "text": "In the worked example's chain a student uses the reading in the liquid (6.0 N) as the upthrust instead of the loss in weight (2.0 N). On the 2025 marking, this…",
               "options": [
                 "gave zero",
-                "took one mark off and carried the error forward through the other three stages",
+                "took one mark off",
                 "gave full marks",
                 "took two marks off"
               ],
               "correct": 1,
-              "explain": "Each stage is marked; errors carry forward."
+              "explain": "Each stage is marked, so the wrong upthrust lost one mark and the error was carried forward through the other three stages."
             },
             {
               "id": "mx-b4-q4",
@@ -1035,15 +1035,15 @@
             {
               "id": "mx-b6-q3",
               "type": "choice",
-              "text": "A charging calculation gives $t = 3.6 \\times 10^4$ s. The claim says '8 hours'. The evaluation should say…",
+              "text": "A charging calculation gives $t = 3.6 \\times 10^4$ s. The claim says '8 hours'. Comparing the two gives…",
               "options": [
-                "the claim is wrong",
-                "$3.6 \\times 10^{4}$ s is 10 hours, so the claim is too optimistic — and real charging wastes some energy, making it longer still",
-                "the claim is right",
-                "the units are wrong"
+                "6 hours, so the claim is supported",
+                "10 hours, so the claim is not supported",
+                "1 hour, so the claim is supported",
+                "36 hours, so the claim is not supported"
               ],
               "correct": 1,
-              "explain": "Convert, compare, conclude."
+              "explain": "$3.6 \\times 10^{4} \\div 3600 = 10$ hours, which is longer than 8 hours, so the claim is too optimistic. Real charging also wastes some energy, which makes it longer still. Convert, compare, conclude."
             }
           ]
         }

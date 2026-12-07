@@ -113,13 +113,13 @@
               "type": "choice",
               "text": "In a chain calculation, stage 1 gives a wrong energy. What should you do in stage 2?",
               "options": [
-                "Stop — no more marks are available",
-                "Use the wrong value, show the working, and label the stage: error carried forward lets stage 2 score",
+                "Stop the calculation there",
+                "Carry the wrong value forward and show the working",
                 "Guess a better value",
                 "Leave stage 2 blank"
               ],
               "correct": 1,
-              "explain": "Mark schemes give a mark per stage."
+              "explain": "Mark schemes give a mark per stage. With the working shown and the stage labelled, error carried forward lets stage 2 score."
             },
             {
               "id": "mx-m1-q3",
@@ -127,12 +127,12 @@
               "text": "A heater of power 60 W runs for 5.0 minutes before its energy goes into $\\Delta Q = mc\\Delta\\theta$. The join needs…",
               "options": [
                 "$E = 60 \\times 5.0 = 300$ J",
-                "$E = 60 \\times 300 = 18\\,000$ J, because t must be in seconds",
+                "$E = 60 \\times 300 = 18\\,000$ J",
                 "$E = 60 \\div 5.0$ J",
                 "no conversion"
               ],
               "correct": 1,
-              "explain": "Minutes to seconds at the join."
+              "explain": "Minutes to seconds at the join: $t$ must be in seconds, so 5.0 minutes is 300 s."
             }
           ]
         }
@@ -257,12 +257,12 @@
               "text": "A student uses the slope length (200 m) as $\\Delta h$ in $m g \\Delta h$. The GPE comes out…",
               "options": [
                 "correct",
-                "too large — Δh is the vertical height (50 m), not the distance along the slope",
+                "too large",
                 "too small",
                 "in the wrong unit"
               ],
               "correct": 1,
-              "explain": "Height is vertical; the slope length belongs in $v^2 - u^2 = 2ax$."
+              "explain": "$\\Delta h$ is the vertical height (50 m), not the distance along the slope. The slope length belongs in $v^2 - u^2 = 2ax$."
             }
           ]
         }
