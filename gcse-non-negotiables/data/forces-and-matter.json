@@ -192,7 +192,7 @@
             {
               "id": "fm-n2-q5",
               "type": "choice",
-              "text": "Which word do the mark schemes use for a change of shape?",
+              "text": "Which is the correct physics word for a change of shape?",
               "options": [
                 "distortion",
                 "destruction",
@@ -833,7 +833,7 @@
                 "To hold the masses"
               ],
               "correct": 1,
-              "explain": "2023 Q7(a)(iii): a change to locate the end of the spring accurately."
+              "explain": "The pointer locates the end of the spring accurately. This question was set in 2023 (Q7(a)(iii))."
             },
             {
               "id": "fm-n6-q3",
@@ -978,15 +978,15 @@
             {
               "id": "fm-n7-q5",
               "type": "choice",
-              "text": "A student explains a camel's wide feet with 'its mass is spread out'. The 2022 examiners…",
+              "text": "A student explains a camel's wide feet with 'its mass is spread out'. What is wrong with this answer?",
               "options": [
-                "gave full marks",
-                "did not credit it: say the weight (force) is spread over a larger area, so the pressure is less",
-                "gave a mark for 'mass'",
-                "wanted the word 'density'"
+                "Nothing is wrong with it",
+                "It should say that the weight is spread over a larger area, so the pressure is less",
+                "It should say that the mass is larger",
+                "It should use the word 'density'"
               ],
               "correct": 1,
-              "explain": "Force, not mass; and name the pressure."
+              "explain": "Pressure depends on force, so name the weight and the pressure. In 2022 the mark scheme did not accept 'mass is spread out'."
             }
           ]
         }
@@ -1093,7 +1093,7 @@
                 "<b>Equation:</b> $F = P A$",
                 "<b>Working:</b> $F = 4.8 \\times 10^{7} \\times 1.2 \\times 10^{-5}$",
                 "<b>Answer:</b> $= 576 = 580$",
-                "<b>Units:</b> N (2 s.f. — the June 2024 Q4(b) third mark was for the rounding)"
+                "<b>Units:</b> N (2 s.f.; in June 2024, Q4(b), the mark scheme gave the third mark for the rounding)"
               ]
             }
           ]
@@ -1244,7 +1244,7 @@
                   "id": "fm-n9-q1c",
                   "type": "written",
                   "text": "Explain why the pressure decreases with height. (2)",
-                  "model": "<ul><li>Higher up there is <b>less air above</b>, so a <b>smaller weight of air</b> presses down on each unit of area.</li><li>The air higher up is also <b>less dense</b> (particles further apart), so each extra kilometre of height removes less weight — which is why the fall is non-linear. (The schemes' third accepted reason is the <b>lower temperature</b> higher up.)</li></ul>",
+                  "model": "<ul><li>Higher up there is <b>less air above</b>, so a <b>smaller weight of air</b> presses down on each unit of area.</li><li>The air higher up is also <b>less dense</b> (particles further apart), so each extra kilometre of height removes less weight — which is why the fall is non-linear. Mark schemes also accept a third reason: the <b>lower temperature</b> higher up.</li></ul>",
                   "lines": 2,
                   "label": "c"
                 }
@@ -1382,7 +1382,7 @@
               "id": "fm-n10-q1",
               "type": "written",
               "text": "A can has three holes in its side at different heights. Water jets out furthest from the lowest hole. Explain why. (2)",
-              "model": "<ul><li>The lowest hole is at the <b>greatest depth</b>, so the <b>weight of water above</b> it (the force on it) is greatest, so the <b>pressure</b> there is greatest (\"more water\" on its own is ignored — Nov 2021 2H Q4(a)(ii)).</li><li>A greater pressure gives a greater force on the water at the hole, so it leaves faster and travels further.</li></ul>",
+              "model": "<ul><li>The lowest hole is at the <b>greatest depth</b>, so the <b>weight of water above</b> it (the force on it) is greatest, so the <b>pressure</b> there is greatest. In November 2021 (2H Q4(a)(ii)) the mark scheme ignored \"more water\" on its own.</li><li>A greater pressure gives a greater force on the water at the hole, so it leaves faster and travels further.</li></ul>",
               "lines": 2
             },
             {
@@ -1402,7 +1402,7 @@
               "id": "fm-n10-q3",
               "type": "written",
               "text": "A graph of pressure against depth is drawn for fresh water. Compare the line for a denser liquid with the first. (2)",
-              "model": "<ul><li>At every depth the <b>pressure would be greater</b>: a denser liquid gives more pressure.</li><li>It would be <b>steeper</b> (a larger gradient): the pressure increases faster with depth in the denser liquid.</li><li>Both would be <b>straight lines</b> (linear, with the same positive intercept).</li><li>It would start from the <b>same intercept</b> — the atmospheric pressure at the surface. (June 2022 2H Q4(c): any two of these four.)</li></ul>",
+              "model": "<ul><li>At every depth the <b>pressure would be greater</b>: a denser liquid gives more pressure.</li><li>It would be <b>steeper</b> (a larger gradient): the pressure increases faster with depth in the denser liquid.</li><li>Both would be <b>straight lines</b> (linear, with the same positive intercept).</li><li>It would start from the <b>same intercept</b> — the atmospheric pressure at the surface. In June 2022 (2H Q4(c)) the mark scheme gave the marks for any two of these four.</li></ul>",
               "lines": 4
             },
             {
@@ -1556,7 +1556,7 @@
                 "using kPa"
               ],
               "correct": 1,
-              "explain": "2025: look at the result and ask whether it makes sense."
+              "explain": "Look at the result and ask whether it makes sense: a pond is not 400 m deep."
             }
           ]
         }
@@ -1606,7 +1606,7 @@
               "id": "fm-n12-q1",
               "type": "written",
               "text": "Explain why there is an upward force on a stone held under water. (2)",
-              "model": "<ul><li>The <b>pressure on the bottom</b> of the stone is <b>greater than on the top</b> (it is deeper; same area) — the sideways forces cancel.</li><li>So the <b>force on the bottom is greater than the force on the top</b>: the resultant is upward — the upthrust. (June 2019 2H Q9(a)(iii): one mark for each; \"the upthrust equals the weight of water displaced\" on its own also scored both.)</li></ul>",
+              "model": "<ul><li>The <b>pressure on the bottom</b> of the stone is <b>greater than on the top</b> (it is deeper; same area) — the sideways forces cancel.</li><li>So the <b>force on the bottom is greater than the force on the top</b>: the resultant is upward — the upthrust. In June 2019 (2H Q9(a)(iii)) the mark scheme gave one mark for each, and \"the upthrust equals the weight of water displaced\" on its own also scored both.</li></ul>",
               "lines": 3
             },
             {
@@ -1826,7 +1826,7 @@
                 "<b>Equation:</b> $x = F \\div k$",
                 "<b>Working:</b> $x = 0.39 \\div 260 = 1.5 \\times 10^{-3} \\text{ m}$",
                 "<b>Answer:</b> $= 1.5$",
-                "<b>Units:</b> mm (the June 2023 Q7(a)(ii) alternative; the unit must be shown)"
+                "<b>Units:</b> mm (in June 2023, Q7(a)(ii), the mark scheme accepted an answer in mm if the unit was shown)"
               ]
             },
             {
@@ -2357,7 +2357,7 @@
             {
               "id": "fm-t3-q2",
               "type": "choice",
-              "text": "Which accuracy statement would the 2023 examiners credit?",
+              "text": "Which accuracy statement would earn the mark?",
               "options": [
                 "Be accurate",
                 "Use a pointer on the spring and read it at eye level so there is no parallax error",
@@ -2365,7 +2365,7 @@
                 "Use a good ruler"
               ],
               "correct": 1,
-              "explain": "Say what the change is and what it prevents; unqualified 'accuracy' is ignored."
+              "explain": "Say what the change is and what it prevents. 'Accuracy' on its own earns nothing."
             },
             {
               "id": "fm-t3-q3",
@@ -2784,21 +2784,21 @@
             {
               "id": "fm-t5-q3",
               "type": "choice",
-              "text": "In 2024 the percentage change in pressure was calculated as $(74 - 104) \\div 104 \\times 100 = -29$ %. A student who divided by 74 instead…",
+              "text": "The percentage change in a pressure is calculated as $(74 - 104) \\div 104 \\times 100 = -29$ %. A student divides by 74 instead and gets −41 %. What is the mistake?",
               "options": [
-                "scored full marks",
-                "scored one mark (−41 %), because the change must be divided by the original value",
-                "scored zero",
-                "was given the benefit of the doubt"
+                "There is no mistake",
+                "The change must be divided by the original value, 104",
+                "The change should be added, not subtracted",
+                "A percentage change cannot be negative"
               ],
               "correct": 1,
-              "explain": "Divide by the starting value."
+              "explain": "Divide by the starting value. In 2024 the mark scheme gave one mark for an answer of −41 %."
             },
             {
               "id": "fm-t5-q4",
               "type": "written",
               "text": "A pressure–height graph for the atmosphere is described by a student as 'inversely proportional'. Comment on this. (2)",
-              "model": "<ul><li>The relationship is not inversely proportional in the strict sense (pressure × height is not constant — at zero height the pressure is 100 kPa, not infinite).</li><li>The accurate description is a <b>negative, non-linear</b> relationship: pressure decreases as height increases and the fall per kilometre gets smaller. (The 2023 scheme, Q4(b)(i), accepted 'inversely proportional' \"in this context\" as a description of the fall — do not rely on it; 'decreases with height' and 'non-linear' are the words the two marks are written in.)</li></ul>",
+              "model": "<ul><li>The relationship is not inversely proportional in the strict sense (pressure × height is not constant — at zero height the pressure is 100 kPa, not infinite).</li><li>The accurate description is a <b>negative, non-linear</b> relationship: pressure decreases as height increases and the fall per kilometre gets smaller. In 2023 (Q4(b)(i)) the mark scheme accepted 'inversely proportional' as a description of the fall, but do not rely on that. The two marks are for 'decreases with height' and 'non-linear'.</li></ul>",
               "lines": 2
             }
           ]
@@ -2902,7 +2902,7 @@
               "id": "fm-t6-q2",
               "type": "written",
               "text": "Explain why an object appears to weigh less when it is hanging in a liquid than when it is hanging in air. (2)",
-              "model": "<ul><li>In the liquid the object has an <b>apparent loss in weight</b>: the <b>upthrust</b> on it supports part of its weight, so the force on the newton meter is smaller (June 2025 2H Q9(a)(i): \"(apparent) loss in weight (1) (equal to) weight of liquid displaced (1)\").</li><li>The upthrust is equal to the <b>weight of liquid displaced</b> by the object.</li><li>The liquid is <b>much more dense than air</b>, so the liquid displaced weighs far more than the air the object displaced — the upthrust in air is negligible.</li></ul>",
+              "model": "<ul><li>In the liquid the object has an <b>apparent loss in weight</b>: the <b>upthrust</b> on it supports part of its weight, so the force on the newton meter is smaller. In June 2025 (2H Q9(a)(i)) the mark scheme gave one mark for \"(apparent) loss in weight\" and one for \"(equal to) weight of liquid displaced\".</li><li>The upthrust is equal to the <b>weight of liquid displaced</b> by the object.</li><li>The liquid is <b>much more dense than air</b>, so the liquid displaced weighs far more than the air the object displaced — the upthrust in air is negligible.</li></ul>",
               "lines": 3
             },
             {
@@ -2915,15 +2915,15 @@
             {
               "id": "fm-t6-q4",
               "type": "choice",
-              "text": "A student starts the 2025 chain with an upthrust of 5 N (the weight in the liquid) instead of 2 N (the loss in weight). According to the report, this…",
+              "text": "A four-stage upthrust calculation is worth 4 marks. A student starts with an upthrust of 5 N (the weight in the liquid) instead of 2 N (the loss in weight), then does the other stages correctly with that value. How many marks does the answer score?",
               "options": [
-                "scored zero",
-                "lost one mark, with the rest carried forward (3 of 4)",
-                "lost two marks",
-                "scored full marks"
+                "0",
+                "3",
+                "2",
+                "4"
               ],
               "correct": 1,
-              "explain": "Each stage is credited; an error is carried forward."
+              "explain": "Each stage is marked, and an error is carried forward. The June 2025 examiners' report said that students who made this mistake lost one mark (3 of 4)."
             },
             {
               "id": "fm-t6-q5",

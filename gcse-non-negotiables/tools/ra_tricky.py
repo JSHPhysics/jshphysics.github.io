@@ -69,7 +69,7 @@ section_t1 = section(
                    "Positive alpha particles repelled by a positive nucleus are deflected."),
             written("ra-t1-q6", "A student models alpha scattering by rolling marbles at a heavy weight hidden under a sheet of paper. Give two limitations of this model. (2)",
                     marks(["The marble and weight have <b>no charge</b>, so the deflection is by contact rather than electrostatic repulsion; the model is <b>not to scale</b> (the weight is far too big compared with the atom).",
-                           "It is <b>two-dimensional</b> (not 3D) / there is <b>only one</b> marble and one weight / <b>all the marbles have the same speed</b>, whereas alpha particles do not (June 2022 Q8(c)(ii))."]), lines=3),
+                           "It is <b>two-dimensional</b> (not 3D) / there is <b>only one</b> marble and one weight / <b>all the marbles have the same speed</b>, whereas alpha particles do not. This question was set in June 2022 (Q8(c)(ii))."]), lines=3),
         ]),
     ],
 )
@@ -490,7 +490,7 @@ section_t8 = section(
                     marks(["Two <b>small nuclei join</b> (fuse) to form a <b>larger nucleus</b>…", "…with a <b>loss of mass</b> that is released as <b>energy</b>."]), lines=2),
             written("ra-t8-q2", "Explain why nuclear fusion does not happen at low temperatures and pressures. (2)",
                     marks(["Nuclei are <b>positively charged</b> and <b>repel</b> each other (electrostatic repulsion between the protons).",
-                           "A very <b>high temperature</b> gives the nuclei enough <b>kinetic energy to overcome the repulsion</b>, and a <b>high pressure</b> keeps them close together, so they get near enough to fuse (June 2018 Q10(a)(i): \"high energy (1) to overcome (force of) repulsion (1)\")."]), lines=3),
+                           "A very <b>high temperature</b> gives the nuclei enough <b>kinetic energy to overcome the repulsion</b>, and a <b>high pressure</b> keeps them close together, so they get near enough to fuse. In June 2018 (Q10(a)(i)) the mark scheme gave one mark for high energy and one for overcoming the repulsion."]), lines=3),
             choice("ra-t8-q3", "Which statement about fusion and fission is correct?",
                    ["Both split large nuclei", "Fission splits a large nucleus; fusion joins small nuclei", "Fusion is the energy source of nuclear power stations today", "Fission is the energy source of stars"], 1,
                    "Stars fuse; power stations (so far) fission."),

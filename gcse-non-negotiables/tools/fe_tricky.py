@@ -308,7 +308,7 @@ section_t5 = section(
             numeric("fe-t5-q5", "A tower crane carries a 20 000 N load 15 m from the tower. Its counterweight is 5 m from the tower on the other side. Calculate the counterweight needed to balance the load (ignore the arm's weight).", 60000, "N", "Moments about the tower.",
                     [r"$W \times 5 = 20\,000 \times 15 = 300\,000$", r"$W = 60\,000$ N."]),
             numeric("fe-t5-q6", "A 500 N uniform beam is pivoted at its centre and balanced: a 200 N load sits 3 m to the left and a 300 N load 2 m to the right. Calculate the upward force from the pivot.", 1000, "N", "Forces, not moments: up = down.",
-                    [r"Check it balances: anticlockwise $200 \times 3 = 600$ N m, clockwise $300 \times 2 = 600$ N m — <b>equal in size and opposite in sense</b>, so in equilibrium (the June 2023 2H show-that, Q6(b)(i), gave a mark for the comparison).", r"In equilibrium the pivot supports everything: $500 + 200 + 300 = 1000$ N upwards."]),
+                    [r"Check it balances: anticlockwise $200 \times 3 = 600$ N m, clockwise $300 \times 2 = 600$ N m — <b>equal in size and opposite in sense</b>, so in equilibrium. In June 2023 (2H Q6(b)(i)) the mark scheme gave a mark for making this comparison.", r"In equilibrium the pivot supports everything: $500 + 200 + 300 = 1000$ N upwards."]),
         ]),
     ],
 )
@@ -428,9 +428,9 @@ section_t7 = section(
             ],
         ),
         practice("The winch", [
-            choice("fe-t7-q1", "Two answers: A — \"moment = force × distance, so the handle should be long\"; B — \"the moment of the handle = effort × length of the handle, so for the same moment a longer handle needs a smaller effort\". Which reaches Level 3 and why?",
+            choice("fe-t7-q1", "Two answers: A — \"moment = force × distance, so the handle should be long\"; B — \"the moment of the handle = effort × length of the handle, so for the same moment a longer handle needs a smaller effort\". Six-mark questions are marked in three levels. Which answer reaches the top level, Level 3, and why?",
                    ["A — it is shorter", "B — the equation is written in the parts of the winch and its effect on the effort is stated", "Both — they say the same thing", "Neither — a calculation is needed"], 1,
-                   "The general equation is Level 2; the equation in the parts, with the effect, is Level 3."),
+                   "In June 2025 the general equation reached Level 2. The equation written in the parts of the winch, with its effect, reached Level 3."),
             written("fe-t7-q2", "A student writes: \"The large gear X increases the force from gear Y.\" Explain what is wrong and write a correct sentence. (2)",
                     marks(["The <b>force between the teeth is the same</b> on both gears (an interaction pair); a gear cannot increase a force on itself.",
                            "Correct: \"the same tooth force acts at the <b>larger radius of X</b>, so the <b>moment</b> on X (tooth force × radius of X) is larger than the moment on Y.\""]), lines=3),
@@ -450,9 +450,9 @@ section_t7 = section(
                         ("Equal work", "Work done by the effort (effort × distance the handle end moves) = work done on the load (load × height raised), ignoring friction."),
                         ("Conclusion", "Since the effort's distance is <b>much larger</b>, the effort is <b>smaller</b> than the load in the same ratio."),
                     ]), lines=4),
-            choice("fe-t7-q5", "A student writes \"work done = force × distance, so a longer handle means more moment\". Why did the examiners cap this at Level 2?",
+            choice("fe-t7-q5", "A student writes \"work done = force × distance, so a longer handle means more moment\". Why can this answer not reach the top level, Level 3?",
                    ["Handles do not matter", "It confuses work done with moment — the distance in a moment is the perpendicular distance from the pivot, not the distance moved", "Work done is not on the specification", "It should say energy"], 1,
-                   "The first of the three reported errors."),
+                   "In June 2025 the examiners' report listed this as one of three common errors."),
             written("fe-t7-q6", "The drum of a winch is replaced by one with twice the radius. Explain the effect on (a) the effort needed and (b) the number of turns of the handle to lift the load 1 m. (3)",
                     mark_scheme([
                         ("Effort", "The moment of the load on the drum = load × radius of the drum <b>doubles</b>, so the moment needed at the handle doubles and the <b>effort doubles</b>."),

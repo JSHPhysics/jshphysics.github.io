@@ -72,11 +72,11 @@ section_t1 = section(
                         ("Thrusters", "<b>Work is done by the thrusters</b> on the rover (chemical energy is transferred from the thrusters)."),
                         ("Air resistance", "<b>Air resistance does work on the parachute</b> (and the rover)."),
                         ("Stores", "This <b>reduces the kinetic store</b> of the rover; its <b>gravitational potential store decreases</b>; energy is transferred to the <b>thermal store</b> (mechanically)."),
-                    ], total=3, extra=["Any three of the eight points in the June 2022 2H scheme (Q7(a)(iii)). The store changes alone reached 2 or 3 marks; the <b>work done by [named force]</b> lines were the ones most candidates missed — name the force, then the store. If nothing else scores, \"work = force × distance\" earns one."]), lines=5,
+                    ], total=3, extra=["In June 2022 (2H Q7(a)(iii)) the mark scheme listed eight points and gave a mark for any three. The store changes alone reached 2 or 3 marks. The <b>work done by [named force]</b> points were the ones most students missed, so name the force, then the store. If nothing else scores, \"work = force × distance\" earns one mark."]), lines=5,
                     hint="Three forces do work on the way down: name each, then say what happens to the stores."),
             choice("en-t1-q5", "A pendulum swings from its highest point to its lowest. Which is the correct description?",
                    ["GPE turns into KE", "Energy is transferred from the gravitational potential store of the bob to its kinetic store, mechanically (gravity does work)", "Energy is lost as the bob speeds up", "Energy is transferred by heating from the string"], 1,
-                   "Store, store, pathway. \"GPE to KE\" scores both marks on its own (Nov 2020 1H Q2(a) guidance: \"chemical to (G)PE\", \"KE to GPE in lifting\"); the full sentence with the pathway is the safer habit, because it also answers the questions that ask <i>how</i> the energy was transferred."),
+                   "Store, store, pathway. A short answer such as \"GPE to KE\" scores both marks: in November 2020 (1H Q2(a)) the mark scheme accepted \"chemical to (G)PE\" and \"KE to GPE in lifting\". The full sentence with the pathway is the safer habit, because it also answers the questions that ask <i>how</i> the energy was transferred."),
             written("en-t1-q6", "A ball is thrown straight up and comes back down to the thrower's hand, but more slowly than it left. Describe the energy transfers for the whole flight. (3)",
                     mark_scheme([
                         ("Up", "Going up: from the <b>kinetic store</b> of the ball to its <b>gravitational potential store</b>, mechanically."),
@@ -156,7 +156,7 @@ section_t2 = section(
                    ["The 3 kg ball, three times as fast", "The 1 kg ball", "Both at the same speed — the mass cancels", "The 3 kg ball, slightly faster"], 2,
                    "$m g \\Delta h = \\tfrac{1}{2} m v^2$: m is on both sides, so $v = \\sqrt{2 g \\Delta h}$ for any mass."),
             written("en-t2-q6", "A student measures the speed of a trolley at the bottom of a runway and finds it is less than the value calculated from the GPE lost. Suggest one way to reduce the difference. (1)",
-                    marks(["A <b>method</b>: <b>lubricate</b> (oil) the wheel axles / make the runway <b>steeper</b> / use a more <b>streamlined</b> trolley / use an <b>air track</b> instead of the runway (the June 2025 2H guidance, Q2(a)(iii)). (\"Reduce friction\" on its own is a reason, not a method, and scored nothing in June 2025.)"]), lines=2),
+                    marks(["A <b>method</b>: <b>lubricate</b> (oil) the wheel axles / make the runway <b>steeper</b> / use a more <b>streamlined</b> trolley / use an <b>air track</b> instead of the runway. These are the methods the June 2025 mark scheme (2H Q2(a)(iii)) accepted. \"Reduce friction\" on its own is a reason, not a method, and in June 2025 it earned no mark."]), lines=2),
         ]),
     ],
 )
@@ -302,7 +302,7 @@ section_t4 = section(
                         ("GPE", "GPE gained $= 20 \\times 10 \\times 1.5 = 300$ J, which is less than 400 J."),
                         ("Reason 1", "Work is also done <b>lifting the pulley and rope</b> themselves (they have weight) / <b>stretching the rope</b>."),
                         ("Reason 2", "Work is done against <b>friction</b> in the pulley, transferring energy to the <b>thermal store</b> of the surroundings."),
-                    ], extra=["The June 2023 scheme accepted the mass of the pulley/rope or the rope stretching; it ignored \"pulling at an angle\" and vague references to the person."]), lines=4),
+                    ], extra=["In June 2023 the mark scheme accepted the mass of the pulley/rope or the rope stretching. It ignored \"pulling at an angle\" and vague references to the person."]), lines=4),
         ]),
     ],
 )

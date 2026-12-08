@@ -403,7 +403,7 @@
               "id": "ra-n4-q6",
               "type": "written",
               "text": "A source emits beta and gamma radiation. Describe how you could show, using absorbers and a detector, that it emits both. (3)",
-              "model": "<p><b>3 marks</b> — one mark per row.</p><table class='tbl'><tr><th>Point</th><th>For</th><th>What you need to write</th></tr><tr><td><b>1</b></td><td>Baseline</td><td>Place the source a fixed distance <b>in front of</b> the GM tube (not \"in\" it — June 2018 Q3(a)); measure the <b>count rate</b> with nothing in the way, for the <b>same time</b> each reading, and subtract the background.</td></tr><tr><td><b>2</b></td><td>Aluminium</td><td>Put a few mm of <b>aluminium</b> between source and detector, keeping the <b>source–tube distance the same</b>: the count <b>falls</b> but does not reach background — the aluminium <b>absorbs</b> the beta particles so fewer reach the tube (Nov 2021 Q3(c)(i)); something more penetrating remains.</td></tr><tr><td><b>3</b></td><td>Lead</td><td>Put thick <b>lead</b> in the way: the count falls again (towards background) — that remaining radiation is <b>gamma</b>.</td></tr></table>",
+              "model": "<p><b>3 marks</b> — one mark per row.</p><table class='tbl'><tr><th>Point</th><th>For</th><th>What you need to write</th></tr><tr><td><b>1</b></td><td>Baseline</td><td>Place the source a fixed distance <b>in front of</b> the GM tube (in June 2018, Q3(a), the mark scheme did not accept \"in\" the tube); measure the <b>count rate</b> with nothing in the way, for the <b>same time</b> each reading, and subtract the background.</td></tr><tr><td><b>2</b></td><td>Aluminium</td><td>Put a few mm of <b>aluminium</b> between source and detector, keeping the <b>source–tube distance the same</b>: the count <b>falls</b> but does not reach background — the aluminium <b>absorbs</b> the beta particles so fewer reach the tube (this explanation was asked for in November 2021, Q3(c)(i)); something more penetrating remains.</td></tr><tr><td><b>3</b></td><td>Lead</td><td>Put thick <b>lead</b> in the way: the count falls again (towards background) — that remaining radiation is <b>gamma</b>.</td></tr></table>",
               "lines": 4
             },
             {
@@ -603,7 +603,7 @@
               "id": "ra-n6-q5",
               "type": "written",
               "text": "Explain why the mass number and atomic number of a nucleus do not change when it emits a gamma ray. (2)",
-              "model": "<ul><li>A gamma ray is <b>electromagnetic radiation</b>: it has <b>no mass and no charge</b>.</li><li>So no protons or neutrons leave and the <b>element does not change</b> — the nucleus <b>rearranges</b>, <b>loses energy</b> and <b>becomes more stable</b> (Nov 2021 Q9(c): any one of those three).</li></ul>",
+              "model": "<ul><li>A gamma ray is <b>electromagnetic radiation</b>: it has <b>no mass and no charge</b>.</li><li>So no protons or neutrons leave and the <b>element does not change</b> — the nucleus <b>rearranges</b>, <b>loses energy</b> and <b>becomes more stable</b>. In November 2021 (Q9(c)) the mark scheme gave the mark for any one of those three.</li></ul>",
               "lines": 3
             },
             {
@@ -1103,7 +1103,7 @@
               "id": "ra-t1-q6",
               "type": "written",
               "text": "A student models alpha scattering by rolling marbles at a heavy weight hidden under a sheet of paper. Give two limitations of this model. (2)",
-              "model": "<ul><li>The marble and weight have <b>no charge</b>, so the deflection is by contact rather than electrostatic repulsion; the model is <b>not to scale</b> (the weight is far too big compared with the atom).</li><li>It is <b>two-dimensional</b> (not 3D) / there is <b>only one</b> marble and one weight / <b>all the marbles have the same speed</b>, whereas alpha particles do not (June 2022 Q8(c)(ii)).</li></ul>",
+              "model": "<ul><li>The marble and weight have <b>no charge</b>, so the deflection is by contact rather than electrostatic repulsion; the model is <b>not to scale</b> (the weight is far too big compared with the atom).</li><li>It is <b>two-dimensional</b> (not 3D) / there is <b>only one</b> marble and one weight / <b>all the marbles have the same speed</b>, whereas alpha particles do not. This question was set in June 2022 (Q8(c)(ii)).</li></ul>",
               "lines": 3
             }
           ]
@@ -2303,7 +2303,7 @@
               "id": "ra-t8-q2",
               "type": "written",
               "text": "Explain why nuclear fusion does not happen at low temperatures and pressures. (2)",
-              "model": "<ul><li>Nuclei are <b>positively charged</b> and <b>repel</b> each other (electrostatic repulsion between the protons).</li><li>A very <b>high temperature</b> gives the nuclei enough <b>kinetic energy to overcome the repulsion</b>, and a <b>high pressure</b> keeps them close together, so they get near enough to fuse (June 2018 Q10(a)(i): \"high energy (1) to overcome (force of) repulsion (1)\").</li></ul>",
+              "model": "<ul><li>Nuclei are <b>positively charged</b> and <b>repel</b> each other (electrostatic repulsion between the protons).</li><li>A very <b>high temperature</b> gives the nuclei enough <b>kinetic energy to overcome the repulsion</b>, and a <b>high pressure</b> keeps them close together, so they get near enough to fuse. In June 2018 (Q10(a)(i)) the mark scheme gave one mark for high energy and one for overcoming the repulsion.</li></ul>",
               "lines": 3
             },
             {

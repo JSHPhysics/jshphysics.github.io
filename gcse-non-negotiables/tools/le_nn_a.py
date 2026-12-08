@@ -60,7 +60,7 @@ section_n1 = section(
                         ("Set up", "Stand the mirror on the paper, <b>mark its position</b>, shine a ray at it and <b>mark the incident and reflected rays</b> with crosses / draw along them."),
                         ("Normal", "Remove the mirror, join the crosses, and <b>draw the normal at 90° to the mirror line</b> at the point of reflection (using the protractor)."),
                         ("Measure", "<b>Measure the angles of incidence and reflection from the normal</b> with the protractor; repeat for several angles."),
-                    ], extra=["June 2024 Q6(a)(ii): any three of mark the positions / draw the normal perpendicular to the mirror / label the angles from the normal / use a protractor. \"Angle of refraction\" is not accepted."]), lines=5),
+                    ], extra=["In June 2024 (Q6(a)(ii)) the mark scheme gave a mark for any three of: mark the positions / draw the normal perpendicular to the mirror / label the angles from the normal / use a protractor. It did not accept \"angle of refraction\"."]), lines=5),
             choice("le-n1-q4", "Which is the correct explanation of diffuse reflection?",
                    ["The surface breaks the law of reflection", "The surface is rough, so the normal points in different directions at different points and rays are scattered", "The surface absorbs all the light", "The rays reflect back along their own path"], 1,
                    "The law holds everywhere; it is the direction of the normal that varies on a rough surface."),

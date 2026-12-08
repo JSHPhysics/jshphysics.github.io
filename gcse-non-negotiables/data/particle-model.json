@@ -69,7 +69,7 @@
             {
               "id": "pm-n1-q2",
               "type": "choice",
-              "text": "Which statement about particles in a liquid would score for 'describe the motion'?",
+              "text": "Which statement describes the motion of the particles in a liquid?",
               "options": [
                 "They take the shape of the container",
                 "They have lots of energy",
@@ -77,7 +77,7 @@
                 "They are close together"
               ],
               "correct": 2,
-              "explain": "2023: 'flow over each other' scored — the scheme also credits 'random', 'a range of speeds' and 'collide with each other'; the other options are bulk properties, vague energy or arrangement."
+              "explain": "In 2023 the mark scheme gave the mark for 'flow over each other', and it also accepts 'random', 'a range of speeds' and 'collide with each other'. The other options are bulk properties, vague energy or arrangement."
             },
             {
               "id": "pm-n1-q3",
@@ -225,7 +225,7 @@
                 "convert only the volume"
               ],
               "correct": 1,
-              "explain": "2023 report: use SI units unless told to convert."
+              "explain": "The 2023 examiners' report said to use SI units unless the question tells you to convert."
             }
           ]
         }
@@ -270,7 +270,7 @@
               "id": "pm-n3-q1",
               "type": "written",
               "text": "Describe how to find the density of a small stone. (4)",
-              "model": "<ul><li>Measure the stone's <b>mass</b> on a balance.</li><li>Pour water into a <b>measuring cylinder</b> and <b>read the volume</b>.</li><li>Lower the stone in so it is <b>fully under the water</b>; read the new volume; <b>volume = new − old</b>.</li><li>Density = mass ÷ volume ($\\rho = m / V$). <b>Accuracy</b> (the fourth mark in June 2019 2H Q7(a)): read the level <b>at eye level</b>, and use a measuring cylinder <b>only a little wider than the stone</b> (or several stones together) so the rise is large — \"repeat and average\" is ignored.</li></ul>",
+              "model": "<ul><li>Measure the stone's <b>mass</b> on a balance.</li><li>Pour water into a <b>measuring cylinder</b> and <b>read the volume</b>.</li><li>Lower the stone in so it is <b>fully under the water</b>; read the new volume; <b>volume = new − old</b>.</li><li>Density = mass ÷ volume ($\\rho = m / V$). <b>Accuracy</b> was the fourth mark in June 2019 (2H Q7(a)): read the level <b>at eye level</b>, and use a measuring cylinder <b>only a little wider than the stone</b> (or several stones together) so the rise is large. The mark scheme ignored \"repeat and average\".</li></ul>",
               "lines": 4
             },
             {
@@ -284,7 +284,7 @@
                 "That the object is fully under the water"
               ],
               "correct": 2,
-              "explain": "2023 scheme: 'ignore other measurements such as mass' — the mass is not wrong, it is not a volume measurement, so it scores nothing in a volume question."
+              "explain": "The mass is not a volume measurement, so it earns nothing in a volume question. In 2023 the mark scheme said 'ignore other measurements such as mass'."
             },
             {
               "id": "pm-n3-q3",
@@ -321,7 +321,7 @@
                 "Weigh the block in water"
               ],
               "correct": 1,
-              "explain": "A bare 'repeat the readings' is ignored in the density method schemes (2019, 2023); measuring at several places along a side checks it is uniform, and a larger block makes the percentage error smaller."
+              "explain": "In 2019 and 2023 the mark schemes for the density method ignored 'repeat the readings' on its own; measuring at several places along a side checks it is uniform, and a larger block makes the percentage error smaller."
             }
           ]
         }
@@ -463,7 +463,7 @@
                 "condensation"
               ],
               "correct": 2,
-              "explain": "2024 Q9(a). Dry ice (solid CO₂) does it at room temperature."
+              "explain": "Dry ice (solid CO₂) does it at room temperature. This question was set in 2024 (Q9(a))."
             },
             {
               "id": "pm-n5-q2",
@@ -773,7 +773,7 @@
                 "lagging"
               ],
               "correct": 1,
-              "explain": "2025 report: the coating does not reduce the heating; a lower resistance does."
+              "explain": "The coating does not reduce the heating; a lower resistance does. The 2025 examiners' report made this point."
             },
             {
               "id": "pm-n8-q3",
@@ -878,7 +878,7 @@
                 "The particles move faster when heated"
               ],
               "correct": 1,
-              "explain": "The collisions that matter for pressure are the ones with the walls; 'collide with each other' is not one of the credited points in a pressure explanation (it does score in a 'describe the motion' question, 2023)."
+              "explain": "The collisions that matter for pressure are the ones with the walls; 'collide with each other' earns no mark in a pressure explanation. In 2023 the mark scheme did accept it in a 'describe the motion' question."
             },
             {
               "id": "pm-n9-q4",
@@ -890,7 +890,7 @@
             {
               "id": "pm-n9-q5",
               "type": "choice",
-              "text": "A sealed can is taken from a cold room into a warm room; its volume does not change (2024 Q9(b)). Which quantity does NOT increase?",
+              "text": "A sealed can is taken from a cold room into a warm room; its volume does not change. Which quantity does NOT increase?",
               "options": [
                 "The mean speed of the particles",
                 "The pressure",
@@ -1251,7 +1251,7 @@
                 "They no longer move past each other"
               ],
               "correct": 2,
-              "explain": "2025: arrangement, not motion — 'not enough for a mark'."
+              "explain": "'Closer together' describes the arrangement of the particles, and the question asks about their motion. In 2025 the examiners said this was 'not enough for a mark'."
             },
             {
               "id": "pm-t1-q3",
@@ -1264,7 +1264,7 @@
                 "correct for a gas only"
               ],
               "correct": 1,
-              "explain": "2023 report: imprecise phrases scored nothing."
+              "explain": "The 2023 examiners' report said that imprecise phrases like this one scored nothing."
             },
             {
               "id": "pm-t1-q4",
@@ -1276,7 +1276,7 @@
             {
               "id": "pm-t1-q5",
               "type": "choice",
-              "text": "Which sentence keeps the particles as the subject, as the mark scheme wants?",
+              "text": "Which sentence keeps the particles as the subject?",
               "options": [
                 "The wax gets harder as it cools",
                 "The wax stops flowing",
@@ -1437,7 +1437,7 @@
                 "4.7 m³"
               ],
               "correct": 1,
-              "explain": "2025 report: rounding to one figure was 'unnecessary and poor practice'."
+              "explain": "The 2025 examiners' report called rounding to one figure 'unnecessary and poor practice'."
             },
             {
               "id": "pm-t2-q5",
@@ -1502,21 +1502,21 @@
               "id": "pm-t3-q1",
               "type": "written",
               "text": "Plan an investigation to find out whether the density of a material depends on the size of the sample. (6)",
-              "model": "<p><b>6 marks</b> — one mark per row below, any 6 of the 7.</p><table class='tbl'><tr><th>Point</th><th>For</th><th>What you need to write</th></tr><tr><td><b>1</b></td><td>Variables</td><td>Independent: the volume (size) of the sample; dependent: its mass; control: the same material, the same balance.</td></tr><tr><td><b>2</b></td><td>Relationship</td><td>$m = \\rho V$: mass should be proportional to volume; the gradient of a mass–volume graph is the density.</td></tr><tr><td><b>3</b></td><td>Change</td><td>Use at least five samples of the same material of different sizes.</td></tr><tr><td><b>4</b></td><td>Measure</td><td>Mass with a balance; volume with a ruler ($l \\times w \\times h$) or by displacement in a measuring cylinder (before, after, subtract).</td></tr><tr><td><b>5</b></td><td>Use</td><td>Plot mass against volume; a straight line through the origin shows the density is the same for every size; gradient = density.</td></tr><tr><td><b>6</b></td><td>Accuracy</td><td>Zero the balance; measure each length in several places; read the meniscus at eye level; fully submerge.</td></tr><tr><td><b>7</b></td><td>Repeat</td><td>Repeat each reading and take a mean — write it, but know that the density schemes (2019, 2023) ignore it; the accuracy marks are eye level, full immersion and a right-sized cylinder.</td></tr></table><ul><li>Any six of the seven points.</li></ul>",
+              "model": "<p><b>6 marks</b> — one mark per row below, any 6 of the 7.</p><table class='tbl'><tr><th>Point</th><th>For</th><th>What you need to write</th></tr><tr><td><b>1</b></td><td>Variables</td><td>Independent: the volume (size) of the sample; dependent: its mass; control: the same material, the same balance.</td></tr><tr><td><b>2</b></td><td>Relationship</td><td>$m = \\rho V$: mass should be proportional to volume; the gradient of a mass–volume graph is the density.</td></tr><tr><td><b>3</b></td><td>Change</td><td>Use at least five samples of the same material of different sizes.</td></tr><tr><td><b>4</b></td><td>Measure</td><td>Mass with a balance; volume with a ruler ($l \\times w \\times h$) or by displacement in a measuring cylinder (before, after, subtract).</td></tr><tr><td><b>5</b></td><td>Use</td><td>Plot mass against volume; a straight line through the origin shows the density is the same for every size; gradient = density.</td></tr><tr><td><b>6</b></td><td>Accuracy</td><td>Zero the balance; measure each length in several places; read the meniscus at eye level; fully submerge.</td></tr><tr><td><b>7</b></td><td>Repeat</td><td>Repeat each reading and take a mean. Write it, but in 2019 and 2023 the mark schemes for the density method ignored it. The accuracy marks are eye level, full immersion and a right-sized cylinder.</td></tr></table><ul><li>Any six of the seven points.</li></ul>",
               "lines": 7
             },
             {
               "id": "pm-t3-q2",
               "type": "choice",
-              "text": "A 2023 question gave a measuring cylinder and asked how to find the volume of an irregular metal object. A description of a eureka (displacement) can…",
+              "text": "A question gives you a measuring cylinder and asks how to find the volume of an irregular metal object. A student describes using a eureka (displacement) can instead. The answer…",
               "options": [
-                "scored full marks",
-                "scored nothing — the measuring-cylinder method the question gave was wanted",
+                "scores full marks",
+                "scores nothing",
                 "is the only valid method",
-                "scored one mark for the apparatus"
+                "scores one mark for the apparatus"
               ],
               "correct": 1,
-              "explain": "Describe the method the question gives: before, after, fully immersed, subtract. (A displacement can is a fair method for an object too big for a cylinder.)"
+              "explain": "In 2023 the mark scheme wanted the measuring-cylinder method the question gave, and a displacement can scored nothing. Describe the method the question gives: before, after, fully immersed, subtract. (A displacement can is a fair method for an object too big for a cylinder.)"
             },
             {
               "id": "pm-t3-q3",
@@ -1542,7 +1542,7 @@
               "id": "pm-t3-q5",
               "type": "written",
               "text": "State two accuracy points for finding the density of a liquid with a measuring cylinder and a balance. (2)",
-              "model": "<ul><li>Read the <b>bottom of the meniscus at eye level</b>.</li><li>Use a <b>large volume</b> of liquid (smaller percentage error) / zero the balance with the empty cylinder on it. (Not \"repeat and average\" — ignored in these schemes.)</li></ul>",
+              "model": "<ul><li>Read the <b>bottom of the meniscus at eye level</b>.</li><li>Use a <b>large volume</b> of liquid (smaller percentage error) / zero the balance with the empty cylinder on it. The mark schemes for this method ignore \"repeat and average\".</li></ul>",
               "lines": 2
             }
           ]
@@ -1785,7 +1785,7 @@
                     "It is cooling as a liquid"
                   ],
                   "correct": 1,
-                  "explain": "2025: many described melting — on a cooling curve the flat part is freezing.",
+                  "explain": "On a cooling curve the flat part is freezing. In 2025 many students described melting.",
                   "label": "c"
                 }
               ],
@@ -1934,7 +1934,7 @@
             {
               "id": "pm-t5-q4",
               "type": "choice",
-              "text": "Which explanation of a smaller-than-expected temperature rise would the 2024 scheme ignore?",
+              "text": "Which explanation of a smaller-than-expected temperature rise earns no mark?",
               "options": [
                 "Energy was transferred to the surroundings",
                 "Energy was transferred to the beaker and heater",
@@ -1942,7 +1942,7 @@
                 "Energy heated the thermometer"
               ],
               "correct": 2,
-              "explain": "'Not 100 % efficient' and 'energy is lost' were ignored — name the destination."
+              "explain": "Name where the energy went. In 2024 the mark scheme ignored 'not 100 % efficient' and 'energy is lost'."
             },
             {
               "id": "pm-t5-q5",
@@ -1997,7 +1997,7 @@
               "id": "pm-t6-q1",
               "type": "written",
               "text": "A student puts a beaker of water on a tripod, heats it with a Bunsen burner for five minutes and records the temperature before and after. She says she cannot now calculate the specific heat capacity of the water. Explain why, and describe the changes to her method that would let her find it. (6)",
-              "model": "<p><b>6 marks</b> — one mark per row.</p><table class='tbl'><tr><th>Point</th><th>For</th><th>What you need to write</th></tr><tr><td><b>1</b></td><td>Why not</td><td>She has no value for the <b>energy supplied</b>: a Bunsen burner's energy transfer cannot be measured (and much of it heats the air and the beaker), so $\\Delta Q$ in $\\Delta Q = m c \\Delta\\theta$ is unknown — the mass of water may also be unmeasured.</td></tr><tr><td><b>2</b></td><td>Heater</td><td>Replace the burner with an <b>immersion heater</b> in the water, connected to a power supply through a <b>joulemeter</b> (or an ammeter and voltmeter with a stopwatch so that $E = I V t$).</td></tr><tr><td><b>3</b></td><td>Mass</td><td>Measure the <b>mass</b> of the water with a balance (zeroed with the empty beaker).</td></tr><tr><td><b>4</b></td><td>Temperatures</td><td>Record the initial temperature; after heating, switch off, stir, keep watching and record the <b>highest temperature reached</b>: $\\Delta\\theta$ = final − initial.</td></tr><tr><td><b>5</b></td><td>Calculate</td><td>Rearrange: $c = \\Delta Q \\div (m \\Delta\\theta)$ — or take readings every minute and plot temperature against energy, using the gradient.</td></tr><tr><td><b>6</b></td><td>Accuracy</td><td>Lag the beaker and use a lid so that nearly all the measured energy goes into the water; keep the heater fully under the water. (\"Repeat\" is ignored in these schemes.)</td></tr></table><ul><li>Marked by levels, not per row: Level 3 (5–6) needs the reason (no measured energy), the temperature change, the energy supplied and how $c$ is found from them; Level 2 is a method with gaps.</li></ul>",
+              "model": "<p><b>6 marks</b> — one mark per row.</p><table class='tbl'><tr><th>Point</th><th>For</th><th>What you need to write</th></tr><tr><td><b>1</b></td><td>Why not</td><td>She has no value for the <b>energy supplied</b>: a Bunsen burner's energy transfer cannot be measured (and much of it heats the air and the beaker), so $\\Delta Q$ in $\\Delta Q = m c \\Delta\\theta$ is unknown — the mass of water may also be unmeasured.</td></tr><tr><td><b>2</b></td><td>Heater</td><td>Replace the burner with an <b>immersion heater</b> in the water, connected to a power supply through a <b>joulemeter</b> (or an ammeter and voltmeter with a stopwatch so that $E = I V t$).</td></tr><tr><td><b>3</b></td><td>Mass</td><td>Measure the <b>mass</b> of the water with a balance (zeroed with the empty beaker).</td></tr><tr><td><b>4</b></td><td>Temperatures</td><td>Record the initial temperature; after heating, switch off, stir, keep watching and record the <b>highest temperature reached</b>: $\\Delta\\theta$ = final − initial.</td></tr><tr><td><b>5</b></td><td>Calculate</td><td>Rearrange: $c = \\Delta Q \\div (m \\Delta\\theta)$ — or take readings every minute and plot temperature against energy, using the gradient.</td></tr><tr><td><b>6</b></td><td>Accuracy</td><td>Lag the beaker and use a lid so that nearly all the measured energy goes into the water; keep the heater fully under the water. The mark schemes for this method ignore \"repeat\".</td></tr></table><ul><li>Six-mark questions are marked in three levels, so this is not one mark per row. The top level (5–6 marks) needs the reason (no measured energy), the temperature change, the energy supplied and how $c$ is found from them. A method with gaps reaches the middle level.</li></ul>",
               "lines": 8
             },
             {
@@ -2083,7 +2083,7 @@
             {
               "id": "pm-t6-q3",
               "type": "choice",
-              "text": "Why is a Bunsen burner not accepted as the heater in this method?",
+              "text": "Why can a Bunsen burner not be used as the heater in this method?",
               "options": [
                 "It is too hot",
                 "The energy it supplies to the water cannot be measured",

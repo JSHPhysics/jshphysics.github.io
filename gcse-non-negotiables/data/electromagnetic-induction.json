@@ -82,7 +82,7 @@
             {
               "id": "ei-n1-q3",
               "type": "choice",
-              "text": "Which word do the examiners require for what happens to the pd?",
+              "text": "Which is the correct word for what happens to the pd?",
               "options": [
                 "produced",
                 "made",
@@ -90,13 +90,13 @@
                 "generated"
               ],
               "correct": 2,
-              "explain": "Every scheme since 2021 writes 'induces a pd / voltage / emf', and the 2025 report refused 'produces' for the pd. (A current may be said to be produced or induced — 2022 guidance: 'accept current produced / induced' — but never write that anything 'produces a pd'.)"
+              "explain": "Every mark scheme since 2021 has used 'induces a pd / voltage / emf', and the 2025 examiners' report said 'produces' was not accepted for the pd. A current may be said to be produced or induced (in 2022 the mark scheme said 'accept current produced / induced'), but never write that anything 'produces a pd'."
             },
             {
               "id": "ei-n1-q4",
               "type": "written",
               "text": "Describe how to show in the laboratory that moving a magnet near a coil induces a potential difference. (3)",
-              "model": "<ul><li>Connect a <b>sensitive centre-zero meter</b> (voltmeter or galvanometer) <b>across the ends of the coil</b>.</li><li><b>Move the magnet towards the coil, then away</b>: the meter deflection <b>changes direction</b>. <b>Move it quickly, then slowly</b>: the reading is <b>larger, then smaller</b>.</li><li>Hold the magnet <b>still</b> in the coil: the needle reads zero — only movement induces a pd. (June 2019 2H Q6(a)(ii) credited each movement paired with its observation; it ignored 'use a stronger magnet', because the demonstration has one magnet.)</li></ul>",
+              "model": "<ul><li>Connect a <b>sensitive centre-zero meter</b> (voltmeter or galvanometer) <b>across the ends of the coil</b>.</li><li><b>Move the magnet towards the coil, then away</b>: the meter deflection <b>changes direction</b>. <b>Move it quickly, then slowly</b>: the reading is <b>larger, then smaller</b>.</li><li>Hold the magnet <b>still</b> in the coil: the needle reads zero — only movement induces a pd. In June 2019 (2H Q6(a)(ii)) the mark scheme gave a mark for each movement paired with its observation. It ignored 'use a stronger magnet', because the demonstration has one magnet.</li></ul>",
               "lines": 3
             },
             {
@@ -458,7 +458,7 @@
             {
               "id": "ei-n5-q2",
               "type": "choice",
-              "text": "The mark most often lost on 'how a transformer works' (2025) was for not saying…",
+              "text": "An explanation of how a transformer works must say that…",
               "options": [
                 "the core is made of iron",
                 "the magnetic field in the core is changing",
@@ -466,7 +466,7 @@
                 "the transformer is efficient"
               ],
               "correct": 1,
-              "explain": "'Changing' is the word; a steady field induces nothing."
+              "explain": "A steady field induces nothing, so the word 'changing' is needed. In 2025 this was the mark students lost most often on 'how a transformer works'."
             },
             {
               "id": "ei-n5-q3",
@@ -499,7 +499,7 @@
                 "alternating"
               ],
               "correct": 2,
-              "explain": "The pd is induced — every scheme says 'induces a pd'; 'produces' is only accepted for the current (2022 guidance), never for the pd (2025 report)."
+              "explain": "The pd is induced. Every mark scheme says 'induces a pd'. In 2022 the mark scheme accepted 'produces' for the current, and the 2025 examiners' report said it was not accepted for the pd."
             }
           ]
         }
@@ -608,7 +608,7 @@
                 "The transformer is broken"
               ],
               "correct": 1,
-              "explain": "Check the direction every time — the upside-down answer keeps only the substitution mark (June 2023 2H Q10(b): '1 mark for answers that round to 10 000')."
+              "explain": "Check the direction every time. In June 2023 (2H Q10(b)) the mark scheme gave only 1 mark to an answer with the ratio upside down."
             }
           ]
         }
@@ -1023,7 +1023,7 @@
               "id": "ei-kw-q3",
               "type": "written",
               "text": "State what a transformer does. (1)",
-              "model": "<ul><li>It <b>changes the size of an alternating pd</b> — when a transformer is shown, say which: it <b>steps up (increases) the voltage</b> or <b>steps down (decreases) the current</b> (Nov 2020 2H Q7(c)(i)).</li></ul>",
+              "model": "<ul><li>It <b>changes the size of an alternating pd</b> — when a transformer is shown, say which: it <b>steps up (increases) the voltage</b> or <b>steps down (decreases) the current</b>. This question was set in November 2020 (2H Q7(c)(i)).</li></ul>",
               "lines": 1,
               "tags": [
                 "H"
@@ -1114,7 +1114,7 @@
             {
               "id": "ei-t1-q3",
               "type": "choice",
-              "text": "Which sentence would NOT be credited?",
+              "text": "Which sentence is wrong?",
               "options": [
                 "The coil cuts the field lines",
                 "A pd is induced across the coil",
@@ -1122,13 +1122,13 @@
                 "A current flows because the circuit is closed"
               ],
               "correct": 2,
-              "explain": "The pd is <b>induced</b> (by the changing field), never produced; a current 'produced' is accepted by the schemes, a pd 'produced' is not."
+              "explain": "The pd is <b>induced</b> (by the changing field), never produced. Mark schemes accept 'produced' for a current but not for a pd."
             },
             {
               "id": "ei-t1-q4",
               "type": "written",
               "text": "An electric car charges its battery when it slows down. Explain the energy transfers. (2)",
-              "model": "<ul><li>Energy is transferred <b>from the car's kinetic store</b>…</li><li>…<b>to the battery's chemical store</b> (June 2023 2H Q8(a)(iii): one mark for each store). The route: the wheels turn the motor as a <b>generator (dynamo)</b>; the coil is in a changing magnetic field, so a <b>pd is induced</b> and a current recharges the battery — an electrical pathway for energy that would otherwise be dissipated.</li></ul>",
+              "model": "<ul><li>Energy is transferred <b>from the car's kinetic store</b>…</li><li>…<b>to the battery's chemical store</b>. In June 2023 (2H Q8(a)(iii)) the mark scheme gave one mark for each store. The route: the wheels turn the motor as a <b>generator (dynamo)</b>; the coil is in a changing magnetic field, so a <b>pd is induced</b> and a current recharges the battery — an electrical pathway for energy that would otherwise be dissipated.</li></ul>",
               "lines": 3
             },
             {
@@ -1209,15 +1209,15 @@
             {
               "id": "ei-t2-q3",
               "type": "choice",
-              "text": "A student writes: 'the handle has to be turned more'. The examiners judged this…",
+              "text": "A student writes: 'the handle has to be turned more'. This answer is…",
               "options": [
-                "full marks",
-                "too vague — it does not say why",
+                "enough for full marks",
+                "too vague",
                 "wrong physics",
-                "a Level 3 answer"
+                "a top-level answer"
               ],
               "correct": 1,
-              "explain": "Say where the energy goes or what opposes the motion."
+              "explain": "It does not say why. Say where the energy goes or what opposes the motion."
             },
             {
               "id": "ei-t2-q4",
@@ -1316,7 +1316,7 @@
                 "at 45° to the field"
               ],
               "correct": 1,
-              "explain": "Moving parallel to the field: no lines cut, no change of field through the coil, no pd (Nov 2021 2H Q9(c): 'no change when coil moving parallel to field')."
+              "explain": "Moving parallel to the field: no lines cut, no change of field through the coil, no pd. In November 2021 (2H Q9(c)) the mark scheme's wording was 'no change when coil moving parallel to field'."
             },
             {
               "id": "ei-t3-q5",
@@ -1375,13 +1375,13 @@
               "id": "ei-t4-q1",
               "type": "written",
               "text": "Explain how a moving-coil microphone produces an electrical signal from a sound wave, and how this differs from what happens in a moving-coil loudspeaker. (6)",
-              "model": "<p><b>6 marks</b> — one mark per row.</p><table class='tbl'><tr><th>Point</th><th>For</th><th>What you need to write</th></tr><tr><td><b>1</b></td><td>Shared</td><td>Both: a coil in a permanent magnet's field, fixed to a cone/diaphragm; speaker converts current to sound, microphone sound to current.</td></tr><tr><td><b>2</b></td><td>Speaker 1</td><td>Current in the coil creates a magnetic field around the coil; the coil <b>is in the permanent magnetic field</b> of the magnet, and the two fields <b>interact</b>.</td></tr><tr><td><b>3</b></td><td>Speaker 2</td><td>Resultant force on the coil, the same on either side, so the cone moves; with a.c. the force alternates at the current's frequency and the cone vibrates, producing sound of that frequency.</td></tr><tr><td><b>4</b></td><td>Microphone 1</td><td>Sound makes the diaphragm and coil vibrate, so the coil <b>moves through the magnetic field</b>.</td></tr><tr><td><b>5</b></td><td>Microphone 2</td><td>The coil experiences a changing magnetic field, so a <b>pd is induced</b> (electromagnetic induction); a current flows in the closed circuit.</td></tr><tr><td><b>6</b></td><td>Microphone 3</td><td>The current alternates at the frequency of the sound, larger for a louder sound.</td></tr></table><ul><li>Level 3 (5–6) needs the field interaction for the speaker AND induction from a coil moving in a field for the microphone; one device may be thinner than the other if both are there.</li></ul>",
+              "model": "<p><b>6 marks</b> — one mark per row.</p><table class='tbl'><tr><th>Point</th><th>For</th><th>What you need to write</th></tr><tr><td><b>1</b></td><td>Shared</td><td>Both: a coil in a permanent magnet's field, fixed to a cone/diaphragm; speaker converts current to sound, microphone sound to current.</td></tr><tr><td><b>2</b></td><td>Speaker 1</td><td>Current in the coil creates a magnetic field around the coil; the coil <b>is in the permanent magnetic field</b> of the magnet, and the two fields <b>interact</b>.</td></tr><tr><td><b>3</b></td><td>Speaker 2</td><td>Resultant force on the coil, the same on either side, so the cone moves; with a.c. the force alternates at the current's frequency and the cone vibrates, producing sound of that frequency.</td></tr><tr><td><b>4</b></td><td>Microphone 1</td><td>Sound makes the diaphragm and coil vibrate, so the coil <b>moves through the magnetic field</b>.</td></tr><tr><td><b>5</b></td><td>Microphone 2</td><td>The coil experiences a changing magnetic field, so a <b>pd is induced</b> (electromagnetic induction); a current flows in the closed circuit.</td></tr><tr><td><b>6</b></td><td>Microphone 3</td><td>The current alternates at the frequency of the sound, larger for a louder sound.</td></tr></table><ul><li>Six-mark questions are marked in three levels. The top level (5–6 marks) needs the field interaction for the speaker AND induction from a coil moving in a field for the microphone; one device may be thinner than the other if both are there.</li></ul>",
               "lines": 8
             },
             {
               "id": "ei-t4-q2",
               "type": "choice",
-              "text": "Which statement about the microphone would lift an answer to Level 3?",
+              "text": "Which statement about the microphone would lift an answer to the top level?",
               "options": [
                 "The microphone has a diaphragm",
                 "Sound makes the coil move",
@@ -1459,7 +1459,7 @@
               "id": "ei-t5-q1",
               "type": "written",
               "text": "A transformer in a laptop charger reduces the 230 V mains to 20 V. Explain how the transformer is constructed and how it works. (6)",
-              "model": "<p><b>6 marks</b> — one mark per row.</p><table class='tbl'><tr><th>Point</th><th>For</th><th>What you need to write</th></tr><tr><td><b>1</b></td><td>Construction 1</td><td>Two coils (primary, secondary) on a closed <b>soft-iron core</b>.</td></tr><tr><td><b>2</b></td><td>Construction 2</td><td>Step-down: the <b>primary has more turns</b> than the secondary.</td></tr><tr><td><b>3</b></td><td>Operation 1</td><td><b>Alternating current</b> in the primary produces a <b>changing magnetic field</b> in the core.</td></tr><tr><td><b>4</b></td><td>Operation 2</td><td>The secondary is in this changing field, so an alternating <b>pd is induced</b> across it.</td></tr><tr><td><b>5</b></td><td>Ratio 1</td><td>$V_p / V_s = N_p / N_s$ = $230 / 20 = 11.5$ : 1.</td></tr><tr><td><b>6</b></td><td>Ratio 2</td><td>e.g. 2300 primary turns to 200 secondary turns.</td></tr></table><ul><li>Level 3 needs construction, operation and the ratio idea; one may be thin.</li></ul>",
+              "model": "<p><b>6 marks</b> — one mark per row.</p><table class='tbl'><tr><th>Point</th><th>For</th><th>What you need to write</th></tr><tr><td><b>1</b></td><td>Construction 1</td><td>Two coils (primary, secondary) on a closed <b>soft-iron core</b>.</td></tr><tr><td><b>2</b></td><td>Construction 2</td><td>Step-down: the <b>primary has more turns</b> than the secondary.</td></tr><tr><td><b>3</b></td><td>Operation 1</td><td><b>Alternating current</b> in the primary produces a <b>changing magnetic field</b> in the core.</td></tr><tr><td><b>4</b></td><td>Operation 2</td><td>The secondary is in this changing field, so an alternating <b>pd is induced</b> across it.</td></tr><tr><td><b>5</b></td><td>Ratio 1</td><td>$V_p / V_s = N_p / N_s$ = $230 / 20 = 11.5$ : 1.</td></tr><tr><td><b>6</b></td><td>Ratio 2</td><td>e.g. 2300 primary turns to 200 secondary turns.</td></tr></table><ul><li>The top level needs construction, operation and the ratio idea; one may be thin.</li></ul>",
               "lines": 8
             },
             {
@@ -1468,7 +1468,7 @@
               "text": "An answer describes the construction and operation fully but says nothing about turns or ratio. Its best level is…",
               "options": [
                 "Level 3, 6 marks",
-                "Level 3, 5 marks — one aspect may be missing",
+                "Level 3, 5 marks",
                 "Level 2",
                 "Level 1"
               ],

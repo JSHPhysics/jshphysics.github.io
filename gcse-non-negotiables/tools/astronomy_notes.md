@@ -124,3 +124,21 @@ similarity/difference (similarity = both expanding), the 2021
 velocity–distance graph (70 ± 5 km/s/Mpc), the 2021 orbit-time
 calculation, 2020 brightness vs temperature/mass, a draw-the-arrow
 question, CMB wavelength about 1 mm (2023).
+
+### 2026-12-08 — nothing assumes the student has read a mark scheme
+
+The standing rule added on 2026-12-07 (students have not read the mark
+schemes or the examiners' reports) applied to this page. Every question,
+hint, walkthrough, explanation and model answer that pointed at a scheme
+or report in shorthand now says in a full sentence what the source said
+("In June 2024 (2H Q7(d)) the mark scheme gave…"), or drops the pointer
+where it added nothing. The rewrites went through the author's humanizer
+skill. No id, stored answer or correct index changed. The claims are the
+ones the page already made; they were not re-read against the question
+database, which this session could not reach.
+
+Questions touched (6): `as-n4-q1`, `as-n5-q2`, `as-t4-q6`, `as-t5-q1`, `as-t5-q3`, `as-t6-q6`.
+
+Re-set, so worth reading:
+
+- `as-t4-q6`: stem explains the three levels; options are Level 3 / Level 1 / Level 2 / no level

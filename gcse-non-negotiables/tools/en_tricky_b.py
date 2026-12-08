@@ -150,7 +150,7 @@ section_t8 = section(
                     mark_scheme([
                         ("Friction", "The oil <b>reduces friction</b> between the chain and the cogs."),
                         ("Less wasted", "So less energy is transferred to the thermal store of the surroundings, so <b>more useful energy is available</b> for the same input (or <b>less input energy is needed</b> for the same output)."),
-                        ("Efficiency", "Write the equation: <b>efficiency = useful energy transferred ÷ total energy supplied</b> — the useful share is larger, so the efficiency increases (June 2019 2H Q4(c)(ii): stating the equation is the third mark)."),
+                        ("Efficiency", "Write the equation: <b>efficiency = useful energy transferred ÷ total energy supplied</b> — the useful share is larger, so the efficiency increases. In June 2019 (2H Q4(c)(ii)) the mark scheme gave the third mark for stating the equation."),
                     ]), lines=4),
         ]),
     ],
@@ -363,7 +363,7 @@ section_t11 = section(
                         ("Use", "Efficiency = (weight × height) ÷ (force × distance); repeat with different loads and plot efficiency against load."),
                         ("Accuracy", "Pull steadily (constant speed) so the force reading is steady; pull vertically."),
                         ("Repeat", "<b>Repeat and calculate a mean</b> for each load."),
-                    ], total=6, extra=["June 2023 Paper 2 Q9(b): Level 3 needs at least two ways of obtaining data from the equipment and at least two processing steps, in a logical order."]), lines=8),
+                    ], total=6, extra=["This question is modelled on June 2023 Paper 2 Q9(b). Six-mark questions are marked in three levels, and the top level needs at least two ways of obtaining data from the equipment and at least two processing steps, in a logical order."]), lines=8),
         ]),
     ],
 )

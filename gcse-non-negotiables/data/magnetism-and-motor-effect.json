@@ -96,7 +96,7 @@
               "id": "mg-n1-q4",
               "type": "written",
               "text": "Describe a test to show that a bar is not a permanent magnet, and state the expected result. (2)",
-              "model": "<ul><li>Bring each end of the bar in turn to the <b>same pole</b> of a magnet (or a compass needle) — i.e. test both orientations.</li><li>Expected result if it is not a magnet: <b>the same end is attracted to both poles</b> of the magnet (no repulsion either way); a magnet would be repelled by one pole (June 2025 2H Q7(b)(iv)).</li></ul>",
+              "model": "<ul><li>Bring each end of the bar in turn to the <b>same pole</b> of a magnet (or a compass needle) — i.e. test both orientations.</li><li>Expected result if it is not a magnet: <b>the same end is attracted to both poles</b> of the magnet (no repulsion either way); a magnet would be repelled by one pole. This question was set in June 2025 (2H Q7(b)(iv)).</li></ul>",
               "lines": 3
             },
             {
@@ -384,7 +384,7 @@
                 "a flat sheet"
               ],
               "correct": 1,
-              "explain": "The 2024 scheme: 'as if there were a magnet inside the Earth'."
+              "explain": "In 2024 the mark scheme's wording was 'as if there were a magnet inside the Earth'."
             }
           ]
         }
@@ -614,7 +614,7 @@
               "id": "mg-n7-q1",
               "type": "written",
               "text": "A wire carrying a current is placed at right angles to the field between two magnets. Explain why there is a force on the wire. (3)",
-              "model": "<ul><li>The current in the wire <b>creates a magnetic field</b> around the wire.</li><li>The wire <b>is in the permanent magnetic field</b> of the magnets, and the two fields <b>interact</b> (Nov 2020 2H Q7(b) gives \"the coil is in a magnetic field (of fixed magnets)\" as a separate point).</li><li>The interaction causes a <b>resultant force on the wire</b>, so the wire accelerates.</li></ul>",
+              "model": "<ul><li>The current in the wire <b>creates a magnetic field</b> around the wire.</li><li>The wire <b>is in the permanent magnetic field</b> of the magnets, and the two fields <b>interact</b>. In November 2020 (2H Q7(b)) the mark scheme gave a separate mark for \"the coil is in a magnetic field (of fixed magnets)\".</li><li>The interaction causes a <b>resultant force on the wire</b>, so the wire accelerates.</li></ul>",
               "lines": 3
             },
             {
@@ -1151,15 +1151,14 @@
             {
               "id": "mg-t2-q4",
               "type": "choice",
-              "text": "A student's answer to 'test whether the nail is a magnet' (2 marks) is: \"Hold it near some iron filings and see if they stick.\" How many marks does it score, and why?",
+              "text": "A question worth 2 marks asks for a test to show whether a nail is a magnet. A student writes: \"Hold it near some iron filings and see if they stick.\" How many marks does the answer score?",
               "options": [
-                "0 — iron filings are not a valid test",
-                "1 — a suitable test (the scheme accepts 'put near unmagnetised iron filings'), but the expected result is not stated: 'if it is not a magnet it does not pick up the filings'",
-                "0 — filings are too heavy",
-                "2 — it scores full marks"
+                "0",
+                "1",
+                "2"
               ],
               "correct": 1,
-              "explain": "June 2025 2H Q7(b)(iv): one mark for a suitable test, one for the expected result. Any of the three accepted tests scores the first; the result is the mark most answers dropped."
+              "explain": "The answer gives a suitable test but not the expected result. In June 2025 (2H Q7(b)(iv)) the mark scheme gave one mark for a suitable test, such as 'put near unmagnetised iron filings', and one for the expected result: 'if it is not a magnet it does not pick up the filings'. Most answers lost the mark for the result."
             },
             {
               "id": "mg-t2-q5",
@@ -1218,12 +1217,12 @@
               "text": "A diagram of the field around a bar magnet has no arrows on any line. The shape is perfect. Marks out of 2?",
               "options": [
                 "2",
-                "1 — shape only",
+                "1",
                 "0",
-                "Depends on the examiner"
+                "It depends on the examiner"
               ],
               "correct": 1,
-              "explain": "No arrows, no direction mark."
+              "explain": "The shape earns one mark. With no arrows, the answer cannot earn the mark for direction."
             },
             {
               "id": "mg-t3-q2",
@@ -1595,7 +1594,7 @@
             {
               "id": "mg-t6-q6",
               "type": "choice",
-              "text": "A student finds the constant K in the 2025-style question and stops. Out of 3 marks she scores…",
+              "text": "A question like the one above is worth 3 marks. A student finds the constant K and stops. Out of 3 marks she scores…",
               "options": [
                 "3",
                 "2",
@@ -1603,7 +1602,7 @@
                 "0"
               ],
               "correct": 2,
-              "explain": "The report: finding K 'earning 1 of 3, but made no further progress'."
+              "explain": "In June 2025 the examiners' report said that students who found K but 'made no further progress' earned 1 of the 3 marks."
             }
           ]
         }
@@ -1661,7 +1660,7 @@
               "id": "mg-t7-q2",
               "type": "written",
               "text": "Explain the purpose of the split-ring commutator in a d.c. motor. (3)",
-              "model": "<ul><li>The commutator <b>connects the coil to the supply</b>: it <b>carries the current from the battery wires into the coil</b> through the brushes.</li><li>It <b>reverses the current in the coil every half turn</b> (the halves of the ring swap brushes as the coil turns)…</li><li>…so the <b>force between the coil and the magnet stays in the same direction</b> and the coil <b>keeps rotating in the same direction</b> (continuously) instead of turning back and stopping. (June 2025 2H Q6(c): one mark for each.)</li></ul>",
+              "model": "<ul><li>The commutator <b>connects the coil to the supply</b>: it <b>carries the current from the battery wires into the coil</b> through the brushes.</li><li>It <b>reverses the current in the coil every half turn</b> (the halves of the ring swap brushes as the coil turns)…</li><li>…so the <b>force between the coil and the magnet stays in the same direction</b> and the coil <b>keeps rotating in the same direction</b> (continuously) instead of turning back and stopping. In June 2025 (2H Q6(c)) the mark scheme gave one mark for each.</li></ul>",
               "lines": 4
             },
             {
@@ -1675,7 +1674,7 @@
                 "Reversing the supply reverses the rotation"
               ],
               "correct": 2,
-              "explain": "2025 report: 'the motor does not produce a current' — that is a generator (Topic 13)."
+              "explain": "In 2025 the examiners' report said 'the motor does not produce a current'. A generator does that (Topic 13)."
             },
             {
               "id": "mg-t7-q4",
@@ -1779,7 +1778,7 @@
             {
               "id": "mg-t8-q4",
               "type": "choice",
-              "text": "Fewer nails are held as a variable is increased. The examiners said NOT to describe this as…",
+              "text": "Fewer nails are held as a variable is increased. Which description claims more than the results show?",
               "options": [
                 "a negative correlation",
                 "a decrease",
@@ -1787,7 +1786,7 @@
                 "a downward trend"
               ],
               "correct": 2,
-              "explain": "2025 report: 'inversely proportional' only when one variable is proportional to the reciprocal of the other."
+              "explain": "'Inversely proportional' is true only when one variable is proportional to the reciprocal of the other. The 2025 examiners' report made this point."
             },
             {
               "id": "mg-t8-q5",

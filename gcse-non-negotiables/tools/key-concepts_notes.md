@@ -74,3 +74,17 @@ No stored answer changed (kc-t3-q6 and kc-t2-q6 are written questions and
 kept their ids). `check_topic.js key-concepts` passes on both tiers
 (78 numerics, 40 choices). Topic 2's planning section was given the same
 repeat / light-gate corrections in its own commit.
+
+### 2026-12-08 — nothing assumes the student has read a mark scheme
+
+The standing rule added on 2026-12-07 (students have not read the mark
+schemes or the examiners' reports) applied to this page. Every question,
+hint, walkthrough, explanation and model answer that pointed at a scheme
+or report in shorthand now says in a full sentence what the source said
+("In June 2024 (2H Q7(d)) the mark scheme gave…"), or drops the pointer
+where it added nothing. The rewrites went through the author's humanizer
+skill. No id, stored answer or correct index changed. The claims are the
+ones the page already made; they were not re-read against the question
+database, which this session could not reach.
+
+Questions touched (7): `kc-n1-q3`, `kc-n9-q1`, `kc-n9-q2`, `kc-t1-q4`, `kc-t2-q6`, `kc-t6-q1`, `kc-t6-q2`.

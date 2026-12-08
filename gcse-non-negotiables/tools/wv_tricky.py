@@ -113,7 +113,7 @@ section_t2 = section(
                     marks(["The <b>oscillations are at right angles (perpendicular) to the direction the wave travels</b> (direction of energy transfer)."]), lines=2),
             written("wv-t2-q2", "A student says \"a transverse wave goes up and down and a longitudinal wave goes side to side\". Explain why this would not score full marks. (2)",
                     marks(["Both must be compared with the <b>direction of energy transfer</b>: transverse oscillations are <b>perpendicular</b> to it, longitudinal oscillations are <b>parallel</b> to it.",
-                           "\"Up and down\" counts as the oscillation (the scheme accepts it for that mark), so this answer scores <b>1 mark only</b> — it never says what the oscillation is compared with. The missing mark is \"<b>perpendicular to the direction the wave travels</b>\" / \"<b>parallel to the direction the wave travels</b>\"."]), lines=3),
+                           "\"Up and down\" counts as the oscillation (mark schemes accept it for that mark), so this answer scores <b>1 mark only</b> — it never says what the oscillation is compared with. The missing mark is \"<b>perpendicular to the direction the wave travels</b>\" / \"<b>parallel to the direction the wave travels</b>\"."]), lines=3),
             written("wv-t2-q3", "Describe how a slinky can be used to show a longitudinal wave, and how it shows that the coils do not travel with the wave. (3)",
                     mark_scheme([
                         ("Make it", "Push and pull one end of the slinky <b>back and forth along its length</b>."),
@@ -248,7 +248,7 @@ section_t4 = section(
                         ("Time", "A detector on the ship records the <b>time between emitting the pulse and receiving the echo</b>."),
                         ("Speed", "The <b>speed of sound in water is known</b> (about 1500 m/s)."),
                         ("Calculate", "<b>Distance = speed × time</b>, and the distance (or time) is <b>halved</b> because the pulse went down and back."),
-                    ], extra=["June 2024 Q10(d): Level 3 needs the detailed, ordered description including ultrasound/pulse, the reflection, the timing, the calculation and the halving."]), lines=8),
+                    ], extra=["This question is modelled on June 2024 Q10(d). Six-mark questions are marked in three levels, and the top level needs a detailed, ordered description including ultrasound/pulse, the reflection, the timing, the calculation and the halving."]), lines=8),
             written("wv-t4-q6", "An ultrasound pulse is sent into a metal bar. When the bar has a crack, an extra reflected pulse appears earlier than the pulse from the far end, and the far-end pulse is smaller. Explain both observations. (3)",
                     mark_scheme([
                         ("Earlier", "Part of the pulse is <b>reflected at the crack</b>, which is <b>closer</b> than the far end, so that echo travels a shorter distance and <b>returns sooner</b>."),

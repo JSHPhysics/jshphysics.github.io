@@ -379,7 +379,7 @@
               "id": "as-n4-q1",
               "type": "written",
               "text": "A planet orbits the Sun at constant speed. Explain why it is accelerating. (2)",
-              "model": "<ul><li>Its <b>direction is continuously changing</b>, and velocity is a vector, so its <b>velocity is changing</b>.</li><li>A change in velocity is an acceleration — $a = \\dfrac{\\Delta v}{t}$, so a <b>changing velocity</b> means an acceleration even at constant speed (Nov 2021 Q8(c) credited the equation as a point); the resultant force is gravity, towards the Sun.</li></ul>",
+              "model": "<ul><li>Its <b>direction is continuously changing</b>, and velocity is a vector, so its <b>velocity is changing</b>.</li><li>A change in velocity is an acceleration — $a = \\dfrac{\\Delta v}{t}$, so a <b>changing velocity</b> means an acceleration even at constant speed (in November 2021, Q8(c), the mark scheme gave a mark for the equation); the resultant force is gravity, towards the Sun.</li></ul>",
               "lines": 2
             },
             {
@@ -488,7 +488,7 @@
               "id": "as-n5-q2",
               "type": "written",
               "text": "Describe what is meant by red-shift. (2)",
-              "model": "<ul><li>The <b>wavelength</b> of the light is <b>increased</b> (frequency decreased) — the spectral lines are shifted towards the red end of the spectrum…</li><li>…because the source (galaxy) is <b>moving away</b> from us (June 2018 Q4(c)(i): one mark for each).</li></ul>",
+              "model": "<ul><li>The <b>wavelength</b> of the light is <b>increased</b> (frequency decreased) — the spectral lines are shifted towards the red end of the spectrum…</li><li>…because the source (galaxy) is <b>moving away</b> from us. In June 2018 (Q4(c)(i)) the mark scheme gave one mark for each.</li></ul>",
               "lines": 3
             },
             {
@@ -1321,15 +1321,15 @@
             {
               "id": "as-t4-q6",
               "type": "choice",
-              "text": "A student's 6-mark answer says: \"There is red-shift. There is CMB. So the Big Bang is right.\" Which level would this reach?",
+              "text": "A student's 6-mark answer says: \"There is red-shift. There is CMB. So the Big Bang is right.\" Six-mark answers are marked in three levels, and Level 3 is the highest. Which level would this reach?",
               "options": [
-                "Level 3 — full marks",
-                "Level 1 — isolated statements with no links",
+                "Level 3",
+                "Level 1",
                 "Level 2",
-                "It would score zero"
+                "No level: it would score zero"
               ],
               "correct": 1,
-              "explain": "Each piece of evidence must be described and linked to what it shows."
+              "explain": "These are isolated statements with no links, which is Level 1. Each piece of evidence must be described and linked to what it shows."
             }
           ]
         }
@@ -1376,7 +1376,7 @@
               "id": "as-t5-q1",
               "type": "written",
               "text": "Explain how a nebula becomes a protostar. (2)",
-              "model": "<ul><li><b>Gravity</b> pulls the particles of gas and dust together, so the cloud <b>collapses</b> and becomes denser.</li><li>As it collapses, gravitational potential energy is transferred to the <b>kinetic energy of the particles</b>, so the <b>temperature</b> (and pressure and density) <b>increases</b> — but fusion has not yet started. Write \"temperature increases\", not \"it gets hot\": \"hot / heat\" is ignored (June 2019 Q10(a)(i)).</li></ul>",
+              "model": "<ul><li><b>Gravity</b> pulls the particles of gas and dust together, so the cloud <b>collapses</b> and becomes denser.</li><li>As it collapses, gravitational potential energy is transferred to the <b>kinetic energy of the particles</b>, so the <b>temperature</b> (and pressure and density) <b>increases</b> — but fusion has not yet started. Write \"temperature increases\": in June 2019 (Q10(a)(i)) the mark scheme ignored \"hot\" and \"heat\".</li></ul>",
               "lines": 3
             },
             {
@@ -1397,7 +1397,7 @@
                 "Gravity alone"
               ],
               "correct": 1,
-              "explain": "Fusion: <b>small nuclei</b> (hydrogen) <b>join</b> to form a <b>larger nucleus</b> (helium), releasing energy — two marks when asked to describe it (June 2025 Q10(b)(i)), and \"atoms\" or \"particles\" for nuclei are not accepted. Fission is splitting, and it is not what powers stars."
+              "explain": "Fusion: <b>small nuclei</b> (hydrogen) <b>join</b> to form a <b>larger nucleus</b> (helium), releasing energy. In June 2025 (Q10(b)(i)) describing fusion was worth two marks, and the mark scheme did not accept \"atoms\" or \"particles\" for nuclei. Fission is splitting, and it is not what powers stars."
             },
             {
               "id": "as-t5-q4",
@@ -1520,7 +1520,7 @@
                 "The answer is too long"
               ],
               "correct": 1,
-              "explain": "June 2022 Q6(c): \"in space / outside the Earth's atmosphere (1)\" then a consequence for the second mark — the report's complaint was answers that stopped at the location."
+              "explain": "In June 2022 (Q6(c)) the mark scheme gave one mark for \"in space / outside the Earth's atmosphere\" and the second for a consequence. The examiners' report criticised answers that stopped at the location."
             }
           ]
         }

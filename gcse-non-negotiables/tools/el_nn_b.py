@@ -202,7 +202,7 @@ section_n9 = section(
                     mark_scheme([
                         ("Area", "A thicker wire has a <b>greater cross-sectional area</b>…"),
                         ("Resistance", "…so it has a <b>lower resistance</b> (and copper is a good conductor)."),
-                        ("Heating", "…so <b>less thermal energy is transferred in the wire</b> for the same current ($P = I^2R$) — it does not get hot and can <b>safely carry a higher current</b>; equivalently, <b>less pd is dropped across the wires</b>. Any three of these four (June 2025 Q3(d), Nov 2021 Q8(b)(iv))."),
+                        ("Heating", "…so <b>less thermal energy is transferred in the wire</b> for the same current ($P = I^2R$) — it does not get hot and can <b>safely carry a higher current</b>; equivalently, <b>less pd is dropped across the wires</b>. Any three of these four. This question was set in June 2025 (Q3(d)) and November 2021 (Q8(b)(iv))."),
                     ]), lines=4),
             choice("el-n9-q5", "What happens to the energy transferred by a current in a resistor?",
                    ["It is stored in the resistor for ever", "It is dissipated as thermal energy to the surroundings", "It returns to the battery", "It becomes charge"], 1,

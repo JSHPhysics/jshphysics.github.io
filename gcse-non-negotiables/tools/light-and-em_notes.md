@@ -141,3 +141,17 @@ ray is dimmer (Nov 2021 Q5(c)), Jupiter 40 light-minutes (2019 Q9(b)),
 radio vs gamma production (2019 Q9(d)), the lens-equation question
 (2022 Q1(c)), "what is meant by visible light" (June 2026 Q8(b), no
 scheme yet).
+
+### 2026-12-08 — nothing assumes the student has read a mark scheme
+
+The standing rule added on 2026-12-07 (students have not read the mark
+schemes or the examiners' reports) applied to this page. Every question,
+hint, walkthrough, explanation and model answer that pointed at a scheme
+or report in shorthand now says in a full sentence what the source said
+("In June 2024 (2H Q7(d)) the mark scheme gave…"), or drops the pointer
+where it added nothing. The rewrites went through the author's humanizer
+skill. No id, stored answer or correct index changed. The claims are the
+ones the page already made; they were not re-read against the question
+database, which this session could not reach.
+
+Questions touched (5): `le-n1-q3`, `le-t4-q3`, `le-t4-q5`, `le-t5-q3`, `le-t5-q5`.

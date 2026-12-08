@@ -183,3 +183,17 @@ earth that ends positive (Nov 2020 Q4(b)), force against distance
 ("inverse square law scores 2", 2018 Q4(c)(ii)), the supplied-equation
 field calculation (2024 Q1(c)(iii)), "more lines = larger charge" (Nov 2021
 Q1(c)(i)), "charge becomes zero… ignore becomes positive" (2025 Q4(b)(iii)).
+
+### 2026-12-08 — nothing assumes the student has read a mark scheme
+
+The standing rule added on 2026-12-07 (students have not read the mark
+schemes or the examiners' reports) applied to this page. Every question,
+hint, walkthrough, explanation and model answer that pointed at a scheme
+or report in shorthand now says in a full sentence what the source said
+("In June 2024 (2H Q7(d)) the mark scheme gave…"), or drops the pointer
+where it added nothing. The rewrites went through the author's humanizer
+skill. No id, stored answer or correct index changed. The claims are the
+ones the page already made; they were not re-read against the question
+database, which this session could not reach.
+
+Questions touched (5): `se-n3-q4`, `se-n5-q2`, `se-t1-q5`, `se-t5-q5`, `se-t7-q1`.

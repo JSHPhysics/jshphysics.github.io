@@ -164,3 +164,17 @@ test for "directly proportional" (2019 Q3(b)(ii)), parallel resistors
 more s.f." (2022 Q8(c)(ii)), variable resistor "in series" as the second
 mark (2025 Q10(a)(ii)), a.c./d.c. differences in the movement of charge
 (2019 Q10(a)(ii)), the 2 s.f. mark (2019 Q10(a)(i)).
+
+### 2026-12-08 — nothing assumes the student has read a mark scheme
+
+The standing rule added on 2026-12-07 (students have not read the mark
+schemes or the examiners' reports) applied to this page. Every question,
+hint, walkthrough, explanation and model answer that pointed at a scheme
+or report in shorthand now says in a full sentence what the source said
+("In June 2024 (2H Q7(d)) the mark scheme gave…"), or drops the pointer
+where it added nothing. The rewrites went through the author's humanizer
+skill. No id, stored answer or correct index changed. The claims are the
+ones the page already made; they were not re-read against the question
+database, which this session could not reach.
+
+Questions touched (2): `el-n9-q4`, `el-t7-q2`.

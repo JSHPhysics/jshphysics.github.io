@@ -235,3 +235,25 @@ band's unloading-line mark (2019 Q8(b)(ii)), the U-tube "no area in the
 equation" (Nov 2020 Q10(b)(ii)), the hydraulic lift (2018 Q6(c)), the
 spring-method improvements (Nov 2020 Q6(a)(iii)), the compression limit
 (Nov 2020 Q6(a)(iv)), the vertical-spring Z − Y extension (2025 Q8(a)).
+
+### 2026-12-08 — nothing assumes the student has read a mark scheme
+
+The standing rule added on 2026-12-07 (students have not read the mark
+schemes or the examiners' reports) applied to this page. Every question,
+hint, walkthrough, explanation and model answer that pointed at a scheme
+or report in shorthand now says in a full sentence what the source said
+("In June 2024 (2H Q7(d)) the mark scheme gave…"), or drops the pointer
+where it added nothing. The rewrites went through the author's humanizer
+skill. No id, stored answer or correct index changed. The claims are the
+ones the page already made; they were not re-read against the question
+database, which this session could not reach.
+
+Questions touched (15): `fm-n10-q1`, `fm-n10-q3`, `fm-n11-q5`, `fm-n12-q1`, `fm-n2-q5`, `fm-n6-q2`, `fm-n7-q5`, `fm-n8-q5`, `fm-n9-q1c`, `fm-t1-q2`, `fm-t3-q2`, `fm-t5-q3`, `fm-t5-q4`, `fm-t6-q2`, `fm-t6-q4`.
+
+Re-set, so worth reading:
+
+- `fm-n2-q5`: stem now asks for the correct physics word
+- `fm-n7-q5`: stem asks what is wrong with the answer; all four options re-set
+- `fm-t3-q2`: stem now asks which statement would earn the mark
+- `fm-t5-q3`: stem asks what the mistake is; all four options re-set
+- `fm-t6-q4`: stem gives the tariff and asks how many marks; options are 0 / 3 / 2 / 4

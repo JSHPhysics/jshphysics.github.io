@@ -220,3 +220,26 @@ instruction as a separate mark (Nov 2021 Q10(a)(i), 2022 Q3(b)); the
 consistent-unit rule (2023 Q3(b)); water's density against temperature
 (2019 Q7(b)(iii)); why displacement fails for wood (2022 Q3(c)); the
 force on the tube wall "at right angles" (2018 Q1(b)(i)).
+
+### 2026-12-08 — nothing assumes the student has read a mark scheme
+
+The standing rule added on 2026-12-07 (students have not read the mark
+schemes or the examiners' reports) applied to this page. Every question,
+hint, walkthrough, explanation and model answer that pointed at a scheme
+or report in shorthand now says in a full sentence what the source said
+("In June 2024 (2H Q7(d)) the mark scheme gave…"), or drops the pointer
+where it added nothing. The rewrites went through the author's humanizer
+skill. No id, stored answer or correct index changed. The claims are the
+ones the page already made; they were not re-read against the question
+database, which this session could not reach.
+
+Questions touched (20): `pm-n1-q2`, `pm-n2-q5`, `pm-n3-q1`, `pm-n3-q2`, `pm-n3-q5`, `pm-n5-q1`, `pm-n8-q2`, `pm-n9-q3`, `pm-n9-q5`, `pm-t1-q2`, `pm-t1-q3`, `pm-t1-q5`, `pm-t2-q4`, `pm-t3-q1`, `pm-t3-q2`, `pm-t3-q5`, `pm-t4-q2c`, `pm-t5-q4`, `pm-t6-q1`, `pm-t6-q3`.
+
+Re-set, so worth reading:
+
+- `pm-n1-q2`: stem now asks which statement describes the motion
+- `pm-n9-q5`: bare "(2024 Q9(b))" removed from the stem
+- `pm-t1-q5`: stem no longer says "as the mark scheme wants"
+- `pm-t3-q2`: stem describes the question and the student's answer; options are in the present tense, "scores nothing"
+- `pm-t5-q4`: stem now asks which explanation earns no mark
+- `pm-t6-q3`: stem now asks why a Bunsen burner cannot be used

@@ -155,3 +155,22 @@ truncation trap (0.96 scores 1), work done = ΔGPE as a one-mark state,
 regenerative braking (2023 Q8(a)(iii)), the trends question's real shape
 (2018 Q7(b): trend + reason), the GPE-experiment detail marks (2024
 Q7(b)(i)), particle-sized KE numbers.
+
+### 2026-12-08 — nothing assumes the student has read a mark scheme
+
+The standing rule added on 2026-12-07 (students have not read the mark
+schemes or the examiners' reports) applied to this page. Every question,
+hint, walkthrough, explanation and model answer that pointed at a scheme
+or report in shorthand now says in a full sentence what the source said
+("In June 2024 (2H Q7(d)) the mark scheme gave…"), or drops the pointer
+where it added nothing. The rewrites went through the author's humanizer
+skill. No id, stored answer or correct index changed. The claims are the
+ones the page already made; they were not re-read against the question
+database, which this session could not reach.
+
+Questions touched (15): `en-kw-q7`, `en-n1-q3`, `en-n10-q5`, `en-n10-q6`, `en-n11-q5`, `en-n6-q2`, `en-n7-q4`, `en-n8-q3`, `en-n9-q2`, `en-t1-q4`, `en-t1-q5`, `en-t11-q2`, `en-t2-q6`, `en-t4-q6`, `en-t8-q6`.
+
+Re-set, so worth reading:
+
+- `en-n1-q3`: stem now asks which description names the stores and the pathway correctly
+- `en-n10-q6`: stem now asks for the best description of the graph

@@ -395,7 +395,7 @@ section_t7 = section(
                     ]), lines=5),
             choice("el-t7-q2", "A student writes: \"If there is a fault the fuse blows and protects the appliance.\" Which answer says what actually happens?",
                    ["\"the fuse explodes\"", "\"the fuse wire melts, breaking the circuit so the current stops\"", "\"the fuse switches off\"", "\"the fuse absorbs the current\""], 1,
-                   "Melts — that is what happens, and it is the word the scheme leads with; it does not explode, and the second mark is that the current stops."),
+                   "The fuse wire melts. \"Melts\" is the first word on the mark scheme, and the second mark is that the current stops. A fuse does not explode."),
             written("el-t7-q3", "A hair dryer has a plastic case and a two-core cable with no earth wire. Explain why it is still safe. (2)",
                     marks(["It is <b>double insulated</b>: the case is made of an <b>insulator</b>…", "…so it <b>cannot become live</b> even if a wire inside comes loose, and there is nothing for an earth wire to protect."]), lines=2),
             written("el-t7-q4", "Explain why a fuse is placed in the live wire and not the neutral wire. (2)",

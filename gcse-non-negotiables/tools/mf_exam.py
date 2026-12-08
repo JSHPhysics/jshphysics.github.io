@@ -153,7 +153,7 @@ q_bounce_group = group(
                 "Velocity is a vector. Take the direction towards the racket as positive: $u = +20$ m/s, $v = -25$ m/s. The change is $v - u$, not the difference of the two sizes.",
                 [r"Take towards the racket as positive: $u = +20$ m/s, $v = -25$ m/s.",
                  r"$\Delta p = m v - m u = 0.16 \times (-25) - 0.16 \times 20 = -4 - 3.2 = -7.2$ kg m/s.",
-                 r"Size of the change: 7.2 kg m/s (the minus sign says it is directed away from the racket). Subtracting $4 - 3.2 = 0.8$ ignores the change of direction and loses the <b>final mark only</b> — the schemes still give the substitution mark (June 2022 Q7(c)(i): \"42.5 N scores 2 marks maximum\"; June 2023 Q9(b): \"allow Δp = ±0.2\"). Get the direction right and you keep all three."], label="a", tags=["H"]),
+                 r"Size of the change: 7.2 kg m/s (the minus sign says it is directed away from the racket). Subtracting $4 - 3.2 = 0.8$ ignores the change of direction and loses the <b>final mark only</b>. In June 2022 (Q7(c)(i)) and June 2023 (Q9(b)) the mark scheme still gave the earlier marks to answers with this slip. Get the direction right and you keep all three."], label="a", tags=["H"]),
         numeric("t2-t9-q8b", "Calculate the average force the racket exerts on the ball.", sf(force_ball, 3), "N",
                 "70 ms is 0.070 s — ms means milliseconds.",
                 [r"$t = 70\ \text{ms} = 0.070$ s.",
@@ -176,7 +176,7 @@ q_free_fall = group(
     [
         choice("t2-t3-q7a", "Which equation from the list should you use to find the speed of the stone as it hits the water?",
                [r"$v^2 - u^2 = 2 \times a \times x$", r"$a = \dfrac{v - u}{t}$", r"$\text{speed} = \dfrac{\text{distance}}{\text{time}}$", r"$W = m \times g$"], 0,
-               "You know u (0, dropped from rest), a (= $g = 10$ m/s², because the only force is gravity) and x (20 m), and you want v. No time is given, so the equation without t is the one. Many candidates left this blank or used speed = distance ÷ time, which only works for constant speed.",
+               "You know u (0, dropped from rest), a (= $g = 10$ m/s², because the only force is gravity) and x (20 m), and you want v. No time is given, so the equation without t is the one. In the exam, many students left a question like this blank or used speed = distance ÷ time, which only works for constant speed.",
                label="a"),
         numeric("t2-t3-q7b", "Calculate the speed of the stone as it hits the water.", sf(drop_v, 2), "m/s",
                 "Write down what you know first: $u = 0$, $a = 10$ m/s², $x = 20$ m. The acceleration of anything in free fall is g.",

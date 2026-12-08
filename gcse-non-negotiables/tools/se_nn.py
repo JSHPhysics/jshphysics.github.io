@@ -162,7 +162,7 @@ section_n3 = section(
                     mark_scheme([
                         ("Induced charge", "<b>Electrons</b> in the sphere are <b>attracted towards the rod</b>, so a <b>negative charge is induced</b> on the sphere…"),
                         ("Where", "…on the side <b>closest to the rod</b>; the far side is left positive and the sphere is still neutral overall."),
-                        ("Force", "<b>Opposite charges attract</b>: a force on the sphere towards the rod (June 2018 2H Q4(a)(ii): \"induced (1) on the part closest (1) opposite charges attract (1)\"). The attraction wins because the negative side is closer than the positive side."),
+                        ("Force", "<b>Opposite charges attract</b>: a force on the sphere towards the rod. In June 2018 (2H Q4(a)(ii)) the mark scheme gave one mark each for \"induced\", \"on the part closest\" and \"opposite charges attract\". The attraction wins because the negative side is closer than the positive side."),
                     ]), lines=4),
             choice("se-n3-q5", "Why is a neutral object attracted to a charged object but never repelled?",
                    ["Neutral objects have no electrons", "The charges in it separate so the opposite charge is always on the nearer side, and the nearer force is the larger", "Only positive objects can be repelled", "Neutral objects are always lighter"], 1,
@@ -260,7 +260,7 @@ section_n5 = section(
                     marks(["All the droplets carry the <b>same charge</b>.", "<b>Like charges repel</b>, so the droplets push one another apart and spread evenly."]), lines=2),
             choice("se-n5-q2", "Why is the car body earthed when it is spray-painted with charged paint?",
                    ["To make the paint dry faster", "So the wire conducts electrons to or from earth: charge cannot accumulate on the car (which would repel the next droplets), and the car gains an induced opposite charge that attracts them", "To stop the car moving", "So the paint loses its charge in the air"], 1,
-                   "The June 2019 2H scheme (Q1(a)(iii)): \"the metal wire can conduct electrons (from earth) (1) so prevent charge accumulating on the object (1)\" — plus the induced opposite charge that attracts the droplets to every side."),
+                   "In June 2019 (2H Q1(a)(iii)) the mark scheme gave one mark for \"the metal wire can conduct electrons (from earth)\" and one for \"so prevent charge accumulating on the object\". The induced opposite charge also attracts the droplets to every side."),
             written("se-n5-q3", "Give two advantages of using charged droplets in an insecticide sprayer, with a reason for each. (4)",
                     mark_scheme([
                         ("Advantage 1", "An <b>even</b> spray / fine mist…"),

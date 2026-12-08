@@ -359,13 +359,13 @@
                 "Weight is not a force"
               ],
               "correct": 1,
-              "explain": "The 2025 report's exact point."
+              "explain": "The 2025 examiners' report made this point: force arrows must pass through the centre of the object."
             },
             {
               "id": "fe-n4-q3",
               "type": "written",
               "text": "A sledge is pulled along flat snow by a rope at constant speed. Name the four forces on the sledge's free body diagram and state which pairs are equal. (3)",
-              "model": "<p><b>3 marks</b> — one mark per row.</p><table class='tbl'><tr><th>Point</th><th>For</th><th>What you need to write</th></tr><tr><td><b>1</b></td><td>Vertical</td><td><b>Weight</b> down and <b>normal contact force</b> up — equal.</td></tr><tr><td><b>2</b></td><td>Horizontal</td><td><b>Tension</b> in the rope forwards and <b>friction</b> (between runners and snow) backwards, <b>opposing the motion</b>; they are <b>equal</b>, so there is <b>no resultant force</b> and the sledge moves at <b>constant velocity</b>. The vertical forces are balanced too (it does not move up or down) and do not affect the horizontal motion (Nov 2020 2H Q9(c)).</td></tr><tr><td><b>3</b></td><td>Drawing</td><td>All four from the centre, labelled, equal pairs the same length.</td></tr></table>",
+              "model": "<p><b>3 marks</b> — one mark per row.</p><table class='tbl'><tr><th>Point</th><th>For</th><th>What you need to write</th></tr><tr><td><b>1</b></td><td>Vertical</td><td><b>Weight</b> down and <b>normal contact force</b> up — equal.</td></tr><tr><td><b>2</b></td><td>Horizontal</td><td><b>Tension</b> in the rope forwards and <b>friction</b> (between runners and snow) backwards, <b>opposing the motion</b>; they are <b>equal</b>, so there is <b>no resultant force</b> and the sledge moves at <b>constant velocity</b>. The vertical forces are balanced too (it does not move up or down) and do not affect the horizontal motion. This question was set in November 2020 (2H Q9(c)).</td></tr><tr><td><b>3</b></td><td>Drawing</td><td>All four from the centre, labelled, equal pairs the same length.</td></tr></table>",
               "lines": 3
             },
             {
@@ -445,7 +445,7 @@
               },
               "hint": "Opposite directions: subtract.",
               "walkthrough": [
-                "$3000 - 1800 = 1200$ N <b>forwards</b> — the direction is a separate mark (June 2018 2H Q7(a)(i): \\\"0.9 (kN) (1) upwards (1)\\\")."
+                "$3000 - 1800 = 1200$ N <b>forwards</b>. The direction is a separate mark: in June 2018 (2H Q7(a)(i)) the mark scheme gave one mark for the size and one for 'upwards'."
               ]
             },
             {
@@ -591,7 +591,7 @@
               },
               "hint": "$F = M \\div d$.",
               "walkthrough": [
-                "$F = \\dfrac{M}{d} = \\dfrac{24}{0.08} = 300$ N. (Divide: the June 2022 2H scheme (Q6(b)(i)) rejected $0.6 \\times 3$ for a force from a moment of 0.60 N m at 3 cm — and the cm had to become 0.03 m.)"
+                "$F = \\dfrac{M}{d} = \\dfrac{24}{0.08} = 300$ N. Divide the moment by the distance. In June 2022 (2H Q6(b)(i)) the question gave a moment of 0.60 N m at 3 cm, and the mark scheme did not accept $0.6 \\times 3$. The 3 cm also had to become 0.03 m."
               ]
             },
             {
@@ -687,7 +687,7 @@
               },
               "hint": "Set the two moments equal.",
               "walkthrough": [
-                "Sum of clockwise moments = sum of anticlockwise moments (in equilibrium); moment = force × distance — both lines carry marks (June 2018 2H Q6(b)).",
+                "Sum of clockwise moments = sum of anticlockwise moments (in equilibrium); moment = force × distance. In June 2018 (2H Q6(b)) the mark scheme gave marks for both lines.",
                 "$450 \\times 1.2 = F \\times 1.8$",
                 "$540 = 1.8F$, so $F = 300$ N."
               ]
@@ -717,7 +717,7 @@
                 "Ratios are not allowed in physics"
               ],
               "correct": 1,
-              "explain": "The 2023 report's exact point: show the moments."
+              "explain": "Show the moments. The 2023 examiners' report made this point about answers that used a ratio without calculating a moment."
             },
             {
               "id": "fe-n7-q5",
@@ -858,7 +858,7 @@
               "id": "fe-n8-q5",
               "type": "written",
               "text": "A motor turns a 40-tooth gear at 60 turns per minute. Describe how to add a gear so that an output turns at 120 turns per minute, and explain your choice. (2)",
-              "model": "<ul><li>Add a gear <b>meshing with the 40-tooth gear only</b> (next to it, touching no other), with <b>20 teeth</b> (half as many) — the June 2024 2H scheme (Q6(c)(ii)) gave one mark for linking it to the named wheel and one for the tooth count.</li><li>The same number of teeth pass the contact point on each, so the 20-tooth gear makes <b>two turns for every one</b> of the 40-tooth gear: 120 per minute.</li></ul>",
+              "model": "<ul><li>Add a gear <b>meshing with the 40-tooth gear only</b> (next to it, touching no other), with <b>20 teeth</b> (half as many). In June 2024 (2H Q6(c)(ii)) the mark scheme gave one mark for linking it to the named wheel and one for the tooth count.</li><li>The same number of teeth pass the contact point on each, so the 20-tooth gear makes <b>two turns for every one</b> of the 40-tooth gear: 120 per minute.</li></ul>",
               "lines": 3
             },
             {
@@ -913,7 +913,7 @@
               "id": "fe-n9-q1",
               "type": "written",
               "text": "Explain how lubricating the moving parts of a machine increases its efficiency. (3)",
-              "model": "<p><b>3 marks</b> — one mark per row.</p><table class='tbl'><tr><th>Point</th><th>For</th><th>What you need to write</th></tr><tr><td><b>1</b></td><td>Friction</td><td>Without lubricant the surfaces rub; work is done against <b>friction</b> and energy is transferred to the <b>thermal store</b> (dissipated / wasted).</td></tr><tr><td><b>2</b></td><td>Lubricant</td><td>The oil <b>reduces friction</b>, so <b>less energy is transferred to the thermal store</b> (less is wasted).</td></tr><tr><td><b>3</b></td><td>Efficiency</td><td><b>More useful energy is available for the same input</b> (or <b>less input energy is needed for the same useful output</b>), and $\\text{efficiency} = \\dfrac{\\text{useful energy transferred}}{\\text{total energy supplied}}$ — stating the equation is the third mark (June 2019 2H Q4(c)(ii)).</td></tr></table>",
+              "model": "<p><b>3 marks</b> — one mark per row.</p><table class='tbl'><tr><th>Point</th><th>For</th><th>What you need to write</th></tr><tr><td><b>1</b></td><td>Friction</td><td>Without lubricant the surfaces rub; work is done against <b>friction</b> and energy is transferred to the <b>thermal store</b> (dissipated / wasted).</td></tr><tr><td><b>2</b></td><td>Lubricant</td><td>The oil <b>reduces friction</b>, so <b>less energy is transferred to the thermal store</b> (less is wasted).</td></tr><tr><td><b>3</b></td><td>Efficiency</td><td><b>More useful energy is available for the same input</b> (or <b>less input energy is needed for the same useful output</b>), and $\\text{efficiency} = \\dfrac{\\text{useful energy transferred}}{\\text{total energy supplied}}$. In June 2019 (2H Q4(c)(ii)) the mark scheme gave the third mark for stating the equation.</td></tr></table>",
               "lines": 4
             },
             {
@@ -953,7 +953,7 @@
               "id": "fe-n9-q5",
               "type": "written",
               "text": "A bicycle chain squeaks and the cyclist has to pedal harder. Explain what has happened and what to do. (2)",
-              "model": "<ul><li>The chain has lost its lubricant, so there is <b>more friction</b> between the links and the gear teeth; more of the pedalling energy is transferred to the <b>thermal store</b> (dissipated) — the June 2024 2H scheme (Q7(b)(iii)) ignores \"sound\".</li><li><b>Oil the chain</b>: the oil separates the metal surfaces and reduces the frictional force.</li></ul>",
+              "model": "<ul><li>The chain has lost its lubricant, so there is <b>more friction</b> between the links and the gear teeth; more of the pedalling energy is transferred to the <b>thermal store</b> (dissipated). In June 2024 (2H Q7(b)(iii)) the mark scheme ignored \"sound\".</li><li><b>Oil the chain</b>: the oil separates the metal surfaces and reduces the frictional force.</li></ul>",
               "lines": 2
             }
           ]
@@ -1041,7 +1041,7 @@
             {
               "id": "fe-kw-q7",
               "type": "choice",
-              "text": "A student defines friction as \"the force that stops things\". What is the mark-scheme form?",
+              "text": "A student defines friction as \"the force that stops things\". Which definition would earn the mark?",
               "options": [
                 "The force that makes things hot",
                 "The force between two surfaces that opposes their relative motion",
@@ -1632,7 +1632,7 @@
               },
               "hint": "Forces, not moments: up = down.",
               "walkthrough": [
-                "Check it balances: anticlockwise $200 \\times 3 = 600$ N m, clockwise $300 \\times 2 = 600$ N m — <b>equal in size and opposite in sense</b>, so in equilibrium (the June 2023 2H show-that, Q6(b)(i), gave a mark for the comparison).",
+                "Check it balances: anticlockwise $200 \\times 3 = 600$ N m, clockwise $300 \\times 2 = 600$ N m — <b>equal in size and opposite in sense</b>, so in equilibrium. In June 2023 (2H Q6(b)(i)) the mark scheme gave a mark for making this comparison.",
                 "In equilibrium the pivot supports everything: $500 + 200 + 300 = 1000$ N upwards."
               ]
             }
@@ -1825,7 +1825,7 @@
             {
               "id": "fe-t7-q1",
               "type": "choice",
-              "text": "Two answers: A — \"moment = force × distance, so the handle should be long\"; B — \"the moment of the handle = effort × length of the handle, so for the same moment a longer handle needs a smaller effort\". Which reaches Level 3 and why?",
+              "text": "Two answers: A — \"moment = force × distance, so the handle should be long\"; B — \"the moment of the handle = effort × length of the handle, so for the same moment a longer handle needs a smaller effort\". Six-mark questions are marked in three levels. Which answer reaches the top level, Level 3, and why?",
               "options": [
                 "A — it is shorter",
                 "B — the equation is written in the parts of the winch and its effect on the effort is stated",
@@ -1833,7 +1833,7 @@
                 "Neither — a calculation is needed"
               ],
               "correct": 1,
-              "explain": "The general equation is Level 2; the equation in the parts, with the effect, is Level 3."
+              "explain": "In June 2025 the general equation reached Level 2. The equation written in the parts of the winch, with its effect, reached Level 3."
             },
             {
               "id": "fe-t7-q2",
@@ -1928,7 +1928,7 @@
             {
               "id": "fe-t7-q5",
               "type": "choice",
-              "text": "A student writes \"work done = force × distance, so a longer handle means more moment\". Why did the examiners cap this at Level 2?",
+              "text": "A student writes \"work done = force × distance, so a longer handle means more moment\". Why can this answer not reach the top level, Level 3?",
               "options": [
                 "Handles do not matter",
                 "It confuses work done with moment — the distance in a moment is the perpendicular distance from the pivot, not the distance moved",
@@ -1936,7 +1936,7 @@
                 "It should say energy"
               ],
               "correct": 1,
-              "explain": "The first of the three reported errors."
+              "explain": "In June 2025 the examiners' report listed this as one of three common errors."
             },
             {
               "id": "fe-t7-q6",

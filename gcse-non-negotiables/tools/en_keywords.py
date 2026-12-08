@@ -69,7 +69,7 @@ section_keywords = section(
                     marks(["Energy <b>cannot be created or destroyed</b>, only <b>transferred</b> between stores."]), lines=2),
             choice("en-kw-q7", "A student writes: \"The lamp changes electrical energy into light energy and heat energy.\" What is wrong with this?",
                    ["Nothing", "Light and electricity are pathways, not stores; the answer should name the store the energy ends in (thermal store of the surroundings — \"heat\" is accepted for thermal) rather than \"light energy\", which is not a store", "It should say \"heat\" first", "Lamps do not get hot"], 1,
-                   "Edexcel wants stores and pathways. \"Electrical energy\" and \"light energy\" are not stores; every scheme allows \"heat\" for \"thermal\", but write thermal store."),
+                   "Edexcel wants stores and pathways. \"Electrical energy\" and \"light energy\" are not stores; every mark scheme accepts \"heat\" for \"thermal\", but write thermal store."),
             written("en-kw-q8", "State what is meant by the efficiency of a kettle. (1)",
                     marks(["The <b>fraction</b> of the <b>energy supplied</b> to the kettle that is <b>transferred usefully</b> (to the thermal store of the water)."]), lines=2),
             written("en-kw-q9", "State what is meant by thermal conductivity. (1)",

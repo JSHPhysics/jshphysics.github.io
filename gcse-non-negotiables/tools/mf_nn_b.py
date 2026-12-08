@@ -413,7 +413,7 @@ section_n13 = {
                 written("t2-n13-q4", "State Newton's third law of motion.",
                         marks(["When one object exerts a force on a second object,",
                                "the second object exerts a force on the first that is equal in size and opposite in direction.",
-                               "(In the exam the question always names two objects — \"describe how Newton's third law applies to the foot and the ball\" — and the marks are for <b>naming both forces</b>: \"the force of the foot on the ball\" and \"the force of the ball on the foot\", equal and opposite. The bare statement is one mark; energy scores nothing — June 2022 Q7(c)(ii), June 2025 Q8(a)(iii).)"]), lines=3),
+                               "(In the exam the question always names two objects — \"describe how Newton's third law applies to the foot and the ball\" — and the marks are for <b>naming both forces</b>: \"the force of the foot on the ball\" and \"the force of the ball on the foot\", equal and opposite. In June 2022 (Q7(c)(ii)) and June 2025 (Q8(a)(iii)) the mark scheme gave one mark for the bare statement of the law and nothing for answers about energy.)"]), lines=3),
                 choice("t2-n13-q5", "Which of these is NOT a feature of a Newton's third law pair?",
                        ["The two forces are the same size", "The two forces are the same type", "The two forces act on the same object", "The two forces act in opposite directions"], 2,
                        "Pair forces always act on <i>different</i> objects. Two forces on the same object can balance, but they are never a third-law pair."),

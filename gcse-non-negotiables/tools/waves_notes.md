@@ -112,3 +112,17 @@ ripple-frequency 3-marker, the scaled-diagram wavelength, the aerial
 half-wavelength, reflection keeps its speed (Nov 2020 Q5(c)), the energy
 budget at a boundary (2024 Q10(b)), "why the times vary" (Nov 2020
 Q6(a)(ii)), the echo method as a 3-mark describe (Nov 2021 Q1(b)(ii)).
+
+### 2026-12-08 — nothing assumes the student has read a mark scheme
+
+The standing rule added on 2026-12-07 (students have not read the mark
+schemes or the examiners' reports) applied to this page. Every question,
+hint, walkthrough, explanation and model answer that pointed at a scheme
+or report in shorthand now says in a full sentence what the source said
+("In June 2024 (2H Q7(d)) the mark scheme gave…"), or drops the pointer
+where it added nothing. The rewrites went through the author's humanizer
+skill. No id, stored answer or correct index changed. The claims are the
+ones the page already made; they were not re-read against the question
+database, which this session could not reach.
+
+Questions touched (3): `wv-n6-q4`, `wv-t2-q2`, `wv-t4-q5`.

@@ -63,7 +63,7 @@ section_n6 = section(
                    "β⁺: A unchanged, $Z - 1 = 8$ (oxygen)."),
             written("ra-n6-q5", "Explain why the mass number and atomic number of a nucleus do not change when it emits a gamma ray. (2)",
                     marks(["A gamma ray is <b>electromagnetic radiation</b>: it has <b>no mass and no charge</b>.",
-                           "So no protons or neutrons leave and the <b>element does not change</b> — the nucleus <b>rearranges</b>, <b>loses energy</b> and <b>becomes more stable</b> (Nov 2021 Q9(c): any one of those three)."]), lines=3),
+                           "So no protons or neutrons leave and the <b>element does not change</b> — the nucleus <b>rearranges</b>, <b>loses energy</b> and <b>becomes more stable</b>. In November 2021 (Q9(c)) the mark scheme gave the mark for any one of those three."]), lines=3),
             written("ra-n6-q6", "Complete and check this equation for the alpha decay of polonium-210: ²¹⁰₈₄Po → ? + ⁴₂He. (2)",
                     marks([r"Product: ${}^{206}_{82}\mathrm{Pb}$ (lead) — mass number $210 - 4 = 206$, atomic number $84 - 2 = 82$.",
                            "Check both lines balance: $210 = 206 + 4$ and $84 = 82 + 2$."]), lines=2),

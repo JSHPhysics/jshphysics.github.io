@@ -278,7 +278,7 @@
               "id": "se-n3-q4",
               "type": "written",
               "text": "A positively charged rod is held near a neutral metal sphere on an insulating stand. Describe the charge distribution on the sphere and explain why the sphere is attracted to the rod. (3)",
-              "model": "<p><b>3 marks</b> — one mark per row.</p><table class='tbl'><tr><th>Point</th><th>For</th><th>What you need to write</th></tr><tr><td><b>1</b></td><td>Induced charge</td><td><b>Electrons</b> in the sphere are <b>attracted towards the rod</b>, so a <b>negative charge is induced</b> on the sphere…</td></tr><tr><td><b>2</b></td><td>Where</td><td>…on the side <b>closest to the rod</b>; the far side is left positive and the sphere is still neutral overall.</td></tr><tr><td><b>3</b></td><td>Force</td><td><b>Opposite charges attract</b>: a force on the sphere towards the rod (June 2018 2H Q4(a)(ii): \"induced (1) on the part closest (1) opposite charges attract (1)\"). The attraction wins because the negative side is closer than the positive side.</td></tr></table>",
+              "model": "<p><b>3 marks</b> — one mark per row.</p><table class='tbl'><tr><th>Point</th><th>For</th><th>What you need to write</th></tr><tr><td><b>1</b></td><td>Induced charge</td><td><b>Electrons</b> in the sphere are <b>attracted towards the rod</b>, so a <b>negative charge is induced</b> on the sphere…</td></tr><tr><td><b>2</b></td><td>Where</td><td>…on the side <b>closest to the rod</b>; the far side is left positive and the sphere is still neutral overall.</td></tr><tr><td><b>3</b></td><td>Force</td><td><b>Opposite charges attract</b>: a force on the sphere towards the rod. In June 2018 (2H Q4(a)(ii)) the mark scheme gave one mark each for \"induced\", \"on the part closest\" and \"opposite charges attract\". The attraction wins because the negative side is closer than the positive side.</td></tr></table>",
               "lines": 4
             },
             {
@@ -442,7 +442,7 @@
                 "So the paint loses its charge in the air"
               ],
               "correct": 1,
-              "explain": "The June 2019 2H scheme (Q1(a)(iii)): \"the metal wire can conduct electrons (from earth) (1) so prevent charge accumulating on the object (1)\" — plus the induced opposite charge that attracts the droplets to every side."
+              "explain": "In June 2019 (2H Q1(a)(iii)) the mark scheme gave one mark for \"the metal wire can conduct electrons (from earth)\" and one for \"so prevent charge accumulating on the object\". The induced opposite charge also attracts the droplets to every side."
             },
             {
               "id": "se-n5-q3",
@@ -826,7 +826,7 @@
                 "The word 'force' should not be used"
               ],
               "correct": 1,
-              "explain": "Rule → force on the object with its direction → the object accelerates (or the result the question names). No scheme penalises \"moves\", but \"repel\" alone names no force."
+              "explain": "Rule → force on the object with its direction → the object accelerates (or the result the question names). No mark scheme takes marks off for \"moves\", but \"repel\" on its own names no force."
             },
             {
               "id": "se-t1-q6",
@@ -1191,7 +1191,7 @@
                 "The car is spinning"
               ],
               "correct": 1,
-              "explain": "The credited reasons (June 2019 2H Q1(a)(ii), June 2022 Q1(c)): like-charged droplets repel each other, and the earthed target does not accumulate charge, so every droplet is attracted to it."
+              "explain": "In June 2019 (2H Q1(a)(ii)) and June 2022 (Q1(c)) the mark scheme accepted two reasons: like-charged droplets repel each other, and the earthed target does not accumulate charge, so every droplet is attracted to it."
             }
           ]
         }
@@ -1326,7 +1326,7 @@
               "id": "se-t7-q1",
               "type": "written",
               "text": "Use the idea of an electric field to explain why two positively charged objects repel without touching. (2)",
-              "model": "<ul><li>Each object has an <b>electric field</b> around it.</li><li>The other object is <b>in that field</b> (the two fields <b>interact / overlap</b>), so it <b>experiences a force</b>, directed along the lines — away from the positive charge — so they repel. (June 2018 2H Q4(c)(i): \"A has an electric field (1) B is in it (1)\"; \"ignore nature of force; e.g. repulsion\" — in a fields question \"repel\" earns nothing extra.)</li></ul>",
+              "model": "<ul><li>Each object has an <b>electric field</b> around it.</li><li>The other object is <b>in that field</b> (the two fields <b>interact / overlap</b>), so it <b>experiences a force</b>, directed along the lines — away from the positive charge — so they repel. In June 2018 (2H Q4(c)(i)) the mark scheme gave one mark for \"A has an electric field\" and one for \"B is in it\", and it ignored the kind of force, so in a fields question \"repel\" earns nothing extra.</li></ul>",
               "lines": 2
             },
             {

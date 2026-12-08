@@ -313,7 +313,7 @@ section_n6 = section(
                     mark_scheme([
                         ("Method 1", "<b>Time a crest</b> travelling a <b>measured distance</b> (two marks on the screen / across the tank)…"),
                         ("…", "…and use <b>speed = distance ÷ time</b>."),
-                        ("Method 2", "Find the <b>frequency</b> by <b>counting the waves passing a point in a measured time</b> (say 10 s — not \"one second\") and dividing; find the <b>wavelength</b> (several wavelengths ÷ number)… \"Measure the frequency\" on its own scores nothing (June 2025 Q3(a)(iii)); read it from the signal generator only if the question gives you one."),
+                        ("Method 2", "Find the <b>frequency</b> by <b>counting the waves passing a point in a measured time</b> (say 10 s — not \"one second\") and dividing; find the <b>wavelength</b> (several wavelengths ÷ number)… In June 2025 (Q3(a)(iii)) the mark scheme gave no mark for \"measure the frequency\" on its own; read it from the signal generator only if the question gives you one."),
                         ("…", "…and use <b>$v = f \\times \\lambda$</b>."),
                     ]), lines=5),
             numeric("wv-n6-q5", "Two microphones 1.7 m apart are connected to a data logger. A clap reaches the second microphone 5.0 ms after the first. Calculate the speed of sound.", 1.7 / 0.005, "m/s",

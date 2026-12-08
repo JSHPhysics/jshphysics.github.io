@@ -123,3 +123,17 @@ constant-thrust rocket (Nov 2021 Q6(c)), the "show that" convention
 (2022 Q5(a)(i), 2024 Q7(a)(ii) "do not accept 710"), y = mx + c on a v–t
 graph (2024 Q7(c)), the ruler-drop evaluation (SAM Q4), N s accepted for
 momentum (2025 Q8(a)(i)).
+
+### 2026-12-08 — nothing assumes the student has read a mark scheme
+
+The standing rule added on 2026-12-07 (students have not read the mark
+schemes or the examiners' reports) applied to this page. Every question,
+hint, walkthrough, explanation and model answer that pointed at a scheme
+or report in shorthand now says in a full sentence what the source said
+("In June 2024 (2H Q7(d)) the mark scheme gave…"), or drops the pointer
+where it added nothing. The rewrites went through the author's humanizer
+skill. No id, stored answer or correct index changed. The claims are the
+ones the page already made; they were not re-read against the question
+database, which this session could not reach.
+
+Questions touched (6): `t2-n13-q4`, `t2-t12-q2`, `t2-t3-q7a`, `t2-t9-q8a`, `t2-tp-q1`, `t2-tp-q2`.

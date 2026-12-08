@@ -206,7 +206,7 @@ section_n4 = section(
         practice("Circular orbits", [
             written("as-n4-q1", "A planet orbits the Sun at constant speed. Explain why it is accelerating. (2)",
                     marks(["Its <b>direction is continuously changing</b>, and velocity is a vector, so its <b>velocity is changing</b>.",
-                           "A change in velocity is an acceleration — $a = \\dfrac{\\Delta v}{t}$, so a <b>changing velocity</b> means an acceleration even at constant speed (Nov 2021 Q8(c) credited the equation as a point); the resultant force is gravity, towards the Sun."]), lines=2),
+                           "A change in velocity is an acceleration — $a = \\dfrac{\\Delta v}{t}$, so a <b>changing velocity</b> means an acceleration even at constant speed (in November 2021, Q8(c), the mark scheme gave a mark for the equation); the resultant force is gravity, towards the Sun."]), lines=2),
             choice("as-n4-q2", "In which direction does the force of gravity act on a planet in a circular orbit?",
                    ["Along the direction of motion", "Towards the centre (the Sun)", "Away from the Sun", "There is no force"], 1,
                    "Towards the centre, at right angles to the velocity."),
@@ -261,7 +261,7 @@ section_n5 = section(
                     marks(["Wavelength <b>increases</b> (longer).", "Frequency <b>decreases</b> (lower)."]), lines=2),
             written("as-n5-q2", "Describe what is meant by red-shift. (2)",
                     marks(["The <b>wavelength</b> of the light is <b>increased</b> (frequency decreased) — the spectral lines are shifted towards the red end of the spectrum…",
-                           "…because the source (galaxy) is <b>moving away</b> from us (June 2018 Q4(c)(i): one mark for each)."]), lines=3),
+                           "…because the source (galaxy) is <b>moving away</b> from us. In June 2018 (Q4(c)(i)) the mark scheme gave one mark for each."]), lines=3),
             choice("as-n5-q3", "Galaxy A is further from Earth than galaxy B. Which is correct?",
                    ["A has a smaller red-shift than B", "A has a larger red-shift than B and is moving away faster", "Both have the same red-shift", "A is moving towards us"], 1,
                    "Red-shift increases with distance."),

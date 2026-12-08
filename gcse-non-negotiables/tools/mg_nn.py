@@ -68,7 +68,7 @@ section_n1 = section(
                    ["It is attracted to a magnet", "It picks up a paper clip", "It is repelled by one pole of a magnet", "It is heavier than a non-magnet"], 2,
                    "Repulsion is the only test."),
             written("mg-n1-q4", "Describe a test to show that a bar is not a permanent magnet, and state the expected result. (2)",
-                    marks(["Bring each end of the bar in turn to the <b>same pole</b> of a magnet (or a compass needle) — i.e. test both orientations.", "Expected result if it is not a magnet: <b>the same end is attracted to both poles</b> of the magnet (no repulsion either way); a magnet would be repelled by one pole (June 2025 2H Q7(b)(iv))."]), lines=3),
+                    marks(["Bring each end of the bar in turn to the <b>same pole</b> of a magnet (or a compass needle) — i.e. test both orientations.", "Expected result if it is not a magnet: <b>the same end is attracted to both poles</b> of the magnet (no repulsion either way); a magnet would be repelled by one pole. This question was set in June 2025 (2H Q7(b)(iv))."]), lines=3),
             choice("mg-n1-q5", "Which of these is NOT a magnetic material?",
                    ["Iron", "Nickel", "Copper", "Cobalt"], 2,
                    "Iron, steel, cobalt and nickel are magnetic; copper, aluminium and brass are not."),
@@ -214,7 +214,7 @@ section_n4 = section(
                    "Like poles repel: the needle's N end points away from the magnet's N pole, along the field line towards S."),
             choice("mg-n4-q5", "At the equator the Earth's field is parallel to the ground; near the poles it dips steeply into the ground. This matches the field of…",
                    ["a solenoid with no core", "a bar magnet inside the Earth", "a straight wire", "a flat sheet"], 1,
-                   "The 2024 scheme: 'as if there were a magnet inside the Earth'."),
+                   "In 2024 the mark scheme's wording was 'as if there were a magnet inside the Earth'."),
         ]),
     ],
 )
@@ -350,7 +350,7 @@ section_n7 = section(
         ),
         practice("The motor effect", [
             written("mg-n7-q1", "A wire carrying a current is placed at right angles to the field between two magnets. Explain why there is a force on the wire. (3)",
-                    marks(["The current in the wire <b>creates a magnetic field</b> around the wire.", "The wire <b>is in the permanent magnetic field</b> of the magnets, and the two fields <b>interact</b> (Nov 2020 2H Q7(b) gives \"the coil is in a magnetic field (of fixed magnets)\" as a separate point).", "The interaction causes a <b>resultant force on the wire</b>, so the wire accelerates."]), lines=3),
+                    marks(["The current in the wire <b>creates a magnetic field</b> around the wire.", "The wire <b>is in the permanent magnetic field</b> of the magnets, and the two fields <b>interact</b>. In November 2020 (2H Q7(b)) the mark scheme gave a separate mark for \"the coil is in a magnetic field (of fixed magnets)\".", "The interaction causes a <b>resultant force on the wire</b>, so the wire accelerates."]), lines=3),
             choice("mg-n7-q2", "A wire carrying a current experiences a force from a magnet. What force acts on the magnet?",
                    ["None — magnets do not feel forces", "An equal and opposite force", "A force in the same direction as the force on the wire", "A smaller force"], 1,
                    "Newton's third law: the magnet feels an equal and opposite force."),

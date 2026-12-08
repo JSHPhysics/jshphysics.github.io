@@ -106,7 +106,7 @@
             {
               "id": "en-n1-q3",
               "type": "choice",
-              "text": "A candle burns and lights a room. Which description is in the form the mark scheme credits?",
+              "text": "A candle burns and lights a room. Which description names the stores and the pathway correctly?",
               "options": [
                 "Chemical energy turns into light energy",
                 "Energy is transferred from the chemical store of the wax to the thermal store of the surroundings, by heating and by radiation (light)",
@@ -114,7 +114,7 @@
                 "Heat energy is made from the wax"
               ],
               "correct": 1,
-              "explain": "Name the starting store, the finishing store and the pathway. \"Light energy\" is not a store (\"heat\" is allowed for \"thermal\" in every scheme, but write thermal store), and energy is never \"used up\" or \"made\"."
+              "explain": "Name the starting store, the finishing store and the pathway. \"Light energy\" is not a store (every mark scheme accepts \"heat\" for \"thermal\", but write thermal store), and energy is never \"used up\" or \"made\"."
             },
             {
               "id": "en-n1-q4",
@@ -697,7 +697,7 @@
                 "value": 11.5,
                 "unit": "m"
               },
-              "hint": "Rearrange: $d = E \\div F$. The 2024 mark scheme gave 11.53 m only 2 of 3 marks — round to 3 s.f.",
+              "hint": "Rearrange: $d = E \\div F$. Round to 3 s.f.: in 2024 the mark scheme gave an unrounded 11.53 m only 2 of the 3 marks.",
               "walkthrough": [
                 "<b>Equation:</b> $E = F \\times d$",
                 "<b>Working:</b> $7440 = 645 \\times d \\;\\Rightarrow\\; d = \\dfrac{7440}{645}$",
@@ -887,7 +887,7 @@
               "hint": "$t = E \\div P$ gives seconds; divide by 3600 for hours.",
               "walkthrough": [
                 "$t = \\dfrac{E}{P} = \\dfrac{126 \\times 10^{6}}{17.5 \\times 10^{3}} = 7200$ s.",
-                "$7200 \\div 3600 = 2.0$ h. (The 2023 scheme gave 7.2 — a time-conversion error — one mark of two.)"
+                "$7200 \\div 3600 = 2.0$ h. In 2023 the mark scheme gave an answer of 7.2, which has a time-conversion error, one mark of two."
               ]
             },
             {
@@ -1023,7 +1023,7 @@
                 "<b>Equation:</b> $\\text{efficiency} = \\dfrac{\\text{useful}}{\\text{total}}$",
                 "<b>Working:</b> $0.64 = \\dfrac{1800}{\\text{total}} \\;\\Rightarrow\\; \\text{total} = \\dfrac{1800}{0.64}$",
                 "<b>Answer:</b> $= 2812.5 \\approx 2800$",
-                "<b>Units:</b> J (2 s.f., as the data; the June 2023 2H scheme, Q9(a)(ii), accepts 2812.5)"
+                "<b>Units:</b> J (2 s.f., as the data; in June 2023 the mark scheme, 2H Q9(a)(ii), also accepted 2812.5)"
               ]
             },
             {
@@ -1138,7 +1138,7 @@
                 "The engine makes 40% of its energy"
               ],
               "correct": 1,
-              "explain": "Name the store the wasted energy goes to. \"Disappears\" and \"destroyed\" are wrong — energy is conserved — and a bare \"lost\" is ignored unless you say where to (the surroundings, as thermal energy)."
+              "explain": "Name the store the wasted energy goes to. \"Disappears\" and \"destroyed\" are wrong — energy is conserved — and \"lost\" on its own earns no mark unless you say where the energy goes (the surroundings, as thermal energy)."
             },
             {
               "id": "en-n9-q3",
@@ -1253,13 +1253,13 @@
               "id": "en-n10-q5",
               "type": "written",
               "text": "A student investigates which of three materials is the best insulator by wrapping each round a beaker of hot water. State two variables that must be kept the same, and where the thermometer must be. (3)",
-              "model": "<p><b>3 marks</b> — one mark per row.</p><table class='tbl'><tr><th>Point</th><th>For</th><th>What you need to write</th></tr><tr><td><b>1</b></td><td>Control 1</td><td>Same <b>volume (mass) of water</b> in each beaker.</td></tr><tr><td><b>2</b></td><td>Control 2</td><td>Same <b>starting temperature</b> of the water (or same <b>thickness</b> of insulation; same <b>time interval</b> between readings or same <b>temperature change</b> — June 2022 1H Q2(b)(ii): \"unqualified 'same time' is insufficient\").</td></tr><tr><td><b>3</b></td><td>Thermometer</td><td><b>In the water</b> — so the temperature of the water, not the air, is measured (the June 2022 scheme, Q2(b)(i), gave a separate mark for \"thermometer in the water\"; a thermometer drawn in the air lost it).</td></tr></table>",
+              "model": "<p><b>3 marks</b> — one mark per row.</p><table class='tbl'><tr><th>Point</th><th>For</th><th>What you need to write</th></tr><tr><td><b>1</b></td><td>Control 1</td><td>Same <b>volume (mass) of water</b> in each beaker.</td></tr><tr><td><b>2</b></td><td>Control 2</td><td>Same <b>starting temperature</b> of the water (or same <b>thickness</b> of insulation; same <b>time interval</b> between readings or same <b>temperature change</b>). In June 2022 (1H Q2(b)(ii)) the mark scheme said that \"same time\" on its own was not enough.</td></tr><tr><td><b>3</b></td><td>Thermometer</td><td><b>In the water</b> — so the temperature of the water, not the air, is measured. In June 2022 (Q2(b)(i)) the mark scheme gave a separate mark for \"thermometer in the water\", and a thermometer drawn in the air lost it.</td></tr></table>",
               "lines": 4
             },
             {
               "id": "en-n10-q6",
               "type": "choice",
-              "text": "A graph of thermal conductivity against density for a foam curves downwards and then levels off. Which is the description the examiner wants?",
+              "text": "A graph of thermal conductivity against density for a foam curves downwards and then levels off. Which is the best description of the graph?",
               "options": [
                 "Conductivity goes down",
                 "Conductivity is 0.04 at 20 kg/m³ and 0.03 at 40 kg/m³",
@@ -1267,7 +1267,7 @@
                 "Conductivity is inversely proportional to density"
               ],
               "correct": 2,
-              "explain": "Describe the shape of the change: decreasing, non-linear, levelling off. Quoting two points is not a description (\"unqualified quoted values are insufficient\"), and \"negative correlation\" is ignored. \"Inversely proportional\" was allowed for the non-linear mark in 2022, but it does not state the direction of change — write both: <i>decreases as density increases, and non-linear / levels off</i>."
+              "explain": "Describe the shape of the change: decreasing, non-linear, levelling off. Quoting two points is not a description, and \"negative correlation\" earns no mark. In 2022 the mark scheme accepted \"inversely proportional\" for the non-linear mark, but that phrase does not state the direction of change, so write both: <i>decreases as density increases, and non-linear / levels off</i>."
             }
           ]
         }
@@ -1355,7 +1355,7 @@
               "id": "en-n11-q5",
               "type": "written",
               "text": "Give one advantage and one disadvantage of using nuclear fuel to generate electricity. (2)",
-              "model": "<ul><li>Advantage: <b>no carbon dioxide</b> emitted during generation (<b>so</b> does not contribute to global warming) / <b>large power output</b> compared with wind or solar / <b>low running costs</b> / reliable.</li><li>Disadvantage: produces <b>radioactive waste</b> that must be stored for a very long time / expensive to build and decommission / a nuclear accident is possible, <b>so</b> loss of life or contamination of an area (Nov 2020 1H Q8(c): each point with its consequence).</li></ul>",
+              "model": "<ul><li>Advantage: <b>no carbon dioxide</b> emitted during generation (<b>so</b> does not contribute to global warming) / <b>large power output</b> compared with wind or solar / <b>low running costs</b> / reliable.</li><li>Disadvantage: produces <b>radioactive waste</b> that must be stored for a very long time / expensive to build and decommission / a nuclear accident is possible, <b>so</b> loss of life or contamination of an area. In November 2020 (1H Q8(c)) the mark scheme wanted each point with its consequence.</li></ul>",
               "lines": 3
             },
             {
@@ -1455,7 +1455,7 @@
                 "Lamps do not get hot"
               ],
               "correct": 1,
-              "explain": "Edexcel wants stores and pathways. \"Electrical energy\" and \"light energy\" are not stores; every scheme allows \"heat\" for \"thermal\", but write thermal store."
+              "explain": "Edexcel wants stores and pathways. \"Electrical energy\" and \"light energy\" are not stores; every mark scheme accepts \"heat\" for \"thermal\", but write thermal store."
             },
             {
               "id": "en-kw-q8",
@@ -1551,7 +1551,7 @@
               "id": "en-t1-q4",
               "type": "written",
               "text": "A rover descends towards the surface of Mars, slowed by its thrusters and a parachute. Describe the energy changes in terms of the work done by forces. (3)",
-              "model": "<p><b>3 marks</b> — one mark per row below, any 3 of the 4.</p><table class='tbl'><tr><th>Point</th><th>For</th><th>What you need to write</th></tr><tr><td><b>1</b></td><td>Gravity</td><td><b>Work is done by gravity</b> on the rover as it falls.</td></tr><tr><td><b>2</b></td><td>Thrusters</td><td><b>Work is done by the thrusters</b> on the rover (chemical energy is transferred from the thrusters).</td></tr><tr><td><b>3</b></td><td>Air resistance</td><td><b>Air resistance does work on the parachute</b> (and the rover).</td></tr><tr><td><b>4</b></td><td>Stores</td><td>This <b>reduces the kinetic store</b> of the rover; its <b>gravitational potential store decreases</b>; energy is transferred to the <b>thermal store</b> (mechanically).</td></tr></table><ul><li>Any three of the eight points in the June 2022 2H scheme (Q7(a)(iii)). The store changes alone reached 2 or 3 marks; the <b>work done by [named force]</b> lines were the ones most candidates missed — name the force, then the store. If nothing else scores, \"work = force × distance\" earns one.</li></ul>",
+              "model": "<p><b>3 marks</b> — one mark per row below, any 3 of the 4.</p><table class='tbl'><tr><th>Point</th><th>For</th><th>What you need to write</th></tr><tr><td><b>1</b></td><td>Gravity</td><td><b>Work is done by gravity</b> on the rover as it falls.</td></tr><tr><td><b>2</b></td><td>Thrusters</td><td><b>Work is done by the thrusters</b> on the rover (chemical energy is transferred from the thrusters).</td></tr><tr><td><b>3</b></td><td>Air resistance</td><td><b>Air resistance does work on the parachute</b> (and the rover).</td></tr><tr><td><b>4</b></td><td>Stores</td><td>This <b>reduces the kinetic store</b> of the rover; its <b>gravitational potential store decreases</b>; energy is transferred to the <b>thermal store</b> (mechanically).</td></tr></table><ul><li>In June 2022 (2H Q7(a)(iii)) the mark scheme listed eight points and gave a mark for any three. The store changes alone reached 2 or 3 marks. The <b>work done by [named force]</b> points were the ones most students missed, so name the force, then the store. If nothing else scores, \"work = force × distance\" earns one mark.</li></ul>",
               "lines": 5,
               "hint": "Three forces do work on the way down: name each, then say what happens to the stores."
             },
@@ -1566,7 +1566,7 @@
                 "Energy is transferred by heating from the string"
               ],
               "correct": 1,
-              "explain": "Store, store, pathway. \"GPE to KE\" scores both marks on its own (Nov 2020 1H Q2(a) guidance: \"chemical to (G)PE\", \"KE to GPE in lifting\"); the full sentence with the pathway is the safer habit, because it also answers the questions that ask <i>how</i> the energy was transferred."
+              "explain": "Store, store, pathway. A short answer such as \"GPE to KE\" scores both marks: in November 2020 (1H Q2(a)) the mark scheme accepted \"chemical to (G)PE\" and \"KE to GPE in lifting\". The full sentence with the pathway is the safer habit, because it also answers the questions that ask <i>how</i> the energy was transferred."
             },
             {
               "id": "en-t1-q6",
@@ -1758,7 +1758,7 @@
               "id": "en-t2-q6",
               "type": "written",
               "text": "A student measures the speed of a trolley at the bottom of a runway and finds it is less than the value calculated from the GPE lost. Suggest one way to reduce the difference. (1)",
-              "model": "<ul><li>A <b>method</b>: <b>lubricate</b> (oil) the wheel axles / make the runway <b>steeper</b> / use a more <b>streamlined</b> trolley / use an <b>air track</b> instead of the runway (the June 2025 2H guidance, Q2(a)(iii)). (\"Reduce friction\" on its own is a reason, not a method, and scored nothing in June 2025.)</li></ul>",
+              "model": "<ul><li>A <b>method</b>: <b>lubricate</b> (oil) the wheel axles / make the runway <b>steeper</b> / use a more <b>streamlined</b> trolley / use an <b>air track</b> instead of the runway. These are the methods the June 2025 mark scheme (2H Q2(a)(iii)) accepted. \"Reduce friction\" on its own is a reason, not a method, and in June 2025 it earned no mark.</li></ul>",
               "lines": 2
             }
           ]
@@ -2093,7 +2093,7 @@
               "id": "en-t4-q6",
               "type": "written",
               "text": "A pulley system lifts a 20 kg load through 1.5 m. The person pulling the rope does 400 J of work. Explain why this is more than the GPE gained by the load. (3)",
-              "model": "<p><b>3 marks</b> — one mark per row.</p><table class='tbl'><tr><th>Point</th><th>For</th><th>What you need to write</th></tr><tr><td><b>1</b></td><td>GPE</td><td>GPE gained $= 20 \\times 10 \\times 1.5 = 300$ J, which is less than 400 J.</td></tr><tr><td><b>2</b></td><td>Reason 1</td><td>Work is also done <b>lifting the pulley and rope</b> themselves (they have weight) / <b>stretching the rope</b>.</td></tr><tr><td><b>3</b></td><td>Reason 2</td><td>Work is done against <b>friction</b> in the pulley, transferring energy to the <b>thermal store</b> of the surroundings.</td></tr></table><ul><li>The June 2023 scheme accepted the mass of the pulley/rope or the rope stretching; it ignored \"pulling at an angle\" and vague references to the person.</li></ul>",
+              "model": "<p><b>3 marks</b> — one mark per row.</p><table class='tbl'><tr><th>Point</th><th>For</th><th>What you need to write</th></tr><tr><td><b>1</b></td><td>GPE</td><td>GPE gained $= 20 \\times 10 \\times 1.5 = 300$ J, which is less than 400 J.</td></tr><tr><td><b>2</b></td><td>Reason 1</td><td>Work is also done <b>lifting the pulley and rope</b> themselves (they have weight) / <b>stretching the rope</b>.</td></tr><tr><td><b>3</b></td><td>Reason 2</td><td>Work is done against <b>friction</b> in the pulley, transferring energy to the <b>thermal store</b> of the surroundings.</td></tr></table><ul><li>In June 2023 the mark scheme accepted the mass of the pulley/rope or the rope stretching. It ignored \"pulling at an angle\" and vague references to the person.</li></ul>",
               "lines": 4
             }
           ]
@@ -2781,7 +2781,7 @@
               "id": "en-t8-q6",
               "type": "written",
               "text": "Explain how adding oil to a bicycle chain increases the efficiency of the bicycle. (3)",
-              "model": "<p><b>3 marks</b> — one mark per row.</p><table class='tbl'><tr><th>Point</th><th>For</th><th>What you need to write</th></tr><tr><td><b>1</b></td><td>Friction</td><td>The oil <b>reduces friction</b> between the chain and the cogs.</td></tr><tr><td><b>2</b></td><td>Less wasted</td><td>So less energy is transferred to the thermal store of the surroundings, so <b>more useful energy is available</b> for the same input (or <b>less input energy is needed</b> for the same output).</td></tr><tr><td><b>3</b></td><td>Efficiency</td><td>Write the equation: <b>efficiency = useful energy transferred ÷ total energy supplied</b> — the useful share is larger, so the efficiency increases (June 2019 2H Q4(c)(ii): stating the equation is the third mark).</td></tr></table>",
+              "model": "<p><b>3 marks</b> — one mark per row.</p><table class='tbl'><tr><th>Point</th><th>For</th><th>What you need to write</th></tr><tr><td><b>1</b></td><td>Friction</td><td>The oil <b>reduces friction</b> between the chain and the cogs.</td></tr><tr><td><b>2</b></td><td>Less wasted</td><td>So less energy is transferred to the thermal store of the surroundings, so <b>more useful energy is available</b> for the same input (or <b>less input energy is needed</b> for the same output).</td></tr><tr><td><b>3</b></td><td>Efficiency</td><td>Write the equation: <b>efficiency = useful energy transferred ÷ total energy supplied</b> — the useful share is larger, so the efficiency increases. In June 2019 (2H Q4(c)(ii)) the mark scheme gave the third mark for stating the equation.</td></tr></table>",
               "lines": 4
             }
           ]
@@ -3167,7 +3167,7 @@
               "id": "en-t11-q2",
               "type": "written",
               "text": "A student has a pulley system, a 1 kg load, a newton meter and a metre rule. Describe how the student could find the efficiency of the pulley system. (6)",
-              "model": "<p><b>6 marks</b> — one mark per row below, any 6 of the 7.</p><table class='tbl'><tr><th>Point</th><th>For</th><th>What you need to write</th></tr><tr><td><b>1</b></td><td>Variables</td><td>Measure the <b>work done on the load</b> and the <b>work done by the student</b>; calculate efficiency = work on load ÷ work by student.</td></tr><tr><td><b>2</b></td><td>Equations</td><td>Work = force × distance (for both); GPE gained by load = m g Δh.</td></tr><tr><td><b>3</b></td><td>Data 1</td><td>Find the <b>weight</b> of the load (newton meter, or m g) and the <b>height it rises</b> (metre rule) → work on load = weight × height.</td></tr><tr><td><b>4</b></td><td>Data 2</td><td>Read the <b>force on the newton meter</b> while pulling steadily and measure the <b>distance the newton meter moves</b> (metre rule) → work by student = force × distance.</td></tr><tr><td><b>5</b></td><td>Use</td><td>Efficiency = (weight × height) ÷ (force × distance); repeat with different loads and plot efficiency against load.</td></tr><tr><td><b>6</b></td><td>Accuracy</td><td>Pull steadily (constant speed) so the force reading is steady; pull vertically.</td></tr><tr><td><b>7</b></td><td>Repeat</td><td><b>Repeat and calculate a mean</b> for each load.</td></tr></table><ul><li>June 2023 Paper 2 Q9(b): Level 3 needs at least two ways of obtaining data from the equipment and at least two processing steps, in a logical order.</li></ul>",
+              "model": "<p><b>6 marks</b> — one mark per row below, any 6 of the 7.</p><table class='tbl'><tr><th>Point</th><th>For</th><th>What you need to write</th></tr><tr><td><b>1</b></td><td>Variables</td><td>Measure the <b>work done on the load</b> and the <b>work done by the student</b>; calculate efficiency = work on load ÷ work by student.</td></tr><tr><td><b>2</b></td><td>Equations</td><td>Work = force × distance (for both); GPE gained by load = m g Δh.</td></tr><tr><td><b>3</b></td><td>Data 1</td><td>Find the <b>weight</b> of the load (newton meter, or m g) and the <b>height it rises</b> (metre rule) → work on load = weight × height.</td></tr><tr><td><b>4</b></td><td>Data 2</td><td>Read the <b>force on the newton meter</b> while pulling steadily and measure the <b>distance the newton meter moves</b> (metre rule) → work by student = force × distance.</td></tr><tr><td><b>5</b></td><td>Use</td><td>Efficiency = (weight × height) ÷ (force × distance); repeat with different loads and plot efficiency against load.</td></tr><tr><td><b>6</b></td><td>Accuracy</td><td>Pull steadily (constant speed) so the force reading is steady; pull vertically.</td></tr><tr><td><b>7</b></td><td>Repeat</td><td><b>Repeat and calculate a mean</b> for each load.</td></tr></table><ul><li>This question is modelled on June 2023 Paper 2 Q9(b). Six-mark questions are marked in three levels, and the top level needs at least two ways of obtaining data from the equipment and at least two processing steps, in a logical order.</li></ul>",
               "lines": 8
             }
           ]

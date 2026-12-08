@@ -69,7 +69,7 @@ section_t1 = section(
                     marks(["Positive charge (protons) <b>cannot move</b>; it is <b>electrons</b> that are transferred.", "Electrons move <b>from the cloth to the rod</b>: the rod gains electrons and becomes negative, the cloth loses them and becomes positive."]), lines=2),
             choice("se-t1-q5", "Why is \"they repel\" on its own not a full answer to \"explain the ball's motion\"?",
                    ["Forces do not cause motion", "The marks are for the rule and for what it does to the object: a force on the ball, its direction, and the ball accelerating away — and, in a fields question, that the ball is in the rod's field", "Balls cannot accelerate", "The word 'force' should not be used"], 1,
-                   "Rule → force on the object with its direction → the object accelerates (or the result the question names). No scheme penalises \"moves\", but \"repel\" alone names no force."),
+                   "Rule → force on the object with its direction → the object accelerates (or the result the question names). No mark scheme takes marks off for \"moves\", but \"repel\" on its own names no force."),
             written("se-t1-q6", "Two charged objects attract each other. One is much heavier than the other. Compare the forces on them and their accelerations. (2)",
                     marks(["The forces are <b>equal in size and opposite</b> in direction (an interaction pair).", "The <b>lighter</b> object has the <b>larger acceleration</b> ($a = F/m$), so it is the one seen to move."]), lines=2),
         ]),
@@ -287,7 +287,7 @@ section_t5 = section(
                     marks(["It does not say <b>what</b> the paint is attracted to or <b>why</b>: the car must be <b>earthed / oppositely charged</b> so that the droplets' charge induces the opposite charge and unlike charges attract.", "It also misses the other advantage: the droplets <b>repel one another</b>, giving an even mist."]), lines=3),
             choice("se-t5-q5", "Why does an electrostatic sprayer give an even coat?",
                    ["Paint is thicker when charged", "The droplets all carry the same charge, so they repel one another and spread into a fine, even mist that is attracted to every side of the earthed target", "The air blows it evenly", "The car is spinning"], 1,
-                   "The credited reasons (June 2019 2H Q1(a)(ii), June 2022 Q1(c)): like-charged droplets repel each other, and the earthed target does not accumulate charge, so every droplet is attracted to it."),
+                   "In June 2019 (2H Q1(a)(ii)) and June 2022 (Q1(c)) the mark scheme accepted two reasons: like-charged droplets repel each other, and the earthed target does not accumulate charge, so every droplet is attracted to it."),
         ]),
     ],
 )
@@ -383,7 +383,7 @@ section_t7 = section(
         ),
         practice("Explaining with fields", [
             written("se-t7-q1", "Use the idea of an electric field to explain why two positively charged objects repel without touching. (2)",
-                    marks(["Each object has an <b>electric field</b> around it.", "The other object is <b>in that field</b> (the two fields <b>interact / overlap</b>), so it <b>experiences a force</b>, directed along the lines — away from the positive charge — so they repel. (June 2018 2H Q4(c)(i): \"A has an electric field (1) B is in it (1)\"; \"ignore nature of force; e.g. repulsion\" — in a fields question \"repel\" earns nothing extra.)"]), lines=2),
+                    marks(["Each object has an <b>electric field</b> around it.", "The other object is <b>in that field</b> (the two fields <b>interact / overlap</b>), so it <b>experiences a force</b>, directed along the lines — away from the positive charge — so they repel. In June 2018 (2H Q4(c)(i)) the mark scheme gave one mark for \"A has an electric field\" and one for \"B is in it\", and it ignored the kind of force, so in a fields question \"repel\" earns nothing extra."]), lines=2),
             written("se-t7-q2", "Explain, in terms of electric fields, how a spark occurs between a charged object and an earthed conductor. (3)",
                     mark_scheme([
                         ("Field", "The charged object has an electric field; as more charge builds up the field between it and the conductor gets <b>stronger</b>."),

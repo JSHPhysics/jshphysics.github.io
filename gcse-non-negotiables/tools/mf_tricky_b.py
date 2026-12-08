@@ -516,7 +516,7 @@ section_planning = {
                         ("Measure", "Measures the acceleration using the card and two light gates with a data logger: speed at each gate, time between the gates, $a = (v - u) \\div t$ (or the data logger calculates it)."),
                         ("Use the result", "Plots a graph of acceleration against mass (or against $1 \\div \\text{mass}$) and describes the link — $a$ decreases as $m$ increases; $a$ against $1/m$ is a straight line through the origin with gradient $F$."),
                         ("Accuracy", "One specific detail that makes the results accurate: releases the trolley from the same marked point each time, or tilts the runway to compensate for friction, or measures the card length precisely with a ruler."),
-                        ("Repeat &amp; mean", "Repeats the readings for each mass <b>and calculates a mean</b> — the schemes' wording is \"repeat and average\"; write both halves."),
+                        ("Repeat &amp; mean", "Repeats the readings for each mass <b>and calculates a mean</b>. Mark schemes ask for \"repeat and average\", so write both halves."),
                     ], extra=[
                         "\"Use light gates\" on its own does not earn the <i>Measure</i> mark — you must say what the light gates measure.",
                         "The <i>Use the result</i> mark needs a graph or a calculation that links the two variables, not just \"record the results in a table\".",
@@ -534,7 +534,7 @@ section_planning = {
                         ("Measure", "Measures the velocity at the gate: a card of measured length on the trolley breaks the light-gate beam, the timer records the time, and velocity $= \\text{card length} \\div \\text{time}$."),
                         ("Use the result", "Plots a graph of $v^2$ against $x$. A straight line through the origin shows that $v^2 \\propto x$ (the acceleration is constant); the gradient equals $2a$, so the acceleration is half the gradient."),
                         ("Accuracy", "One specific detail that makes the results accurate: releases the trolley from the same marked point each time without pushing it, or keeps the ramp at the same angle throughout, or measures the distance to the gate from the front of the card."),
-                        ("Repeat &amp; mean", "Repeats the readings at each distance <b>and calculates a mean</b> velocity — the schemes' wording is \"repeat and average\"; write both halves."),
+                        ("Repeat &amp; mean", "Repeats the readings at each distance <b>and calculates a mean</b> velocity. Mark schemes ask for \"repeat and average\", so write both halves."),
                     ], extra=[
                         "Plotting $v$ against $x$ and saying \"it curves\" earns the graph part of the last mark only if you say the curve shows $v$ is not proportional to $x$; the full mark needs $v^2$ against $x$.",
                         "A stopwatch instead of a light gate is accepted for the <i>Measure</i> mark only if you say what distance and time you would use to find the velocity, and note that reaction time makes it less accurate.",
@@ -606,7 +606,7 @@ section_t12 = {
                         [r"$t^2 = \dfrac{2 \times 0.45}{10} = 0.09$.", r"$t = \sqrt{0.09} = 0.3$ s."]),
                 numeric("t2-t12-q2", "A student's reaction time is 0.25 s. How far, in cm, will a ruler fall before she catches it?", 31.25, "cm",
                         "$x = \\tfrac{1}{2}gt^2$, then convert metres to centimetres.",
-                        [r"$x = \tfrac{1}{2} \times 10 \times 0.25^2 = 5 \times 0.0625 = 0.3125$ m.", r"$0.3125 \text{ m} = 31.25$ cm (31 cm to 2 s.f. — the schemes allow any value that rounds to theirs)."]),
+                        [r"$x = \tfrac{1}{2} \times 10 \times 0.25^2 = 5 \times 0.0625 = 0.3125$ m.", r"$0.3125 \text{ m} = 31.25$ cm (31 cm to 2 s.f.; mark schemes accept any value that rounds to their answer)."]),
                 written("t2-t12-q3", "Explain why the ruler-drop test should be repeated several times and a mean taken.",
                         marks(["Reaction time varies from one attempt to the next (random variation).",
                                "Repeating and averaging reduces the effect of this random error and makes the result more reliable.",

@@ -258,9 +258,9 @@ section_t4 = section(
             written("as-t4-q5", "A theory makes a prediction that is later observed. Explain why this makes scientists more confident in the theory. (2)",
                     marks(["The observation was <b>not known</b> when the theory was made, so the theory was not simply built to fit it.",
                            "The theory <b>explains</b> something a rival theory cannot — it has <b>more supporting evidence</b>, so it becomes the accepted model."]), lines=3),
-            choice("as-t4-q6", "A student's 6-mark answer says: \"There is red-shift. There is CMB. So the Big Bang is right.\" Which level would this reach?",
-                   ["Level 3 — full marks", "Level 1 — isolated statements with no links", "Level 2", "It would score zero"], 1,
-                   "Each piece of evidence must be described and linked to what it shows."),
+            choice("as-t4-q6", "A student's 6-mark answer says: \"There is red-shift. There is CMB. So the Big Bang is right.\" Six-mark answers are marked in three levels, and Level 3 is the highest. Which level would this reach?",
+                   ["Level 3", "Level 1", "Level 2", "No level: it would score zero"], 1,
+                   "These are isolated statements with no links, which is Level 1. Each piece of evidence must be described and linked to what it shows."),
         ]),
     ],
 )
@@ -303,13 +303,13 @@ section_t5 = section(
         practice("How a star stays stable", [
             written("as-t5-q1", "Explain how a nebula becomes a protostar. (2)",
                     marks(["<b>Gravity</b> pulls the particles of gas and dust together, so the cloud <b>collapses</b> and becomes denser.",
-                           "As it collapses, gravitational potential energy is transferred to the <b>kinetic energy of the particles</b>, so the <b>temperature</b> (and pressure and density) <b>increases</b> — but fusion has not yet started. Write \"temperature increases\", not \"it gets hot\": \"hot / heat\" is ignored (June 2019 Q10(a)(i))."]), lines=3),
+                           "As it collapses, gravitational potential energy is transferred to the <b>kinetic energy of the particles</b>, so the <b>temperature</b> (and pressure and density) <b>increases</b> — but fusion has not yet started. Write \"temperature increases\": in June 2019 (Q10(a)(i)) the mark scheme ignored \"hot\" and \"heat\"."]), lines=3),
             written("as-t5-q2", "Explain why a main sequence star is stable. (2)",
                     marks(["<b>Fusion</b> of hydrogen into helium releases energy, so the hot gas exerts an <b>outward pressure</b>.",
                            "This outward pressure <b>balances the inward pull of gravity</b>, so the star neither expands nor collapses."]), lines=2),
             choice("as-t5-q3", "What process releases the energy in a main sequence star?",
                    ["Nuclear fission of uranium", "Nuclear fusion of hydrogen nuclei into helium", "Burning hydrogen gas", "Gravity alone"], 1,
-                   "Fusion: <b>small nuclei</b> (hydrogen) <b>join</b> to form a <b>larger nucleus</b> (helium), releasing energy — two marks when asked to describe it (June 2025 Q10(b)(i)), and \"atoms\" or \"particles\" for nuclei are not accepted. Fission is splitting, and it is not what powers stars."),
+                   "Fusion: <b>small nuclei</b> (hydrogen) <b>join</b> to form a <b>larger nucleus</b> (helium), releasing energy. In June 2025 (Q10(b)(i)) describing fusion was worth two marks, and the mark scheme did not accept \"atoms\" or \"particles\" for nuclei. Fission is splitting, and it is not what powers stars."),
             written("as-t5-q4", "Explain what happens to a star like the Sun when the hydrogen in its core runs out. (3)",
                     mark_scheme([
                         ("Balance lost", "Fusion in the core slows, so the outward pressure falls and <b>gravity wins</b>: the <b>core contracts</b> and gets hotter."),
@@ -380,7 +380,7 @@ section_t6 = section(
                            "So the infrared telescope reveals objects and detail that a visible-light telescope <b>cannot see</b>."]), lines=3),
             choice("as-t6-q6", "A student answers \"telescopes are put on satellites because they are in space\". Why does this score only one of the two marks?",
                    ["Telescopes are never on satellites", "It gives the location (one mark) but not a consequence — absorption, distortion, clouds and dust, or seeing the whole sky", "Satellites cannot carry telescopes", "The answer is too long"], 1,
-                   "June 2022 Q6(c): \"in space / outside the Earth's atmosphere (1)\" then a consequence for the second mark — the report's complaint was answers that stopped at the location."),
+                   "In June 2022 (Q6(c)) the mark scheme gave one mark for \"in space / outside the Earth's atmosphere\" and the second for a consequence. The examiners' report criticised answers that stopped at the location."),
         ]),
     ],
 )

@@ -87,7 +87,7 @@
               "id": "le-n1-q3",
               "type": "written",
               "text": "Describe how a student could show that the angle of incidence equals the angle of reflection using a ray box, a plane mirror, paper and a protractor. (3)",
-              "model": "<p><b>3 marks</b> — one mark per row.</p><table class='tbl'><tr><th>Point</th><th>For</th><th>What you need to write</th></tr><tr><td><b>1</b></td><td>Set up</td><td>Stand the mirror on the paper, <b>mark its position</b>, shine a ray at it and <b>mark the incident and reflected rays</b> with crosses / draw along them.</td></tr><tr><td><b>2</b></td><td>Normal</td><td>Remove the mirror, join the crosses, and <b>draw the normal at 90° to the mirror line</b> at the point of reflection (using the protractor).</td></tr><tr><td><b>3</b></td><td>Measure</td><td><b>Measure the angles of incidence and reflection from the normal</b> with the protractor; repeat for several angles.</td></tr></table><ul><li>June 2024 Q6(a)(ii): any three of mark the positions / draw the normal perpendicular to the mirror / label the angles from the normal / use a protractor. \"Angle of refraction\" is not accepted.</li></ul>",
+              "model": "<p><b>3 marks</b> — one mark per row.</p><table class='tbl'><tr><th>Point</th><th>For</th><th>What you need to write</th></tr><tr><td><b>1</b></td><td>Set up</td><td>Stand the mirror on the paper, <b>mark its position</b>, shine a ray at it and <b>mark the incident and reflected rays</b> with crosses / draw along them.</td></tr><tr><td><b>2</b></td><td>Normal</td><td>Remove the mirror, join the crosses, and <b>draw the normal at 90° to the mirror line</b> at the point of reflection (using the protractor).</td></tr><tr><td><b>3</b></td><td>Measure</td><td><b>Measure the angles of incidence and reflection from the normal</b> with the protractor; repeat for several angles.</td></tr></table><ul><li>In June 2024 (Q6(a)(ii)) the mark scheme gave a mark for any three of: mark the positions / draw the normal perpendicular to the mirror / label the angles from the normal / use a protractor. It did not accept \"angle of refraction\".</li></ul>",
               "lines": 5
             },
             {
@@ -1605,7 +1605,7 @@
               "id": "le-t4-q3",
               "type": "written",
               "text": "Give one example of a real image and one example of a virtual image. (2)",
-              "model": "<ul><li>Real: the image in a <b>camera</b> (a photograph) / a <b>projector</b> image on a screen / the image on the <b>retina</b> / the image of a <b>distant object</b> formed by a converging lens.</li><li>Virtual: the image in a <b>magnifying glass</b> (converging lens, object inside F) / the image of an object seen through a <b>diverging lens</b>. Not \"glasses\", \"telescope\" or \"microscope\" — the June 2025 scheme (Q7(b)(i)) rejected them; a plane mirror is not a lens.</li></ul>",
+              "model": "<ul><li>Real: the image in a <b>camera</b> (a photograph) / a <b>projector</b> image on a screen / the image on the <b>retina</b> / the image of a <b>distant object</b> formed by a converging lens.</li><li>Virtual: the image in a <b>magnifying glass</b> (converging lens, object inside F) / the image of an object seen through a <b>diverging lens</b>. In June 2025 (Q7(b)(i)) the mark scheme did not accept \"glasses\", \"telescope\" or \"microscope\". A plane mirror is not a lens.</li></ul>",
               "lines": 3
             },
             {
@@ -1628,7 +1628,7 @@
               "id": "le-t4-q5",
               "type": "written",
               "text": "Describe two ways to increase the magnification produced by a magnifying glass. (2)",
-              "model": "<ul><li>Use a lens that is <b>more curved / fatter</b> (shorter focal length, higher power).</li><li>Change the <b>distance between the object and the lens</b> (move the object further from the lens, keeping it inside F). Say which way: <b>higher power / shorter focal length / fatter / more curved</b> (the 2022 scheme listed these; \"stronger curvature\" was also accepted, \"stronger lens\" alone was not).</li></ul>",
+              "model": "<ul><li>Use a lens that is <b>more curved / fatter</b> (shorter focal length, higher power).</li><li>Change the <b>distance between the object and the lens</b> (move the object further from the lens, keeping it inside F). Say which way: <b>higher power / shorter focal length / fatter / more curved</b>. In 2022 the mark scheme listed these and also accepted \"stronger curvature\", but did not accept \"stronger lens\" on its own.</li></ul>",
               "lines": 3
             },
             {
@@ -1718,7 +1718,7 @@
                 "X-rays are reflected by the ground"
               ],
               "correct": 1,
-              "explain": "The atmosphere transmits visible and radio but absorbs X-rays and gamma (and much of the ultraviolet and infrared, and some microwaves — the June 2022 Q6(c) scheme's examples). \"Closer to the stars\" is explicitly not accepted."
+              "explain": "The atmosphere transmits visible and radio but absorbs X-rays and gamma (and much of the ultraviolet and infrared, and some microwaves). These are the examples in the June 2022 mark scheme (Q6(c)), which did not accept \"closer to the stars\"."
             },
             {
               "id": "le-t5-q4",
@@ -1731,7 +1731,7 @@
               "id": "le-t5-q5",
               "type": "written",
               "text": "A prism splits white light into a spectrum. Explain why. (3)",
-              "model": "<ul><li>The colours have <b>different wavelengths</b> (frequencies)…</li><li>…so they travel at <b>different speeds</b> in the glass…</li><li>…so they are <b>refracted by different amounts</b> — violet slows most and bends most, red least — and spread out (June 2018 Q5(c): one mark for each).</li></ul>",
+              "model": "<ul><li>The colours have <b>different wavelengths</b> (frequencies)…</li><li>…so they travel at <b>different speeds</b> in the glass…</li><li>…so they are <b>refracted by different amounts</b> — violet slows most and bends most, red least — and spread out. In June 2018 (Q5(c)) the mark scheme gave one mark for each.</li></ul>",
               "lines": 3
             }
           ]

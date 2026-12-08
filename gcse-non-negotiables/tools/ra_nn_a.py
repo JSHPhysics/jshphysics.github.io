@@ -216,8 +216,8 @@ section_n4 = section(
                    "Two protons, no electrons: +2."),
             written("ra-n4-q6", "A source emits beta and gamma radiation. Describe how you could show, using absorbers and a detector, that it emits both. (3)",
                     mark_scheme([
-                        ("Baseline", "Place the source a fixed distance <b>in front of</b> the GM tube (not \"in\" it — June 2018 Q3(a)); measure the <b>count rate</b> with nothing in the way, for the <b>same time</b> each reading, and subtract the background."),
-                        ("Aluminium", "Put a few mm of <b>aluminium</b> between source and detector, keeping the <b>source–tube distance the same</b>: the count <b>falls</b> but does not reach background — the aluminium <b>absorbs</b> the beta particles so fewer reach the tube (Nov 2021 Q3(c)(i)); something more penetrating remains."),
+                        ("Baseline", "Place the source a fixed distance <b>in front of</b> the GM tube (in June 2018, Q3(a), the mark scheme did not accept \"in\" the tube); measure the <b>count rate</b> with nothing in the way, for the <b>same time</b> each reading, and subtract the background."),
+                        ("Aluminium", "Put a few mm of <b>aluminium</b> between source and detector, keeping the <b>source–tube distance the same</b>: the count <b>falls</b> but does not reach background — the aluminium <b>absorbs</b> the beta particles so fewer reach the tube (this explanation was asked for in November 2021, Q3(c)(i)); something more penetrating remains."),
                         ("Lead", "Put thick <b>lead</b> in the way: the count falls again (towards background) — that remaining radiation is <b>gamma</b>."),
                     ]), lines=4),
             written("ra-n4-q7", "State what is meant by saying radioactive decay is a random process. (1)",

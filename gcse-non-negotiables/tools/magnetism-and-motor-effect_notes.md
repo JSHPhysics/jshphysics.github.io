@@ -209,3 +209,24 @@ with the permanent magnetic field." The worked examples, flashcards and
 lede that paraphrased the chain were changed to match. (The author also
 ruled: keep "accelerates" in the static-electricity chain — examiners have
 credited it; the fuse wording stays as it is.)
+
+### 2026-12-08 — nothing assumes the student has read a mark scheme
+
+The standing rule added on 2026-12-07 (students have not read the mark
+schemes or the examiners' reports) applied to this page. Every question,
+hint, walkthrough, explanation and model answer that pointed at a scheme
+or report in shorthand now says in a full sentence what the source said
+("In June 2024 (2H Q7(d)) the mark scheme gave…"), or drops the pointer
+where it added nothing. The rewrites went through the author's humanizer
+skill. No id, stored answer or correct index changed. The claims are the
+ones the page already made; they were not re-read against the question
+database, which this session could not reach.
+
+Questions touched (9): `mg-n1-q4`, `mg-n4-q5`, `mg-n7-q1`, `mg-t2-q4`, `mg-t3-q1`, `mg-t6-q6`, `mg-t7-q2`, `mg-t7-q3`, `mg-t8-q4`.
+
+Re-set, so worth reading:
+
+- `mg-t2-q4`: stem gives the tariff and asks how many marks; options are 0 / 1 / 2 (three options, was four)
+- `mg-t3-q1`: options are 2 / 1 / 0 / it depends on the examiner
+- `mg-t6-q6`: stem no longer says "the 2025-style question"
+- `mg-t8-q4`: stem now asks which description claims more than the results show

@@ -192,3 +192,26 @@ microphone/loudspeaker compare (sound is vibrations; input / output
 device), "consumer wires are shorter" (2018) and "transformers are not
 100% efficient" (2022) as grid points, the June 2026 dynamo + "show the
 current is d.c. with a meter" pairing (no scheme yet).
+
+### 2026-12-08 — nothing assumes the student has read a mark scheme
+
+The standing rule added on 2026-12-07 (students have not read the mark
+schemes or the examiners' reports) applied to this page. Every question,
+hint, walkthrough, explanation and model answer that pointed at a scheme
+or report in shorthand now says in a full sentence what the source said
+("In June 2024 (2H Q7(d)) the mark scheme gave…"), or drops the pointer
+where it added nothing. The rewrites went through the author's humanizer
+skill. No id, stored answer or correct index changed. The claims are the
+ones the page already made; they were not re-read against the question
+database, which this session could not reach.
+
+Questions touched (14): `ei-kw-q3`, `ei-n1-q3`, `ei-n1-q4`, `ei-n5-q2`, `ei-n5-q5`, `ei-n6-q4`, `ei-t1-q3`, `ei-t1-q4`, `ei-t2-q3`, `ei-t3-q4`, `ei-t4-q1`, `ei-t4-q2`, `ei-t5-q1`, `ei-t5-q2`.
+
+Re-set, so worth reading:
+
+- `ei-n1-q3`: stem now asks for the correct word
+- `ei-n5-q2`: stem now asks what an explanation of a transformer must say
+- `ei-t1-q3`: stem now asks which sentence is wrong
+- `ei-t2-q3`: stem ends "This answer is…"; options are enough for full marks / too vague / wrong physics / a top-level answer
+- `ei-t4-q2`: stem says "the top level"
+- `ei-t5-q2`: option is "Level 3, 5 marks"

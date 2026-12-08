@@ -1356,7 +1356,7 @@
               "id": "el-n9-q4",
               "type": "written",
               "text": "Explain why thick copper wires are used to carry large currents. (3)",
-              "model": "<p><b>3 marks</b> — one mark per row.</p><table class='tbl'><tr><th>Point</th><th>For</th><th>What you need to write</th></tr><tr><td><b>1</b></td><td>Area</td><td>A thicker wire has a <b>greater cross-sectional area</b>…</td></tr><tr><td><b>2</b></td><td>Resistance</td><td>…so it has a <b>lower resistance</b> (and copper is a good conductor).</td></tr><tr><td><b>3</b></td><td>Heating</td><td>…so <b>less thermal energy is transferred in the wire</b> for the same current ($P = I^2R$) — it does not get hot and can <b>safely carry a higher current</b>; equivalently, <b>less pd is dropped across the wires</b>. Any three of these four (June 2025 Q3(d), Nov 2021 Q8(b)(iv)).</td></tr></table>",
+              "model": "<p><b>3 marks</b> — one mark per row.</p><table class='tbl'><tr><th>Point</th><th>For</th><th>What you need to write</th></tr><tr><td><b>1</b></td><td>Area</td><td>A thicker wire has a <b>greater cross-sectional area</b>…</td></tr><tr><td><b>2</b></td><td>Resistance</td><td>…so it has a <b>lower resistance</b> (and copper is a good conductor).</td></tr><tr><td><b>3</b></td><td>Heating</td><td>…so <b>less thermal energy is transferred in the wire</b> for the same current ($P = I^2R$) — it does not get hot and can <b>safely carry a higher current</b>; equivalently, <b>less pd is dropped across the wires</b>. Any three of these four. This question was set in June 2025 (Q3(d)) and November 2021 (Q8(b)(iv)).</td></tr></table>",
               "lines": 4
             },
             {
@@ -2489,7 +2489,7 @@
                 "\"the fuse absorbs the current\""
               ],
               "correct": 1,
-              "explain": "Melts — that is what happens, and it is the word the scheme leads with; it does not explode, and the second mark is that the current stops."
+              "explain": "The fuse wire melts. \"Melts\" is the first word on the mark scheme, and the second mark is that the current stops. A fuse does not explode."
             },
             {
               "id": "el-t7-q3",
