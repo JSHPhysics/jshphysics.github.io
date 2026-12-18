@@ -14,8 +14,8 @@
   "Do the practice questions <b>before</b> opening the hint or walkthrough. Write every calculation in EWAU layout on paper first, then type the answer to check it.",
   "For \"explain\" and \"state what is meant by\" questions, write your answer in full sentences, then compare it with the model answer word by word.",
   "Fill in the traffic-light self-check at the end of each section. Anything red or amber is what to revise next.",
-  "These sections are shared with the Edexcel course. Where a section says what a mark scheme or an examiners' report said and does not name the exam board, it is an <b>Edexcel</b> one. Where AQA's mark schemes word a mark differently, the section says so and names AQA.",
-  "Some symbols differ from the AQA equation sheet: these pages write distance and extension as $x$ where AQA writes $s$ and $e$."
+  "Most sections are shared with the Edexcel course; some were written for AQA alone, from AQA's own papers. Where a section says what a mark scheme or an examiners' report said and does not name the exam board, it is an <b>Edexcel</b> one. Where AQA's mark schemes word a mark differently, the section says so and names AQA.",
+  "Some symbols differ from the AQA equation sheet: the shared sections write distance and extension as $x$ where AQA writes $s$ and $e$. The sections written for AQA use AQA's symbols, and $g = 9.8$ N/kg."
  ],
  "bands": [
   {
@@ -1234,6 +1234,122 @@
    ]
   },
   {
+   "id": "aq-internal-energy",
+   "band": "nn",
+   "title": "Internal energy: what it is and how to explain a change",
+   "spec": "4.3.2.1",
+   "equations": [
+    "\\text{internal energy} = \\text{total kinetic energy} + \\text{total potential energy of the particles}"
+   ],
+   "parts": [
+    {
+     "kind": "explain",
+     "title": "Two stores inside the system",
+     "html": "<p>The particles of a substance are moving, so they have <b>kinetic energy</b>. They also attract each other, so energy is stored in the way they are arranged: their <b>potential energy</b>. Add both together for <b>every</b> particle in the system and you have its <b>internal energy</b>.</p><table class='tbl'><tr><th>What happens</th><th>Kinetic energy of the particles</th><th>Potential energy of the particles</th><th>Temperature</th><th>Internal energy</th></tr><tr><td>Heated, no change of state</td><td><b>increases</b> (they move faster)</td><td>about the same</td><td>rises</td><td><b>increases</b></td></tr><tr><td>Melting or boiling</td><td>no change</td><td><b>increases</b> (they are pulled out of their fixed positions, or apart)</td><td>constant</td><td><b>increases</b></td></tr><tr><td>Cooled, no change of state</td><td><b>decreases</b> (they move more slowly)</td><td>about the same</td><td>falls</td><td><b>decreases</b></td></tr><tr><td>Condensing or freezing</td><td>no change</td><td><b>decreases</b> (they come back together, or settle into fixed positions)</td><td>constant</td><td><b>decreases</b></td></tr></table><p>Temperature follows the <b>mean kinetic energy</b> of the particles. So two samples at the same temperature have particles with the same mean kinetic energy, whatever their state. Steam at 100 °C and water at 100 °C differ in the <b>potential energy</b> of their particles: the particles of the gas are much further apart and have more of it.</p><p>Internal energy is a <b>total</b>, so it also depends on how many particles there are. A swimming pool at 25 °C has far more internal energy than a cup of tea at 80 °C. The two things heating can do, and the quantities that measure them, are in <a href='#aqa-particle-model/shc-slh-defined'>Heating a system: temperature rise or change of state</a>.</p>"
+    },
+    {
+     "kind": "explain",
+     "title": "Writing the explanation",
+     "html": "<p>A two-mark explanation has two links: what happens to the particles, then what that does to the internal energy.</p><ol class='list'><li>Say which energy <b>of the particles</b> changes: \"the mean kinetic energy of the particles increases\" for a temperature rise, \"the potential energy of the particles increases\" for melting or boiling.</li><li>Finish on the quantity asked about: \"so the internal energy of the water increases\".</li></ol><p>In an AQA question about water being warmed by a few degrees, the mark scheme gave one mark for \"the (mean) kinetic energy of the particles increases\" and allowed \"the (mean) speed of the particles increases\". It said that \"kinetic energy increases\" by itself was insufficient. That phrase does not say what has the kinetic energy. It did not accept an answer about particles vibrating. The particles of a liquid move around; only in a solid do they vibrate about fixed positions. The second mark was for saying that this increases the internal energy of the water. A description of evaporation was ignored.</p><p>Doing work on a gas also increases its internal energy. That is Higher tier and Physics only: see <a href='#aqa-particle-model/work-on-gas'>Doing work on a gas</a>.</p>",
+     "tone": "warn"
+    },
+    {
+     "kind": "worked",
+     "title": "Oil in a pan",
+     "question": "Cooking oil in a pan is heated from 20 °C to 150 °C. The oil stays liquid. Explain how the internal energy of the oil changes. (2 marks)",
+     "steps": [
+      "Decide which case this is. The temperature rises and there is no change of state, so the change is in the <b>kinetic</b> energy of the particles.",
+      "First mark: the <b>mean kinetic energy of the particles</b> of the oil <b>increases</b> (the particles move faster).",
+      "Second mark: so the <b>internal energy</b> of the oil <b>increases</b>."
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Internal energy",
+     "questions": [
+      {
+       "id": "aq-pm-ie-q1",
+       "type": "written",
+       "text": "A pan of soup is heated on a cooker from 18 °C to 70 °C. Explain how the internal energy of the soup changes. (2)",
+       "model": "<ul><li>The <b>mean kinetic energy of the particles</b> in the soup increases (or: the mean speed of the particles increases).</li><li>So the <b>internal energy</b> of the soup <b>increases</b>.</li></ul>",
+       "lines": 2,
+       "hint": "Which energy of the particles changes when the temperature rises?"
+      },
+      {
+       "id": "aq-pm-ie-q2",
+       "type": "choice",
+       "text": "A block of ice at 0 °C melts to water at 0 °C. What happens to the energy of its particles?",
+       "options": [
+        "Kinetic energy increases; potential energy stays the same",
+        "Kinetic energy stays the same; potential energy increases",
+        "Kinetic energy and potential energy both stay the same",
+        "Kinetic energy decreases; potential energy increases"
+       ],
+       "correct": 1,
+       "explain": "The temperature does not change, so the mean kinetic energy of the particles does not change. The energy supplied moves the particles out of their fixed positions, which increases their potential energy, so the internal energy increases."
+      },
+      {
+       "id": "aq-pm-ie-q3",
+       "type": "choice",
+       "text": "1 kg of steam at 100 °C is compared with 1 kg of water at 100 °C. Which statement is correct?",
+       "options": [
+        "The particles of the steam have more potential energy",
+        "The particles of the steam have more kinetic energy",
+        "The particles of the steam have less potential energy",
+        "The two have the same internal energy"
+       ],
+       "correct": 0,
+       "explain": "Same temperature, so the same mean kinetic energy. The particles of the gas are much further apart, so they have more potential energy, and the steam has the greater internal energy. This is also why a gas is far less dense than the liquid."
+      },
+      {
+       "id": "aq-pm-ie-q4",
+       "type": "written",
+       "text": "Steam at 100 °C touches a cold window and condenses to water at 100 °C. Explain how the internal energy of this water changes as it condenses. (2)",
+       "model": "<ul><li>The <b>potential energy of the particles decreases</b> as they move closer together; their kinetic energy does not change, because the temperature is constant.</li><li>So the <b>internal energy decreases</b> (energy is transferred to the window).</li></ul>",
+       "lines": 2,
+       "hint": "A change of state at a constant temperature."
+      },
+      {
+       "id": "aq-pm-ie-q5",
+       "type": "choice",
+       "text": "Water at 20 °C is heated to 60 °C. Which statement describes its particles at 60 °C?",
+       "options": [
+        "They move around faster, on average",
+        "They vibrate more about fixed positions",
+        "They are larger",
+        "They move around at the same mean speed"
+       ],
+       "correct": 0,
+       "explain": "The particles of a liquid move around; only the particles of a solid vibrate about fixed positions. A higher temperature means a higher mean speed and a higher mean kinetic energy. Particles do not change size."
+      },
+      {
+       "id": "aq-pm-ie-q6",
+       "type": "choice",
+       "text": "Which has the greater internal energy: a bath holding 150 kg of water at 40 °C, or a mug holding 0.25 kg of water at 90 °C?",
+       "options": [
+        "The bath",
+        "The mug",
+        "They are equal",
+        "It cannot be decided without the room temperature"
+       ],
+       "correct": 0,
+       "explain": "Internal energy is the total for all the particles. The particles in the mug have a higher mean kinetic energy, but the bath has 600 times as many particles, so its total is far larger."
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "State what internal energy is: the total kinetic energy and potential energy of all the particles in a system",
+    "Explain a change in internal energy when the temperature changes, naming the kinetic energy of the particles",
+    "Explain a change in internal energy during a change of state, naming the potential energy of the particles",
+    "Compare the internal energy of two samples from their temperature, state and mass"
+   ],
+   "blurb": "Internal energy is the total kinetic energy and potential energy of all the particles in a system. Heating increases it. If the temperature rises, the gain is in the kinetic energy of the particles; if the state changes, the gain is in their potential energy. A question that says \"explain how the internal energy changes\" wants the particles named and the right one of those two.",
+   "subtopic": [
+    "s2"
+   ]
+  },
+  {
    "from": "particle-model",
    "id": "shc-slh-defined",
    "spec": "4.3.2.1 to 4.3.2.3",
@@ -1456,9 +1572,534 @@
    ]
   },
   {
+   "id": "aq-density-measurements",
+   "band": "tricky",
+   "title": "Required practical 5: how good are the measurements?",
+   "spec": "4.3.1.1 · RP 5",
+   "equations": [
+    "\\text{corrected reading} = \\text{reading} - \\text{zero error}",
+    "\\rho = \\dfrac{m}{V}"
+   ],
+   "parts": [
+    {
+     "kind": "explain",
+     "title": "Five things that are asked",
+     "html": "<table class='tbl'><tr><th>Asked about</th><th>What to write</th></tr><tr><td><b>Resolution</b>: the smallest change an instrument can show</td><td>Name the instrument and compare: \"the ruler has a <b>lower resolution</b> (1 mm) than the micrometer (0.01 mm), so the measurement is <b>less accurate</b>\". For a measuring cylinder that cannot measure a small object: \"the <b>resolution</b> of the measuring cylinder is 1 cm³\", with the value read from its scale.</td></tr><tr><td><b>Zero error</b>: the balance shows a reading with nothing on it</td><td>\"<b>Record the reading</b> with nothing on the balance, then <b>subtract</b> it from each measurement.\" If the empty reading is negative, add its size.</td></tr><tr><td><b>Eye position</b> when reading a water level</td><td>\"A <b>random error</b>, because the eye would <b>not be in the same position each time</b>.\" Reading with your eye level with the bottom of the meniscus avoids it.</td></tr><tr><td><b>String</b> used to lower the object</td><td>\"<b>Thin</b> string <b>displaces less water</b>, so it affects the volume measurement less.\"</td></tr><tr><td><b>Precision and repeats</b></td><td>Precise readings are <b>close together</b>, so you need <b>repeat readings</b> to show it. Repeats also let you <b>calculate a mean</b>, <b>reduce the effect of random errors</b> and <b>spot anomalies</b>.</td></tr></table><p>The method itself is in <a href='#aqa-particle-model/density-practical'>the density required practical</a>, and the words accuracy, precision, resolution, random error and systematic error are defined on the Skills page under <a href='#aqa-skills/keywords-ws'>Key words: the definitions that score</a>.</p>"
+    },
+    {
+     "kind": "explain",
+     "title": "What AQA's mark schemes said",
+     "html": "<ul><li><b>Resolution.</b> When students compared a metre rule with a micrometer, an AQA mark scheme gave one mark for \"metre rule has a lower resolution\" and one for \"so is less accurate\". It said that \"fewer decimal places\" was insufficient. For a measuring cylinder that could not measure a very small volume, a scheme wanted the resolution stated as a value, or that the cylinder could not measure to 2 decimal places, and ignored \"the resolution is too low\".</li><li><b>Zero error.</b> When the readings had already been taken, an AQA mark scheme gave the mark for subtracting the zero reading from the measured value and ignored \"zero the balance\". Zeroing the balance is good practice before you start. It cannot correct a reading you have already written down.</li><li><b>Eye position.</b> An AQA mark scheme gave one mark for \"random error\", allowed \"a parallax error\", and said \"human error\" was insufficient. The second mark was for the reason: the eye position would not be the same each time. Systematic error was allowed only where the answer made clear that the student always looked from above (or always from below).</li><li><b>String.</b> An AQA mark scheme allowed \"thin string would displace less water\" and ignored answers about the string absorbing water.</li><li><b>Repeats.</b> Asked for two reasons for taking repeat readings, an AQA mark scheme listed \"calculate a mean\", \"reduces the effect of random errors\" and \"identify / remove anomalies\". It said \"reduces human error\" was insufficient.</li></ul>",
+     "tone": "warn"
+    },
+    {
+     "kind": "worked",
+     "title": "A steel nut",
+     "question": "A student finds the density of a small steel nut. With nothing on it the balance reads 0.03 g. With the nut on it the balance reads 4.71 g. The student lowers the nut into a measuring cylinder with a scale marked every 1 cm³. The true volume of the nut is 0.6 cm³. (a) Determine the correct mass of the nut. (b) Give one reason why the measuring cylinder cannot give an accurate value for the volume of the nut. (2 marks)",
+     "steps": [
+      "(a) The balance has a zero error of 0.03 g, so every reading is 0.03 g too large. Subtract it: $4.71 - 0.03 = 4.68$ g.",
+      "(b) Look at the scale: the <b>resolution</b> of the measuring cylinder is 1 cm³. A volume of 0.6 cm³ is smaller than one division, so the cylinder cannot measure it accurately.",
+      "A way round it, if the question asks for an improvement: lower in ten identical nuts together and divide the rise in volume by ten, or use a measuring cylinder with a higher resolution."
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Measurement quality",
+     "questions": [
+      {
+       "id": "aq-pm-rp5-q1",
+       "type": "group",
+       "text": "A student measures the mass of a pebble. Before the pebble is put on, the balance reads 0.4 g. With the pebble on, it reads 63.9 g.",
+       "parts": [
+        {
+         "id": "aq-pm-rp5-q1a",
+         "type": "choice",
+         "text": "What type of error does this balance have?",
+         "options": [
+          "Zero error",
+          "Random error",
+          "Parallax error",
+          "Anomalous result"
+         ],
+         "correct": 0,
+         "explain": "The balance does not read zero with nothing on it. A zero error is a systematic error: every reading is wrong by the same amount in the same direction.",
+         "label": "a"
+        },
+        {
+         "id": "aq-pm-rp5-q1b",
+         "type": "numeric",
+         "text": "Determine the correct mass of the pebble.",
+         "answer": {
+          "value": 63.5,
+          "unit": "g"
+         },
+         "hint": "Every reading is too large by the zero error.",
+         "walkthrough": [
+          "The zero error is 0.4 g.",
+          "<b>Working:</b> $63.9 - 0.4$",
+          "<b>Answer:</b> $= 63.5$",
+          "<b>Units:</b> g"
+         ],
+         "label": "b"
+        }
+       ]
+      },
+      {
+       "id": "aq-pm-rp5-q2",
+       "type": "numeric",
+       "text": "With nothing on it, a balance reads −0.02 g. With a ring on it, the balance reads 7.36 g. Determine the correct mass of the ring.",
+       "answer": {
+        "value": 7.38,
+        "unit": "g"
+       },
+       "hint": "Every reading is 0.02 g too small.",
+       "walkthrough": [
+        "The balance reads 0.02 g too low, so add 0.02 g.",
+        "<b>Working:</b> $7.36 + 0.02$",
+        "<b>Answer:</b> $= 7.38$",
+        "<b>Units:</b> g"
+       ]
+      },
+      {
+       "id": "aq-pm-rp5-q3",
+       "type": "written",
+       "text": "A student measures the width of a metal cube with a ruler marked in millimetres. A second student uses vernier callipers with a resolution of 0.1 mm. Explain how using the callipers affects the accuracy of the measurement of width. (2)",
+       "model": "<ul><li>The callipers have a <b>higher resolution</b> than the ruler (0.1 mm against 1 mm).</li><li>So the measurement of the width is <b>more accurate</b>.</li></ul>",
+       "lines": 2,
+       "hint": "Name the property of the instrument, then say what it does to the accuracy."
+      },
+      {
+       "id": "aq-pm-rp5-q4",
+       "type": "group",
+       "text": "A student reads the level of the water in a measuring cylinder several times. Sometimes her eye is above the level of the water and sometimes below it.",
+       "parts": [
+        {
+         "id": "aq-pm-rp5-q4a",
+         "type": "choice",
+         "text": "Which type of error does this cause?",
+         "options": [
+          "Random error",
+          "Systematic error",
+          "Zero error"
+         ],
+         "correct": 0,
+         "explain": "Her eye is in a different place each time, so some readings are too high and some too low by different amounts. That is a random error (it is also called a parallax error).",
+         "label": "a"
+        },
+        {
+         "id": "aq-pm-rp5-q4b",
+         "type": "written",
+         "text": "Give the reason for your answer to part (a). (1)",
+         "model": "<ul><li>Her <b>eye position is not the same each time</b> (relative to the water level), so the readings are spread unpredictably above and below the true value.</li></ul>",
+         "lines": 1,
+         "label": "b"
+        }
+       ]
+      },
+      {
+       "id": "aq-pm-rp5-q5",
+       "type": "written",
+       "text": "A student ties thick cord round a stone and lowers the stone into a measuring cylinder of water to find its volume. Suggest one reason why thin thread would be better than thick cord. (1)",
+       "model": "<ul><li>Thin thread <b>displaces less water</b> than thick cord, so it <b>affects the volume measurement less</b>.</li></ul>",
+       "lines": 1,
+       "hint": "The cord goes under the water too."
+      },
+      {
+       "id": "aq-pm-rp5-q6",
+       "type": "group",
+       "text": "A student uses a displacement can to measure the volume of each of four keys. He measures each volume once.",
+       "parts": [
+        {
+         "id": "aq-pm-rp5-q6a",
+         "type": "written",
+         "text": "Give the reason why his measurements cannot show that the method gives precise readings. (1)",
+         "model": "<ul><li>Precise readings are <b>close together</b>, so <b>repeat readings</b> of each volume are needed to show it.</li></ul>",
+         "lines": 1,
+         "label": "a"
+        },
+        {
+         "id": "aq-pm-rp5-q6b",
+         "type": "written",
+         "text": "Give two reasons why taking repeat readings could give more accurate data. (2)",
+         "model": "<ul><li>Any two of:</li><li>a <b>mean</b> can be calculated;</li><li>the effect of <b>random errors</b> is reduced;</li><li><b>anomalies</b> can be identified and left out.</li></ul>",
+         "lines": 2,
+         "label": "b"
+        }
+       ]
+      },
+      {
+       "id": "aq-pm-rp5-q7",
+       "type": "written",
+       "text": "A measuring cylinder has a scale marked every 2 cm³. Give one reason why it cannot give an accurate value for the volume of an earring of volume 0.35 cm³. (1)",
+       "model": "<ul><li>The <b>resolution</b> of the measuring cylinder is 2 cm³, which is larger than the volume of the earring (or: it cannot measure to 0.01 cm³).</li></ul>",
+       "lines": 1,
+       "hint": "State the resolution as a value."
+      },
+      {
+       "id": "aq-pm-rp5-q8",
+       "type": "numeric",
+       "text": "A student puts a glass stopper on a balance that reads 0.3 g when empty. The reading is 85.3 g. She lowers the stopper into a full displacement can and collects 34 cm³ of water. Calculate the density of the glass in g/cm³.",
+       "answer": {
+        "value": 2.5,
+        "unit": "g/cm³"
+       },
+       "hint": "Correct the mass for the zero error first.",
+       "walkthrough": [
+        "Correct mass: $85.3 - 0.3 = 85$ g. The volume of the stopper is the volume of water collected, 34 cm³.",
+        "<b>Equation:</b> $\\rho = \\dfrac{m}{V}$",
+        "<b>Working:</b> $\\rho = \\dfrac{85}{34}$",
+        "<b>Answer:</b> $= 2.5$",
+        "<b>Units:</b> g/cm³"
+       ]
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "Compare two instruments by their resolution and say what that does to the accuracy of a measurement",
+    "Correct readings for a zero error after they have been taken",
+    "Name the type of error caused by eye position and give the reason",
+    "Say what repeat readings are for, and why one reading cannot show that a method is precise"
+   ],
+   "blurb": "Questions on the density practical often leave the method alone and ask about the measurements: the resolution of the instrument, a balance that does not read zero, where your eye was, the string holding the object, and what repeat readings are for. Each has a short answer with one or two words that carry the mark.",
+   "subtopic": [
+    "s1"
+   ]
+  },
+  {
    "from": "particle-model",
    "id": "heating-cooling-graphs",
    "spec": "4.3.2.3",
+   "subtopic": [
+    "s2"
+   ]
+  },
+  {
+   "id": "aq-heating-graphs-compare",
+   "band": "tricky",
+   "title": "Heating graphs and latent-heat experiments: comparing sections, and a value that is too high or too low",
+   "spec": "4.3.2.2, 4.3.2.3",
+   "equations": [
+    "\\Delta E = m c \\Delta\\theta",
+    "E = m L",
+    "P = \\dfrac{E}{t}"
+   ],
+   "parts": [
+    {
+     "kind": "explain",
+     "title": "Reading the graph as energy",
+     "html": "<p>The heater has a constant power, so it transfers the same energy every second ($E = P t$). Twice the time means twice the energy. For one sample (the same mass all the way through), that turns the graph into two comparisons.</p><table class='tbl'><tr><th>Compare</th><th>What you see</th><th>What it means</th></tr><tr><td>Two <b>sloping</b> parts</td><td>one has a <b>steeper gradient</b>: the temperature rises faster</td><td><b>less energy</b> is needed to raise the temperature by each degree, so that state has the <b>smaller specific heat capacity</b></td></tr><tr><td>Two <b>flat</b> parts</td><td>one is <b>shorter</b>: the change of state takes less time</td><td><b>less energy</b> is needed to change the state, so that change has the <b>smaller specific latent heat</b></td></tr></table><p>Each answer has two steps: what the graph shows, then what that says about energy. An AQA mark scheme for a graph of this kind gave one mark for the observation (\"the gradient for ice is steeper than the gradient for water\", or the temperature of the ice increased faster) and one for the meaning (\"less energy is needed to increase the temperature by a fixed amount\"). For the flat parts it gave one mark for \"water took more time to vaporise than the ice took to melt\" and one for less energy being needed to change the state from solid to liquid.</p><p><b>If more energy is transferred to the surroundings</b>, less of the heater's energy reaches the substance each second. The sloping parts are <b>less steep</b> (the temperature takes more time to rise), the flat parts are <b>longer</b> (each change of state takes more time), and the sloping parts are <b>no longer straight</b>, because a hotter substance transfers energy to the surroundings faster. An AQA mark scheme asked for any two of these.</p><p>What a flat part is, and how to get $L$ from its length, is in <a href='#aqa-particle-model/heating-cooling-graphs'>Heating and cooling graphs</a>.</p>"
+    },
+    {
+     "kind": "worked",
+     "title": "Substance Y",
+     "question": "The graph shows the temperature of a sample of substance Y, heated from solid by a heater of constant power. All of Y has become a gas after 18 minutes. (a) Explain how the graph shows that solid Y has a smaller specific heat capacity than liquid Y. (2 marks) (b) Explain how the graph shows that the specific latent heat of fusion of Y is less than its specific latent heat of vaporisation. (2 marks)",
+     "steps": [
+      "(a) What the graph shows: the gradient for the solid (30 °C per minute) is <b>steeper</b> than the gradient for the liquid (10 °C per minute).",
+      "(a) What it means: <b>less energy is needed to raise the temperature</b> of the solid by each degree, so the solid has the smaller specific heat capacity.",
+      "(b) What the graph shows: Y took <b>more time to boil</b> (8 minutes) than to melt (2 minutes).",
+      "(b) What it means: <b>less energy is needed to change the state</b> from solid to liquid than from liquid to gas, so the specific latent heat of fusion is the smaller one."
+     ],
+     "graph": {
+      "x": {
+       "label": "time in min",
+       "min": 0,
+       "max": 18,
+       "step": 2
+      },
+      "y": {
+       "label": "temperature in °C",
+       "min": 0,
+       "max": 160,
+       "step": 20
+      },
+      "series": [
+       {
+        "kind": "line",
+        "points": [
+         [
+          0,
+          20
+         ],
+         [
+          2,
+          80
+         ],
+         [
+          4,
+          80
+         ],
+         [
+          10,
+          140
+         ],
+         [
+          18,
+          140
+         ]
+        ]
+       }
+      ],
+      "alt": "Heating graph for substance Y with a heater of constant power: temperature rises from 20 to 80 degrees in the first 2 minutes, stays at 80 degrees from 2 to 4 minutes, rises to 140 degrees at 10 minutes, then stays at 140 degrees until 18 minutes.",
+      "marks": [
+       {
+        "x": 3,
+        "y": 80,
+        "label": "melting",
+        "dy": -10
+       },
+       {
+        "x": 14,
+        "y": 140,
+        "label": "boiling",
+        "dy": -10
+       }
+      ]
+     }
+    },
+    {
+     "kind": "explain",
+     "title": "A latent-heat experiment: too high or too low?",
+     "html": "<p>To measure the specific latent heat of vaporisation of water, stand a beaker of water on a balance, boil the water with an electric heater for a measured time, and record the mass before and after. The mass of water that changed state is the <b>change in mass</b>, the energy $E$ comes from a joulemeter (or from the power of the heater and the time, $E = P t$), and $L = E \\div m$. Calculations of this kind may give the energy in kJ: convert it to J first.</p><p>An \"explain how this affected the value\" question is answered in two linked steps. Say which <b>measured quantity</b> is wrong and in which direction, then follow it through $L = E \\div m$.</p><table class='tbl'><tr><th>What went wrong</th><th>Step 1: the measurement</th><th>Step 2: the value of $L$</th></tr><tr><td>Some energy was transferred to the surroundings</td><td><b>less energy</b> was transferred to the water than the value used for $E$</td><td>$E$ in the calculation is too large, so $L$ is <b>too high</b></td></tr><tr><td>Some water evaporated before it reached 100 °C, or splashed out of the beaker</td><td>the <b>measured change in mass is too high</b> for the energy supplied (a smaller mass actually changed state at the boiling point)</td><td>$m$ in the calculation is too large, so $L$ is <b>too low</b></td></tr></table><p>In an AQA question on this experiment, each explanation had two marks and the mark scheme made the second mark (too high, or too low) conditional on the first. A direction without the reason scored nothing.</p><p>A related question asks about <b>time</b>. If some energy goes to the surroundings while something is melting, the time taken to melt <b>increases</b>, because <b>more energy has to be transferred in total</b>. An AQA mark scheme gave the second mark only when the first was right.</p><p>A <b>hazard</b> is the thing that could cause harm. Here it is the boiling water (or the hot heater). A burn is the injury and heatproof gloves are a precaution; neither is a hazard.</p>"
+    },
+    {
+     "kind": "worked",
+     "title": "The power of a camping stove",
+     "question": "A student boils water on a camping stove. While the water is boiling, 0.045 kg of water turns to steam in 4 minutes. Specific latent heat of vaporisation of water = 2 260 000 J/kg. Estimate the power output of the stove. (4 marks)",
+     "steps": [
+      "The water is already boiling, so all the energy it receives changes its state. Energy given to the water: $E = m L$, where $m$ is the mass of water turned to steam and $L$ is the specific latent heat of vaporisation.",
+      "$E = 0.045 \\times 2\\,260\\,000 = 101\\,700$ J.",
+      "Convert the time to seconds: $t = 4 \\times 60 = 240$ s.",
+      "Power is energy transferred ÷ time: $P = \\dfrac{E}{t} = \\dfrac{101\\,700}{240} = 423.75$ W, which is about $420$ W.",
+      "It is an estimate because some of the stove's energy goes to the surroundings and to the pan. The stove's real power output is higher than this."
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Graphs, experiments and estimates",
+     "questions": [
+      {
+       "id": "aq-pm-hg-q1",
+       "type": "group",
+       "text": "The graph shows the temperature of a sample of substance Z, heated from solid by a heater of constant power. All of Z has become a gas after 26 minutes.",
+       "parts": [
+        {
+         "id": "aq-pm-hg-q1a",
+         "type": "written",
+         "text": "Explain how the graph shows that the specific heat capacity of solid Z is less than the specific heat capacity of liquid Z. (2)",
+         "model": "<ul><li>The <b>gradient for the solid is steeper</b> than the gradient for the liquid (or: the temperature of the solid increased faster).</li><li>So <b>less energy is needed to increase the temperature</b> of the solid by a fixed amount.</li></ul>",
+         "lines": 2,
+         "label": "a"
+        },
+        {
+         "id": "aq-pm-hg-q1b",
+         "type": "written",
+         "text": "Explain how the graph shows that the specific latent heat of fusion of Z is less than its specific latent heat of vaporisation. (2)",
+         "model": "<ul><li>Z took <b>more time to boil</b> (12 min) than to melt (4 min).</li><li>So <b>less energy is needed to change the state</b> from solid to liquid than from liquid to gas.</li></ul>",
+         "lines": 2,
+         "label": "b"
+        },
+        {
+         "id": "aq-pm-hg-q1c",
+         "type": "numeric",
+         "text": "The specific heat capacity of solid Z is 900 J/kg °C. Use the gradients of the graph to determine the specific heat capacity of liquid Z.",
+         "answer": {
+          "value": 1800,
+          "unit": "J/kg °C"
+         },
+         "hint": "The heater gives the same energy each minute. Compare how many degrees each state rises in a minute.",
+         "walkthrough": [
+          "Gradient for the solid: $(60 - 20) \\div 2 = 20$ °C per minute.",
+          "Gradient for the liquid: $(140 - 60) \\div 8 = 10$ °C per minute.",
+          "The liquid's temperature rises at half the rate for the same energy each minute, so it needs twice the energy for each degree.",
+          "<b>Working:</b> $900 \\times \\dfrac{20}{10}$",
+          "<b>Answer:</b> $= 1\\,800$",
+          "<b>Units:</b> J/kg °C"
+         ],
+         "label": "c"
+        },
+        {
+         "id": "aq-pm-hg-q1d",
+         "type": "numeric",
+         "text": "How many times larger is the specific latent heat of vaporisation of Z than its specific latent heat of fusion?",
+         "answer": {
+          "value": 3,
+          "unit": ""
+         },
+         "hint": "Compare the lengths of the two flat parts.",
+         "walkthrough": [
+          "Boiling takes $26 - 14 = 12$ min; melting takes $6 - 2 = 4$ min.",
+          "Constant power and the same mass, so the energies (and the specific latent heats) are in the same ratio as the times.",
+          "<b>Working:</b> $12 \\div 4$",
+          "<b>Answer:</b> $= 3$ times"
+         ],
+         "label": "d"
+        },
+        {
+         "id": "aq-pm-hg-q1e",
+         "type": "written",
+         "text": "The experiment is repeated with the same heater, but more thermal energy is transferred to the surroundings. Describe two ways the graph would be different. (2)",
+         "model": "<ul><li>Any two of:</li><li>the sloping parts would be <b>less steep</b> (Z takes more time to increase in temperature);</li><li>the flat parts would be <b>longer</b> (Z takes more time to change state);</li><li>the sloping parts would <b>not be straight lines</b>.</li></ul>",
+         "lines": 2,
+         "label": "e"
+        }
+       ],
+       "graph": {
+        "x": {
+         "label": "time in min",
+         "min": 0,
+         "max": 26,
+         "step": 2
+        },
+        "y": {
+         "label": "temperature in °C",
+         "min": 0,
+         "max": 160,
+         "step": 20
+        },
+        "series": [
+         {
+          "kind": "line",
+          "points": [
+           [
+            0,
+            20
+           ],
+           [
+            2,
+            60
+           ],
+           [
+            6,
+            60
+           ],
+           [
+            14,
+            140
+           ],
+           [
+            26,
+            140
+           ]
+          ]
+         }
+        ],
+        "alt": "Heating graph for substance Z with a heater of constant power: temperature rises from 20 to 60 degrees in the first 2 minutes, stays at 60 degrees from 2 to 6 minutes, rises to 140 degrees at 14 minutes, then stays at 140 degrees until 26 minutes."
+       }
+      },
+      {
+       "id": "aq-pm-hg-q2",
+       "type": "numeric",
+       "text": "A beaker of boiling water stands on a balance. The mass of the beaker and water falls from 0.264 kg to 0.249 kg while a heater transfers 34.5 kJ to the water. Calculate the specific latent heat of vaporisation of water given by these results.",
+       "answer": {
+        "value": 2300000,
+        "unit": "J/kg"
+       },
+       "hint": "Two things to do before substituting: the change in mass, and kJ to J.",
+       "walkthrough": [
+        "Change in mass: $0.264 - 0.249 = 0.015$ kg.",
+        "Energy: $34.5$ kJ $= 34\\,500$ J.",
+        "<b>Equation:</b> $E = m L$",
+        "<b>Working:</b> $34\\,500 = 0.015 \\times L \\quad\\Rightarrow\\quad L = \\dfrac{34\\,500}{0.015}$",
+        "<b>Answer:</b> $= 2\\,300\\,000$",
+        "<b>Units:</b> J/kg"
+       ]
+      },
+      {
+       "id": "aq-pm-hg-q3",
+       "type": "written",
+       "text": "In the experiment in the question above, some thermal energy was transferred from the heater to the surroundings. Explain how this affected the value of the specific latent heat of vaporisation. (2)",
+       "model": "<ul><li><b>Less energy</b> was transferred to the water than the 34.5 kJ used in the calculation.</li><li>So the value of $L$ is <b>too high</b>.</li></ul>",
+       "lines": 2,
+       "hint": "Which number in the calculation is wrong, and which way?"
+      },
+      {
+       "id": "aq-pm-hg-q4",
+       "type": "written",
+       "text": "In the same experiment, some of the boiling water splashed out of the beaker. Explain how this affected the value of the specific latent heat of vaporisation. (2)",
+       "model": "<ul><li>The <b>measured change in mass is too high</b> for the energy supplied: less water than this actually turned to steam.</li><li>So the value of $L$ is <b>too low</b>.</li></ul>",
+       "lines": 2,
+       "hint": "Which number in the calculation is wrong, and which way?"
+      },
+      {
+       "id": "aq-pm-hg-q5",
+       "type": "choice",
+       "text": "A lump of wax at its melting point is melted by a heater of constant power. Some of the heater's energy is transferred to the surroundings. How does this affect the time taken for the wax to melt?",
+       "options": [
+        "The time increases",
+        "The time decreases",
+        "The time stays the same"
+       ],
+       "correct": 0,
+       "explain": "The wax still needs the same energy to melt ($E = m L$). With some energy going to the surroundings, more energy has to be transferred in total, and at constant power that takes more time."
+      },
+      {
+       "id": "aq-pm-hg-q6",
+       "type": "numeric",
+       "text": "A spirit burner keeps a can of water boiling. In 3 minutes, 0.024 kg of water turns to steam. Specific latent heat of vaporisation of water = 2 260 000 J/kg. Estimate the power output of the burner. Give your answer to 2 significant figures.",
+       "answer": {
+        "value": 300,
+        "unit": "W"
+       },
+       "hint": "Energy from the mass and the latent heat; time in seconds.",
+       "walkthrough": [
+        "Energy given to the water: $E = m L = 0.024 \\times 2\\,260\\,000 = 54\\,240$ J.",
+        "Time: $3 \\times 60 = 180$ s.",
+        "<b>Equation:</b> $P = \\dfrac{E}{t}$",
+        "<b>Working:</b> $P = \\dfrac{54\\,240}{180} = 301.3$",
+        "<b>Answer:</b> $= 300\\text{ (2 significant figures)}$",
+        "<b>Units:</b> W"
+       ]
+      },
+      {
+       "id": "aq-pm-hg-q7",
+       "type": "written",
+       "text": "A student measures the mass of boiling water that a gas ring turns to steam in ten minutes. Explain how the student could use this to estimate the power output of the gas ring in watts. (4)",
+       "model": "<ul><li>Find the energy given to the water with $E = m L$, where $m$ is the <b>mass of water turned to steam</b> and $L$ is the <b>specific latent heat of vaporisation</b> of water.</li><li>Power output = <b>energy transferred ÷ time</b> ($P = E \\div t$).</li><li>So power = mass turned to steam × specific latent heat ÷ time ($P = m L \\div t$).</li><li>The time must be <b>in seconds</b>: 600 s.</li></ul>",
+       "lines": 4,
+       "hint": "Two equations from the sheet, joined by the energy. Say what each letter stands for."
+      },
+      {
+       "id": "aq-pm-hg-q8",
+       "type": "numeric",
+       "text": "A piece of solder at its melting point needs 17.1 J to melt completely. Specific latent heat of fusion of solder = 57 kJ/kg. Calculate the mass of the solder in kg.",
+       "answer": {
+        "value": 0.0003,
+        "unit": "kg"
+       },
+       "hint": "Convert kJ/kg to J/kg first.",
+       "walkthrough": [
+        "$L = 57$ kJ/kg $= 57\\,000$ J/kg.",
+        "<b>Equation:</b> $E = m L$",
+        "<b>Working:</b> $17.1 = m \\times 57\\,000 \\quad\\Rightarrow\\quad m = \\dfrac{17.1}{57\\,000}$",
+        "<b>Answer:</b> $= 0.0003$",
+        "<b>Units:</b> kg"
+       ]
+      },
+      {
+       "id": "aq-pm-hg-q9",
+       "type": "choice",
+       "text": "A student melts wax in a boiling tube that stands in a beaker of very hot water. She writes a risk assessment. Which of these is a hazard in her experiment?",
+       "options": [
+        "The hot water",
+        "A scalded hand",
+        "Holding the tube with tongs",
+        "Wearing eye protection"
+       ],
+       "correct": 0,
+       "explain": "A hazard is the thing that could cause harm. A scalded hand is the injury it could cause; tongs and eye protection are precautions."
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "Compare two specific heat capacities from the gradients of a heating graph, and two specific latent heats from the lengths of its flat parts",
+    "Describe how a heating graph changes when more energy is transferred to the surroundings",
+    "Calculate a specific latent heat from a change in mass and an energy, converting kJ to J",
+    "Explain, in two linked steps, why an experimental value of $L$ is too high or too low",
+    "Explain how to estimate the power of a burner using $E = m L$ and $P = E \\div t$"
+   ],
+   "blurb": "With a heater of constant power, time on a heating graph stands for energy. A steeper slope means less energy for each degree; a longer flat part means more energy to change the state. The same reasoning runs a latent-heat experiment, where you may be asked whether the value of $L$ comes out too high or too low, and it lets you estimate the power of a burner from the mass of water it boils away.",
    "subtopic": [
     "s2"
    ]
@@ -1566,6 +2207,118 @@
    ]
   },
   {
+   "id": "aq-more-gas",
+   "band": "tricky",
+   "title": "Pumping in more gas: more particles in the same volume at the same temperature",
+   "spec": "4.3.3.1, 4.3.3.3",
+   "equations": [
+    "\\text{more particles} \\Rightarrow \\text{more collisions with the walls each second} \\Rightarrow \\text{greater pressure}"
+   ],
+   "parts": [
+    {
+     "kind": "explain",
+     "title": "The third chain",
+     "html": "<figure class='diagram'><svg viewBox='0 0 670 275' role='img'><text x='170.0' y='22.0' text-anchor='middle' style='fill:var(--ink);font-size:12px;font-weight:normal;'>before</text><rect x='60' y='40' width='220' height='170' rx='4' style='fill:none;stroke:var(--ink);stroke-width:2'/><circle cx='110.0' cy='80.0' r='7' style='fill:var(--ink);fill-opacity:0.25;stroke:var(--ink);stroke-width:1.4'/><line x1='103.4' y1='77.6' x2='86.5' y2='71.4' style='stroke:var(--accent);stroke-width:1.6'/><polygon points='86.5,71.4 95.5,70.5 92.8,77.9' style='fill:var(--accent)'/><circle cx='190.0' cy='70.0' r='7' style='fill:var(--ink);fill-opacity:0.25;stroke:var(--ink);stroke-width:1.4'/><line x1='195.4' y1='74.5' x2='209.2' y2='86.1' style='stroke:var(--accent);stroke-width:1.6'/><polygon points='209.2,86.1 200.4,83.9 205.5,77.9' style='fill:var(--accent)'/><circle cx='240.0' cy='120.0' r='7' style='fill:var(--ink);fill-opacity:0.25;stroke:var(--ink);stroke-width:1.4'/><line x1='233.9' y1='123.5' x2='218.3' y2='132.5' style='stroke:var(--accent);stroke-width:1.6'/><polygon points='218.3,132.5 223.4,125.1 227.3,131.8' style='fill:var(--accent)'/><circle cx='130.0' cy='160.0' r='7' style='fill:var(--ink);fill-opacity:0.25;stroke:var(--ink);stroke-width:1.4'/><line x1='131.2' y1='166.9' x2='134.3' y2='184.6' style='stroke:var(--accent);stroke-width:1.6'/><polygon points='134.3,184.6 129.1,177.3 136.8,176.0' style='fill:var(--accent)'/><circle cx='200.0' cy='180.0' r='7' style='fill:var(--ink);fill-opacity:0.25;stroke:var(--ink);stroke-width:1.4'/><line x1='205.4' y1='175.5' x2='219.2' y2='163.9' style='stroke:var(--accent);stroke-width:1.6'/><polygon points='219.2,163.9 215.5,172.1 210.4,166.1' style='fill:var(--accent)'/><circle cx='160.0' cy='125.0' r='7' style='fill:var(--ink);fill-opacity:0.25;stroke:var(--ink);stroke-width:1.4'/><line x1='158.8' y1='118.1' x2='155.7' y2='100.4' style='stroke:var(--accent);stroke-width:1.6'/><polygon points='155.7,100.4 160.9,107.7 153.2,109.0' style='fill:var(--accent)'/><text x='170.0' y='236.0' text-anchor='middle' style='fill:var(--ink-2);font-size:11px;font-weight:normal;'>fewer particles: fewer collisions with the walls each second</text><text x='500.0' y='22.0' text-anchor='middle' style='fill:var(--ink);font-size:12px;font-weight:normal;'>after pumping in more gas</text><rect x='390' y='40' width='220' height='170' rx='4' style='fill:none;stroke:var(--ink);stroke-width:2'/><circle cx='440.0' cy='80.0' r='7' style='fill:var(--ink);fill-opacity:0.25;stroke:var(--ink);stroke-width:1.4'/><line x1='433.4' y1='77.6' x2='416.5' y2='71.4' style='stroke:var(--accent);stroke-width:1.6'/><polygon points='416.5,71.4 425.5,70.5 422.8,77.9' style='fill:var(--accent)'/><circle cx='520.0' cy='70.0' r='7' style='fill:var(--ink);fill-opacity:0.25;stroke:var(--ink);stroke-width:1.4'/><line x1='525.4' y1='74.5' x2='539.2' y2='86.1' style='stroke:var(--accent);stroke-width:1.6'/><polygon points='539.2,86.1 530.4,83.9 535.5,77.9' style='fill:var(--accent)'/><circle cx='570.0' cy='120.0' r='7' style='fill:var(--ink);fill-opacity:0.25;stroke:var(--ink);stroke-width:1.4'/><line x1='563.9' y1='123.5' x2='548.3' y2='132.5' style='stroke:var(--accent);stroke-width:1.6'/><polygon points='548.3,132.5 553.4,125.1 557.3,131.8' style='fill:var(--accent)'/><circle cx='460.0' cy='160.0' r='7' style='fill:var(--ink);fill-opacity:0.25;stroke:var(--ink);stroke-width:1.4'/><line x1='461.2' y1='166.9' x2='464.3' y2='184.6' style='stroke:var(--accent);stroke-width:1.6'/><polygon points='464.3,184.6 459.1,177.3 466.8,176.0' style='fill:var(--accent)'/><circle cx='530.0' cy='180.0' r='7' style='fill:var(--ink);fill-opacity:0.25;stroke:var(--ink);stroke-width:1.4'/><line x1='535.4' y1='175.5' x2='549.2' y2='163.9' style='stroke:var(--accent);stroke-width:1.6'/><polygon points='549.2,163.9 545.5,172.1 540.4,166.1' style='fill:var(--accent)'/><circle cx='490.0' cy='125.0' r='7' style='fill:var(--ink);fill-opacity:0.25;stroke:var(--ink);stroke-width:1.4'/><line x1='488.8' y1='118.1' x2='485.7' y2='100.4' style='stroke:var(--accent);stroke-width:1.6'/><polygon points='485.7,100.4 490.9,107.7 483.2,109.0' style='fill:var(--accent)'/><circle cx='425.0' cy='125.0' r='7' style='fill:var(--ink);fill-opacity:0.25;stroke:var(--ink);stroke-width:1.4'/><line x1='431.6' y1='127.4' x2='448.5' y2='133.6' style='stroke:var(--accent);stroke-width:1.6'/><polygon points='448.5,133.6 439.5,134.5 442.2,127.1' style='fill:var(--accent)'/><circle cx='560.0' cy='75.0' r='7' style='fill:var(--ink);fill-opacity:0.25;stroke:var(--ink);stroke-width:1.4'/><line x1='557.6' y1='81.6' x2='551.4' y2='98.5' style='stroke:var(--accent);stroke-width:1.6'/><polygon points='551.4,98.5 550.5,89.5 557.9,92.2' style='fill:var(--accent)'/><circle cx='575.0' cy='175.0' r='7' style='fill:var(--ink);fill-opacity:0.25;stroke:var(--ink);stroke-width:1.4'/><line x1='570.5' y1='169.6' x2='558.9' y2='155.8' style='stroke:var(--accent);stroke-width:1.6'/><polygon points='558.9,155.8 567.1,159.5 561.1,164.6' style='fill:var(--accent)'/><circle cx='485.0' cy='85.0' r='7' style='fill:var(--ink);fill-opacity:0.25;stroke:var(--ink);stroke-width:1.4'/><line x1='488.5' y1='78.9' x2='497.5' y2='63.3' style='stroke:var(--accent);stroke-width:1.6'/><polygon points='497.5,63.3 496.8,72.3 490.1,68.4' style='fill:var(--accent)'/><circle cx='430.0' cy='185.0' r='7' style='fill:var(--ink);fill-opacity:0.25;stroke:var(--ink);stroke-width:1.4'/><line x1='436.6' y1='182.6' x2='453.5' y2='176.4' style='stroke:var(--accent);stroke-width:1.6'/><polygon points='453.5,176.4 447.2,182.9 444.5,175.5' style='fill:var(--accent)'/><circle cx='510.0' cy='155.0' r='7' style='fill:var(--ink);fill-opacity:0.25;stroke:var(--ink);stroke-width:1.4'/><line x1='503.1' y1='156.2' x2='485.4' y2='159.3' style='stroke:var(--accent);stroke-width:1.6'/><polygon points='485.4,159.3 492.7,154.1 494.0,161.8' style='fill:var(--accent)'/><text x='500.0' y='236.0' text-anchor='middle' style='fill:var(--ink-2);font-size:11px;font-weight:normal;'>more particles, same speed: more collisions each second</text><line x1='282.0' y1='125.0' x2='300.0' y2='125.0' style='stroke:var(--accent);stroke-width:2.0'/><polygon points='300.0,125.0 291.9,128.9 291.9,121.1' style='fill:var(--accent)'/><line x1='612.0' y1='125.0' x2='648.0' y2='125.0' style='stroke:var(--accent);stroke-width:2.8'/><polygon points='648.0,125.0 639.9,128.9 639.9,121.1' style='fill:var(--accent)'/><text x='296.0' y='112.0' text-anchor='middle' style='fill:var(--accent);font-size:10px;font-weight:normal;'>force</text><text x='634.0' y='112.0' text-anchor='middle' style='fill:var(--accent);font-size:10px;font-weight:normal;'>greater force</text><text x='335.0' y='262.0' text-anchor='middle' style='fill:var(--ink-2);font-size:11px;font-weight:normal;'>same volume, same temperature: the arrows on the particles are the same length in both</text></svg><figcaption>A rigid tank before and after more gas is pumped in at the same temperature. The particles move no faster; there are more of them to hit the walls.</figcaption></figure><p>Pump more air into a rigid tank and let it settle at the same temperature:</p><ol class='list'><li>there are <b>more particles</b> in the tank;</li><li>so there are <b>more collisions with the walls each second</b> (the collisions are more frequent);</li><li>so the total force on the walls is greater, on the <b>same area</b>, and the <b>pressure increases</b>.</li></ol><p>The temperature has not changed, so the mean kinetic energy and the mean speed of the particles have not changed, and the force in each collision is the same as before. Let some gas out and the chain runs backwards: fewer particles, fewer collisions with the walls each second, a lower pressure.</p><p>In an AQA question about pumping more air into a tyre at constant volume and temperature (2 marks), the mark scheme gave one mark for \"more (air) particles (in the tyre)\" and one for a \"greater number of collisions with tyre (walls) per second\", allowing \"more frequent\" collisions or a greater rate of collisions. The second mark was not credited if the answer linked it to a higher temperature or to a greater speed or kinetic energy of the particles. \"Greater force per m²\" was ignored. It only restates that the pressure is greater.</p>"
+    },
+    {
+     "kind": "explain",
+     "title": "Three chains, one changed link each",
+     "html": "<table class='tbl'><tr><th>Change</th><th>Held constant</th><th>Number of particles</th><th>Speed of the particles</th><th>Collisions with the walls each second</th><th>Force in each collision</th></tr><tr><td><b>More gas pumped in</b></td><td>volume, temperature</td><td><b>more</b></td><td>same</td><td><b>more</b></td><td>same</td></tr><tr><td><b>Temperature raised</b></td><td>volume, mass of gas</td><td>same</td><td><b>greater</b></td><td><b>more</b></td><td><b>greater</b></td></tr><tr><td><b>Volume reduced</b></td><td>temperature, mass of gas</td><td>same (closer together)</td><td>same</td><td><b>more</b></td><td>same</td></tr></table><p>Read the question for what is held constant before you write. If it says the temperature does not change, leave speed and kinetic energy out of the answer. The temperature and volume chains are set out in full in <a href='#aqa-particle-model/explaining-pressure'>Explaining gas pressure</a>.</p>",
+     "tone": "warn"
+    },
+    {
+     "kind": "worked",
+     "title": "Filling a tank",
+     "question": "A compressor pumps more air into a rigid steel tank. The temperature of the air in the tank does not change. Explain why the pressure in the tank increases. (2 marks)",
+     "steps": [
+      "What is held constant? The tank is rigid, so the volume is fixed, and the temperature is constant. So the speed of the particles does not change. Only the number of particles changes.",
+      "First mark: there are <b>more air particles</b> in the tank.",
+      "Second mark: so there are <b>more collisions with the walls of the tank each second</b>, and the pressure increases."
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "More gas, less gas",
+     "questions": [
+      {
+       "id": "aq-pm-gas-q1",
+       "type": "written",
+       "text": "A diver's steel air cylinder is refilled slowly, so the temperature of the air inside it stays the same. Explain why the pressure in the cylinder increases as more air is pumped in. (2)",
+       "model": "<ul><li>There are <b>more air particles</b> in the cylinder.</li><li>So there are <b>more collisions with the walls of the cylinder each second</b> (collisions with the walls are more frequent).</li></ul>",
+       "lines": 2,
+       "hint": "The temperature is constant, so nothing about speed."
+      },
+      {
+       "id": "aq-pm-gas-q2",
+       "type": "choice",
+       "text": "More gas is pumped into a rigid container and the temperature stays the same. Which quantity increases?",
+       "options": [
+        "The number of collisions with the walls each second",
+        "The mean speed of the particles",
+        "The mean kinetic energy of the particles",
+        "The force in each collision with the walls"
+       ],
+       "correct": 0,
+       "explain": "Constant temperature means the same mean kinetic energy and the same mean speed, so each collision exerts the same force as before. More particles means more collisions with the walls each second."
+      },
+      {
+       "id": "aq-pm-gas-q3",
+       "type": "written",
+       "text": "The valve on a rigid gas cylinder is opened a little and gas leaks out slowly. The temperature of the gas in the cylinder does not change. Explain why the pressure in the cylinder decreases. (2)",
+       "model": "<ul><li>There are <b>fewer gas particles</b> in the cylinder.</li><li>So there are <b>fewer collisions with the walls each second</b> (collisions with the walls are less frequent), giving a smaller total force on the same area.</li></ul>",
+       "lines": 2
+      },
+      {
+       "id": "aq-pm-gas-q4",
+       "type": "choice",
+       "text": "In which of these changes does the force in each collision with the walls increase?",
+       "options": [
+        "A sealed can of gas is heated",
+        "More gas is pumped into a rigid tank at constant temperature",
+        "A gas is squeezed slowly into a smaller volume at constant temperature",
+        "Gas is let out of a rigid tank at constant temperature"
+       ],
+       "correct": 0,
+       "explain": "The force in a collision depends on how fast the particle is moving, and the speed rises only when the temperature rises. In the other three changes the temperature is constant, so only the number of collisions each second changes."
+      },
+      {
+       "id": "aq-pm-gas-q5",
+       "type": "choice",
+       "text": "A rigid tank holds gas at a constant temperature. The pressure in the tank rises. Which change explains this?",
+       "options": [
+        "More particles are in the tank",
+        "The particles are moving faster",
+        "The particles are larger",
+        "The particles have more mass"
+       ],
+       "correct": 0,
+       "explain": "Fixed volume and constant temperature leave only the number of particles. Adding gas does not change the mass of each particle."
+      },
+      {
+       "id": "aq-pm-gas-q6",
+       "type": "written",
+       "text": "Two identical rigid tanks are at the same temperature. Tank A holds twice the mass of nitrogen that tank B holds. Compare the pressures in the two tanks and explain the difference. (3)",
+       "model": "<ul><li>The pressure in tank A is <b>greater</b>.</li><li>Tank A contains <b>more particles</b>; the particles in both tanks have the same mean speed, because the temperature is the same.</li><li>So in tank A there are <b>more collisions with the walls each second</b>, on the same area of wall.</li></ul>",
+       "lines": 3
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "Explain why adding gas to a container of fixed volume at constant temperature increases the pressure",
+    "Explain why letting gas out reduces the pressure",
+    "Tell the three chains apart: more particles, a higher temperature, a smaller volume"
+   ],
+   "blurb": "There is a third way to raise the pressure of a gas: put more gas in. If the volume and the temperature stay the same, the particles are no faster and each collision is no harder. There are simply more particles, so the walls are hit more often. The explanation is short, and mentioning speed or kinetic energy spoils it.",
+   "tags": [
+    "H",
+    "P"
+   ],
+   "subtopic": [
+    "s3"
+   ]
+  },
+  {
    "from": "particle-model",
    "id": "work-on-gas",
    "spec": "4.3.3.3",
@@ -1604,6 +2357,118 @@
    "id": "s3",
    "label": "4.3.3",
    "title": "Particle model and pressure"
+  }
+ ],
+ "facts": [
+  {
+   "q": "What is internal energy?",
+   "a": "The total kinetic energy and potential energy of all the particles in a system.",
+   "section": "aq-internal-energy"
+  },
+  {
+   "q": "Water is warmed with no change of state. How does its internal energy change, and why?",
+   "a": "It increases, because the mean kinetic energy of its particles increases.",
+   "section": "aq-internal-energy"
+  },
+  {
+   "q": "Ice melts at 0 °C. Which energy of the particles changes?",
+   "a": "Their potential energy increases. Their kinetic energy does not change, because the temperature is constant.",
+   "section": "aq-internal-energy"
+  },
+  {
+   "q": "Steam and water, both at 100 °C: what is the same and what differs?",
+   "a": "The mean kinetic energy of the particles is the same. The particles of the steam have more potential energy.",
+   "section": "aq-internal-energy"
+  },
+  {
+   "q": "Why is \"kinetic energy increases\" not enough in an internal-energy answer?",
+   "a": "It does not say what has the kinetic energy. Write \"the mean kinetic energy of the particles increases\".",
+   "section": "aq-internal-energy"
+  },
+  {
+   "q": "Resolution?",
+   "a": "The smallest change in a quantity that an instrument can show. A higher resolution gives a more accurate measurement.",
+   "section": "aq-density-measurements"
+  },
+  {
+   "q": "A balance reads 0.3 g with nothing on it. How do you correct readings already taken?",
+   "a": "Subtract 0.3 g from each one.",
+   "section": "aq-density-measurements"
+  },
+  {
+   "q": "Your eye is not level with the water in a measuring cylinder. What type of error, and why?",
+   "a": "A random error, because your eye is not in the same position each time.",
+   "section": "aq-density-measurements"
+  },
+  {
+   "q": "Why lower the object on thin string?",
+   "a": "Thin string displaces less water, so it affects the volume measurement less.",
+   "section": "aq-density-measurements"
+  },
+  {
+   "q": "Why can one reading not show that a method is precise?",
+   "a": "Precise readings are close together, so repeat readings are needed.",
+   "section": "aq-density-measurements"
+  },
+  {
+   "q": "Three things repeat readings let you do?",
+   "a": "Calculate a mean, reduce the effect of random errors, and identify anomalies.",
+   "section": "aq-density-measurements"
+  },
+  {
+   "q": "Constant power heater: one slope on the heating graph is steeper. What does that show?",
+   "a": "Less energy is needed for each degree of temperature rise, so that state has the smaller specific heat capacity.",
+   "section": "aq-heating-graphs-compare"
+  },
+  {
+   "q": "Constant power heater: one flat part is longer. What does that show?",
+   "a": "More energy is needed for that change of state, so it has the larger specific latent heat.",
+   "section": "aq-heating-graphs-compare"
+  },
+  {
+   "q": "More energy goes to the surroundings. How does the heating graph change?",
+   "a": "The slopes are less steep, the flat parts are longer, and the slopes are no longer straight.",
+   "section": "aq-heating-graphs-compare"
+  },
+  {
+   "q": "Latent-heat experiment: energy is transferred to the surroundings. Is $L$ too high or too low?",
+   "a": "Too high: less energy reached the water than the value used in $L = E \\div m$.",
+   "section": "aq-heating-graphs-compare"
+  },
+  {
+   "q": "Latent-heat experiment: water evaporates before it boils. Is $L$ too high or too low?",
+   "a": "Too low: the measured change in mass is too high for the energy supplied.",
+   "section": "aq-heating-graphs-compare"
+  },
+  {
+   "q": "How do you estimate a burner's power from the mass of water it boils away?",
+   "a": "$E = m L$ for the energy given to the water, then $P = E \\div t$ with the time in seconds.",
+   "section": "aq-heating-graphs-compare"
+  },
+  {
+   "q": "Hazard, injury or precaution: boiling water, a scald, heatproof gloves?",
+   "a": "Boiling water is the hazard, a scald is the injury, gloves are the precaution.",
+   "section": "aq-heating-graphs-compare"
+  },
+  {
+   "q": "More gas is pumped into a rigid container at constant temperature. Why does the pressure rise?",
+   "a": "More particles, so more collisions with the walls each second.",
+   "section": "aq-more-gas"
+  },
+  {
+   "q": "More gas at constant temperature: what must the answer leave out?",
+   "a": "Speed and kinetic energy. They do not change when the temperature is constant.",
+   "section": "aq-more-gas"
+  },
+  {
+   "q": "Gas leaks from a rigid cylinder at constant temperature. Why does the pressure fall?",
+   "a": "Fewer particles, so fewer collisions with the walls each second.",
+   "section": "aq-more-gas"
+  },
+  {
+   "q": "Which change makes each collision with the walls harder: more gas, a smaller volume or a higher temperature?",
+   "a": "Only a higher temperature. The other two change how many collisions there are each second.",
+   "section": "aq-more-gas"
   }
  ]
 }

@@ -29,7 +29,7 @@ Edexcel module; `grep -n '"hooke-nn"' tools/build_aqa.py` shows which
 Edexcel page the section comes from. If the comment is about wording that
 only the AQA page has (a sentence about AQA's mark scheme, an AQA term
 such as "deformation"), the text is a replacement pair in
-`tools/aqa_adj_<page>.py`: change it there, not in the Edexcel module.
+`tools/aqa_adj_<page>.py`: change it there, not in the Edexcel module. A section whose id begins `aq-` was written for AQA alone: it lives in `tools/aqa_new_<page>.py` (edit there, then `python3 tools/build_aqa.py && python3 tools/build_manifest.py`), with its evidence in `tools/aqa_evidence/new_<page>.md`.
 When an Edexcel edit touches a sentence an AQA pair replaces,
 `python3 tools/build_aqa.py` stops with "replacement text not found";
 bring the pair's first half up to date with the new Edexcel text.

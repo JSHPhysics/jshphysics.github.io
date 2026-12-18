@@ -14,8 +14,8 @@
   "Do the practice questions <b>before</b> opening the hint or walkthrough. Write every calculation in EWAU layout on paper first, then type the answer to check it.",
   "For \"explain\" and \"state what is meant by\" questions, write your answer in full sentences, then compare it with the model answer word by word.",
   "Fill in the traffic-light self-check at the end of each section. Anything red or amber is what to revise next.",
-  "These sections are shared with the Edexcel course. Where a section says what a mark scheme or an examiners' report said and does not name the exam board, it is an <b>Edexcel</b> one. Where AQA's mark schemes word a mark differently, the section says so and names AQA.",
-  "Some symbols differ from the AQA equation sheet: these pages write distance and extension as $x$ where AQA writes $s$ and $e$.",
+  "Most sections are shared with the Edexcel course; some were written for AQA alone, from AQA's own papers. Where a section says what a mark scheme or an examiners' report said and does not name the exam board, it is an <b>Edexcel</b> one. Where AQA's mark schemes word a mark differently, the section says so and names AQA.",
+  "Some symbols differ from the AQA equation sheet: the shared sections write distance and extension as $x$ where AQA writes $s$ and $e$. The sections written for AQA use AQA's symbols, and $g = 9.8$ N/kg.",
   "These questions use $g = 10$ N/kg. AQA papers give the value in the question, usually 9.8 N/kg: in the exam, use the value the question gives."
  ],
  "bands": [
@@ -1174,6 +1174,146 @@
    ]
   },
   {
+   "id": "aq-forces-centre-of-mass",
+   "band": "nn",
+   "title": "Centre of mass, and measuring weight with a newtonmeter",
+   "spec": "4.5.1.3",
+   "equations": [
+    "W = m\\,g"
+   ],
+   "parts": [
+    {
+     "kind": "explain",
+     "title": "One point for the whole weight",
+     "html": "<figure class='diagram'><svg viewBox='0 0 600 165' role='img'><text x='150.0' y='22.0' text-anchor='middle' style='fill:var(--ink);font-size:12px;font-weight:bold;'>a uniform ruler</text><rect x='40' y='70' width='220' height='22' style='fill:var(--line);opacity:0.5;stroke:var(--ink-2);stroke-width:1.4'/><circle cx='150.0' cy='81.0' r='4' style='fill:var(--ink)'/><line x1='150.0' y1='81.0' x2='150.0' y2='150.0' style='stroke:var(--accent);stroke-width:2.4'/><polygon points='150.0,150.0 146.1,141.9 153.9,141.9' style='fill:var(--accent)'/><text x='160.0' y='140.0' text-anchor='start' style='fill:var(--accent);font-size:11px;font-weight:normal;'>weight</text><text x='150.0' y='60.0' text-anchor='middle' style='fill:var(--ink-2);font-size:10px;font-weight:normal;'>centre of mass: the middle</text><text x='450.0' y='22.0' text-anchor='middle' style='fill:var(--ink);font-size:12px;font-weight:bold;'>a hammer</text><rect x='340' y='76' width='170' height='10' style='fill:var(--line);opacity:0.5;stroke:var(--ink-2);stroke-width:1.4'/><rect x='510' y='58' width='50' height='46' style='fill:var(--line);opacity:0.8;stroke:var(--ink-2);stroke-width:1.4'/><circle cx='505.0' cy='81.0' r='4' style='fill:var(--ink)'/><line x1='505.0' y1='81.0' x2='505.0' y2='150.0' style='stroke:var(--accent);stroke-width:2.4'/><polygon points='505.0,150.0 501.1,141.9 508.9,141.9' style='fill:var(--accent)'/><text x='495.0' y='140.0' text-anchor='end' style='fill:var(--accent);font-size:11px;font-weight:normal;'>weight</text><text x='450.0' y='48.0' text-anchor='middle' style='fill:var(--ink-2);font-size:10px;font-weight:normal;'>centre of mass: near the heavy end</text></svg><figcaption>The weight arrow starts at the centre of mass and points straight down.</figcaption></figure><p>Gravity pulls on every part of an object. You do not draw thousands of small arrows. The <b>centre of mass</b> is <b>the point at which the weight of the object may be considered to act</b>, so the whole weight is drawn as <b>one arrow</b>, starting at that point and pointing straight down.</p><p>An AQA mark scheme gave the mark for \"the point at which weight may be considered to act\" or for \"the point where the mass appears to be concentrated\". Either sentence is a full answer.</p><table class='tbl'><tr><th>Object</th><th>Where its centre of mass is</th></tr><tr><td>A uniform ruler, plank or beam</td><td>at the middle of its length</td></tr><tr><td>A uniform disc, ball or cube</td><td>at its centre</td></tr><tr><td>An object that is heavier at one end (a hammer, a loaded lorry)</td><td>nearer the heavy end</td></tr></table><p>This is why the weight of a uniform beam acts at its mid-point in a moments question (see <a href='#aqa-forces/moments-hard'>Moments the hard way</a>).</p>"
+    },
+    {
+     "kind": "explain",
+     "title": "The newtonmeter",
+     "html": "<p>Weight is measured with a <b>calibrated spring-balance</b>, also called a <b>newtonmeter</b>. The object hangs from a spring (or sits on one), the spring stretches (or compresses), and a pointer reads the force on a scale marked in newtons.</p><p>Two properties of the spring make this work. Each one is a statement with its reason:</p><table class='tbl'><tr><th>Property of the spring</th><th>Why it matters</th></tr><tr><td>It <b>deforms elastically</b></td><td>so it <b>returns to its original length</b> when the force is removed, and the pointer goes back to zero ready for the next reading</td></tr><tr><td>Its extension (or compression) is <b>directly proportional to the force</b></td><td>so the instrument has a <b>linear scale</b>: equal steps of force are equal distances apart, which makes it easy to calibrate</td></tr></table><p>Both are true only while the spring is not stretched past its limit of proportionality (<a href='#aqa-forces/hooke-nn'>Hooke's law</a>).</p><p>A kitchen or laboratory balance gives a reading in grams or kilograms. To get the weight, change the reading to kilograms and use $W = mg$ with the value of $g$ in the question. A large force may be given in kilonewtons: $1 \\text{ kN} = 1000$ N.</p>"
+    },
+    {
+     "kind": "worked",
+     "title": "The mean weight of one object",
+     "question": "A balance reads 0.36 kg when 8 plums are placed on it. Gravitational field strength = 9.8 N/kg. Calculate the mean weight of one plum. (3 marks)",
+     "steps": [
+      "Mass of one plum $= \\dfrac{0.36}{8} = 0.045$ kg.",
+      "$W = m\\,g = 0.045 \\times 9.8$",
+      "$W = 0.441$ N.",
+      "You can also find the weight of all 8 plums first and then divide by 8. The answer is the same."
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Centre of mass and weight",
+     "questions": [
+      {
+       "id": "aq-fo-com-q1",
+       "type": "written",
+       "text": "What is meant by the centre of mass of an object? (1)",
+       "model": "<ul><li>The <b>point at which the weight</b> of the object <b>may be considered to act</b>. (Also a full answer: the point where the mass of the object appears to be concentrated.)</li></ul>",
+       "lines": 2
+      },
+      {
+       "id": "aq-fo-com-q2",
+       "type": "choice",
+       "text": "A uniform metre rule is 100 cm long. Where is its centre of mass?",
+       "options": [
+        "At the 0 cm mark",
+        "At the 25 cm mark",
+        "At the 50 cm mark",
+        "At the 100 cm mark"
+       ],
+       "correct": 2,
+       "explain": "The rule is uniform, so its mass is spread evenly along its length and the centre of mass is at the middle."
+      },
+      {
+       "id": "aq-fo-com-q3",
+       "type": "numeric",
+       "text": "A balance reads 390 g when 6 eggs are placed on it. Gravitational field strength = 9.8 N/kg. Calculate the mean weight of one egg.",
+       "answer": {
+        "value": 0.637,
+        "unit": "N"
+       },
+       "hint": "Change the reading to kilograms and share it between the eggs before you use $W = mg$.",
+       "walkthrough": [
+        "$390 \\text{ g} = 0.39$ kg.",
+        "Mass of one egg $= \\dfrac{0.39}{6} = 0.065$ kg.",
+        "<b>Equation:</b> $W = m\\,g$",
+        "<b>Working:</b> $W = 0.065 \\times 9.8$",
+        "<b>Answer:</b> $= 0.637$",
+        "<b>Units:</b> N"
+       ]
+      },
+      {
+       "id": "aq-fo-com-q4",
+       "type": "numeric",
+       "text": "A crane lifts a load. The force meter on the crane reads 28 kN, which is the weight of the load. Gravitational field strength = 9.8 N/kg. Calculate the mass of the load. Give your answer to 2 significant figures.",
+       "answer": {
+        "value": 2900,
+        "unit": "kg",
+        "tolerance": 0.01
+       },
+       "hint": "Kilonewtons to newtons first. Then rearrange $W = mg$.",
+       "walkthrough": [
+        "$28 \\text{ kN} = 28\\,000$ N.",
+        "$28\\,000 = m \\times 9.8$",
+        "$m = \\dfrac{28\\,000}{9.8} = 2857.1$ kg.",
+        "To 2 significant figures: $m = 2900$ kg."
+       ]
+      },
+      {
+       "id": "aq-fo-com-q5",
+       "type": "written",
+       "text": "A newtonmeter contains a spring. Explain one property of the spring that makes it suitable for use in a newtonmeter. (2)",
+       "model": "<p>Either of these pairs scores both marks.</p><ul><li>The spring <b>deforms elastically</b>, so it <b>returns to its original length</b> when the force is removed.</li><li><b>Or:</b> the extension is <b>directly proportional to the force</b>, so the newtonmeter has a <b>linear scale</b> (it is easy to calibrate).</li></ul>",
+       "lines": 3
+      },
+      {
+       "id": "aq-fo-com-q6",
+       "type": "choice",
+       "text": "Which instrument measures the weight of an object directly?",
+       "options": [
+        "A metre rule",
+        "A newtonmeter",
+        "A measuring cylinder",
+        "A stopwatch"
+       ],
+       "correct": 1,
+       "explain": "A newtonmeter is a calibrated spring-balance. Its scale is in newtons, so it reads a force, and the force on a hanging object at rest is its weight."
+      },
+      {
+       "id": "aq-fo-com-q7",
+       "type": "numeric",
+       "text": "An apple of mass 250 g hangs at rest from a newtonmeter. Gravitational field strength = 9.8 N/kg. Calculate the reading on the newtonmeter.",
+       "answer": {
+        "value": 2.45,
+        "unit": "N"
+       },
+       "hint": "The newtonmeter reads the weight. The mass must be in kilograms.",
+       "walkthrough": [
+        "$250 \\text{ g} = 0.25$ kg.",
+        "<b>Equation:</b> $W = m\\,g$",
+        "<b>Working:</b> $W = 0.25 \\times 9.8$",
+        "<b>Answer:</b> $= 2.45$",
+        "<b>Units:</b> N"
+       ]
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "State what is meant by the centre of mass of an object",
+    "Draw the weight of an object as one arrow from its centre of mass",
+    "Describe how weight is measured, and explain why a spring suits a newtonmeter",
+    "Use $W = mg$ with a reading in grams or kilonewtons and the value of $g$ given"
+   ],
+   "blurb": "The weight of an object can be treated as one force acting at one point. A newtonmeter measures that force with a spring.",
+   "subtopic": [
+    "s1"
+   ]
+  },
+  {
    "from": "astronomy",
    "id": "weight-elsewhere-nn",
    "spec": "4.5.1.3",
@@ -1939,6 +2079,158 @@
    ]
   },
   {
+   "id": "aq-forces-inertia",
+   "band": "nn",
+   "title": "Inertia",
+   "spec": "4.5.6.2.1",
+   "equations": [
+    "\\text{inertia: the tendency to continue at rest or in uniform motion}"
+   ],
+   "parts": [
+    {
+     "kind": "explain",
+     "title": "What inertia is",
+     "html": "<p><b>Inertia</b> is <b>the tendency of an object to continue in its state of rest or of uniform motion</b>.</p><p>\"Uniform motion\" means a constant velocity: the same speed in the same direction. So inertia is Newton's first law seen from the object's side. With no resultant force an object at rest stays at rest and a moving object keeps the same velocity (<a href='#aqa-forces/newton-first'>Newton's first law and resultant force</a>).</p><p>An AQA mark scheme gave the mark for \"the tendency of an object to continue in its state of rest or motion\", and also allowed \"how difficult it is to change the velocity of an object\".</p><table class='tbl'><tr><th>What you see</th><th>The inertia explanation</th></tr><tr><td>A bus brakes and the standing passengers lurch forwards</td><td>the passengers tend to continue moving at the velocity they had; the braking force acts on the bus, and only friction from the floor acts on them</td></tr><tr><td>A bus pulls away and the passengers seem to fall backwards</td><td>the passengers tend to stay at rest while the bus accelerates forwards under them</td></tr><tr><td>A loaded trolley is harder to get moving than an empty one, and harder to stop</td><td>the loaded trolley has more mass, so it has more inertia</td></tr></table><p><b>More mass means more inertia.</b> The same resultant force changes the velocity of a large mass more slowly than the velocity of a small mass. The measure of this is the <b>inertial mass</b>, which has its own section: <a href='#aqa-forces/inertial-mass'>Inertial mass</a>.</p><p>Inertia is not a force. Do not write that \"the force of inertia pushes the passenger forwards\". Nothing pushes the passenger forwards: the passenger carries on, and the bus slows down.</p>"
+    },
+    {
+     "kind": "worked",
+     "title": "Two masses, one force",
+     "question": "A lorry has a mass of 12 000 kg and a car has a mass of 1200 kg. (a) What is inertia? (b) Explain which vehicle has more inertia. (c) The same resultant force acts on each vehicle. Compare their accelerations. (4 marks)",
+     "steps": [
+      "<b>(a)</b> Inertia is the tendency of an object to continue in its state of rest or of uniform motion.",
+      "<b>(b)</b> The lorry. It has the greater mass, so it is more difficult to change its velocity.",
+      "<b>(c)</b> From $F = m\\,a$, the acceleration is $a = \\dfrac{F}{m}$. The force is the same and the lorry has 10 times the mass, so the lorry has <b>one tenth</b> of the car's acceleration."
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Inertia",
+     "questions": [
+      {
+       "id": "aq-fo-in-q1",
+       "type": "written",
+       "text": "What is inertia? (1)",
+       "model": "<ul><li>The <b>tendency of an object to continue in its state of rest or of uniform motion</b>. (Also a full answer: how difficult it is to change the velocity of an object.)</li></ul>",
+       "lines": 2
+      },
+      {
+       "id": "aq-fo-in-q2",
+       "type": "choice",
+       "text": "Which of these has the most inertia?",
+       "options": [
+        "A 60 kg cyclist moving at 10 m/s",
+        "A 900 kg car parked at the kerb",
+        "A 0.16 kg cricket ball moving at 40 m/s",
+        "A 5 kg bowling ball rolling at 6 m/s"
+       ],
+       "correct": 1,
+       "explain": "Inertia depends on mass, not on speed. The car has the greatest mass, so its velocity is the most difficult to change, even though it is at rest."
+      },
+      {
+       "id": "aq-fo-in-q3",
+       "type": "written",
+       "text": "A passenger stands on a moving bus. The bus brakes suddenly and the passenger lurches forwards. Use the idea of inertia to explain why. (2)",
+       "model": "<ul><li>The passenger has inertia: she <b>tends to continue moving at the same velocity</b> she had before the bus braked.</li><li>The braking force acts on the <b>bus</b>, so the bus slows down. No force that size acts on the passenger, so she moves forwards relative to the bus.</li></ul>",
+       "lines": 3
+      },
+      {
+       "id": "aq-fo-in-q4",
+       "type": "group",
+       "text": "An adult of mass 80 kg and a child of mass 40 kg each sit on a sledge on level ice. Each is pushed in a straight line, and the resultant force on each is 120 N. Ignore the mass of the sledges.",
+       "parts": [
+        {
+         "id": "aq-fo-in-q4a",
+         "type": "numeric",
+         "text": "Calculate the acceleration of the adult.",
+         "answer": {
+          "value": 1.5,
+          "unit": "m/s²"
+         },
+         "hint": "Rearrange $F = ma$.",
+         "walkthrough": [
+          "<b>Equation:</b> $a = \\dfrac{F}{m}$",
+          "<b>Working:</b> $a = \\dfrac{120}{80}$",
+          "<b>Answer:</b> $= 1.5$",
+          "<b>Units:</b> m/s²"
+         ],
+         "label": "a"
+        },
+        {
+         "id": "aq-fo-in-q4b",
+         "type": "numeric",
+         "text": "Calculate the acceleration of the child.",
+         "answer": {
+          "value": 3,
+          "unit": "m/s²"
+         },
+         "hint": "The same force on half the mass.",
+         "walkthrough": [
+          "<b>Equation:</b> $a = \\dfrac{F}{m}$",
+          "<b>Working:</b> $a = \\dfrac{120}{40}$",
+          "<b>Answer:</b> $= 3$",
+          "<b>Units:</b> m/s²"
+         ],
+         "label": "b"
+        },
+        {
+         "id": "aq-fo-in-q4c",
+         "type": "choice",
+         "text": "Which person has more inertia?",
+         "options": [
+          "The adult",
+          "The child",
+          "They have the same inertia",
+          "Neither has any inertia until they move"
+         ],
+         "correct": 0,
+         "explain": "The adult has twice the mass, and the same force gives the adult half the acceleration. The adult's velocity is harder to change, so the adult has more inertia.",
+         "label": "c"
+        }
+       ]
+      },
+      {
+       "id": "aq-fo-in-q5",
+       "type": "choice",
+       "text": "A space probe is far from any star or planet with its engines off. It is moving at 15 km/s. What happens to its motion?",
+       "options": [
+        "It gradually slows down and stops",
+        "It carries on at 15 km/s in a straight line",
+        "It speeds up",
+        "It stops at once"
+       ],
+       "correct": 1,
+       "explain": "There is no resultant force on the probe, so it continues in its state of uniform motion. That tendency is its inertia."
+      },
+      {
+       "id": "aq-fo-in-q6",
+       "type": "choice",
+       "text": "A 1000 kg buggy is taken from the Earth to the Moon. What happens to its inertia?",
+       "options": [
+        "It falls to about one sixth",
+        "It becomes zero",
+        "It stays the same",
+        "It becomes six times larger"
+       ],
+       "correct": 2,
+       "explain": "Inertia depends on the mass, and the mass is the same on the Moon. The weight falls to about one sixth, but the buggy is just as hard to start and stop."
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "State what is meant by inertia",
+    "Link inertia to Newton's first law",
+    "Explain why an object with more mass is harder to start, stop or turn"
+   ],
+   "blurb": "Objects keep doing what they are already doing. That tendency has a name, and the definition is worth a mark.",
+   "tags": [
+    "H"
+   ],
+   "subtopic": [
+    "s6"
+   ]
+  },
+  {
    "from": "motion-and-forces",
    "id": "f-ma",
    "spec": "4.5.6.2.2",
@@ -2472,6 +2764,347 @@
    ]
   },
   {
+   "id": "aq-forces-resting-on-bottom",
+   "band": "tricky",
+   "title": "Resting on the bottom of a liquid, and the same level in connected tubes",
+   "spec": "4.5.5.1.2",
+   "equations": [
+    "\\text{weight} = \\text{upthrust} + \\text{normal contact force}",
+    "p = h\\,\\rho\\,g"
+   ],
+   "parts": [
+    {
+     "kind": "explain",
+     "title": "Three forces, not two",
+     "html": "<figure class='diagram'><svg viewBox='0 0 660 276' role='img'><rect x='40' y='44' width='280' height='176' style='fill:var(--accent);fill-opacity:0.15'/><line x1='40.0' y1='30.0' x2='40.0' y2='220.0' style='stroke:var(--ink);stroke-width:2.4'/><line x1='40.0' y1='220.0' x2='320.0' y2='220.0' style='stroke:var(--ink);stroke-width:2.4'/><line x1='320.0' y1='220.0' x2='320.0' y2='30.0' style='stroke:var(--ink);stroke-width:2.4'/><text x='86.0' y='64.0' text-anchor='middle' style='fill:var(--ink-2);font-size:11px;font-weight:normal;'>liquid</text><rect x='140' y='170' width='80' height='50' style='fill:var(--line);opacity:0.7;stroke:var(--ink-2);stroke-width:1.4'/><text x='180.0' y='250.0' text-anchor='middle' style='fill:var(--ink-2);font-size:11px;font-weight:normal;'>the object rests on the bottom</text><text x='480.0' y='24.0' text-anchor='middle' style='fill:var(--ink);font-size:12px;font-weight:bold;'>forces on the object</text><rect x='440' y='110' width='80' height='50' style='fill:var(--line);opacity:0.7;stroke:var(--ink-2);stroke-width:1.4'/><line x1='462.0' y1='110.0' x2='462.0' y2='62.0' style='stroke:var(--accent);stroke-width:2.6'/><polygon points='462.0,62.0 465.9,70.1 458.1,70.1' style='fill:var(--accent)'/><text x='454.0' y='80.0' text-anchor='end' style='fill:var(--accent);font-size:11px;font-weight:normal;'>upthrust</text><line x1='498.0' y1='110.0' x2='498.0' y2='76.0' style='stroke:var(--ink-2);stroke-width:2.6'/><polygon points='498.0,76.0 501.9,84.1 494.1,84.1' style='fill:var(--ink-2)'/><text x='506.0' y='80.0' text-anchor='start' style='fill:var(--ink-2);font-size:11px;font-weight:normal;'>normal contact</text><text x='506.0' y='94.0' text-anchor='start' style='fill:var(--ink-2);font-size:11px;font-weight:normal;'>force</text><line x1='480.0' y1='160.0' x2='480.0' y2='242.0' style='stroke:var(--ink);stroke-width:2.6'/><polygon points='480.0,242.0 476.1,233.9 483.9,233.9' style='fill:var(--ink)'/><text x='490.0' y='226.0' text-anchor='start' style='fill:var(--ink);font-size:11px;font-weight:normal;'>weight</text><text x='480.0' y='264.0' text-anchor='middle' style='fill:var(--ink-2);font-size:11px;font-weight:normal;'>weight = upthrust + normal contact force</text></svg><figcaption>An object at rest on the bottom of a tank: upthrust and normal contact force act upwards, weight acts downwards.</figcaption></figure><p>An object that is denser than the liquid sinks, because its weight is greater than the upthrust (<a href='#aqa-forces/floating-words'>Floating and sinking: by forces and by density</a>). The story does not end there. When the object reaches the bottom it stops, so the forces on it must balance.</p><table class='tbl'><tr><th>Force on the object</th><th>Direction</th><th>From</th></tr><tr><td><b>Weight</b></td><td>downwards</td><td>the Earth's gravity</td></tr><tr><td><b>Upthrust</b></td><td>upwards</td><td>the liquid: it is still there, because the object is still in the liquid</td></tr><tr><td><b>Normal contact force</b></td><td>upwards</td><td>the bottom of the container pushing on the object</td></tr></table><p>The object is stationary, so the resultant force is zero:</p>$$\\text{weight} = \\text{upthrust} + \\text{normal contact force}$$<p>The usual slip is to leave out the upthrust once the object has sunk, and to say the weight is balanced by the normal contact force alone. The upthrust alone is too small to hold the object up (that is why it sank), and the normal contact force makes up the difference.</p><p>An AQA mark scheme for a 3-mark question on this gave one mark for \"upthrust acts (upwards)\", one for \"normal contact force acts upwards\" and one for \"weight is equal to upthrust plus normal contact force\". It allowed \"resultant force is equal to zero\" for the third mark only if all three forces had been given.</p>"
+    },
+    {
+     "kind": "explain",
+     "title": "The same level in connected tubes",
+     "html": "<figure class='diagram'><svg viewBox='0 0 660 256' role='img'><rect x='50' y='190' width='500' height='32' style='fill:var(--accent);fill-opacity:0.18'/><line x1='50.0' y1='190.0' x2='50.0' y2='222.0' style='stroke:var(--ink);stroke-width:2.2'/><line x1='50.0' y1='222.0' x2='550.0' y2='222.0' style='stroke:var(--ink);stroke-width:2.2'/><line x1='550.0' y1='222.0' x2='550.0' y2='190.0' style='stroke:var(--ink);stroke-width:2.2'/><rect x='80' y='100' width='24' height='90' style='fill:var(--accent);fill-opacity:0.18'/><polyline points='80,36 80,190' style='fill:none;stroke:var(--ink);stroke-width:2.2;stroke-linejoin:round'/><polyline points='104,36 104,190' style='fill:none;stroke:var(--ink);stroke-width:2.2;stroke-linejoin:round'/><rect x='170' y='100' width='80' height='90' style='fill:var(--accent);fill-opacity:0.18'/><polyline points='170,36 170,190' style='fill:none;stroke:var(--ink);stroke-width:2.2;stroke-linejoin:round'/><polyline points='250,36 250,190' style='fill:none;stroke:var(--ink);stroke-width:2.2;stroke-linejoin:round'/><polygon points='310,190 340,190 375.1,100 345.1,100' style='fill:var(--accent);fill-opacity:0.18'/><polyline points='310,190 370,36' style='fill:none;stroke:var(--ink);stroke-width:2.2;stroke-linejoin:round'/><polyline points='340,190 400,36' style='fill:none;stroke:var(--ink);stroke-width:2.2;stroke-linejoin:round'/><polygon points='470,190 490,190 513.4,100 446.6,100' style='fill:var(--accent);fill-opacity:0.18'/><polyline points='470,190 430,36' style='fill:none;stroke:var(--ink);stroke-width:2.2;stroke-linejoin:round'/><polyline points='490,190 530,36' style='fill:none;stroke:var(--ink);stroke-width:2.2;stroke-linejoin:round'/><line x1='50.0' y1='190.0' x2='80.0' y2='190.0' style='stroke:var(--ink);stroke-width:2.2'/><line x1='104.0' y1='190.0' x2='170.0' y2='190.0' style='stroke:var(--ink);stroke-width:2.2'/><line x1='250.0' y1='190.0' x2='310.0' y2='190.0' style='stroke:var(--ink);stroke-width:2.2'/><line x1='340.0' y1='190.0' x2='470.0' y2='190.0' style='stroke:var(--ink);stroke-width:2.2'/><line x1='490.0' y1='190.0' x2='550.0' y2='190.0' style='stroke:var(--ink);stroke-width:2.2'/><line x1='40.0' y1='100.0' x2='560.0' y2='100.0' style='stroke:var(--ink-2);stroke-width:1.2;stroke-dasharray:5 4'/><text x='566.0' y='104.0' text-anchor='start' style='fill:var(--ink-2);font-size:11px;font-weight:normal;'>same level</text><text x='92.0' y='244.0' text-anchor='middle' style='fill:var(--ink-2);font-size:11px;font-weight:normal;'>tube 1</text><text x='210.0' y='244.0' text-anchor='middle' style='fill:var(--ink-2);font-size:11px;font-weight:normal;'>tube 2</text><text x='340.0' y='244.0' text-anchor='middle' style='fill:var(--ink-2);font-size:11px;font-weight:normal;'>tube 3</text><text x='480.0' y='244.0' text-anchor='middle' style='fill:var(--ink-2);font-size:11px;font-weight:normal;'>tube 4</text></svg><figcaption>Four tubes of different shape joined at the bottom: the liquid stands at the same height in each.</figcaption></figure><p>Pour a liquid into a container made of several tubes joined at the bottom. Whatever the tubes look like (wide, narrow, leaning or funnel-shaped), the liquid settles at the <b>same height in every tube</b>.</p><p><b>Why.</b> The pressure in a liquid at rest depends only on the <b>depth</b> below the surface, the density and $g$: $p = h\\,\\rho\\,g$. The width and shape of the tube are not in the equation. At the bottom, where the tubes join, the pressure from each tube must be the same. If one tube were filled higher, the pressure under it would be greater and liquid would flow away from it until the heights were equal.</p><p>In a \"complete the diagram\" question, draw the surface in each tube as a horizontal line at the height of the level you are given. In a leaning tube the surface is still horizontal.</p>"
+    },
+    {
+     "kind": "worked",
+     "title": "A block on the floor of a tank",
+     "question": "A concrete block of weight 180 N rests on the bottom of a tank of water. The upthrust on the block is 75 N. (a) Explain why the forces on the block cause it to be stationary. (3 marks) (b) Calculate the normal contact force on the block.",
+     "steps": [
+      "<b>(a)</b> <b>Upthrust</b> acts upwards on the block.",
+      "The <b>normal contact force</b> from the bottom of the tank also acts upwards on the block.",
+      "The <b>weight</b> (downwards) <b>is equal to the upthrust plus the normal contact force</b>, so the resultant force is zero and the block stays at rest.",
+      "<b>(b)</b> Normal contact force = weight − upthrust $= 180 - 75 = 105$ N."
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Resting on the bottom, and connected tubes",
+     "questions": [
+      {
+       "id": "aq-fo-bt-q1",
+       "type": "written",
+       "text": "An anchor rests on the sea bed. Explain why the forces on the anchor cause it to be stationary. (3)",
+       "model": "<p><b>3 marks</b> — one mark per row.</p><table class='tbl'><tr><th>Point</th><th>For</th><th>What you need to write</th></tr><tr><td><b>1</b></td><td>Upthrust</td><td><b>Upthrust</b> acts upwards on the anchor.</td></tr><tr><td><b>2</b></td><td>Contact</td><td>The <b>normal contact force</b> (from the sea bed) acts upwards on the anchor.</td></tr><tr><td><b>3</b></td><td>Balance</td><td>The <b>weight is equal to the upthrust plus the normal contact force</b> (so the resultant force is zero).</td></tr></table>",
+       "lines": 4
+      },
+      {
+       "id": "aq-fo-bt-q2",
+       "type": "numeric",
+       "text": "A metal weight rests on the bottom of a swimming pool. Its weight is 54 N and the upthrust on it is 21 N. Calculate the normal contact force on the metal weight.",
+       "answer": {
+        "value": 33,
+        "unit": "N"
+       },
+       "hint": "The two upward forces add up to the weight.",
+       "walkthrough": [
+        "Weight = upthrust + normal contact force.",
+        "Normal contact force $= 54 - 21 = 33$ N."
+       ]
+      },
+      {
+       "id": "aq-fo-bt-q3",
+       "type": "numeric",
+       "text": "A stone of mass 4 kg rests on the bottom of a pond. The normal contact force on the stone is 24.5 N. Gravitational field strength = 9.8 N/kg. Calculate the upthrust on the stone.",
+       "answer": {
+        "value": 14.7,
+        "unit": "N"
+       },
+       "hint": "Find the weight first, then use the balance of the three forces.",
+       "walkthrough": [
+        "$W = m\\,g = 4 \\times 9.8 = 39.2$ N.",
+        "Weight = upthrust + normal contact force.",
+        "Upthrust $= 39.2 - 24.5 = 14.7$ N."
+       ]
+      },
+      {
+       "id": "aq-fo-bt-q4",
+       "type": "choice",
+       "text": "A brick sinks through water and then rests on the bottom. Which force acts on the brick when it is resting on the bottom but did not act while it was sinking?",
+       "options": [
+        "Weight",
+        "Upthrust",
+        "Normal contact force",
+        "Air resistance"
+       ],
+       "correct": 2,
+       "explain": "Weight and upthrust act on the brick all the time it is in the water. The normal contact force appears only when the brick touches the bottom."
+      },
+      {
+       "id": "aq-fo-bt-q5",
+       "type": "choice",
+       "text": "A brick rests on the bottom of a pool. What is the resultant force on the brick?",
+       "options": [
+        "Zero",
+        "Equal to its weight, downwards",
+        "Equal to the upthrust, upwards",
+        "Equal to its weight minus the upthrust, downwards"
+       ],
+       "correct": 0,
+       "explain": "The brick is stationary, so the forces on it are balanced. The weight downwards is equal to the upthrust plus the normal contact force upwards."
+      },
+      {
+       "id": "aq-fo-bt-q6",
+       "type": "choice",
+       "text": "A container has a narrow tube, a wide tube and a leaning tube, all joined at the bottom. Water is poured in until it is 12 cm deep in the narrow tube. How deep is the water in the other two tubes?",
+       "options": [
+        "12 cm in both",
+        "Less than 12 cm in the wide tube, 12 cm in the leaning tube",
+        "More than 12 cm in the wide tube, less in the leaning tube",
+        "Less than 12 cm in both"
+       ],
+       "correct": 0,
+       "explain": "The pressure at the bottom depends on the depth of the water, not on the width or shape of the tube, so the water stands at the same height in all three."
+      },
+      {
+       "id": "aq-fo-bt-q7",
+       "type": "written",
+       "text": "Two tubes of different width are joined at the bottom and contain water. Explain why the water is at the same height in both tubes. (2)",
+       "model": "<ul><li>The pressure in the water depends on the <b>depth</b> (and on the density and $g$), <b>not on the width</b> of the tube: $p = h\\,\\rho\\,g$.</li><li>Where the tubes join, the pressure from each side must be <b>equal</b>, or water would flow, so the depths (heights) are equal.</li></ul>",
+       "lines": 3
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "Name the three forces on an object resting on the bottom of a liquid, with their directions",
+    "Explain why the object is stationary: weight = upthrust + normal contact force",
+    "Calculate one of the three forces from the other two",
+    "Draw the level of a liquid in connected tubes of different shapes, and explain it"
+   ],
+   "blurb": "Two short ideas that follow from pressure in a liquid: the three forces on a sunken object that has come to rest, and why a liquid stands at the same height in every tube it can flow between.",
+   "tags": [
+    "H",
+    "P"
+   ],
+   "subtopic": [
+    "s5"
+   ]
+  },
+  {
+   "id": "aq-forces-chained-calculations",
+   "band": "tricky",
+   "title": "The 6-mark chained calculations",
+   "spec": "4.5.3, 4.5.4, 4.5.5",
+   "equations": [
+    "M = F\\,d",
+    "F = k\\,e",
+    "E_e = \\tfrac{1}{2}\\,k\\,e^2",
+    "p = \\dfrac{F}{A}",
+    "p = h\\,\\rho\\,g"
+   ],
+   "parts": [
+    {
+     "kind": "explain",
+     "title": "How a chain is built, and how it is marked",
+     "html": "<p>The question gives several numbers and asks for a quantity that no single equation on the sheet links to them. Work backwards from what is wanted: which equation has it in? What else does that equation need? Which equation gives you that?</p><table class='tbl'><tr><th>Chain</th><th>Given</th><th>Step 1</th><th>Step 2</th><th>Step 3</th></tr><tr><td><b>Moment to energy</b></td><td>a moment, a distance from the pivot, an extension</td><td>$M = F\\,d$ gives the force on the spring</td><td>$F = k\\,e$ gives the spring constant</td><td>$E_e = \\tfrac{1}{2}\\,k\\,e^2$ gives the energy stored</td></tr><tr><td><b>Force to density</b> (Higher tier)</td><td>a force on a surface, its length and width, its depth, $g$</td><td>area = length × width</td><td>$p = \\dfrac{F}{A}$ gives the pressure</td><td>$p = h\\,\\rho\\,g$ gives the density (or the depth)</td></tr></table><p><b>Marking.</b> AQA's mark schemes for two questions like these gave one mark for each line: a substitution, a rearrangement or an evaluated answer, six in all. A value that was calculated wrongly in one line could still be used correctly in the next line for that line's mark. In one of them the correct final answer on its own scored all six. So write each line down. If you slip early on, the later lines can still score.</p><p><b>Units.</b> Distances and extensions in metres, areas in m², pressures in pascals. When a question says \"Give the unit\" for a pressure, write <b>Pa</b> with a capital P; an AQA mark scheme accepted Pa, pascals or N/m² and did not accept \"pa\".</p><p>The single steps are in <a href='#aqa-forces/moment-nn'>Moment of a force: the turning effect</a>, <a href='#aqa-forces/hooke-nn'>Hooke's law</a>, <a href='#aqa-forces/energy-stored'>The energy stored in a stretched spring</a>, <a href='#aqa-forces/pressure-nn'>Pressure: force per unit area</a> and <a href='#aqa-forces/liquid-pressure'>The liquid-column equation</a>.</p>"
+    },
+    {
+     "kind": "worked",
+     "title": "Moment → force → spring constant → energy",
+     "question": "A garage door is held open in a balanced horizontal position by a spring. The moment caused by the weight of the door about the hinge is 540 N m. The spring pulls on the door at a perpendicular distance of 0.20 m from the hinge, and is stretched by 0.150 m. Calculate the elastic potential energy stored in the spring. (6 marks)",
+     "steps": [
+      "<b>Plan.</b> The door is balanced, so the moment of the spring's force about the hinge equals the moment of the weight, 540 N m. That gives the force. The force and the extension give $k$. Then $k$ and the extension give $E_e$.",
+      "$M = F\\,d$: $540 = F \\times 0.20$",
+      "$F = \\dfrac{540}{0.20} = 2700$ N",
+      "$F = k\\,e$: $2700 = k \\times 0.150$",
+      "$k = \\dfrac{2700}{0.150} = 18\\,000$ N/m",
+      "$E_e = \\tfrac{1}{2}\\,k\\,e^2 = \\tfrac{1}{2} \\times 18\\,000 \\times 0.150^2$",
+      "$E_e = 202.5$ J"
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Chained calculations",
+     "questions": [
+      {
+       "id": "aq-fo-ch-q1",
+       "type": "choice",
+       "text": "A question gives a moment, a distance from the pivot and the extension of a spring, and asks for the elastic potential energy. Which equation do you use first?",
+       "options": [
+        "$M = F\\,d$",
+        "$F = k\\,e$",
+        "$E_e = \\tfrac{1}{2}\\,k\\,e^2$",
+        "$W = F\\,s$"
+       ],
+       "correct": 0,
+       "explain": "The energy equation needs $k$, and $F = k\\,e$ needs the force. The only given values that lead to a force are the moment and the distance, so $M = F\\,d$ comes first.",
+       "tags": [
+        "P"
+       ]
+      },
+      {
+       "id": "aq-fo-ch-q2",
+       "type": "group",
+       "text": "A loading hatch on a lorry is held in a balanced horizontal position by a spring. The moment caused by the weight of the hatch about its hinge is 360 N m. The spring acts at a perpendicular distance of 0.12 m from the hinge and is stretched by 0.080 m.",
+       "parts": [
+        {
+         "id": "aq-fo-ch-q2a",
+         "type": "numeric",
+         "text": "Calculate the force exerted by the spring on the hatch.",
+         "answer": {
+          "value": 3000,
+          "unit": "N"
+         },
+         "hint": "The spring's moment about the hinge equals the moment of the weight.",
+         "walkthrough": [
+          "$M = F\\,d$: $360 = F \\times 0.12$",
+          "$F = \\dfrac{360}{0.12} = 3000$ N"
+         ],
+         "label": "a"
+        },
+        {
+         "id": "aq-fo-ch-q2b",
+         "type": "numeric",
+         "text": "Calculate the spring constant of the spring.",
+         "answer": {
+          "value": 37500,
+          "unit": "N/m"
+         },
+         "hint": "Use your force from part (a) and the extension.",
+         "walkthrough": [
+          "$F = k\\,e$: $3000 = k \\times 0.080$",
+          "$k = \\dfrac{3000}{0.080} = 37\\,500$ N/m"
+         ],
+         "label": "b"
+        },
+        {
+         "id": "aq-fo-ch-q2c",
+         "type": "numeric",
+         "text": "Calculate the elastic potential energy stored in the spring.",
+         "answer": {
+          "value": 120,
+          "unit": "J"
+         },
+         "hint": "Square the extension only.",
+         "walkthrough": [
+          "$E_e = \\tfrac{1}{2}\\,k\\,e^2 = \\tfrac{1}{2} \\times 37\\,500 \\times 0.080^2$",
+          "$E_e = 120$ J"
+         ],
+         "label": "c"
+        }
+       ],
+       "tags": [
+        "P"
+       ]
+      },
+      {
+       "id": "aq-fo-ch-q3",
+       "type": "numeric",
+       "text": "A drawbridge is held in a balanced horizontal position by a spring. The moment caused by the weight of the drawbridge about its hinge is 450 N m. The spring acts at a perpendicular distance of 0.25 m from the hinge and is stretched by 0.20 m. Calculate the elastic potential energy stored in the spring.",
+       "answer": {
+        "value": 180,
+        "unit": "J"
+       },
+       "hint": "Moment → force → spring constant → energy.",
+       "walkthrough": [
+        "$M = F\\,d$: $450 = F \\times 0.25$, so $F = 1800$ N.",
+        "$F = k\\,e$: $1800 = k \\times 0.20$, so $k = 9000$ N/m.",
+        "$E_e = \\tfrac{1}{2}\\,k\\,e^2 = \\tfrac{1}{2} \\times 9000 \\times 0.20^2 = 180$ J."
+       ],
+       "tags": [
+        "P"
+       ]
+      },
+      {
+       "id": "aq-fo-ch-q4",
+       "type": "numeric",
+       "text": "A flat steel plate lies on the bottom of a tank of oil. The top surface of the plate is 0.30 m long and 0.20 m wide, and is 1.5 m below the surface of the oil. The force on the top surface of the plate due to the weight of the oil is 705.6 N. Gravitational field strength = 9.8 N/kg. Calculate the density of the oil.",
+       "answer": {
+        "value": 800,
+        "unit": "kg/m³",
+        "tolerance": 0.01
+       },
+       "hint": "Area → pressure → density.",
+       "walkthrough": [
+        "$A = 0.30 \\times 0.20 = 0.06$ m²",
+        "$p = \\dfrac{F}{A} = \\dfrac{705.6}{0.06}$",
+        "$p = 11\\,760$ Pa",
+        "$p = h\\,\\rho\\,g$: $11\\,760 = 1.5 \\times \\rho \\times 9.8$",
+        "$\\rho = \\dfrac{11\\,760}{1.5 \\times 9.8}$",
+        "$\\rho = 800$ kg/m³"
+       ],
+       "tags": [
+        "H",
+        "P"
+       ]
+      },
+      {
+       "id": "aq-fo-ch-q5",
+       "type": "numeric",
+       "text": "A hatch on the top of a submarine is 0.50 m long and 0.40 m wide. The force on the hatch due to the weight of the sea water above it is 24 108 N. Density of sea water = 1025 kg/m³. Gravitational field strength = 9.8 N/kg. Calculate the depth of the hatch below the surface of the sea.",
+       "answer": {
+        "value": 12,
+        "unit": "m",
+        "tolerance": 0.01
+       },
+       "hint": "Area → pressure → depth.",
+       "walkthrough": [
+        "$A = 0.50 \\times 0.40 = 0.2$ m²",
+        "$p = \\dfrac{F}{A} = \\dfrac{24\\,108}{0.2} = 120\\,540$ Pa",
+        "$p = h\\,\\rho\\,g$: $120\\,540 = h \\times 1025 \\times 9.8$",
+        "$h = \\dfrac{120\\,540}{1025 \\times 9.8} = 12$ m"
+       ],
+       "tags": [
+        "H",
+        "P"
+       ]
+      },
+      {
+       "id": "aq-fo-ch-q6",
+       "type": "numeric",
+       "text": "A diving brick lies with its top surface 2 m below the surface of a pool. The force on its top surface due to the weight of the water is 470 N. The brick is moved to a deeper part of the same pool, where its top surface is 9 m below the surface. Determine the force on the top surface of the brick due to the weight of the water at the new depth. Give your answer to 3 significant figures.",
+       "answer": {
+        "value": 2120,
+        "unit": "N"
+       },
+       "hint": "What stays the same when the brick is moved? What does that leave the force depending on?",
+       "walkthrough": [
+        "$F = p\\,A$ and $p = h\\,\\rho\\,g$, so $F = h\\,\\rho\\,g\\,A$. With $\\rho$, $g$ and $A$ unchanged, $F$ is directly proportional to $h$.",
+        "$F = 470 \\times \\dfrac{9}{2} = 2115$ N",
+        "To 3 significant figures: $F = 2120$ N. (The long way round is to find the density from the first depth and use it at the second. It gives the same answer.)"
+       ],
+       "tags": [
+        "H",
+        "P"
+       ]
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "Plan a chain: list what is given, what is wanted, and the equation that joins each pair",
+    "Go from a moment to a force, to a spring constant, to the elastic potential energy",
+    "Higher tier: go from a force and an area to a pressure, and from the pressure to a density or a depth",
+    "Set out one line for each substitution, rearrangement and answer"
+   ],
+   "blurb": "A 6-mark calculation is two or three ordinary calculations in a row. The answer to one is the starting value of the next, and the question does not tell you where the joins are.",
+   "tags": [
+    "P"
+   ],
+   "subtopic": [
+    "s4",
+    "s5"
+   ]
+  },
+  {
    "from": "motion-and-forces",
    "id": "graphs-hard",
    "spec": "4.5.6.1.4, 4.5.6.1.5",
@@ -2523,6 +3156,460 @@
      "P"
     ]
    }
+  },
+  {
+   "id": "aq-forces-vt-squares",
+   "band": "tricky",
+   "title": "Distance from a curved velocity–time graph: counting squares",
+   "spec": "4.5.6.1.5",
+   "equations": [
+    "\\text{distance} = \\text{number of squares} \\times \\text{value of one square}"
+   ],
+   "parts": [
+    {
+     "kind": "explain",
+     "title": "Three steps, each worth a mark",
+     "html": "<p>The distance travelled is the area under a velocity–time graph (<a href='#aqa-forces/vt-graphs'>Velocity–time graphs</a>). Under a straight line you split the area into rectangles and triangles. Under a <b>curve</b> you count squares.</p><table class='tbl'><tr><th>Step</th><th>What to do</th><th>What to write</th></tr><tr><td>1</td><td>Find what <b>one square</b> is worth: its width in seconds × its height in m/s. Read both from the axis scales.</td><td>\"each square represents $10 \\times 5 = 50$ m\"</td></tr><tr><td>2</td><td><b>Count the squares</b> under the line. Count every whole square. Count a part square if half or more of it is under the line, and leave it out if less than half is.</td><td>\"number of squares below the line = 23\"</td></tr><tr><td>3</td><td><b>Multiply</b> the two.</td><td>\"distance $= 23 \\times 50 = 1150$ m\"</td></tr></table><p>Write all three lines. An AQA mark scheme for a 3-mark question of this kind gave one mark for the number of squares, one for the value of each square and one for the distance. It accepted a count one square either side of its own, because part squares are judged by eye. On the graphs in this section a count two either side is still marked correct.</p><p>Two things go wrong. The first is forgetting step 1 and giving the number of squares as the distance. The second is counting the squares above the line as well as below. A pencil dot in each square as you count it stops you counting one twice.</p><p>The answer is an <b>estimate</b> because the part squares do not fit the curve exactly. Smaller squares give a better estimate, since less of the area is in part squares.</p>"
+    },
+    {
+     "kind": "worked",
+     "title": "A train leaving a station",
+     "question": "The graph shows how the velocity of a train changes during the first 60 s of its journey. Estimate the distance the train travels in the 60 s. Show how you work out your answer. (3 marks)",
+     "steps": [
+      "<b>One square:</b> each square is 10 s wide and 5 m/s tall, so it represents $10 \\times 5 = 50$ m.",
+      "<b>Count:</b> go along the columns from the left, counting whole squares and the part squares that are half or more under the line. Number of squares below the line = <b>23</b>. (A count one or two either side of this is a fair reading of the graph.)",
+      "<b>Distance:</b> $23 \\times 50 = 1150$ m."
+     ],
+     "graph": {
+      "x": {
+       "label": "time in s",
+       "min": 0,
+       "max": 60,
+       "step": 10,
+       "minor": 1
+      },
+      "y": {
+       "label": "velocity in m/s",
+       "min": 0,
+       "max": 30,
+       "step": 5,
+       "minor": 1
+      },
+      "series": [
+       {
+        "kind": "curve",
+        "points": [
+         [
+          0.0,
+          0.0
+         ],
+         [
+          4.0,
+          5.8518
+         ],
+         [
+          8.0,
+          10.3338
+         ],
+         [
+          12.0,
+          13.7668
+         ],
+         [
+          16.0,
+          16.3962
+         ],
+         [
+          20.0,
+          18.4101
+         ],
+         [
+          24.0,
+          19.9526
+         ],
+         [
+          28.0,
+          21.134
+         ],
+         [
+          32.0,
+          22.039
+         ],
+         [
+          36.0,
+          22.7321
+         ],
+         [
+          40.0,
+          23.2629
+         ],
+         [
+          44.0,
+          23.6695
+         ],
+         [
+          48.0,
+          23.9809
+         ],
+         [
+          52.0,
+          24.2195
+         ],
+         [
+          56.0,
+          24.4022
+         ],
+         [
+          60.0,
+          24.5421
+         ]
+        ]
+       }
+      ],
+      "alt": "Velocity–time graph for a train: a curve rising from zero, steep at first and levelling off near 25 m/s by 60 s, on a grid of squares 10 s wide and 5 m/s tall",
+      "shade": [
+       {
+        "series": 0,
+        "from": 0,
+        "to": 60
+       }
+      ]
+     }
+    },
+    {
+     "kind": "practice",
+     "title": "Counting squares",
+     "questions": [
+      {
+       "id": "aq-fo-sq-q1",
+       "type": "choice",
+       "text": "On a velocity–time graph each square is 4 s wide and 5 m/s tall. What does the area of one square represent?",
+       "options": [
+        "A distance of 20 m",
+        "A distance of 9 m",
+        "An acceleration of 1.25 m/s²",
+        "A distance of 0.8 m"
+       ],
+       "correct": 0,
+       "explain": "Area under a velocity–time graph is distance: $4 \\times 5 = 20$ m for each square. Dividing 5 by 4 would give a gradient, which is an acceleration."
+      },
+      {
+       "id": "aq-fo-sq-q2",
+       "type": "group",
+       "text": "The graph shows the velocity of a tram as it slows down over 40 s.",
+       "parts": [
+        {
+         "id": "aq-fo-sq-q2a",
+         "type": "numeric",
+         "text": "Calculate the distance that one square of the grid represents.",
+         "answer": {
+          "value": 10,
+          "unit": "m"
+         },
+         "hint": "Width of a square in seconds × height of a square in m/s.",
+         "walkthrough": [
+          "Each square is 5 s wide and 2 m/s tall.",
+          "$5 \\times 2 = 10$ m."
+         ],
+         "label": "a"
+        },
+        {
+         "id": "aq-fo-sq-q2b",
+         "type": "numeric",
+         "text": "Estimate the distance the tram travels in the 40 s.",
+         "answer": {
+          "value": 230,
+          "unit": "m",
+          "tolerance": 0.1
+         },
+         "hint": "Count the squares under the curve, then multiply by your answer to part (a).",
+         "walkthrough": [
+          "Number of squares below the line = 23 (a count one or two either side is a fair reading).",
+          "Distance $= 23 \\times 10 = 230$ m."
+         ],
+         "label": "b"
+        }
+       ],
+       "graph": {
+        "x": {
+         "label": "time in s",
+         "min": 0,
+         "max": 40,
+         "step": 5,
+         "minor": 1
+        },
+        "y": {
+         "label": "velocity in m/s",
+         "min": 0,
+         "max": 20,
+         "step": 2,
+         "minor": 1
+        },
+        "series": [
+         {
+          "kind": "curve",
+          "points": [
+           [
+            0.0,
+            20.0
+           ],
+           [
+            2.5,
+            16.2387
+           ],
+           [
+            5.0,
+            13.1848
+           ],
+           [
+            7.5,
+            10.7052
+           ],
+           [
+            10.0,
+            8.692
+           ],
+           [
+            12.5,
+            7.0573
+           ],
+           [
+            15.0,
+            5.7301
+           ],
+           [
+            17.5,
+            4.6525
+           ],
+           [
+            20.0,
+            3.7775
+           ],
+           [
+            22.5,
+            3.0671
+           ],
+           [
+            25.0,
+            2.4903
+           ],
+           [
+            27.5,
+            2.022
+           ],
+           [
+            30.0,
+            1.6417
+           ],
+           [
+            32.5,
+            1.333
+           ],
+           [
+            35.0,
+            1.0823
+           ],
+           [
+            37.5,
+            0.8787
+           ],
+           [
+            40.0,
+            0.7135
+           ]
+          ]
+         }
+        ],
+        "alt": "Velocity–time graph for a tram: a curve falling from 20 m/s at 0 s, steep at first and flattening to under 1 m/s by 40 s, on a grid of squares 5 s wide and 2 m/s tall",
+        "shade": [
+         {
+          "series": 0,
+          "from": 0,
+          "to": 40
+         }
+        ]
+       }
+      },
+      {
+       "id": "aq-fo-sq-q3",
+       "type": "group",
+       "text": "The graph shows the velocity of a cyclist who sets off from one set of traffic lights and stops at the next.",
+       "parts": [
+        {
+         "id": "aq-fo-sq-q3a",
+         "type": "numeric",
+         "text": "Estimate the distance between the two sets of traffic lights.",
+         "answer": {
+          "value": 112,
+          "unit": "m",
+          "tolerance": 0.1
+         },
+         "hint": "Find what one square is worth first.",
+         "walkthrough": [
+          "One square represents $2 \\times 2 = 4$ m.",
+          "Number of squares below the line = 28 (a count one or two either side is a fair reading).",
+          "Distance $= 28 \\times 4 = 112$ m."
+         ],
+         "label": "a"
+        },
+        {
+         "id": "aq-fo-sq-q3b",
+         "type": "written",
+         "text": "Explain why your answer is an estimate. (1)",
+         "model": "<ul><li>The line is a curve, so some squares are only <b>partly under the line</b> and have to be <b>judged by eye</b>.</li></ul>",
+         "lines": 2,
+         "label": "b"
+        },
+        {
+         "id": "aq-fo-sq-q3c",
+         "type": "choice",
+         "text": "The same graph is redrawn on a grid with squares 1 s wide and 1 m/s tall. How does this change the estimate?",
+         "options": [
+          "It is likely to be closer to the true distance",
+          "It is likely to be further from the true distance",
+          "It makes the true distance four times larger",
+          "It makes no difference at all"
+         ],
+         "correct": 0,
+         "explain": "With smaller squares, less of the area lies in part squares, so less of it has to be judged by eye. Each small square represents 1 m, and there are about four times as many to count.",
+         "label": "c"
+        }
+       ],
+       "graph": {
+        "x": {
+         "label": "time in s",
+         "min": 0,
+         "max": 20,
+         "step": 2,
+         "minor": 1
+        },
+        "y": {
+         "label": "velocity in m/s",
+         "min": 0,
+         "max": 10,
+         "step": 2,
+         "minor": 1
+        },
+        "series": [
+         {
+          "kind": "curve",
+          "points": [
+           [
+            0.0,
+            0.0
+           ],
+           [
+            1.25,
+            1.7558
+           ],
+           [
+            2.5,
+            3.4442
+           ],
+           [
+            3.75,
+            5.0001
+           ],
+           [
+            5.0,
+            6.364
+           ],
+           [
+            6.25,
+            7.4832
+           ],
+           [
+            7.5,
+            8.3149
+           ],
+           [
+            8.75,
+            8.8271
+           ],
+           [
+            10.0,
+            9.0
+           ],
+           [
+            11.25,
+            8.8271
+           ],
+           [
+            12.5,
+            8.3149
+           ],
+           [
+            13.75,
+            7.4832
+           ],
+           [
+            15.0,
+            6.364
+           ],
+           [
+            16.25,
+            5.0001
+           ],
+           [
+            17.5,
+            3.4442
+           ],
+           [
+            18.75,
+            1.7558
+           ],
+           [
+            20.0,
+            0.0
+           ]
+          ]
+         }
+        ],
+        "alt": "Velocity–time graph for a cyclist: a smooth hump rising from zero to 9 m/s at 10 s and falling back to zero at 20 s, on a grid of squares 2 s wide and 2 m/s tall",
+        "shade": [
+         {
+          "series": 0,
+          "from": 0,
+          "to": 20
+         }
+        ]
+       }
+      },
+      {
+       "id": "aq-fo-sq-q4",
+       "type": "written",
+       "text": "The velocity–time graph for a car is a curve. Describe how to use the graph to estimate the distance the car travels. (3)",
+       "model": "<p><b>3 marks</b> — one mark per row.</p><table class='tbl'><tr><th>Point</th><th>For</th><th>What you need to write</th></tr><tr><td><b>1</b></td><td>Count</td><td><b>Count the squares</b> under the line (counting a part square if half or more of it is under the line).</td></tr><tr><td><b>2</b></td><td>One square</td><td>Work out the <b>distance one square represents</b>: its width in seconds × its height in m/s.</td></tr><tr><td><b>3</b></td><td>Multiply</td><td>Distance = <b>number of squares × value of one square</b>.</td></tr></table>",
+       "lines": 4
+      },
+      {
+       "id": "aq-fo-sq-q5",
+       "type": "choice",
+       "text": "A student counts 18 squares under a velocity–time curve. Each square is 20 s wide and 5 m/s tall. What is the student's estimate of the distance?",
+       "options": [
+        "18 m",
+        "450 m",
+        "1800 m",
+        "72 m"
+       ],
+       "correct": 2,
+       "explain": "One square represents $20 \\times 5 = 100$ m, so 18 squares represent $18 \\times 100 = 1800$ m. The number of squares on its own is not a distance."
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "Work out the distance that one square of a velocity–time graph represents",
+    "Count the squares under a curved line, dealing sensibly with part squares",
+    "Estimate a distance as number of squares × value of one square, and show each step"
+   ],
+   "blurb": "When the line on a velocity–time graph is a curve, the area under it has no simple shape. You count the squares, and the question says \"Estimate\".",
+   "tags": [
+    "H"
+   ],
+   "subtopic": [
+    "s6"
+   ]
   },
   {
    "from": "motion-and-forces",
@@ -2719,6 +3806,208 @@
    ]
   },
   {
+   "id": "aq-forces-rp7-stopwatch",
+   "band": "tricky",
+   "title": "Required practical 7 with a stopwatch and a ruler",
+   "spec": "4.5.6.2.2 · RP 7",
+   "equations": [
+    "\\text{mean velocity} = \\dfrac{s}{t}",
+    "\\text{final velocity} = 2 \\times \\text{mean velocity}",
+    "a = \\dfrac{\\Delta v}{t}",
+    "\\text{uncertainty} = \\pm\\tfrac{1}{2} \\times \\text{range}"
+   ],
+   "parts": [
+    {
+     "kind": "explain",
+     "title": "The force, and what is kept the same",
+     "html": "<p>The method with light gates is in <a href='#aqa-forces/trolley-practical'>Required practical: force, mass and acceleration</a>. This section is the version with a <b>stopwatch</b> and a <b>metre rule</b>, and the short questions that go with it.</p><table class='tbl'><tr><th>Question</th><th>Answer</th></tr><tr><td>What name is given to the force that acts through the string?</td><td><b>Tension</b></td></tr><tr><td>The force is changed. Give one control variable.</td><td>The <b>(combined) mass of the trolley and the mass hanger</b>. An AQA mark scheme also allowed the mass or the weight of the trolley.</td></tr><tr><td>The mass is changed. Give one control variable.</td><td>The force through the string (the weight on the hanger)</td></tr></table>"
+    },
+    {
+     "kind": "explain",
+     "title": "Acceleration from a distance and a time",
+     "html": "<p>The trolley is held still, then released. It moves with a constant acceleration. You measure the <b>distance</b> $s$ it travels along the runway and the <b>time</b> $t$ it takes. Three steps turn these into an acceleration:</p><table class='tbl'><tr><th>Step</th><th>In words</th><th>In symbols</th></tr><tr><td>1</td><td><b>Divide the distance travelled by the time taken</b> to give the <b>mean velocity</b></td><td>mean velocity $= \\dfrac{s}{t}$</td></tr><tr><td>2</td><td><b>Double the mean velocity</b> to give the <b>maximum (final) velocity</b></td><td>$v = 2 \\times \\dfrac{s}{t}$</td></tr><tr><td>3</td><td><b>Divide the change in velocity by the time taken</b> to give the acceleration</td><td>$a = \\dfrac{\\Delta v}{t} = \\dfrac{v - 0}{t}$</td></tr></table><p><b>Why double?</b> The trolley starts from rest and gains velocity at a steady rate, so its mean velocity is half way between zero and its final velocity. The final velocity is twice the mean.</p><p>The mistake to avoid is stopping after step 1 and dividing the mean velocity by the time. That gives half the real acceleration.</p><p>An AQA mark scheme gave one mark for each of the three steps. It allowed \"speed\" for \"velocity\" throughout.</p>"
+    },
+    {
+     "kind": "explain",
+     "title": "Uncertainty, and tilting the runway",
+     "html": "<p><b>Uncertainty.</b> The trolley is released several times with the same force, and the values of acceleration differ a little. The uncertainty is <b>half the range</b>:</p>$$\\text{uncertainty} = \\pm\\,\\dfrac{\\text{largest value} - \\text{smallest value}}{2}$$<p>The answer line reads \"Uncertainty = ± … m/s²\". It has the same unit as the readings.</p><p><b>Raising one end of the runway (Higher tier).</b> Suppose the end the trolley starts from is raised, and the force through the string stays the same. The runway now slopes down towards the pulley. A <b>component of the weight of the trolley acts parallel to the runway</b>, down the slope. This adds to the tension, so the <b>resultant force increases</b> and the <b>acceleration increases</b>.</p><p>An AQA mark scheme also allowed the same answer told with energy: work is done in raising the trolley, so it gains gravitational potential energy, and this is transferred to kinetic energy as the trolley runs down, increasing its final velocity and its acceleration.</p><p>A small tilt is sometimes used on purpose to compensate for friction. That is in <a href='#aqa-forces/trolley-practical-analysis'>Required practical: the analysis</a>.</p>"
+    },
+    {
+     "kind": "worked",
+     "title": "From a ruler and a stopwatch to an acceleration",
+     "question": "A trolley is released from rest. It travels 1.20 m along the runway in 1.5 s with a constant acceleration. (a) Calculate the acceleration. (b) The student repeats the run and calculates three values of acceleration with a larger force: 2.14, 2.22, 2.18 m/s². Calculate the uncertainty in these values.",
+     "steps": [
+      "<b>(a)</b> Mean velocity $= \\dfrac{s}{t} = \\dfrac{1.20}{1.5} = 0.80$ m/s.",
+      "Final velocity $= 2 \\times 0.80 = 1.60$ m/s.",
+      "$a = \\dfrac{\\Delta v}{t} = \\dfrac{1.60 - 0}{1.5} = 1.07$ m/s² (to 3 s.f.).",
+      "<b>(b)</b> Range $= 2.22 - 2.14 = 0.08$ m/s².",
+      "Uncertainty $= \\pm\\,\\dfrac{0.08}{2} = \\pm 0.04$ m/s²."
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "The practical with a stopwatch",
+     "questions": [
+      {
+       "id": "aq-fo-rp-q1",
+       "type": "choice",
+       "text": "A string joins the trolley to the mass hanger. What name is given to the force that acts through the string?",
+       "options": [
+        "Tension",
+        "Upthrust",
+        "Normal contact force",
+        "Air resistance"
+       ],
+       "correct": 0,
+       "explain": "The force in a stretched string, rope or cable is called tension."
+      },
+      {
+       "id": "aq-fo-rp-q2",
+       "type": "choice",
+       "text": "A student investigates how the acceleration of the trolley varies with the resultant force. Which of these should be a control variable?",
+       "options": [
+        "The combined mass of the trolley and the mass hanger",
+        "The acceleration of the trolley",
+        "The force through the string",
+        "The time taken by the trolley"
+       ],
+       "correct": 0,
+       "explain": "The force is the independent variable and the acceleration is the dependent variable. The mass being accelerated must stay the same, which is why masses are moved from the trolley to the hanger."
+      },
+      {
+       "id": "aq-fo-rp-q3",
+       "type": "group",
+       "text": "A trolley is released from rest and travels 0.90 m along a runway in 1.2 s with a constant acceleration.",
+       "parts": [
+        {
+         "id": "aq-fo-rp-q3a",
+         "type": "numeric",
+         "text": "Calculate the mean velocity of the trolley.",
+         "answer": {
+          "value": 0.75,
+          "unit": "m/s"
+         },
+         "hint": "Distance travelled ÷ time taken.",
+         "walkthrough": [
+          "Mean velocity $= \\dfrac{s}{t} = \\dfrac{0.90}{1.2} = 0.75$ m/s."
+         ],
+         "label": "a"
+        },
+        {
+         "id": "aq-fo-rp-q3b",
+         "type": "numeric",
+         "text": "Calculate the velocity of the trolley at the end of the 0.90 m.",
+         "answer": {
+          "value": 1.5,
+          "unit": "m/s"
+         },
+         "hint": "How does the mean velocity compare with the final velocity when the trolley starts from rest?",
+         "walkthrough": [
+          "Final velocity $= 2 \\times 0.75 = 1.5$ m/s."
+         ],
+         "label": "b"
+        },
+        {
+         "id": "aq-fo-rp-q3c",
+         "type": "numeric",
+         "text": "Calculate the acceleration of the trolley.",
+         "answer": {
+          "value": 1.25,
+          "unit": "m/s²"
+         },
+         "hint": "Change in velocity ÷ time taken.",
+         "walkthrough": [
+          "<b>Equation:</b> $a = \\dfrac{\\Delta v}{t}$",
+          "<b>Working:</b> $a = \\dfrac{1.5 - 0}{1.2}$",
+          "<b>Answer:</b> $= 1.25$",
+          "<b>Units:</b> m/s²"
+         ],
+         "label": "c"
+        }
+       ]
+      },
+      {
+       "id": "aq-fo-rp-q4",
+       "type": "written",
+       "text": "A student releases a trolley from rest and records the time it takes to travel a measured distance along the runway. The acceleration is constant. Describe how the acceleration can be calculated from the time taken and the distance travelled. (3)",
+       "model": "<p><b>3 marks</b> — one mark per row.</p><table class='tbl'><tr><th>Point</th><th>For</th><th>What you need to write</th></tr><tr><td><b>1</b></td><td>Mean velocity</td><td><b>Divide the distance travelled by the time taken</b> to give the mean velocity.</td></tr><tr><td><b>2</b></td><td>Final velocity</td><td><b>Double the mean velocity</b> to give the maximum (final) velocity.</td></tr><tr><td><b>3</b></td><td>Acceleration</td><td><b>Divide the change in velocity by the time taken</b> to give the acceleration.</td></tr></table>",
+       "lines": 4
+      },
+      {
+       "id": "aq-fo-rp-q5",
+       "type": "group",
+       "text": "With one force on the hanger, a student releases the trolley three times and calculates these values of acceleration: 1.52, 1.48, 1.58 m/s².",
+       "parts": [
+        {
+         "id": "aq-fo-rp-q5a",
+         "type": "numeric",
+         "text": "Calculate the uncertainty in the values of acceleration. Give the size of the uncertainty, without the ± sign.",
+         "answer": {
+          "value": 0.05,
+          "unit": "m/s²"
+         },
+         "hint": "Half the range.",
+         "walkthrough": [
+          "Range $= 1.58 - 1.48 = 0.10$ m/s².",
+          "Uncertainty $= \\pm\\,\\dfrac{0.10}{2} = \\pm 0.05$ m/s²."
+         ],
+         "label": "a"
+        },
+        {
+         "id": "aq-fo-rp-q5b",
+         "type": "numeric",
+         "text": "Calculate the mean acceleration. Give your answer to 3 significant figures.",
+         "answer": {
+          "value": 1.53,
+          "unit": "m/s²"
+         },
+         "hint": "Add the three values and divide by 3.",
+         "walkthrough": [
+          "Mean $= \\dfrac{1.52 + 1.48 + 1.58}{3} = \\dfrac{4.58}{3}$",
+          "Mean $= 1.53$ m/s² (to 3 s.f.)."
+         ],
+         "label": "b"
+        }
+       ]
+      },
+      {
+       "id": "aq-fo-rp-q6",
+       "type": "written",
+       "text": "The end of the runway that the trolley starts from is raised. The force through the string stays the same. Explain how the acceleration of the trolley is affected. (2)",
+       "model": "<p><b>2 marks</b> — one mark per row.</p><table class='tbl'><tr><th>Point</th><th>For</th><th>What you need to write</th></tr><tr><td><b>1</b></td><td>Component</td><td>A <b>component of the weight of the trolley</b> now acts <b>parallel to the runway</b> (down the slope).</td></tr><tr><td><b>2</b></td><td>Result</td><td>So the <b>resultant force increases</b>, so the <b>acceleration increases</b>.</td></tr></table><ul><li>The same two marks can be told with energy: work is done in raising the trolley, so it gains gravitational potential energy; this is transferred to kinetic energy, increasing the final velocity and the acceleration.</li></ul>",
+       "lines": 3,
+       "tags": [
+        "H"
+       ]
+      },
+      {
+       "id": "aq-fo-rp-q7",
+       "type": "choice",
+       "text": "A trolley starts from rest with a constant acceleration. Its mean velocity over the run is 0.60 m/s. What is its velocity at the end of the run?",
+       "options": [
+        "0.30 m/s",
+        "0.60 m/s",
+        "1.2 m/s",
+        "0.36 m/s"
+       ],
+       "correct": 2,
+       "explain": "Starting from rest with a constant acceleration, the mean velocity is half the final velocity, so the final velocity is $2 \\times 0.60 = 1.2$ m/s."
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "Name the force that acts through the string, and a control variable",
+    "Describe how to calculate the acceleration from the distance travelled and the time taken",
+    "Calculate the uncertainty in repeated values as half the range",
+    "Higher tier: explain how raising one end of the runway changes the acceleration"
+   ],
+   "blurb": "The same trolley and hanging masses, but timed by hand over a measured distance. The questions are short: name the force, find the acceleration, give the uncertainty, and say what tilting the runway does.",
+   "subtopic": [
+    "s6"
+   ]
+  },
+  {
    "from": "motion-and-forces",
    "id": "reaction-time",
    "spec": "4.5.6.3.2",
@@ -2748,6 +4037,263 @@
      "<p>To stop a car, the brakes must transfer all of its kinetic energy <b>to the thermal store of the brakes and the surroundings</b> (by heating). If asked what happens to the KE, name that destination — June 2019 Q1(b): \"must include destination of final energy\"; \"the KE decreases\" on its own does not score.",
      "<p>To stop a car, <b>work is done by the friction force</b> in the brakes. This reduces the car's kinetic energy and increases the <b>internal (thermal) energy of the brakes</b>, so their temperature rises; the energy then spreads to the surroundings. An AQA mark scheme ignored \"friction\" on its own, so say that work is done by it. If asked what happens to the kinetic energy, say where it ends up: an Edexcel mark scheme said the answer \"must include destination of final energy\", so \"the KE decreases\" on its own does not score."
     ]
+   ]
+  },
+  {
+   "id": "aq-forces-braking",
+   "band": "tricky",
+   "title": "Braking: work done, hot brakes and large decelerations",
+   "spec": "4.5.6.3.4",
+   "equations": [
+    "W = F\\,s",
+    "E_k = \\tfrac{1}{2}\\,m\\,v^2",
+    "F = m\\,a"
+   ],
+   "parts": [
+    {
+     "kind": "explain",
+     "title": "Why the brakes get hot",
+     "html": "<p>When the driver presses the brake pedal, a friction force acts between the brakes and the wheel. <b>Work is done by this friction force.</b> The work done reduces the kinetic energy of the vehicle and <b>increases the internal (thermal) energy of the brakes</b>, so the <b>temperature of the brakes increases</b>.</p><p>The answer has two marks and they are the two halves of that sentence. An AQA mark scheme gave one mark for \"work is done due to friction (in the brakes)\" and one for \"an increase in the internal / thermal energy (of the brakes)\". It ignored \"friction\" on its own, so the word friction needs the words <b>work is done</b> beside it.</p><p>The link between this and the braking distance is in <a href='#aqa-forces/braking-v-squared'>Braking distance and speed squared</a>.</p>"
+    },
+    {
+     "kind": "explain",
+     "title": "Speed, braking force and deceleration",
+     "html": "<table class='tbl'><tr><th>Statement</th><th>Reason</th></tr><tr><td>The greater the speed, the greater the braking force needed to stop in a certain distance</td><td>there is more kinetic energy to remove, and work done $= F\\,s$; with $s$ fixed, $F$ must be larger</td></tr><tr><td>The greater the braking force, the greater the deceleration</td><td>$F = m\\,a$: for the same mass, a larger force gives a larger deceleration</td></tr><tr><td>On a velocity–time graph, a steeper line means a larger braking force</td><td>the gradient is the deceleration, and the braking force is proportional to it</td></tr></table><p><b>Large decelerations are dangerous</b> for two reasons the specification names:</p><ul><li>the <b>brakes may overheat</b>: a large braking force does work at a high rate, so the temperature of the brakes rises a long way and they stop working properly;</li><li>the driver may <b>lose control</b> of the vehicle: the tyres cannot provide a friction force that large, so the wheels lock and the vehicle skids.</li></ul><p>A large deceleration also means a large force on the people inside. That part of the story is in <a href='#aqa-forces/force-momentum'>Force = change in momentum ÷ time, and safety features</a> (Higher tier, Physics only).</p><p><b>Two routes to a braking distance.</b> When a question gives the mass, the speed and a constant braking force, you can find the deceleration from $F = m\\,a$ and then use $v^2 - u^2 = 2\\,a\\,s$. Or you can find the kinetic energy and set it equal to the work done, $F\\,s$. Both give the same distance. An AQA mark scheme for a 6-mark question of this kind accepted either route.</p>"
+    },
+    {
+     "kind": "worked",
+     "title": "What the graph says about the braking force",
+     "question": "The graph shows the velocity of a tram of mass 40 000 kg as it brakes. (a) Explain what happens to the braking force as the tram slows down. Use information from the graph. (3 marks) (b) Determine the maximum deceleration of the tram. (3 marks) (c) Calculate the braking force during the first 20 s.",
+     "steps": [
+      "<b>(a)</b> The <b>gradient is less after 20 s</b> (the line is less steep once the velocity has fallen to 12 m/s)…",
+      "…so the <b>deceleration is smaller</b>…",
+      "…so the <b>braking force is smaller</b>. Each link starts with \"so\": gradient, then deceleration, then force.",
+      "<b>(b)</b> The maximum deceleration is on the <b>steepest section</b>, from 0 s to 20 s. Gradient $= \\dfrac{24 - 12}{20 - 0} = 0.6$ m/s². (After 20 s it is $\\dfrac{12 - 0}{60 - 20} = 0.3$ m/s².)",
+      "<b>(c)</b> $F = m\\,a = 40\\,000 \\times 0.6 = 24\\,000$ N. After 20 s the force is half of this, $12\\,000$ N."
+     ],
+     "graph": {
+      "x": {
+       "label": "time in s",
+       "min": 0,
+       "max": 60,
+       "step": 10
+      },
+      "y": {
+       "label": "velocity in m/s",
+       "min": 0,
+       "max": 24,
+       "step": 4
+      },
+      "series": [
+       {
+        "kind": "line",
+        "points": [
+         [
+          0,
+          24
+         ],
+         [
+          20,
+          12
+         ],
+         [
+          60,
+          0
+         ]
+        ]
+       }
+      ],
+      "alt": "Velocity–time graph for a tram: a straight line from 24 m/s at 0 s down to 12 m/s at 20 s, then a less steep straight line down to zero at 60 s"
+     }
+    },
+    {
+     "kind": "practice",
+     "title": "Braking",
+     "questions": [
+      {
+       "id": "aq-fo-br-q1",
+       "type": "written",
+       "text": "Explain why the temperature of a car's brakes increases as they are used. (2)",
+       "model": "<p><b>2 marks</b> — one mark per row.</p><table class='tbl'><tr><th>Point</th><th>For</th><th>What you need to write</th></tr><tr><td><b>1</b></td><td>Work</td><td><b>Work is done</b> by the friction force in the brakes. (\"Friction\" on its own does not say this.)</td></tr><tr><td><b>2</b></td><td>Energy</td><td>This causes an <b>increase in the internal (thermal) energy</b> of the brakes, so their temperature increases.</td></tr></table>",
+       "lines": 3
+      },
+      {
+       "id": "aq-fo-br-q2",
+       "type": "choice",
+       "text": "A van is travelling faster than usual. The driver must stop in the same distance as usual. What must be true of the braking force?",
+       "options": [
+        "It must be greater",
+        "It must be smaller",
+        "It can be the same",
+        "It must be zero"
+       ],
+       "correct": 0,
+       "explain": "At a greater speed the van has more kinetic energy. The brakes must do more work over the same distance, and work done $= F\\,s$, so the braking force must be greater."
+      },
+      {
+       "id": "aq-fo-br-q3",
+       "type": "written",
+       "text": "A driver brakes very hard on a motorway. Explain two dangers of the large deceleration. (2)",
+       "model": "<ul><li>The braking force is large, so the <b>brakes may overheat</b> (a lot of work is done by friction in a short time).</li><li>The driver may <b>lose control</b> of the car, for example the wheels lock and the car skids.</li></ul>",
+       "lines": 3
+      },
+      {
+       "id": "aq-fo-br-q4",
+       "type": "group",
+       "text": "The graph shows the velocity of a lorry of mass 12 000 kg as it brakes.",
+       "parts": [
+        {
+         "id": "aq-fo-br-q4a",
+         "type": "choice",
+         "text": "During which part of the journey is the braking force larger?",
+         "options": [
+          "From 0 s to 40 s",
+          "From 40 s to 60 s",
+          "It is the same throughout",
+          "It is zero throughout"
+         ],
+         "correct": 1,
+         "explain": "The line is steeper from 40 s to 60 s, so the deceleration is larger there, so the braking force is larger.",
+         "label": "a"
+        },
+        {
+         "id": "aq-fo-br-q4b",
+         "type": "numeric",
+         "text": "Determine the maximum deceleration of the lorry.",
+         "answer": {
+          "value": 1,
+          "unit": "m/s²"
+         },
+         "hint": "Use the steepest section of the line.",
+         "walkthrough": [
+          "The steepest section is from 40 s to 60 s.",
+          "Gradient $= \\dfrac{20 - 0}{60 - 40} = \\dfrac{20}{20}$",
+          "Deceleration $= 1$ m/s². (From 0 s to 40 s it is only $0.25$ m/s².)"
+         ],
+         "label": "b"
+        },
+        {
+         "id": "aq-fo-br-q4c",
+         "type": "numeric",
+         "text": "Calculate the braking force on the lorry during this part of the journey.",
+         "answer": {
+          "value": 12000,
+          "unit": "N"
+         },
+         "hint": "Force = mass × deceleration.",
+         "walkthrough": [
+          "<b>Equation:</b> $F = m\\,a$",
+          "<b>Working:</b> $F = 12\\,000 \\times 1$",
+          "<b>Answer:</b> $= 12\\,000$",
+          "<b>Units:</b> N"
+         ],
+         "label": "c"
+        },
+        {
+         "id": "aq-fo-br-q4d",
+         "type": "written",
+         "text": "Explain what happens to the braking force at 40 s. Use information from the graph. (3)",
+         "model": "<p><b>3 marks</b> — one mark per row.</p><table class='tbl'><tr><th>Point</th><th>For</th><th>What you need to write</th></tr><tr><td><b>1</b></td><td>Gradient</td><td>The <b>gradient is greater after 40 s</b> (the line is steeper).</td></tr><tr><td><b>2</b></td><td>Deceleration</td><td>So the <b>deceleration is greater</b>.</td></tr><tr><td><b>3</b></td><td>Force</td><td>So the <b>braking force is greater</b>.</td></tr></table>",
+         "lines": 3,
+         "label": "d"
+        }
+       ],
+       "graph": {
+        "x": {
+         "label": "time in s",
+         "min": 0,
+         "max": 60,
+         "step": 10
+        },
+        "y": {
+         "label": "velocity in m/s",
+         "min": 0,
+         "max": 30,
+         "step": 5
+        },
+        "series": [
+         {
+          "kind": "line",
+          "points": [
+           [
+            0,
+            30
+           ],
+           [
+            40,
+            20
+           ],
+           [
+            60,
+            0
+           ]
+          ]
+         }
+        ],
+        "alt": "Velocity–time graph for a lorry: a straight line from 30 m/s at 0 s down to 20 m/s at 40 s, then a steeper straight line down to zero at 60 s"
+       }
+      },
+      {
+       "id": "aq-fo-br-q5",
+       "type": "numeric",
+       "text": "A train of mass 180 000 kg travels at 40 m/s. A constant braking force of 240 000 N stops the train. Calculate the distance the train travels while the braking force is applied.",
+       "answer": {
+        "value": 600,
+        "unit": "m"
+       },
+       "hint": "Either find the deceleration and use $v^2 - u^2 = 2as$, or set the kinetic energy equal to the work done.",
+       "walkthrough": [
+        "<b>Route 1.</b> $F = m\\,a$: $240\\,000 = 180\\,000 \\times a$, so $a = 1.33$ m/s² (to 3 s.f.; keep the unrounded value).",
+        "$v^2 - u^2 = 2\\,a\\,s$: $0^2 - 40^2 = 2 \\times (-1.333) \\times s$, so $s = \\dfrac{1600}{2 \\times 1.333} = 600$ m.",
+        "<b>Route 2.</b> $E_k = \\tfrac{1}{2}\\,m\\,v^2 = \\tfrac{1}{2} \\times 180\\,000 \\times 40^2 = 144\\,000\\,000$ J.",
+        "Work done by the brakes $= E_k$: $144\\,000\\,000 = 240\\,000 \\times s$, so $s = 600$ m. The two routes agree."
+       ]
+      },
+      {
+       "id": "aq-fo-br-q6",
+       "type": "numeric",
+       "text": "Estimate the braking force needed to stop a family car travelling at motorway speed in a distance of 75 m. Use these typical values: mass of the car 1500 kg, motorway speed 30 m/s.",
+       "answer": {
+        "value": 9000,
+        "unit": "N"
+       },
+       "hint": "The work done by the brakes is equal to the kinetic energy of the car.",
+       "walkthrough": [
+        "$E_k = \\tfrac{1}{2}\\,m\\,v^2 = \\tfrac{1}{2} \\times 1500 \\times 30^2 = 675\\,000$ J.",
+        "Work done $= F\\,s$: $675\\,000 = F \\times 75$",
+        "$F = \\dfrac{675\\,000}{75} = 9000$ N.",
+        "That is more than half the weight of the car, which is about 15 000 N. An estimate is given to 1 or 2 significant figures."
+       ],
+       "tags": [
+        "H"
+       ]
+      },
+      {
+       "id": "aq-fo-br-q7",
+       "type": "choice",
+       "text": "A car skids when the driver brakes too hard. Which statement explains this danger of a large deceleration?",
+       "options": [
+        "The driver may lose control of the car",
+        "The mass of the car increases",
+        "The thinking distance increases",
+        "The kinetic energy of the car increases"
+       ],
+       "correct": 0,
+       "explain": "A large deceleration needs a large braking force. If the tyres cannot grip the road with a force that large, the wheels lock, the car skids and the driver cannot steer it. The other danger is that the brakes overheat."
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "Explain why the temperature of the brakes increases, starting from the work done",
+    "Link the gradient of a velocity–time graph to the deceleration and then to the braking force",
+    "Explain the dangers of large decelerations",
+    "Calculate a braking distance or braking force by either route",
+    "Higher tier: estimate the braking force on a road vehicle from typical values"
+   ],
+   "blurb": "Three answers that are marked on particular words: why brakes get hot, what a velocity–time graph says about the braking force, and why braking very hard is dangerous.",
+   "subtopic": [
+    "s6"
    ]
   },
   {
@@ -2897,6 +4443,188 @@
    "id": "s7",
    "label": "4.5.7",
    "title": "Momentum (Higher tier only)"
+  }
+ ],
+ "facts": [
+  {
+   "q": "What is meant by the centre of mass of an object?",
+   "a": "The point at which the weight of the object may be considered to act.",
+   "section": "aq-forces-centre-of-mass"
+  },
+  {
+   "q": "Where is the centre of mass of a uniform beam?",
+   "a": "At the middle of its length.",
+   "section": "aq-forces-centre-of-mass"
+  },
+  {
+   "q": "What is weight measured with?",
+   "a": "A calibrated spring-balance (a newtonmeter).",
+   "section": "aq-forces-centre-of-mass"
+  },
+  {
+   "q": "A newtonmeter spring deforms elastically. Why does that matter?",
+   "a": "It returns to its original length when the force is removed, so the pointer goes back to zero.",
+   "section": "aq-forces-centre-of-mass"
+  },
+  {
+   "q": "Why does a newtonmeter have a linear (evenly spaced) scale?",
+   "a": "The extension of its spring is directly proportional to the force on it.",
+   "section": "aq-forces-centre-of-mass"
+  },
+  {
+   "q": "A balance reads in grams. What must you do before using $W = mg$?",
+   "a": "Change the reading to kilograms (divide by 1000), and use the value of $g$ given in the question.",
+   "section": "aq-forces-centre-of-mass"
+  },
+  {
+   "q": "What is inertia? (Higher)",
+   "a": "The tendency of an object to continue in its state of rest or of uniform motion.",
+   "section": "aq-forces-inertia"
+  },
+  {
+   "q": "Which has more inertia: a 2 kg mass at rest or a 1 kg mass moving fast? (Higher)",
+   "a": "The 2 kg mass. Inertia depends on mass, not on speed.",
+   "section": "aq-forces-inertia"
+  },
+  {
+   "q": "Is inertia a force? (Higher)",
+   "a": "No. It is the tendency of an object to keep its velocity; a resultant force is needed to change that velocity.",
+   "section": "aq-forces-inertia"
+  },
+  {
+   "q": "A bus brakes and a standing passenger lurches forwards. Why? (Higher)",
+   "a": "The passenger tends to continue at the velocity she had (inertia); the braking force acts on the bus, not on her.",
+   "section": "aq-forces-inertia"
+  },
+  {
+   "q": "Why does the temperature of the brakes increase when a car brakes?",
+   "a": "Work is done by the friction force in the brakes, which increases the internal (thermal) energy of the brakes.",
+   "section": "aq-forces-braking"
+  },
+  {
+   "q": "\"The brakes get hot because of friction.\" What is missing?",
+   "a": "That work is done by the friction force. Friction on its own does not explain the energy transfer.",
+   "section": "aq-forces-braking"
+  },
+  {
+   "q": "Name two dangers of a large deceleration.",
+   "a": "The brakes may overheat, and the driver may lose control of the vehicle (it skids).",
+   "section": "aq-forces-braking"
+  },
+  {
+   "q": "On a velocity–time graph the line gets less steep while a train brakes. What has happened to the braking force?",
+   "a": "It is smaller: a smaller gradient means a smaller deceleration, so a smaller braking force.",
+   "section": "aq-forces-braking"
+  },
+  {
+   "q": "A vehicle goes faster. What happens to the braking force needed to stop it in the same distance?",
+   "a": "It is greater: there is more kinetic energy to remove and work done $= F\\,s$.",
+   "section": "aq-forces-braking"
+  },
+  {
+   "q": "Which two routes give a braking distance from mass, speed and braking force?",
+   "a": "$F = m\\,a$ then $v^2 - u^2 = 2\\,a\\,s$; or kinetic energy = work done, $\\tfrac{1}{2}\\,m\\,v^2 = F\\,s$.",
+   "section": "aq-forces-braking"
+  },
+  {
+   "q": "How do you find a distance from a curved velocity–time graph? (Higher)",
+   "a": "Count the squares under the line, then multiply by the distance one square represents.",
+   "section": "aq-forces-vt-squares"
+  },
+  {
+   "q": "How do you find what one square of a velocity–time graph represents? (Higher)",
+   "a": "Its width in seconds × its height in m/s. The answer is a distance in metres.",
+   "section": "aq-forces-vt-squares"
+  },
+  {
+   "q": "When counting squares, what do you do with a part square? (Higher)",
+   "a": "Count it if half or more of it is under the line; leave it out if less than half is.",
+   "section": "aq-forces-vt-squares"
+  },
+  {
+   "q": "A question on a curved velocity–time graph says \"Estimate the distance\". What method does it want? (Higher)",
+   "a": "Counting squares under the line, with the working shown: number of squares, value of one square, distance.",
+   "section": "aq-forces-vt-squares"
+  },
+  {
+   "q": "In the trolley practical, what name is given to the force that acts through the string?",
+   "a": "Tension.",
+   "section": "aq-forces-rp7-stopwatch"
+  },
+  {
+   "q": "Trolley practical, force is varied: name a control variable.",
+   "a": "The combined mass of the trolley and the mass hanger.",
+   "section": "aq-forces-rp7-stopwatch"
+  },
+  {
+   "q": "A trolley starts from rest. How do you get its acceleration from the distance and the time?",
+   "a": "Distance ÷ time gives the mean velocity; double it for the final velocity; divide that change in velocity by the time.",
+   "section": "aq-forces-rp7-stopwatch"
+  },
+  {
+   "q": "Why is the final velocity twice the mean velocity for a trolley released from rest?",
+   "a": "With a constant acceleration from rest, the mean velocity is half way between zero and the final velocity.",
+   "section": "aq-forces-rp7-stopwatch"
+  },
+  {
+   "q": "How do you calculate the uncertainty in a set of repeated values?",
+   "a": "Half the range: (largest − smallest) ÷ 2, written with a ± sign and the unit.",
+   "section": "aq-forces-rp7-stopwatch"
+  },
+  {
+   "q": "The starting end of the runway is raised. Why does the trolley's acceleration increase? (Higher)",
+   "a": "A component of the trolley's weight acts parallel to the runway, so the resultant force increases.",
+   "section": "aq-forces-rp7-stopwatch"
+  },
+  {
+   "q": "Name the three forces on an object resting on the bottom of a liquid. (Higher, Physics only)",
+   "a": "Weight downwards; upthrust and the normal contact force upwards.",
+   "section": "aq-forces-resting-on-bottom"
+  },
+  {
+   "q": "How are the three forces on an object resting on the bottom of a liquid related? (Higher, Physics only)",
+   "a": "Weight = upthrust + normal contact force, so the resultant force is zero.",
+   "section": "aq-forces-resting-on-bottom"
+  },
+  {
+   "q": "Does upthrust still act on an object that has sunk to the bottom? (Higher, Physics only)",
+   "a": "Yes. The object is still in the liquid; the upthrust is just smaller than its weight.",
+   "section": "aq-forces-resting-on-bottom"
+  },
+  {
+   "q": "A liquid is poured into tubes of different shapes joined at the bottom. Where does it settle? (Higher, Physics only)",
+   "a": "At the same height in every tube.",
+   "section": "aq-forces-resting-on-bottom"
+  },
+  {
+   "q": "Why is a liquid at the same level in connected tubes of different width? (Higher, Physics only)",
+   "a": "The pressure depends on the depth ($p = h\\,\\rho\\,g$), not on the width, and the pressures where the tubes join must be equal.",
+   "section": "aq-forces-resting-on-bottom"
+  },
+  {
+   "q": "A question gives a moment, a distance and a spring's extension and asks for the energy stored. What is the chain? (Physics only)",
+   "a": "$M = F\\,d$ for the force, $F = k\\,e$ for the spring constant, then $E_e = \\tfrac{1}{2}\\,k\\,e^2$.",
+   "section": "aq-forces-chained-calculations"
+  },
+  {
+   "q": "A question gives the force on a surface in a liquid, the surface's size and its depth, and asks for the density. What is the chain? (Higher, Physics only)",
+   "a": "Area = length × width, $p = \\dfrac{F}{A}$ for the pressure, then $p = h\\,\\rho\\,g$ rearranged for the density.",
+   "section": "aq-forces-chained-calculations"
+  },
+  {
+   "q": "Why write every line of a 6-mark calculation? (Physics only)",
+   "a": "Each substitution, rearrangement and answer is marked on its own line, and a wrong value used correctly in the next line can still score.",
+   "section": "aq-forces-chained-calculations"
+  },
+  {
+   "q": "How do you write the unit of pressure? (Physics only)",
+   "a": "Pa, with a capital P (or pascals, or N/m²).",
+   "section": "aq-forces-chained-calculations"
+  },
+  {
+   "q": "The same surface is moved deeper in the same liquid. How does the force on it from the liquid change? (Higher, Physics only)",
+   "a": "It is directly proportional to the depth: three times the depth gives three times the force.",
+   "section": "aq-forces-chained-calculations"
   }
  ]
 }

@@ -14,8 +14,8 @@
   "Do the practice questions <b>before</b> opening the hint or walkthrough. Write every calculation in EWAU layout on paper first, then type the answer to check it.",
   "For \"explain\" and \"state what is meant by\" questions, write your answer in full sentences, then compare it with the model answer word by word.",
   "Fill in the traffic-light self-check at the end of each section. Anything red or amber is what to revise next.",
-  "These sections are shared with the Edexcel course. Where a section says what a mark scheme or an examiners' report said and does not name the exam board, it is an <b>Edexcel</b> one. Where AQA's mark schemes word a mark differently, the section says so and names AQA.",
-  "Some symbols differ from the AQA equation sheet: these pages write distance and extension as $x$ where AQA writes $s$ and $e$.",
+  "Most sections are shared with the Edexcel course; some were written for AQA alone, from AQA's own papers. Where a section says what a mark scheme or an examiners' report said and does not name the exam board, it is an <b>Edexcel</b> one. Where AQA's mark schemes word a mark differently, the section says so and names AQA.",
+  "Some symbols differ from the AQA equation sheet: the shared sections write distance and extension as $x$ where AQA writes $s$ and $e$. The sections written for AQA use AQA's symbols, and $g = 9.8$ N/kg.",
   "These questions use $g = 10$ N/kg. AQA papers give the value in the question, usually 9.8 N/kg: in the exam, use the value the question gives."
  ],
  "bands": [
@@ -1380,6 +1380,249 @@
    ]
   },
   {
+   "id": "aq-energy-resources-compare",
+   "band": "nn",
+   "title": "Comparing energy resources",
+   "spec": "4.1.3",
+   "equations": [],
+   "parts": [
+    {
+     "kind": "explain",
+     "title": "Three uses",
+     "html": "<p>The list of resources, and which are renewable, is in <a href='#aqa-energy/resources'>Energy resources</a>. This section is about comparing them. Start with what the energy is wanted for.</p><table class='tbl'><tr><th>Use</th><th>Resources used for it</th><th>What to notice</th></tr><tr><td><b>Transport</b></td><td>Oil (as petrol, diesel and aircraft fuel); bio-fuel; electricity from any resource (trains, electric cars)</td><td>A vehicle has to carry its energy store with it. A liquid fuel stores far more energy in each kilogram than a battery does, and a tank is refilled in minutes.</td></tr><tr><td><b>Electricity generation</b></td><td>All nine: fossil fuels, nuclear fuel, bio-fuel, wind, hydroelectricity, geothermal, the tides, the Sun, water waves</td><td>Electricity is needed every second of the day, so the questions here are about reliability and about what generating it does to the environment.</td></tr><tr><td><b>Heating</b></td><td>Gas, oil and coal (burned in boilers and fires); bio-fuel (wood); geothermal (hot water from underground); the Sun (solar water heating); electricity</td><td>Burning a fuel in a boiler heats the building directly. Geothermal and solar heating need no fuel at all.</td></tr></table><p>You do not have to describe how a power station generates electricity. You do have to say why one resource suits a use better than another.</p>"
+    },
+    {
+     "kind": "explain",
+     "title": "Reliability",
+     "html": "<p>A <b>reliable</b> resource supplies energy whenever it is needed. An unreliable one has an output that changes with something nobody controls. When you say a resource is unreliable, say what its output <b>depends on</b>.</p><table class='tbl'><tr><th>How reliable?</th><th>Resources</th><th>The reason to give</th></tr><tr><td><b>Reliable</b>: available whenever it is needed</td><td>Fossil fuels, nuclear fuel, bio-fuel, geothermal</td><td>The fuel is stored and can be used at any time (the rocks underground are always hot). The output does not depend on the weather.</td></tr><tr><td><b>Predictable</b>, but it varies</td><td>The tides</td><td>The times of the tides are known years ahead, but the output rises and falls every day.</td></tr><tr><td><b>Depends on the weather or the season</b></td><td>Wind, the Sun, water waves, hydroelectricity</td><td>Wind: depends on the wind speed. The Sun: depends on the light intensity, and there is nothing at night. Water waves: depend on the wind at sea. Hydroelectricity: a generator on a river without a large reservoir depends on rainfall, so its output can be lower in a dry season. (A dam with a large reservoir stores water and can release it when it is needed.)</td></tr></table><p><b>Two resources together are more reliable than one.</b> If one has its lowest output at the time of year when the other has its highest, the total varies less. An AQA question gave a graph of a hydroelectric generator's power output over a year and asked why adding a solar power system made a village's supply more reliable. The mark scheme gave one mark for saying that in the summer the power output from the hydroelectric generator is lower but the solar power output would be greater, and one for <b>so there is less variation in the total power output</b>.</p><p><b>Storing energy</b> also helps. A battery charged when the output is high can supply energy when the output is low or when demand suddenly rises.</p>"
+    },
+    {
+     "kind": "explain",
+     "title": "Environmental impact",
+     "html": "<p>Name <b>what is released</b> and <b>the effect it has</b>. \"It pollutes\" and \"it is bad for the environment\" say neither.</p><table class='tbl'><tr><th>Resource</th><th>What its use does to the environment</th></tr><tr><td>Coal, oil, gas</td><td>Burning them releases <b>carbon dioxide</b>, which causes <b>global warming</b>. Coal also releases <b>sulfur dioxide</b>, which causes <b>acid rain</b>, and <b>particulates</b>, which cause <b>global dimming</b>. Coal leaves solid waste (ash), and mining damages the land. Gas releases less carbon dioxide than coal, no sulfur dioxide and no particulates.</td></tr><tr><td>Nuclear fuel</td><td><b>No carbon dioxide is emitted</b> to produce the electricity, so it does not cause global warming. It leaves <b>radioactive waste</b> that has to be stored safely for a very long time.</td></tr><tr><td>Bio-fuel</td><td>Carbon dioxide is released when it burns, but the crops took in carbon dioxide as they grew. Large areas of land are needed to grow the crops.</td></tr><tr><td>Wind</td><td>No carbon dioxide emitted while generating. Turbines are noisy for people nearby and change the look of the landscape.</td></tr><tr><td>Hydroelectricity</td><td>No carbon dioxide emitted while generating. Building the dam floods a valley and destroys habitats.</td></tr><tr><td>The tides</td><td>No carbon dioxide emitted while generating. A barrage across an estuary changes the habitats of the birds and fish that live there.</td></tr><tr><td>The Sun</td><td>No carbon dioxide emitted while generating. Solar cells have a low power output, so a very large area of land has to be covered.</td></tr><tr><td>Geothermal, water waves</td><td>No carbon dioxide emitted while generating. Only a few places are suitable.</td></tr></table><p>How AQA has marked these answers:</p><ul><li>For two environmental advantages of a gas-fired power station compared with a coal-fired one, an AQA mark scheme accepted any two of: no sulfur dioxide released; doesn't cause acid rain; no particulates released; doesn't cause global dimming; less carbon dioxide released; less global warming (it allowed \"less climate change\" and \"less greenhouse gases\"); no solid waste; gas mining is less destructive than coal mining. It ignored \"less air pollution\".</li><li>For the advantages of nuclear power compared with burning gas, an AQA mark scheme accepted \"no carbon dioxide emitted\" and \"doesn't cause global warming\" (it allowed \"climate change\" or \"greenhouse effect\"), and \"more energy released per kg of fuel\". It said that \"no greenhouse gases\" was insufficient.</li><li>For why solar power is unlikely to generate all the electricity the UK needs, an AQA mark scheme gave one mark for \"a really large area of land would need to be covered with solar cells\" and one for the reason: the low useful power output of the solar cells. It allowed low efficiency, too few hours of daylight, or low solar intensity in the UK as the reason.</li></ul>"
+    },
+    {
+     "kind": "explain",
+     "title": "Writing the comparison",
+     "html": "<p>A comparison has three pieces: <b>which</b> resource, <b>in what way</b> it differs, and <b>why</b>.</p><ul><li>Use comparing words: <i>more</i>, <i>less</i>, <i>longer</i>, <i>no</i>. \"Gas releases <b>less</b> carbon dioxide than coal\" compares. \"Gas releases carbon dioxide\" does not.</li><li>Answer for the resource the question asks about. If it asks for the advantages of nuclear power, write about nuclear power.</li><li>When there is a table, use its numbers. A question that says \"Show why\" or \"Include calculations\" wants a calculation for each resource and then a sentence that compares the two results.</li><li>A question about <b>environmental</b> advantages is not asking about cost.</li></ul>"
+    },
+    {
+     "kind": "worked",
+     "title": "Show why, with data",
+     "question": "<p>A delivery company compares a battery van with a diesel van.</p><table class='tbl'><tr><th>Power source</th><th>Energy stored per kilogram in MJ/kg</th><th>Mass of the power source in kg</th></tr><tr><td>Battery</td><td>0.90</td><td>420</td></tr><tr><td>Diesel fuel</td><td>45</td><td>60</td></tr></table><p>Show why the diesel van can travel further than the battery van before it has to stop. Assume the two vans have the same efficiency. Include calculations in your answer. (3 marks)</p>",
+     "steps": [
+      "<b>Energy stored in the battery:</b> $0.90 \\times 420 = 378$ MJ.",
+      "<b>Energy stored in the diesel:</b> $45 \\times 60 = 2700$ MJ.",
+      "<b>Compare:</b> the diesel stores more energy than the battery, so (with the same efficiency) the diesel van has the greater range.",
+      "The third mark is the sentence. In an AQA question of this kind the comparison mark was given only when both calculations were correct, so two numbers with no conclusion would have scored 2 of the 3 marks."
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Comparing resources",
+     "questions": [
+      {
+       "id": "aq-en-rc-q1",
+       "type": "choice",
+       "text": "Which of these energy resources is used mostly as a fuel for transport?",
+       "options": [
+        "Oil",
+        "Nuclear fuel",
+        "The tides",
+        "Geothermal"
+       ],
+       "correct": 0,
+       "explain": "Petrol, diesel and aircraft fuel are made from oil. Nuclear fuel and the tides are used to generate electricity; geothermal is used for heating and for generating electricity."
+      },
+      {
+       "id": "aq-en-rc-q2",
+       "type": "choice",
+       "text": "Which pair of resources both have an output that depends on the weather?",
+       "options": [
+        "Wind and the Sun",
+        "Nuclear fuel and gas",
+        "Geothermal and coal",
+        "Bio-fuel and nuclear fuel"
+       ],
+       "correct": 0,
+       "explain": "The output of a wind turbine depends on the wind speed and the output of a solar cell depends on the light intensity. Fuels are stored and used when needed, and the rocks used for geothermal energy are always hot."
+      },
+      {
+       "id": "aq-en-rc-q3",
+       "type": "written",
+       "text": "A company claims that solar farms alone could generate all the electricity a large city in the UK needs. Explain why this is unlikely. (2)",
+       "model": "<ul><li>A <b>very large area of land</b> would need to be covered with solar cells…</li><li>…because the <b>useful power output</b> of the solar cells is <b>low</b> (their efficiency is low; the light intensity in the UK is low; there are too few hours of daylight, and none at night).</li></ul>",
+       "lines": 3,
+       "hint": "One mark for what would be needed, one for the reason."
+      },
+      {
+       "id": "aq-en-rc-q4",
+       "type": "written",
+       "text": "Give two environmental advantages of generating electricity in a gas-fired power station compared with a coal-fired power station. (2)",
+       "model": "<ul><li>Any two: <b>less carbon dioxide</b> released, so less global warming; <b>no sulfur dioxide</b> released, so it doesn't cause acid rain; <b>no particulates</b> released, so it doesn't cause global dimming; no solid waste; extracting gas is less destructive than mining coal.</li><li>An AQA mark scheme ignored \"less air pollution\". Name what is released, or the effect.</li></ul>",
+       "lines": 3
+      },
+      {
+       "id": "aq-en-rc-q5",
+       "type": "written",
+       "text": "A country plans to replace a gas-fired power station with a nuclear power station. Describe the advantages of the nuclear power station compared with the gas-fired one. (3)",
+       "model": "<ul><li><b>No carbon dioxide is emitted</b> to produce the electricity…</li><li>…so it <b>doesn't cause global warming</b> (climate change).</li><li><b>More energy is released per kilogram of fuel</b> than from gas.</li><li>An AQA mark scheme said that \"no greenhouse gases\" was insufficient for the first point; name carbon dioxide.</li></ul>",
+       "lines": 4
+      },
+      {
+       "id": "aq-en-rc-q6",
+       "type": "group",
+       "text": "An island gets its electricity from one wind turbine. The table shows the mean power output of the turbine in each season.<table class='tbl'><tr><th>Season</th><th>Mean power output of the wind turbine in kW</th></tr><tr><td>Winter</td><td>5.2</td></tr><tr><td>Spring</td><td>3.6</td></tr><tr><td>Summer</td><td>1.9</td></tr><tr><td>Autumn</td><td>4.1</td></tr></table>",
+       "parts": [
+        {
+         "id": "aq-en-rc-q6a",
+         "type": "numeric",
+         "text": "On one day the power output of the turbine is a steady 4.5 kW. Calculate the time taken for the turbine to transfer $8.1 \\times 10^{7}$ J of energy.",
+         "answer": {
+          "value": 18000,
+          "unit": "s"
+         },
+         "hint": "Convert kW to W, then $t = \\dfrac{E}{P}$.",
+         "walkthrough": [
+          "<b>Convert:</b> $4.5$ kW $= 4500$ W.",
+          "<b>Equation:</b> $P = \\dfrac{E}{t}$, so $t = \\dfrac{E}{P}$",
+          "<b>Working:</b> $t = \\dfrac{8.1 \\times 10^{7}}{4500}$",
+          "<b>Answer:</b> $t = 18\\,000$ s, which is $1.8 \\times 10^{4}$ s in standard form."
+         ],
+         "label": "a"
+        },
+        {
+         "id": "aq-en-rc-q6b",
+         "type": "written",
+         "text": "The islanders add a solar power system. Explain why this improves the reliability of the island's electricity supply. Use information from the table. (2)",
+         "model": "<ul><li>In the <b>summer</b> the power output of the wind turbine is at its <b>lowest</b> (1.9 kW), but the power output of the solar power system is at its <b>greatest</b> (the turbine's output depends on the wind speed; the solar output depends on the light intensity)…</li><li>…so there is <b>less variation in the total power output</b> over the year.</li></ul>",
+         "lines": 4,
+         "hint": "When is each one at its best? What happens to the total?",
+         "label": "b"
+        },
+        {
+         "id": "aq-en-rc-q6c",
+         "type": "written",
+         "text": "The islanders also install a large battery. Suggest how the battery makes the supply more reliable. (2)",
+         "model": "<ul><li>The battery <b>stores energy</b> when the power output is greater than the island needs…</li><li>…and <b>supplies energy</b> when the output is low (no wind, or at night) or when demand is high.</li></ul>",
+         "lines": 3,
+         "label": "c"
+        }
+       ]
+      },
+      {
+       "id": "aq-en-rc-q7",
+       "type": "group",
+       "text": "A town compares a hydrogen bus with a battery bus. Assume the two buses have the same efficiency and travel at the same speed.<ul><li><b>Hydrogen bus:</b> the hydrogen stores 120 MJ of energy per kilogram; a full tank holds 32 kg of hydrogen; range 400 km; 10 minutes to refill.</li><li><b>Battery bus:</b> the battery stores 0.75 MJ of energy per kilogram; the battery has a mass of 3200 kg; range 250 km; 4 hours to recharge.</li></ul>",
+       "parts": [
+        {
+         "id": "aq-en-rc-q7a",
+         "type": "numeric",
+         "text": "Calculate the energy stored in a full tank of hydrogen. Give your answer in MJ.",
+         "answer": {
+          "value": 3840,
+          "unit": "MJ"
+         },
+         "hint": "Energy stored = energy per kilogram × mass.",
+         "walkthrough": [
+          "<b>Working:</b> $120 \\times 32$",
+          "<b>Answer:</b> $3840$ MJ"
+         ],
+         "label": "a"
+        },
+        {
+         "id": "aq-en-rc-q7b",
+         "type": "numeric",
+         "text": "Calculate the energy stored in the fully charged battery. Give your answer in MJ.",
+         "answer": {
+          "value": 2400,
+          "unit": "MJ"
+         },
+         "hint": "Energy stored = energy per kilogram × mass.",
+         "walkthrough": [
+          "<b>Working:</b> $0.75 \\times 3200$",
+          "<b>Answer:</b> $2400$ MJ"
+         ],
+         "label": "b"
+        },
+        {
+         "id": "aq-en-rc-q7c",
+         "type": "written",
+         "text": "Use your answers to explain why the hydrogen bus has the greater range. (1)",
+         "model": "<ul><li>The hydrogen <b>stores more energy</b> than the battery (3840 MJ compared with 2400 MJ), and the efficiency is the same, so the hydrogen bus can travel further.</li></ul>",
+         "lines": 2,
+         "label": "c"
+        },
+        {
+         "id": "aq-en-rc-q7d",
+         "type": "written",
+         "text": "Each bus sets off full on a 300 km route. Explain the difference in the time the two buses take to complete the route. (2)",
+         "model": "<ul><li>The <b>battery bus takes (much) longer</b>…</li><li>…because its range is only 250 km, so its <b>battery needs recharging</b> on the way (a stop of 4 hours). The hydrogen bus has a range of 400 km and does not need to refuel.</li></ul>",
+         "lines": 3,
+         "hint": "Compare each range with 300 km.",
+         "label": "d"
+        }
+       ]
+      },
+      {
+       "id": "aq-en-rc-q8",
+       "type": "choice",
+       "text": "A village is heated by hot water pumped up from rocks deep underground. Which energy resource is this?",
+       "options": [
+        "Geothermal",
+        "Bio-fuel",
+        "Water waves",
+        "Hydroelectricity"
+       ],
+       "correct": 0,
+       "explain": "Geothermal energy comes from hot rocks underground. Here it is used for heating directly, with no electricity generated."
+      },
+      {
+       "id": "aq-en-rc-q9",
+       "type": "written",
+       "text": "A coastal town can generate electricity from geothermal energy or from water waves. Compare the reliability of the two resources. (2)",
+       "model": "<ul><li><b>Geothermal is more reliable</b>: the rocks are always hot, so its output does not depend on the weather.</li><li>The output from <b>water waves depends on the weather</b> (the wind at sea), so it varies and may be low when electricity is needed.</li></ul>",
+       "lines": 3
+      },
+      {
+       "id": "aq-en-rc-q10",
+       "type": "numeric",
+       "text": "At one time the total power input to the solar cells on a school roof is 8.5 kW. The efficiency of the solar cells is 0.14. Calculate the useful power output of the solar cells.",
+       "answer": {
+        "value": 1190,
+        "unit": "W"
+       },
+       "hint": "$\\text{efficiency} = \\dfrac{\\text{useful power output}}{\\text{total power input}}$; convert kW to W first.",
+       "walkthrough": [
+        "<b>Convert:</b> $8.5$ kW $= 8500$ W.",
+        "<b>Equation:</b> $\\text{efficiency} = \\dfrac{\\text{useful power output}}{\\text{total power input}}$",
+        "<b>Working:</b> $\\text{useful power output} = 0.14 \\times 8500$",
+        "<b>Answer:</b> $1190$ W. Less than a fifth of the power input is useful, which is why solar power needs so much land."
+       ]
+      },
+      {
+       "id": "aq-en-rc-q11",
+       "type": "written",
+       "text": "A bus company keeps its electric buses plugged in to the mains supply overnight. Suggest how the buses could help when the demand for electricity suddenly rises. (2)",
+       "model": "<ul><li>While the buses are <b>plugged in</b>…</li><li>…energy stored in their <b>batteries</b> could be transferred <b>back to the National Grid</b>.</li></ul>",
+       "lines": 3
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "Compare how resources are used for transport, for electricity generation and for heating",
+    "Explain why some resources are more reliable than others, naming what the output depends on",
+    "Describe the environmental impact of a resource by naming what is released and the effect it has",
+    "Write a comparison that says which resource, in what way, and why",
+    "Use data from a table to show which power source stores more energy"
+   ],
+   "blurb": "AQA asks you to compare energy resources in three ways: what each is used for, how reliable it is, and what its use does to the environment. The marks go to a comparison that names the difference and gives its reason, often with a calculation from a table of data.",
+   "subtopic": [
+    "s3"
+   ]
+  },
+  {
    "from": "energy-and-work",
    "id": "keywords-energy",
    "spec": "4.1",
@@ -1440,6 +1683,224 @@
    ]
   },
   {
+   "id": "aq-energy-elastic-chains",
+   "band": "tricky",
+   "title": "Elastic energy handed on: to height or to speed",
+   "spec": "4.1.1.2",
+   "equations": [
+    "E_e = \\tfrac{1}{2} k e^2",
+    "E_p = m g h",
+    "E_k = \\tfrac{1}{2} m v^2"
+   ],
+   "parts": [
+    {
+     "kind": "explain",
+     "title": "The chain",
+     "html": "<p>The single equations are in <a href='#aqa-energy/energy-stored'>The energy stored in a stretched spring</a>, <a href='#aqa-energy/gpe'>Gravitational potential energy</a> and <a href='#aqa-energy/ke'>Kinetic energy</a>. Those sections write the extension as $x$; the AQA equation sheet writes it as $e$, and this section does too. Here the answer to one equation is the starting number for the next.</p><table class='tbl'><tr><th>Stage</th><th>Handed on to height</th><th>Handed on to speed</th></tr><tr><td>1. Energy in the spring</td><td>$E_e = \\tfrac{1}{2} k e^2$ with $e$ in metres</td><td>$E_e = \\tfrac{1}{2} k e^2$ with $e$ in metres</td></tr><tr><td>2. More than one spring?</td><td colspan='2'>Find $E_e$ for one, then multiply by the number of springs</td></tr><tr><td>3. Hand it on</td><td>$E_p = E_e$, so $E_e = m g h$</td><td>$E_k = E_e$, so $E_e = \\tfrac{1}{2} m v^2$</td></tr><tr><td>4. Rearrange</td><td>$h = \\dfrac{E_e}{m g}$</td><td>$v^2 = \\dfrac{2 E_e}{m}$, then take the square root</td></tr></table><p>The word <b>maximum</b> in the question tells you to assume that all of the elastic potential energy is transferred. The mass does not go into $E_e$. It comes in at stage 3.</p><p><b>Two springs.</b> Each spring stores $\\tfrac{1}{2} k e^2$, so two identical springs store twice that. Do not double the extension: $e$ is squared, so doubling it would make the energy four times as big.</p>"
+    },
+    {
+     "kind": "explain",
+     "title": "Where the six marks are",
+     "html": "<p>An AQA mark scheme for a pod launched upwards by two stretched cords gave the six marks like this: the substitution into $E_e = \\tfrac{1}{2} k e^2$; the value of $E_e$ for one cord; the total for the two cords; the substitution into $E_p = m g h$; the rearrangement; the height. After a wrong value of $E_e$ the last three marks could still be earned by using that value correctly.</p><p>An AQA mark scheme for a toy launched by a spring, where the question said &quot;Give the unit&quot;, gave: the substitution into $E_e$; the value of $E_e$; the substitution into $E_k = \\tfrac{1}{2} m v^2$; the rearrangement (or the value of $v^2$); the speed; and the sixth mark for the unit, m/s.</p><p>So write every line. A student who writes only a wrong final answer has shown nothing that can be given a mark. A student who writes the value of $E_e$ and then goes wrong has two or three marks already.</p><p>The same AQA scheme gave full marks for another route to the speed: the maximum force from $F = ke$, the maximum acceleration from $F = ma$, the mean acceleration as half the maximum, then $v^2 - u^2 = 2as$. The energy route is shorter.</p>"
+    },
+    {
+     "kind": "worked",
+     "title": "Two springs, to a height",
+     "question": "<p>A toy rocket of mass 0.50 kg sits on a launcher with two identical springs. Each spring has a spring constant of 500 N/m and is compressed by 0.20 m. The springs are released.</p><p>gravitational field strength = 9.8 N/kg</p><p>Calculate the maximum height reached by the rocket. (6 marks)</p>",
+     "steps": [
+      "<b>One spring:</b> $E_e = \\tfrac{1}{2} k e^2 = 0.5 \\times 500 \\times 0.20^2$",
+      "$E_e = 10$ J",
+      "<b>Two springs:</b> total $E_e = 2 \\times 10 = 20$ J",
+      "<b>Hand on:</b> $E_p = m g h$, so $20 = 0.50 \\times 9.8 \\times h$",
+      "<b>Rearrange:</b> $h = \\dfrac{20}{0.50 \\times 9.8}$",
+      "<b>Answer:</b> $h = 4.08$ m, which is 4.1 m to 2 significant figures"
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Elastic energy chains",
+     "questions": [
+      {
+       "id": "aq-en-ec-q1",
+       "type": "choice",
+       "text": "The rubber band of a catapult is pulled back. Which energy store increases as the rubber band is stretched?",
+       "options": [
+        "Elastic potential energy",
+        "Kinetic energy",
+        "Gravitational potential energy",
+        "Chemical energy"
+       ],
+       "correct": 0,
+       "explain": "Stretching an elastic object stores elastic potential energy in it."
+      },
+      {
+       "id": "aq-en-ec-q2",
+       "type": "group",
+       "text": "A catapult behaves like a spring with a spring constant of 100 N/m. It is stretched by 0.20 m and used to launch a stone of mass 0.040 kg.",
+       "parts": [
+        {
+         "id": "aq-en-ec-q2a",
+         "type": "numeric",
+         "text": "Calculate the elastic potential energy stored in the catapult.",
+         "answer": {
+          "value": 2,
+          "unit": "J"
+         },
+         "hint": "$E_e = \\tfrac{1}{2} k e^2$",
+         "walkthrough": [
+          "<b>Equation:</b> $E_e = \\tfrac{1}{2} k e^2$",
+          "<b>Working:</b> $E_e = 0.5 \\times 100 \\times 0.20^2$",
+          "<b>Answer:</b> $= 2.0$",
+          "<b>Units:</b> J"
+         ],
+         "label": "a"
+        },
+        {
+         "id": "aq-en-ec-q2b",
+         "type": "numeric",
+         "text": "Calculate the maximum speed of the stone just after it is launched.",
+         "answer": {
+          "value": 10,
+          "unit": "m/s"
+         },
+         "hint": "Use your answer to part (a) as $E_k$, then $E_k = \\tfrac{1}{2} m v^2$.",
+         "walkthrough": [
+          "<b>Hand on:</b> $E_k = \\tfrac{1}{2} m v^2$, so $2.0 = 0.5 \\times 0.040 \\times v^2$",
+          "<b>Rearrange:</b> $v^2 = \\dfrac{2.0}{0.5 \\times 0.040} = 100$",
+          "<b>Answer:</b> $v = \\sqrt{100} = 10$ m/s. When a question says &quot;Give the unit&quot;, the unit is a mark of its own."
+         ],
+         "label": "b"
+        },
+        {
+         "id": "aq-en-ec-q2c",
+         "type": "choice",
+         "text": "The catapult is now stretched by 0.40 m, twice as far, and still behaves like a spring. The maximum speed of the same stone is…",
+         "options": [
+          "twice as great",
+          "four times as great",
+          "the same",
+          "half as great"
+         ],
+         "correct": 0,
+         "explain": "$E_e$ depends on $e^2$, so the energy is four times as great. $E_k$ depends on $v^2$, so $v^2$ is four times as great and $v$ is twice as great: 20 m/s.",
+         "label": "c"
+        }
+       ]
+      },
+      {
+       "id": "aq-en-ec-q3",
+       "type": "group",
+       "text": "A jumping toy of mass 0.020 kg has a spring with a spring constant of 800 N/m. The spring is compressed by 3.5 cm and then released. (gravitational field strength = 9.8 N/kg)",
+       "parts": [
+        {
+         "id": "aq-en-ec-q3a",
+         "type": "numeric",
+         "text": "Calculate the elastic potential energy stored in the compressed spring.",
+         "answer": {
+          "value": 0.49,
+          "unit": "J"
+         },
+         "hint": "Convert 3.5 cm to metres before you square it.",
+         "walkthrough": [
+          "<b>Convert:</b> $e = 3.5$ cm $= 0.035$ m",
+          "<b>Equation:</b> $E_e = \\tfrac{1}{2} k e^2$",
+          "<b>Working:</b> $E_e = 0.5 \\times 800 \\times 0.035^2$",
+          "<b>Answer:</b> $E_e = 0.49$ J"
+         ],
+         "label": "a"
+        },
+        {
+         "id": "aq-en-ec-q3b",
+         "type": "numeric",
+         "text": "Calculate the maximum height the toy could reach.",
+         "answer": {
+          "value": 2.5,
+          "unit": "m",
+          "tolerance": 0.01
+         },
+         "hint": "Use your answer to part (a) as $E_p$, then $E_p = m g h$.",
+         "walkthrough": [
+          "<b>Hand on:</b> $E_p = m g h$, so $0.49 = 0.020 \\times 9.8 \\times h$",
+          "<b>Rearrange:</b> $h = \\dfrac{0.49}{0.020 \\times 9.8}$",
+          "<b>Answer:</b> $h = 2.5$ m"
+         ],
+         "label": "b"
+        },
+        {
+         "id": "aq-en-ec-q3c",
+         "type": "written",
+         "text": "The height the toy actually reaches is lower than the answer to part (b). Explain why. (2)",
+         "model": "<ul><li><b>Air resistance</b> acts on the toy (it opposes the motion of the toy upwards)…</li><li>…so <b>not all of the elastic potential energy is transferred to gravitational potential energy</b>: some energy is dissipated to the surroundings.</li><li>An AQA mark scheme for a question like this allowed \"the energy transfer is not 100% efficient\" and \"some energy is transferred to the surroundings\" for the second mark, and ignored \"energy is wasted\".</li></ul>",
+         "lines": 3,
+         "label": "c"
+        }
+       ]
+      },
+      {
+       "id": "aq-en-ec-q4",
+       "type": "numeric",
+       "text": "A model of a fairground ride has a capsule of mass 1.2 kg held between two identical elastic cords. Each cord has a spring constant of 98 N/m and is stretched by 0.60 m. The capsule is released and moves upwards. (gravitational field strength = 9.8 N/kg) Calculate the maximum height reached by the capsule.",
+       "answer": {
+        "value": 3,
+        "unit": "m",
+        "tolerance": 0.01
+       },
+       "hint": "Find $E_e$ for one cord, double it, then use $E_p = m g h$.",
+       "walkthrough": [
+        "<b>One cord:</b> $E_e = 0.5 \\times 98 \\times 0.60^2 = 17.64$ J",
+        "<b>Two cords:</b> total $E_e = 2 \\times 17.64 = 35.28$ J",
+        "<b>Hand on:</b> $35.28 = 1.2 \\times 9.8 \\times h$",
+        "<b>Rearrange:</b> $h = \\dfrac{35.28}{1.2 \\times 9.8}$",
+        "<b>Answer:</b> $h = 3.0$ m"
+       ]
+      },
+      {
+       "id": "aq-en-ec-q5",
+       "type": "numeric",
+       "text": "A spring with a spring constant of 392 N/m is used to launch a ball of mass 0.10 kg straight up. The ball must reach a height of 2.0 m. (gravitational field strength = 9.8 N/kg) Calculate the smallest compression of the spring that will do this. Give your answer in metres.",
+       "answer": {
+        "value": 0.1,
+        "unit": "m"
+       },
+       "hint": "Work backwards: find $E_p$ at the top, set $E_e$ equal to it, then find $e$.",
+       "walkthrough": [
+        "<b>Energy needed:</b> $E_p = m g h = 0.10 \\times 9.8 \\times 2.0 = 1.96$ J",
+        "<b>Hand back:</b> $E_e = \\tfrac{1}{2} k e^2$, so $1.96 = 0.5 \\times 392 \\times e^2$",
+        "<b>Rearrange:</b> $e^2 = \\dfrac{1.96}{0.5 \\times 392} = 0.010$",
+        "<b>Answer:</b> $e = \\sqrt{0.010} = 0.10$ m"
+       ]
+      },
+      {
+       "id": "aq-en-ec-q6",
+       "type": "written",
+       "text": "A climber slips from a ledge and falls a short distance before her stretchy safety rope stops her. She is stationary on the ledge and stationary again at the lowest point of the fall. Describe the energy transfers as she moves from the ledge to the lowest point. (3)",
+       "model": "<p><b>3 marks</b> — one mark per row.</p><table class='tbl'><tr><th>Point</th><th>For</th><th>What you need to write</th></tr><tr><td><b>1</b></td><td>At the start</td><td>On the ledge the climber has <b>gravitational potential energy</b>.</td></tr><tr><td><b>2</b></td><td>On the way down</td><td>As she falls this is transferred to <b>kinetic energy</b> and then to <b>elastic potential energy</b> of the rope.</td></tr><tr><td><b>3</b></td><td>At the end</td><td>At the lowest point <b>all</b> the energy is <b>elastic potential energy</b> (she is stationary, so she has no kinetic energy).</td></tr></table><ul><li>An AQA mark scheme for a three-stage question like this gave one mark for each stage. It allowed $E_p$, $E_k$ and $E_e$ for the names and ignored energy dissipated to the surroundings.</li></ul>",
+       "lines": 4,
+       "hint": "Three stages: the energy at the start, what it becomes on the way, and the energy at the end."
+      },
+      {
+       "id": "aq-en-ec-q7",
+       "type": "written",
+       "text": "A student launches a paper dart with a stretched rubber band. Give one change that would make the dart leave the rubber band at a greater speed. (1)",
+       "model": "<ul><li><b>Increase</b> the extension of the rubber band (pull it back further), so that it stores <b>more</b> elastic potential energy.</li><li>Say which way the change goes. In an AQA question that asked for a factor, the mark scheme ignored a factor given without a change, such as \"the extension\" on its own.</li></ul>",
+       "lines": 2
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "Use $E_e = \\tfrac{1}{2} k e^2$ and then $E_p = m g h$ to find the maximum height",
+    "Use $E_e = \\tfrac{1}{2} k e^2$ and then $E_k = \\tfrac{1}{2} m v^2$ to find the maximum speed",
+    "Deal with two springs by finding the energy in one and doubling it",
+    "Explain why the real height or speed is lower than the calculated one",
+    "Describe the energy transfers in three stages, naming each energy"
+   ],
+   "blurb": "A stretched spring is released and throws something upwards or forwards. The elastic potential energy becomes gravitational potential energy at the top, or kinetic energy at launch. AQA sets this as a 6-mark calculation with no steps given: find $E_e$, hand that number to the second equation, then rearrange.",
+   "subtopic": [
+    "s1"
+   ]
+  },
+  {
    "from": "energy-and-work",
    "id": "ke-traps",
    "spec": "4.1.1.2",
@@ -1459,6 +1920,204 @@
      "<b>Measuring your own power</b> (the suggested practical):",
      "<b>Measuring your own power</b>:"
     ]
+   ]
+  },
+  {
+   "id": "aq-energy-power-context",
+   "band": "tricky",
+   "title": "Power in context: wind turbines, stairs and hills",
+   "spec": "4.1.1.4",
+   "equations": [
+    "P = \\dfrac{E}{t}",
+    "P = \\dfrac{W}{t}",
+    "E_k = \\tfrac{1}{2} m v^2",
+    "E_p = m g h"
+   ],
+   "parts": [
+    {
+     "kind": "explain",
+     "title": "Wind turbines: the factor of eight",
+     "html": "<p>The power output of a wind turbine depends on the <b>kinetic energy of the air that passes the blades each second</b>. The kinetic energy of the air passing in one second is $E_k = \\tfrac{1}{2} m v^2$, with $m$ the mass of air passing in that second. The power output is directly proportional to this.</p><p>When the wind speed changes, <b>two</b> things in that equation change:</p><ul><li>the <b>mass of air</b> passing the blades each second. Faster air means more of it arrives each second. Double the speed, double the mass.</li><li>the <b>speed squared</b>. Double the speed, and $v^2$ is four times as great.</li></ul><p>Together: $2 \\times 4 = 8$. Doubling the wind speed makes the power output <b>eight times</b> as great, and halving the wind speed cuts it to <b>one eighth</b>.</p><p>An AQA mark scheme for the effect of halving the wind speed gave three marks: the mass of air passing the turbine blades is halved, which decreases the kinetic energy by a factor of two; the lower speed decreases the kinetic energy by a factor of four; so the kinetic energy decreases by a factor of eight. It allowed &quot;power output&quot; in place of &quot;kinetic energy&quot; throughout. An answer that gives only the factor of four from $v^2$ has one of the two reasons.</p>"
+    },
+    {
+     "kind": "explain",
+     "title": "Stairs: why the true power is greater",
+     "html": "<p>The method is in <a href='#aqa-energy/power-hard'>Power the hard way</a>: gravitational potential energy gained, $E_p = m g h$, divided by the time. That gives the power needed to raise the person's body and nothing else. The person's <b>total</b> power output is greater, for two reasons:</p><ul><li>the person also <b>increases their kinetic energy</b> (they start at rest and are running by the top);</li><li>some energy is <b>wasted in the muscles</b>, transferred as thermal energy to the surroundings.</li></ul><p>An AQA mark scheme gave one mark for each of these. For the second it allowed energy transferred due to air resistance, and it ignored &quot;friction&quot; with nothing said about where, and sound.</p><p><b>Comparing two people on the same stairs.</b> $P = \\dfrac{m g h}{t}$, and $g$ and $h$ are the same for both. If the two have the <b>same power</b>, the one who takes <b>longer</b> has the <b>greater mass</b>. If the two have the <b>same mass</b>, the one who takes longer has the lower power.</p>"
+    },
+    {
+     "kind": "explain",
+     "title": "A cyclist: steady speed and hills",
+     "html": "<p><b>Steady speed on a level road.</b> The cyclist does work each second, and energy in the chemical store in the cyclist's body decreases. The kinetic energy is not changing, so all of that work is done against air resistance and friction. The work done by the cyclist equals the work done against the resistive forces.</p><p><b>Uphill.</b> The cyclist's <b>maximum power output is constant</b>: the muscles cannot transfer energy any faster on a hill. Uphill, <b>additional work is done against gravity</b> each second, because the cyclist's gravitational potential energy is increasing. Less of the power is left to do work against air resistance, so the <b>maximum speed is lower</b>.</p><p>An AQA mark scheme gave three marks for this: maximum speed is lower; because the maximum power output of the cyclist is constant; additional work is done against gravity (or the gravitational potential energy of the cyclist is increased). It did not accept &quot;additional work done against friction or air resistance&quot;: the hill does not add friction, it adds height.</p>"
+    },
+    {
+     "kind": "worked",
+     "title": "Speed of the wind from the power",
+     "question": "<p>A wind turbine has a power output of 216 kW. The mass of air passing the blades each second is 12 000 kg. Calculate the speed of the air passing the blades. Assume that the process is 100% efficient. (3 marks)</p>",
+     "steps": [
+      "<b>Convert:</b> $216$ kW $= 216\\,000$ W, so the kinetic energy of the air passing each second is $216\\,000$ J.",
+      "<b>Substitute:</b> $E_k = \\tfrac{1}{2} m v^2$, so $216\\,000 = 0.5 \\times 12\\,000 \\times v^2$",
+      "<b>Rearrange:</b> $v^2 = \\dfrac{216\\,000}{0.5 \\times 12\\,000} = 36$",
+      "<b>Answer:</b> $v = \\sqrt{36} = 6.0$ m/s. Stopping at $v^2 = 36$ loses the last mark."
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Power in context",
+     "questions": [
+      {
+       "id": "aq-en-pc-q1",
+       "type": "group",
+       "text": "At one wind speed, a volume of $1.5 \\times 10^{4}$ m³ of air passes the blades of a wind turbine each second. The density of air is 1.2 kg/m³.",
+       "parts": [
+        {
+         "id": "aq-en-pc-q1a",
+         "type": "numeric",
+         "text": "Calculate the mass of air passing the blades each second.",
+         "answer": {
+          "value": 18000,
+          "unit": "kg"
+         },
+         "hint": "$\\rho = \\dfrac{m}{V}$, so $m = \\rho V$.",
+         "walkthrough": [
+          "<b>Equation:</b> $\\rho = \\dfrac{m}{V}$, so $m = \\rho V$",
+          "<b>Working:</b> $m = 1.2 \\times 1.5 \\times 10^{4}$",
+          "<b>Answer:</b> $m = 18\\,000$ kg"
+         ],
+         "label": "a"
+        },
+        {
+         "id": "aq-en-pc-q1b",
+         "type": "numeric",
+         "text": "At this wind speed the power output of the turbine is 441 kW. Calculate the speed of the air passing the blades. Assume that the process is 100% efficient.",
+         "answer": {
+          "value": 7,
+          "unit": "m/s"
+         },
+         "hint": "The kinetic energy of the air passing each second is 441 000 J. Use $E_k = \\tfrac{1}{2} m v^2$.",
+         "walkthrough": [
+          "<b>Convert:</b> $441$ kW $= 441\\,000$ W",
+          "<b>Substitute:</b> $441\\,000 = 0.5 \\times 18\\,000 \\times v^2$",
+          "<b>Rearrange:</b> $v^2 = \\dfrac{441\\,000}{0.5 \\times 18\\,000} = 49$",
+          "<b>Answer:</b> $v = \\sqrt{49} = 7.0$ m/s"
+         ],
+         "label": "b"
+        }
+       ]
+      },
+      {
+       "id": "aq-en-pc-q2",
+       "type": "choice",
+       "text": "The wind speed at a turbine doubles. The power output of the turbine is directly proportional to the kinetic energy of the air passing the blades each second. The power output becomes…",
+       "options": [
+        "eight times as great",
+        "four times as great",
+        "twice as great",
+        "sixteen times as great"
+       ],
+       "correct": 0,
+       "explain": "Twice the mass of air passes each second ($\\times 2$) and $v^2$ is four times as great ($\\times 4$), so the kinetic energy passing each second is $2 \\times 4 = 8$ times as great."
+      },
+      {
+       "id": "aq-en-pc-q3",
+       "type": "written",
+       "text": "A turbine is fixed to the sea bed in a tidal stream. Its power output is directly proportional to the kinetic energy of the water passing its blades each second. Describe the effect on the power output when the speed of the water falls to one third of its value. (3)",
+       "model": "<p><b>3 marks</b> — one mark per row.</p><table class='tbl'><tr><th>Point</th><th>For</th><th>What you need to write</th></tr><tr><td><b>1</b></td><td>Mass</td><td>The <b>mass of water passing the blades each second</b> falls to one third, which decreases the kinetic energy by a <b>factor of three</b>.</td></tr><tr><td><b>2</b></td><td>Speed</td><td>The speed falls to one third, which decreases the kinetic energy by a <b>factor of nine</b> (because of $v^2$).</td></tr><tr><td><b>3</b></td><td>Together</td><td>So the kinetic energy passing each second, and the power output, decreases by a <b>factor of 27</b> ($3 \\times 9$).</td></tr></table>",
+       "lines": 4,
+       "hint": "Two things in the kinetic energy change. Deal with each, then combine them."
+      },
+      {
+       "id": "aq-en-pc-q4",
+       "type": "group",
+       "text": "A boy does an experiment to determine his power output by running to the top of a flight of stairs. His mass is 54.0 kg. The height of the stairs is 250 cm. He reaches the top in 2.10 s. (gravitational field strength = 9.8 N/kg)",
+       "parts": [
+        {
+         "id": "aq-en-pc-q4a",
+         "type": "numeric",
+         "text": "Calculate the power output of the boy.",
+         "answer": {
+          "value": 630,
+          "unit": "W"
+         },
+         "hint": "Convert the height to metres, find $E_p = m g h$, then divide by the time.",
+         "walkthrough": [
+          "<b>Convert:</b> $h = 250$ cm $= 2.50$ m",
+          "<b>Energy:</b> $E_p = m g h = 54.0 \\times 9.8 \\times 2.50 = 1323$ J",
+          "<b>Power:</b> $P = \\dfrac{E}{t} = \\dfrac{1323}{2.10}$",
+          "<b>Answer:</b> $P = 630$ W"
+         ],
+         "label": "a"
+        },
+        {
+         "id": "aq-en-pc-q4b",
+         "type": "written",
+         "text": "The total power output of the boy was greater than the answer to part (a). Suggest two reasons why. (2)",
+         "model": "<ul><li>He also <b>increases his kinetic energy</b> (as well as his gravitational potential energy).</li><li>Some energy is <b>wasted in his muscles</b>, transferred as <b>thermal energy</b> to the surroundings.</li></ul>",
+         "lines": 3,
+         "label": "b"
+        },
+        {
+         "id": "aq-en-pc-q4c",
+         "type": "choice",
+         "text": "A girl runs up the same stairs with the same power output as the boy. Her mass is greater than his. The time she takes is…",
+         "options": [
+          "longer than 2.10 s",
+          "shorter than 2.10 s",
+          "equal to 2.10 s"
+         ],
+         "correct": 0,
+         "explain": "$P = \\dfrac{m g h}{t}$ with the same $P$, $g$ and $h$: a greater mass means more energy to transfer at the same rate, so a longer time.",
+         "label": "c"
+        }
+       ]
+      },
+      {
+       "id": "aq-en-pc-q5",
+       "type": "choice",
+       "text": "A cyclist rides at a constant speed along a level road. The work done by the cyclist each second is…",
+       "options": [
+        "equal to the work done against air resistance and friction",
+        "greater than the work done against air resistance and friction",
+        "less than the work done against air resistance and friction",
+        "zero"
+       ],
+       "correct": 0,
+       "explain": "The speed is constant, so the kinetic energy is not changing. All the work the cyclist does is done against the resistive forces."
+      },
+      {
+       "id": "aq-en-pc-q6",
+       "type": "written",
+       "text": "The motor of an electric scooter has a constant maximum power output. On a level road the maximum speed of the scooter is 7 m/s. Explain how riding up a hill affects the maximum speed of the scooter. (3)",
+       "model": "<p><b>3 marks</b> — one mark per row.</p><table class='tbl'><tr><th>Point</th><th>For</th><th>What you need to write</th></tr><tr><td><b>1</b></td><td>Effect</td><td>The maximum speed is <b>lower</b>.</td></tr><tr><td><b>2</b></td><td>Power</td><td>The <b>maximum power output</b> of the motor is <b>constant</b>.</td></tr><tr><td><b>3</b></td><td>Work</td><td>Uphill, <b>additional work is done against gravity</b> each second (the gravitational potential energy of the scooter and rider is increasing).</td></tr></table><ul><li>An AQA mark scheme for a cyclist going uphill did not accept additional work done against friction or air resistance for the third point.</li></ul>",
+       "lines": 4
+      },
+      {
+       "id": "aq-en-pc-q7",
+       "type": "numeric",
+       "text": "When the power output of a cyclist rises from 150 W to 300 W, her steady speed on a level road rises from 8.0 m/s to 10.4 m/s. Calculate the percentage increase in her speed.",
+       "answer": {
+        "value": 30,
+        "unit": "%"
+       },
+       "hint": "Percentage increase = increase ÷ original value × 100.",
+       "walkthrough": [
+        "<b>Increase:</b> $10.4 - 8.0 = 2.4$ m/s",
+        "<b>Working:</b> $\\dfrac{2.4}{8.0} \\times 100$",
+        "<b>Answer:</b> $30$ %. The power doubled but the speed rose by less than a third."
+       ]
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "Explain why the power of a wind turbine changes by a factor of eight when the wind speed doubles or halves",
+    "Find the speed of the air from the power output and the mass of air passing each second",
+    "Explain why a person's true power climbing stairs is greater than the calculated value",
+    "Compare two people who climb the same stairs",
+    "Explain why a cyclist's maximum speed is lower uphill"
+   ],
+   "blurb": "Three situations AQA has used to test power as energy transferred each second: the wind passing a turbine, a person running up stairs, and a cyclist on the level and on a hill. Each has an explanation that needs more than the equation.",
+   "subtopic": [
+    "s1"
    ]
   },
   {
@@ -1520,6 +2179,207 @@
    }
   },
   {
+   "id": "aq-energy-insulation-practical",
+   "band": "tricky",
+   "title": "Required practical 2: testing thermal insulators",
+   "spec": "4.1.2.1 · RP 2",
+   "equations": [
+    "\\Delta E = m c \\Delta\\theta"
+   ],
+   "parts": [
+    {
+     "kind": "explain",
+     "title": "The method, and the two investigations",
+     "html": "<figure class='diagram'><svg viewBox='0 0 420 240' role='img'><rect x='96' y='78' width='148' height='150' rx='6' style='fill:var(--line);fill-opacity:0.22;stroke:var(--ink-2);stroke-width:1.4;stroke-dasharray:5 3'/><path d='M 116 84 L 116 216 L 224 216 L 224 84' style='fill:none;stroke:var(--ink);stroke-width:2'/><rect x='117' y='104' width='106' height='111' style='fill:var(--accent);fill-opacity:0.15'/><rect x='106' y='72' width='128' height='12' rx='3' style='fill:var(--line);fill-opacity:0.35;stroke:var(--ink);stroke-width:1.6'/><rect x='166' y='24' width='8' height='170' rx='4' style='fill:none;stroke:var(--ink);stroke-width:1.4'/><rect x='168' y='110' width='4' height='82' style='fill:var(--accent)'/><line x1='174.0' y1='36.0' x2='262.0' y2='36.0' style='stroke:var(--line);stroke-width:1.2'/><text x='268.0' y='40.0' text-anchor='start' style='fill:var(--ink-2);font-size:12px;font-weight:normal;'>thermometer</text><line x1='234.0' y1='78.0' x2='262.0' y2='66.0' style='stroke:var(--line);stroke-width:1.2'/><text x='268.0' y='70.0' text-anchor='start' style='fill:var(--ink-2);font-size:12px;font-weight:normal;'>lid</text><line x1='244.0' y1='130.0' x2='262.0' y2='124.0' style='stroke:var(--line);stroke-width:1.2'/><text x='268.0' y='128.0' text-anchor='start' style='fill:var(--ink-2);font-size:12px;font-weight:normal;'>insulating material</text><line x1='214.0' y1='170.0' x2='262.0' y2='166.0' style='stroke:var(--line);stroke-width:1.2'/><text x='268.0' y='170.0' text-anchor='start' style='fill:var(--ink-2);font-size:12px;font-weight:normal;'>hot water</text><line x1='224.0' y1='208.0' x2='262.0' y2='204.0' style='stroke:var(--line);stroke-width:1.2'/><text x='268.0' y='208.0' text-anchor='start' style='fill:var(--ink-2);font-size:12px;font-weight:normal;'>metal can</text><circle cx='46' cy='150' r='24' style='fill:none;stroke:var(--ink);stroke-width:1.8'/><rect x='42' y='118' width='8' height='8' style='fill:none;stroke:var(--ink);stroke-width:1.6'/><line x1='46.0' y1='150.0' x2='46.0' y2='134.0' style='stroke:var(--ink);stroke-width:1.6'/><line x1='46.0' y1='150.0' x2='58.0' y2='156.0' style='stroke:var(--ink);stroke-width:1.6'/><text x='46.0' y='194.0' text-anchor='middle' style='fill:var(--ink-2);font-size:12px;font-weight:normal;'>stopwatch</text></svg><figcaption>Required practical 2: the time for the water to cool by a fixed amount is measured for each insulating material.</figcaption></figure><ol><li>Wrap the insulating material round the can.</li><li>Put a fixed volume of very hot water in the can and put the lid on.</li><li>Measure the <b>time taken</b> for the temperature of the water to decrease by a <b>fixed amount</b> (for example from 80 °C to 65 °C).</li><li>Repeat with the next material, or the next thickness.</li></ol><p>The practical has two parts, and they differ in one variable only.</p><table class='tbl'><tr><th></th><th>Investigation 1: which material?</th><th>Investigation 2: how thick?</th></tr><tr><td><b>Independent variable</b> (what you change)</td><td>The <b>type of material</b></td><td>The <b>thickness</b> of one material, or the <b>number of layers</b></td></tr><tr><td><b>Dependent variable</b> (what you measure)</td><td colspan='2'>The <b>time</b> taken for the temperature of the water to decrease by a fixed amount</td></tr><tr><td><b>Control variables</b> (what you keep the same)</td><td>Thickness of the material; volume of water; starting temperature; the temperature decrease; the same can and lid</td><td>Type of material; volume of water; starting temperature; the temperature decrease; the same can and lid</td></tr></table><p>Read the method to see which investigation it is. In an AQA question the method said \"the same thickness of different insulating materials\". The mark scheme gave the independent variable as the type of insulation or material and did <b>not accept</b> \"thickness of material\", because thickness was being kept the same. The dependent variable was \"time\".</p><p>Some methods do it the other way round: they fix the <b>time</b> and measure the <b>temperature decrease</b>. Then the temperature decrease is the dependent variable, and a smaller decrease means a better insulator.</p><p>Why these choices are in the method: the lid means energy leaves mainly through the insulation being tested. The same temperature decrease from the same starting temperature means the same amount of energy leaves the water each time (the volume of water is the same), so only the time differs.</p>"
+    },
+    {
+     "kind": "explain",
+     "title": "What the times mean",
+     "html": "<p>The same amount of energy leaves the water in every test. So:</p><ul><li>a <b>shorter time</b> means a <b>higher rate of energy transfer</b> through the material, which means a <b>higher thermal conductivity</b>: a worse insulator;</li><li>a <b>longer time</b> means a lower rate of energy transfer and a lower thermal conductivity: a better insulator.</li></ul><p>An AQA mark scheme for comparing two materials from their times gave one mark for \"(same) temperature decrease in a shorter time means a higher thermal conductivity\" (it allowed the converse) and one for \"the rate of energy transfer is higher\". The word that links the time to the conductivity is <b>rate</b>.</p><p>The same idea runs through other thermal conductivity experiments. If blocks of different metals each melt ice for one minute, the metal that melts the <b>greatest mass of ice</b> has the highest thermal conductivity.</p>"
+    },
+    {
+     "kind": "explain",
+     "title": "The measurement questions",
+     "html": "<ul><li><b>Resolution</b> is the smallest change in the quantity that the instrument can show. A digital thermometer that reads 72.4 °C has a resolution of 0.1 °C. A liquid-in-glass thermometer with a mark every 1 °C has a resolution of 1 °C.</li><li><b>Misreading a liquid-in-glass thermometer.</b> The reading depends on the angle you view it from (a parallax error), and the level of the liquid may be between two lines, so you have to judge it. An AQA mark scheme accepted these, and ignored \"harder to read\", \"lines are close together\" and \"human error\".</li><li><b>Random error</b> makes repeat readings scatter. Name the thing that varies from one test to the next: the starting temperature of the water, how tightly the material is wrapped, the room temperature, how quickly the lid goes on. In an AQA experiment with ice cubes on metal blocks, the mark scheme accepted variation in the initial mass of the ice cube, the surface area of the ice cube touching the metal, melting of the ice while handling, variation in room temperature, and the initial temperature of the metal block.</li><li><b>A calculation inside the practical.</b> The energy that leaves the water is $\\Delta E = m c \\Delta\\theta$. The specific heat capacity is given. If the energy is given in kJ, convert it to J first.</li></ul>"
+    },
+    {
+     "kind": "worked",
+     "title": "Layers of newspaper",
+     "question": "<p>A student wraps a can in layers of newspaper and measures the time for the hot water inside to cool by 20 °C.</p><table class='tbl'><tr><th>Number of layers of newspaper</th><th>0</th><th>1</th><th>2</th><th>3</th><th>4</th></tr><tr><td>Time for the temperature to decrease by 20 °C in seconds</td><td>210</td><td>340</td><td>450</td><td>540</td><td>610</td></tr></table><p>Describe what the results show, and explain the pattern. (3 marks)</p>",
+     "steps": [
+      "<b>Describe:</b> the more layers, the longer the time taken for the temperature to decrease by 20 °C (210 s with no layers, 610 s with four).",
+      "<b>Describe the shape:</b> each extra layer adds less time than the one before it: 130 s, then 110 s, 90 s and 70 s. The time is not directly proportional to the number of layers.",
+      "<b>Explain:</b> more layers make the insulation thicker, so the <b>rate of energy transfer</b> from the water to the surroundings is lower, and the same temperature decrease takes longer."
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Required practical 2",
+     "questions": [
+      {
+       "id": "aq-en-rp2-q1",
+       "type": "group",
+       "text": "A student wraps the same thickness of different materials round a can of hot water and measures the time for the temperature of the water to decrease by 15 °C.<table class='tbl'><tr><th>Material round the can</th><th>Time for the temperature to decrease by 15 °C in seconds</th></tr><tr><td>None</td><td>250</td></tr><tr><td>Newspaper</td><td>380</td></tr><tr><td>Bubble wrap</td><td>520</td></tr><tr><td>Felt</td><td>610</td></tr></table>",
+       "parts": [
+        {
+         "id": "aq-en-rp2-q1a",
+         "type": "choice",
+         "text": "What is the independent variable in this investigation?",
+         "options": [
+          "The type of material",
+          "The thickness of the material",
+          "The time taken",
+          "The temperature decrease"
+         ],
+         "correct": 0,
+         "explain": "The student changes the type of material. The thickness is kept the same, so it is a control variable; the time is what is measured.",
+         "label": "a"
+        },
+        {
+         "id": "aq-en-rp2-q1b",
+         "type": "choice",
+         "text": "What is the dependent variable in this investigation?",
+         "options": [
+          "The time taken for the temperature to decrease by 15 °C",
+          "The type of material",
+          "The volume of water",
+          "The starting temperature of the water"
+         ],
+         "correct": 0,
+         "explain": "The dependent variable is the one that is measured for each change of the independent variable: here, the time.",
+         "label": "b"
+        },
+        {
+         "id": "aq-en-rp2-q1c",
+         "type": "written",
+         "text": "Give two variables the student should keep the same, other than the thickness of the material. (2)",
+         "model": "<ul><li>Any two: the <b>volume (or mass) of water</b>; the <b>starting temperature</b> of the water; the <b>same can</b> and the <b>lid on</b> each time; the room temperature.</li></ul>",
+         "lines": 2,
+         "label": "c"
+        },
+        {
+         "id": "aq-en-rp2-q1d",
+         "type": "written",
+         "text": "Explain how the results can be used to compare the thermal conductivity of newspaper and felt. (2)",
+         "model": "<ul><li>With the newspaper the <b>same temperature decrease</b> took a <b>shorter time</b> (380 s compared with 610 s), so the newspaper has the <b>higher thermal conductivity</b>…</li><li>…because the <b>rate of energy transfer</b> through it is <b>higher</b>.</li></ul>",
+         "lines": 3,
+         "hint": "Compare the two times, then link time to the rate of energy transfer.",
+         "label": "d"
+        }
+       ]
+      },
+      {
+       "id": "aq-en-rp2-q2",
+       "type": "choice",
+       "text": "A liquid-in-glass thermometer has a mark every 2 °C and no marks between. What is the resolution of the thermometer?",
+       "options": [
+        "2 °C",
+        "1 °C",
+        "0.5 °C",
+        "0.1 °C"
+       ],
+       "correct": 0,
+       "explain": "The resolution is the smallest change the instrument can show: one division, 2 °C."
+      },
+      {
+       "id": "aq-en-rp2-q3",
+       "type": "written",
+       "text": "A student can use a digital thermometer or a liquid-in-glass thermometer. Give one reason why the liquid-in-glass thermometer is more likely to be misread. (1)",
+       "model": "<ul><li>The reading depends on the <b>viewing angle</b> (a <b>parallax error</b>) <i>or</i> the level of the liquid may be <b>between two lines</b>, so its position has to be judged.</li><li>An AQA mark scheme ignored \"harder to read\" and \"human error\". Say what goes wrong.</li></ul>",
+       "lines": 2
+      },
+      {
+       "id": "aq-en-rp2-q4",
+       "type": "numeric",
+       "text": "In one test the temperature of the water decreased from 85.0 °C to 70.0 °C. The energy transferred from the water was 12.6 kJ. (specific heat capacity of water = 4200 J/kg °C) Calculate the mass of water in the can.",
+       "answer": {
+        "value": 0.2,
+        "unit": "kg"
+       },
+       "hint": "Convert kJ to J, then $\\Delta E = m c \\Delta\\theta$ rearranged for $m$.",
+       "walkthrough": [
+        "<b>Convert:</b> $\\Delta E = 12.6$ kJ $= 12\\,600$ J, and $\\Delta\\theta = 85.0 - 70.0 = 15.0$ °C",
+        "<b>Substitute:</b> $\\Delta E = m c \\Delta\\theta$, so $12\\,600 = m \\times 4200 \\times 15.0$",
+        "<b>Rearrange:</b> $m = \\dfrac{12\\,600}{4200 \\times 15.0}$",
+        "<b>Answer:</b> $m = 0.20$ kg"
+       ]
+      },
+      {
+       "id": "aq-en-rp2-q5",
+       "type": "group",
+       "text": "A student puts an ice cube on each of four plates. The plates are the same size but are made of different materials. After 2 minutes she measures the mass of ice that has melted on each plate.<table class='tbl'><tr><th>Material of the plate</th><th>Mass of ice melted in 2 minutes in grams</th></tr><tr><td>Aluminium</td><td>4.6</td></tr><tr><td>Glass</td><td>1.2</td></tr><tr><td>Plastic</td><td>0.6</td></tr><tr><td>Steel</td><td>3.1</td></tr></table>",
+       "parts": [
+        {
+         "id": "aq-en-rp2-q5a",
+         "type": "choice",
+         "text": "Which material has the highest thermal conductivity?",
+         "options": [
+          "Aluminium",
+          "Steel",
+          "Glass",
+          "Plastic"
+         ],
+         "correct": 0,
+         "explain": "The greatest mass of ice melted on the aluminium plate in the same time, so energy was transferred through the aluminium at the highest rate.",
+         "label": "a"
+        },
+        {
+         "id": "aq-en-rp2-q5b",
+         "type": "written",
+         "text": "Give the reason for your answer to part (a). (1)",
+         "model": "<ul><li>The <b>greatest mass of ice melted</b> on the aluminium plate (4.6 g) in the same time, so energy was transferred through the aluminium at the highest rate.</li><li>In an AQA question like this the reason was given a mark only when the right material had been chosen.</li></ul>",
+         "lines": 2,
+         "label": "b"
+        },
+        {
+         "id": "aq-en-rp2-q5c",
+         "type": "written",
+         "text": "Suggest one source of random error in this investigation. (1)",
+         "model": "<ul><li>One of: variation in the <b>initial mass (or volume)</b> of the ice cubes; the <b>surface area of the ice cube touching the plate</b>; ice <b>melting while it is handled</b>; variation in <b>room temperature</b>; the <b>initial temperature of the plate</b>.</li></ul>",
+         "lines": 2,
+         "label": "c"
+        }
+       ]
+      },
+      {
+       "id": "aq-en-rp2-q6",
+       "type": "choice",
+       "text": "A student investigates how the number of layers of bubble wrap round a can affects the time for hot water to cool by 10 °C. Which of these is a control variable?",
+       "options": [
+        "The volume of water in the can",
+        "The number of layers of bubble wrap",
+        "The time taken for the water to cool by 10 °C",
+        "The rate of energy transfer"
+       ],
+       "correct": 0,
+       "explain": "The number of layers is changed (independent) and the time is measured (dependent). The volume of water must be the same in every test."
+      },
+      {
+       "id": "aq-en-rp2-q7",
+       "type": "written",
+       "text": "With one layer of felt round a can, hot water takes 300 s to cool by 10 °C. With three layers it takes 520 s. Explain the difference. (2)",
+       "model": "<ul><li>Three layers make the insulation <b>thicker</b>, so the <b>rate of energy transfer</b> from the water (to the surroundings) is <b>lower</b>…</li><li>…so the <b>same temperature decrease takes a longer time</b>.</li></ul>",
+       "lines": 3
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "Describe the method: time how long hot water takes to cool by a fixed amount with each insulator",
+    "Identify the independent, dependent and control variables for the material test and for the thickness test",
+    "State the resolution of a thermometer and give a reason why a reading may be wrong",
+    "Suggest a source of random error in a thermal experiment",
+    "Use the results to compare thermal conductivity, in terms of the rate of energy transfer"
+   ],
+   "blurb": "Hot water in a can, insulation wrapped round it, and a stopwatch. AQA gives you the method and asks about it: which variable is which, how good the thermometer is, where the errors come from, and what the times tell you about thermal conductivity.",
+   "tags": [
+    "P"
+   ],
+   "subtopic": [
+    "s2"
+   ]
+  },
+  {
    "from": "energy-and-work",
    "id": "resources-trends",
    "spec": "4.1.3",
@@ -1539,6 +2399,133 @@
      " than coal (it is \"cleaner\"), so",
      " than coal, so"
     ]
+   ]
+  },
+  {
+   "id": "aq-energy-science-limits",
+   "band": "tricky",
+   "title": "What science can and cannot solve",
+   "spec": "4.1.3",
+   "equations": [],
+   "parts": [
+    {
+     "kind": "explain",
+     "title": "Identifying an issue and dealing with it",
+     "html": "<p><b>What science can do.</b> Scientists measure, and the measurements show what is happening and why. Measurements of the atmosphere and of temperatures around the world show that burning fossil fuels releases carbon dioxide and that this causes global warming. Measurements near coal-fired power stations linked sulfur dioxide to acid rain.</p><p><b>What science cannot always do.</b> Knowing the cause does not remove it. Replacing the world's fossil-fuel power stations, cars and boilers needs decisions, money and agreement. The AQA specification names four kinds of consideration that can stand in the way.</p><table class='tbl'><tr><th>Kind of consideration</th><th>What it is about</th><th>Example</th></tr><tr><td><b>Political</b></td><td>Decisions made by governments, and agreements between countries</td><td>A government decides whether to allow a new nuclear power station. Countries have to agree to cut their carbon dioxide emissions together.</td></tr><tr><td><b>Social</b></td><td>How people live, and what they will accept</td><td>People who live near a planned wind farm object to the noise and to the change in the landscape. A town's jobs depend on its coal mine.</td></tr><tr><td><b>Ethical</b></td><td>What is right or fair</td><td>Is it fair to leave radioactive waste for people who are not yet born? Is it fair to ask poorer countries not to use the cheap fuels that richer countries used?</td></tr><tr><td><b>Economic</b></td><td>Cost and money</td><td>A tidal barrage costs a great deal to build. Electricity from an existing gas-fired power station may be cheaper than building something new.</td></tr></table><p>In an answer, give the <b>issue</b> that science has identified, then the <b>reason</b> it is hard to deal with, and say which kind of reason it is if the question asks.</p>"
+    },
+    {
+     "kind": "worked",
+     "title": "A tidal barrage",
+     "question": "<p>Scientists advise that a tidal barrage across an estuary would generate electricity without emitting carbon dioxide. The barrage has not been built. Suggest two reasons why not, and say what kind of consideration each is. (2 marks)</p>",
+     "steps": [
+      "<b>Reason 1 (economic):</b> the barrage would cost a very large amount of money to build.",
+      "<b>Reason 2 (social):</b> people who live or fish there object, because the barrage would destroy the habitats of birds and fish.",
+      "Other answers work too. Political: the government has to decide to approve it and pay for it, and may prefer to spend the money elsewhere.",
+      "The science is not in doubt in any of these. The barrage would work. The reasons are about cost and about what people want."
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Science and its limits",
+     "questions": [
+      {
+       "id": "aq-en-sl-q1",
+       "type": "choice",
+       "text": "A company decides not to build a wind farm because the electricity would cost more than electricity from its gas-fired power stations. What kind of consideration is this?",
+       "options": [
+        "Economic",
+        "Ethical",
+        "Social",
+        "Scientific"
+       ],
+       "correct": 0,
+       "explain": "The reason is about cost, so it is economic."
+      },
+      {
+       "id": "aq-en-sl-q2",
+       "type": "choice",
+       "text": "People argue that it is unfair to leave radioactive waste to be looked after by people who are not yet born. What kind of consideration is this?",
+       "options": [
+        "Ethical",
+        "Economic",
+        "Political",
+        "Scientific"
+       ],
+       "correct": 0,
+       "explain": "The argument is about what is right or fair, so it is ethical."
+      },
+      {
+       "id": "aq-en-sl-q3",
+       "type": "written",
+       "text": "Scientists have shown that burning coal to generate electricity releases carbon dioxide, which causes global warming. Many countries still burn coal. Suggest two reasons why. (2)",
+       "model": "<ul><li><b>Economic:</b> coal-fired power stations already exist and coal is cheap; replacing them costs a great deal.</li><li><b>Social or political:</b> many jobs depend on coal mining and the power stations; a government may not want to close them, or countries may not agree to cut emissions together.</li><li>Any two sensible reasons that are about cost, people or decisions. A reason that says the science is wrong does not answer the question.</li></ul>",
+       "lines": 4
+      },
+      {
+       "id": "aq-en-sl-q4",
+       "type": "group",
+       "text": "The table shows the mean air temperature of a region, measured in four different years.<table class='tbl'><tr><th>Year</th><th>Mean air temperature in °C</th></tr><tr><td>1990</td><td>9.2</td></tr><tr><td>2000</td><td>9.5</td></tr><tr><td>2010</td><td>9.8</td></tr><tr><td>2020</td><td>10.2</td></tr></table>",
+       "parts": [
+        {
+         "id": "aq-en-sl-q4a",
+         "type": "written",
+         "text": "A student says that the climate of the region is not changing. Explain how the data in the table suggests the student is wrong. (2)",
+         "model": "<ul><li>The mean air temperature shows a <b>(steady) increase</b>…</li><li>…<b>over the 30 years</b> in the table: from <b>9.2 °C</b> in 1990 to <b>10.2 °C</b> in 2020.</li><li>In an AQA question like this the second mark was for the time period or for a pair of values at least 10 years apart, and it was given only if the increase had been stated.</li></ul>",
+         "lines": 3,
+         "hint": "Say what the temperature does, then quote the figures.",
+         "label": "a"
+        },
+        {
+         "id": "aq-en-sl-q4b",
+         "type": "numeric",
+         "text": "Calculate the mean increase in air temperature per decade (10 years) from 1990 to 2020. Give your answer to 2 significant figures.",
+         "answer": {
+          "value": 0.33,
+          "unit": "°C"
+         },
+         "hint": "Find the total increase, then divide by the number of decades.",
+         "walkthrough": [
+          "<b>Increase:</b> $10.2 - 9.2 = 1.0$ °C over 30 years, which is 3 decades.",
+          "<b>Working:</b> $\\dfrac{1.0}{3} = 0.333$",
+          "<b>Answer:</b> $0.33$ °C per decade (to 2 significant figures)"
+         ],
+         "label": "b"
+        },
+        {
+         "id": "aq-en-sl-q4c",
+         "type": "written",
+         "text": "Scientists link the increase to carbon dioxide released by burning fossil fuels. Explain why scientists cannot solve this problem on their own. (2)",
+         "model": "<ul><li>Dealing with it means <b>using less fossil fuel</b>, which is a decision for governments, companies and people…</li><li>…and it depends on <b>political, social, ethical or economic</b> considerations (for example the cost of replacing power stations, or countries having to agree).</li></ul>",
+         "lines": 3,
+         "label": "c"
+        }
+       ]
+      },
+      {
+       "id": "aq-en-sl-q5",
+       "type": "choice",
+       "text": "Which of these is something that science can do on its own?",
+       "options": [
+        "Show that the gases from a coal-fired power station cause acid rain",
+        "Decide whether a country should close its coal-fired power stations",
+        "Decide who should pay for a new power station",
+        "Decide whether a wind farm near a village is fair to the people who live there"
+       ],
+       "correct": 0,
+       "explain": "Measurement and evidence can show what causes acid rain. The other three are decisions, and they depend on political, economic and ethical considerations."
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "Describe an environmental issue that science has identified from the use of an energy resource",
+    "Explain why identifying an issue does not always mean it is dealt with",
+    "Sort a reason into political, social, ethical or economic",
+    "Use data to support the statement that an environmental change is happening"
+   ],
+   "blurb": "Science can show that using an energy resource causes an environmental problem. Dealing with the problem is a decision for people and governments, and it depends on political, social, ethical and economic considerations. A question on this gives you a situation and asks you to pick these out.",
+   "subtopic": [
+    "s3"
    ]
   },
   {
@@ -1581,6 +2568,163 @@
    "id": "s3",
    "label": "4.1.3",
    "title": "National and global energy resources"
+  }
+ ],
+ "facts": [
+  {
+   "q": "What are the three uses of energy resources that AQA names?",
+   "a": "Transport, electricity generation and heating.",
+   "section": "aq-energy-resources-compare"
+  },
+  {
+   "q": "What does it mean to say an energy resource is reliable?",
+   "a": "It can supply energy whenever it is needed; its output does not depend on the weather.",
+   "section": "aq-energy-resources-compare"
+  },
+  {
+   "q": "Which resources have an output that depends on the weather or the season?",
+   "a": "Wind (wind speed), the Sun (light intensity; nothing at night), water waves (wind at sea) and hydroelectricity without a large reservoir (rainfall).",
+   "section": "aq-energy-resources-compare"
+  },
+  {
+   "q": "Why are two different resources together more reliable than one?",
+   "a": "When the output of one is low the output of the other can be high, so there is less variation in the total power output.",
+   "section": "aq-energy-resources-compare"
+  },
+  {
+   "q": "Two environmental advantages of gas over coal for generating electricity?",
+   "a": "Any two: less carbon dioxide (less global warming); no sulfur dioxide (no acid rain); no particulates (no global dimming); no solid waste.",
+   "section": "aq-energy-resources-compare"
+  },
+  {
+   "q": "The environmental advantage of nuclear power over burning a fossil fuel?",
+   "a": "No carbon dioxide is emitted to produce the electricity, so it does not cause global warming.",
+   "section": "aq-energy-resources-compare"
+  },
+  {
+   "q": "Why can solar power not easily supply all the UK's electricity?",
+   "a": "The useful power output of solar cells is low, so a very large area of land would have to be covered.",
+   "section": "aq-energy-resources-compare"
+  },
+  {
+   "q": "A question says \"Show why… Include calculations.\" What does the answer need?",
+   "a": "A calculation for each resource, then a sentence that compares the two results.",
+   "section": "aq-energy-resources-compare"
+  },
+  {
+   "q": "What can science do about the environmental issues that come from using energy resources?",
+   "a": "Identify them: show by measurement what is happening and what causes it.",
+   "section": "aq-energy-science-limits"
+  },
+  {
+   "q": "Why can science not always deal with an environmental issue it has identified?",
+   "a": "Because of political, social, ethical or economic considerations.",
+   "section": "aq-energy-science-limits"
+  },
+  {
+   "q": "\"A new power station would cost too much to build.\" What kind of consideration?",
+   "a": "Economic.",
+   "section": "aq-energy-science-limits"
+  },
+  {
+   "q": "\"It is unfair to leave radioactive waste for future generations.\" What kind of consideration?",
+   "a": "Ethical.",
+   "section": "aq-energy-science-limits"
+  },
+  {
+   "q": "How do you use a table of data to show that a temperature is rising?",
+   "a": "Say it shows an increase, then quote the time period, or the first and last values.",
+   "section": "aq-energy-science-limits"
+  },
+  {
+   "q": "A spring launches an object upwards. Which two equations find the maximum height?",
+   "a": "$E_e = \\tfrac{1}{2} k e^2$, then $E_p = m g h$ with $E_p$ equal to $E_e$.",
+   "section": "aq-energy-elastic-chains"
+  },
+  {
+   "q": "A spring launches an object. Which two equations find the maximum speed?",
+   "a": "$E_e = \\tfrac{1}{2} k e^2$, then $E_k = \\tfrac{1}{2} m v^2$ with $E_k$ equal to $E_e$.",
+   "section": "aq-energy-elastic-chains"
+  },
+  {
+   "q": "Two identical stretched springs launch one object. How do you find the total energy?",
+   "a": "Find $E_e$ for one spring and double it. Do not double the extension.",
+   "section": "aq-energy-elastic-chains"
+  },
+  {
+   "q": "Why is the real maximum height lower than the calculated one?",
+   "a": "Air resistance acts, so not all of the elastic potential energy is transferred to gravitational potential energy; some is dissipated to the surroundings.",
+   "section": "aq-energy-elastic-chains"
+  },
+  {
+   "q": "An object falls and is brought to rest by a spring or elastic rope. What are the energy transfers?",
+   "a": "Gravitational potential energy, to kinetic energy, then to elastic potential energy. At the lowest point all of it is elastic potential energy.",
+   "section": "aq-energy-elastic-chains"
+  },
+  {
+   "q": "The extension of a catapult is doubled. What happens to the launch speed?",
+   "a": "It doubles: $E_e$ is four times as great, so $v^2$ is four times as great.",
+   "section": "aq-energy-elastic-chains"
+  },
+  {
+   "q": "The wind speed at a turbine doubles. By what factor does the power output change, and why?",
+   "a": "Eight: twice the mass of air passes each second, and $v^2$ is four times as great.",
+   "section": "aq-energy-power-context"
+  },
+  {
+   "q": "What does the power output of a wind turbine depend on?",
+   "a": "The kinetic energy of the air passing the blades each second.",
+   "section": "aq-energy-power-context"
+  },
+  {
+   "q": "A student calculates her power running upstairs from her gain in gravitational potential energy. Why is her true power output greater?",
+   "a": "She also gains kinetic energy, and some energy is wasted in her muscles as thermal energy.",
+   "section": "aq-energy-power-context"
+  },
+  {
+   "q": "Two people run up the same stairs with the same power. One takes longer. What can you conclude?",
+   "a": "The one who takes longer has the greater mass.",
+   "section": "aq-energy-power-context"
+  },
+  {
+   "q": "Why is a cyclist's maximum speed lower uphill?",
+   "a": "The maximum power output is constant, and additional work is done against gravity each second.",
+   "section": "aq-energy-power-context"
+  },
+  {
+   "q": "A cyclist rides at a steady speed on a level road. What can you say about the work the cyclist does?",
+   "a": "It equals the work done against air resistance and friction; the kinetic energy does not change.",
+   "section": "aq-energy-power-context"
+  },
+  {
+   "q": "Required practical 2: what is measured for each insulating material?",
+   "a": "The time taken for the temperature of the hot water to decrease by a fixed amount (or, in some methods, the temperature decrease in a fixed time).",
+   "section": "aq-energy-insulation-practical"
+  },
+  {
+   "q": "Required practical 2: different materials are tested. What is the independent variable, and what must be kept the same about the material?",
+   "a": "The type of material is the independent variable; its thickness is kept the same.",
+   "section": "aq-energy-insulation-practical"
+  },
+  {
+   "q": "Hot water in a can cools by 20 °C in a shorter time with material X than with material Y. Which has the higher thermal conductivity?",
+   "a": "X: the same temperature decrease in a shorter time means a higher rate of energy transfer.",
+   "section": "aq-energy-insulation-practical"
+  },
+  {
+   "q": "What is the resolution of a measuring instrument?",
+   "a": "The smallest change in the quantity that the instrument can show.",
+   "section": "aq-energy-insulation-practical"
+  },
+  {
+   "q": "Give a reason why a liquid-in-glass thermometer may be misread.",
+   "a": "The reading depends on the viewing angle (parallax error), or the liquid level is between two lines.",
+   "section": "aq-energy-insulation-practical"
+  },
+  {
+   "q": "How does the thickness of an insulator affect the rate of energy transfer through it?",
+   "a": "The thicker the insulation (the more layers), the lower the rate of energy transfer.",
+   "section": "aq-energy-insulation-practical"
   }
  ]
 }

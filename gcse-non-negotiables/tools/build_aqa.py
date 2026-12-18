@@ -2,7 +2,8 @@
 """Write the AQA course: data/aqa-*.json.
 
 The AQA pages (AQA GCSE Physics 8463) are the Edexcel pages' sections
-sorted into AQA's topic structure. A section is not copied: each entry
+sorted into AQA's topic structure, with the sections AQA alone needs
+(tools/aqa_new_<page>.py) put among them. A section is not copied: each entry
 below names the Edexcel topic file and section it comes from, and the app
 borrows it when the page loads (see "Courses and borrowed sections" in
 SCHEMA.md). So an edit to an Edexcel module shows on the AQA page as soon
@@ -71,8 +72,8 @@ HOWTO = [
     "Do the practice questions <b>before</b> opening the hint or walkthrough. Write every calculation in EWAU layout on paper first, then type the answer to check it.",
     "For \"explain\" and \"state what is meant by\" questions, write your answer in full sentences, then compare it with the model answer word by word.",
     "Fill in the traffic-light self-check at the end of each section. Anything red or amber is what to revise next.",
-    "These sections are shared with the Edexcel course. Where a section says what a mark scheme or an examiners' report said and does not name the exam board, it is an <b>Edexcel</b> one. Where AQA's mark schemes word a mark differently, the section says so and names AQA.",
-    "Some symbols differ from the AQA equation sheet: these pages write distance and extension as $x$ where AQA writes $s$ and $e$.",
+    "Most sections are shared with the Edexcel course; some were written for AQA alone, from AQA's own papers. Where a section says what a mark scheme or an examiners' report said and does not name the exam board, it is an <b>Edexcel</b> one. Where AQA's mark schemes word a mark differently, the section says so and names AQA.",
+    "Some symbols differ from the AQA equation sheet: the shared sections write distance and extension as $x$ where AQA writes $s$ and $e$. The sections written for AQA use AQA's symbols, and $g = 9.8$ N/kg.",
 ]
 
 G_LINE = ["These questions use $g = 10$ N/kg. AQA papers give the value in the question, usually 9.8 N/kg: in the exam, use the value the question gives."]
@@ -625,6 +626,54 @@ def load_adjustments():
     return merged
 
 
+def load_new_sections():
+    """The sections written for AQA alone: tools/aqa_new_<name>.py.
+
+    Each module has PAGE (the AQA page id), SECTIONS (sections written
+    with revlib, each with a "subtopic" list where the page has a picker
+    and, optionally, "after": the id of the section it follows), FACTS,
+    and optionally TYPES (calculation types of its own) and REMOVE (ids of
+    borrowed sections it takes the place of)."""
+    import glob
+    import importlib.util
+    here = os.path.dirname(os.path.abspath(__file__))
+    if here not in sys.path:
+        sys.path.insert(0, here)
+    found = {}
+    for path in sorted(glob.glob(os.path.join(here, "aqa_new_*.py"))):
+        spec = importlib.util.spec_from_file_location(os.path.basename(path)[:-3], path)
+        module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+        found.setdefault(module.PAGE, []).append(module)
+    return found
+
+
+def add_new_sections(topic, modules):
+    """Put a page's own sections among the borrowed ones. Returns problems."""
+    import copy
+    problems = []
+    for module in modules:
+        for gone in getattr(module, "REMOVE", []):
+            before = len(topic["sections"])
+            topic["sections"] = [e for e in topic["sections"] if e.get("as", e["id"]) != gone]
+            topic.setdefault("removed", set()).add(gone)
+            if len(topic["sections"]) == before:
+                problems.append(f"{topic['id']}: REMOVE names a section the page does not have: {gone}")
+        for section in copy.deepcopy(module.SECTIONS):
+            after = section.pop("after", None)
+            ids = [e.get("as", e["id"]) for e in topic["sections"]]
+            if after is None:
+                topic["sections"].append(section)
+            elif after in ids:
+                topic["sections"].insert(ids.index(after) + 1, section)
+            else:
+                problems.append(f"{topic['id']}: {section['id']}: 'after' names a section the page does not have: {after}")
+                topic["sections"].append(section)
+        topic.setdefault("facts", []).extend(copy.deepcopy(getattr(module, "FACTS", [])))
+        topic.setdefault("types", []).extend(copy.deepcopy(getattr(module, "TYPES", [])))
+    return problems
+
+
 ADJ_LISTS = {"omit": "omit", "omit_facts": "omitFacts", "omit_parts": "omitParts", "replace": "replace"}
 ADJ_VALUES = {"tags": "tags", "note": "note", "blurb": "blurb", "title": "title"}
 
@@ -636,6 +685,8 @@ def apply_adjustments(topic, adjustments):
     shown = {entry.get("as", entry["id"]): entry for entry in topic["sections"] if "from" in entry}
     for section, changes in wanted.items():
         entry = shown.get(section)
+        if entry is None and section in topic.get("removed", ()):
+            continue        # a section written for AQA has taken its place
         if entry is None:
             problems.append(f"{topic['id']}: adjustment for a section the page does not have: {section}")
             continue
@@ -702,7 +753,11 @@ def main():
             links.append((f"#{entry['from']}/{entry['id']}'", f"#{topic['id']}/{entry.get('as', entry['id'])}'"))
 
     failed = False
+    new_sections = load_new_sections()
     for topic in TOPICS:
+        for problem in add_new_sections(topic, new_sections.get(topic["id"], [])):
+            print(problem)
+            failed = True
         for problem in apply_adjustments(topic, adjustments):
             print(problem)
             failed = True

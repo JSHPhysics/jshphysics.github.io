@@ -14,8 +14,8 @@
   "Do the practice questions <b>before</b> opening the hint or walkthrough. Write every calculation in EWAU layout on paper first, then type the answer to check it.",
   "For \"explain\" and \"state what is meant by\" questions, write your answer in full sentences, then compare it with the model answer word by word.",
   "Fill in the traffic-light self-check at the end of each section. Anything red or amber is what to revise next.",
-  "These sections are shared with the Edexcel course. Where a section says what a mark scheme or an examiners' report said and does not name the exam board, it is an <b>Edexcel</b> one. Where AQA's mark schemes word a mark differently, the section says so and names AQA.",
-  "Some symbols differ from the AQA equation sheet: these pages write distance and extension as $x$ where AQA writes $s$ and $e$."
+  "Most sections are shared with the Edexcel course; some were written for AQA alone, from AQA's own papers. Where a section says what a mark scheme or an examiners' report said and does not name the exam board, it is an <b>Edexcel</b> one. Where AQA's mark schemes word a mark differently, the section says so and names AQA.",
+  "Some symbols differ from the AQA equation sheet: the shared sections write distance and extension as $x$ where AQA writes $s$ and $e$. The sections written for AQA use AQA's symbols, and $g = 9.8$ N/kg."
  ],
  "bands": [
   {
@@ -1634,6 +1634,81 @@
    }
   },
   {
+   "id": "aq-magnification-nn",
+   "band": "nn",
+   "title": "Magnification",
+   "spec": "4.6.2.5",
+   "equations": [
+    "\\text{magnification} = \\dfrac{\\text{image height}}{\\text{object height}}"
+   ],
+   "parts": [
+    {
+     "kind": "explain",
+     "title": "One equation, three things to get right",
+     "html": "<p>$$\\text{magnification} = \\dfrac{\\text{image height}}{\\text{object height}}$$</p><ol><li><b>Image on top.</b> The image height is divided by the object height. A magnifying glass that makes a 2 mm letter look 6 mm tall has a magnification of 3.</li><li><b>Same unit for both heights.</b> AQA's specification says the two heights should both be measured in mm or both in cm. If a question gives one of each, change one before you divide.</li><li><b>No unit.</b> Magnification is a ratio: a length divided by a length, so the units cancel. Write the number alone.</li></ol><table class='tbl'><tr><th>Magnification</th><th>What it tells you</th><th>Word for the image</th></tr><tr><td>greater than 1</td><td>the image is taller than the object</td><td>magnified</td></tr><tr><td>equal to 1</td><td>the image is the same height as the object</td><td>same size</td></tr><tr><td>less than 1</td><td>the image is shorter than the object</td><td>diminished</td></tr></table><p>On a ray diagram you measure the two heights with a ruler: from the principal axis to the tip of the object arrow, and from the axis to the tip of the image arrow. How to draw those diagrams, and how to describe the image, is in <a href='#aqa-waves/lens-diagrams'>Lens ray diagrams: real and virtual images</a>.</p>"
+    },
+    {
+     "kind": "types",
+     "ids": [
+      "aq-magnification"
+     ],
+     "title": "Calculation practice",
+     "intro": "A worked example and six questions. The first two are straight division; the others need a rearrangement or a change of unit."
+    },
+    {
+     "kind": "practice",
+     "title": "Magnification",
+     "questions": [
+      {
+       "id": "aq-wv-mag-q1",
+       "type": "choice",
+       "text": "What is the unit of magnification?",
+       "options": [
+        "cm",
+        "mm",
+        "It has no unit",
+        "dioptres"
+       ],
+       "correct": 2,
+       "explain": "Magnification is one height divided by another height in the same unit, so the units cancel. It is a ratio."
+      },
+      {
+       "id": "aq-wv-mag-q2",
+       "type": "choice",
+       "text": "A lens gives a magnification of 0.4. What does this tell you about the image?",
+       "options": [
+        "It is taller than the object",
+        "It is shorter than the object",
+        "It is the same height as the object",
+        "It is upside down"
+       ],
+       "correct": 1,
+       "explain": "A magnification below 1 means the image height is smaller than the object height: the image is diminished. The number says nothing about which way up the image is."
+      },
+      {
+       "id": "aq-wv-mag-q3",
+       "type": "written",
+       "text": "A student measures an object height of 5 mm and an image height of 2 cm, and writes: magnification $= 2 \\div 5 = 0.4$ cm. Give the two mistakes the student has made. (2)",
+       "model": "<ul><li>The heights are in different units. Both must be in mm (or both in cm): 2 cm is 20 mm, so the magnification is $20 \\div 5 = 4$.</li><li>Magnification has <b>no unit</b>, because it is a ratio of two heights.</li></ul>",
+       "lines": 3
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "Use magnification = image height ÷ object height from the equation sheet",
+    "Put both heights in mm, or both in cm, before dividing",
+    "Give the answer as a number with no unit, and say what a value above or below 1 tells you"
+   ],
+   "blurb": "Magnification says how many times taller the image is than the object. The equation is on the AQA equation sheet, the answer has no unit, and the two heights must be in the same unit before you divide.",
+   "tags": [
+    "P"
+   ],
+   "subtopic": [
+    "s2"
+   ]
+  },
+  {
    "from": "light-and-em",
    "id": "colour",
    "spec": "4.6.2.6",
@@ -1645,6 +1720,98 @@
      "there is no blue to reflect, so the car appears",
      "there is no blue to reflect, so no light is reflected and the car appears"
     ]
+   ]
+  },
+  {
+   "id": "aq-transparent-translucent",
+   "band": "nn",
+   "title": "Transparent, translucent and opaque",
+   "spec": "4.6.2.6",
+   "equations": [
+    "\\text{transparent: transmits, clear view}",
+    "\\text{translucent: transmits, scattered}",
+    "\\text{opaque: transmits no light}"
+   ],
+   "parts": [
+    {
+     "kind": "explain",
+     "title": "Three words, sorted by what happens to the light",
+     "html": "<table class='tbl'><tr><th></th><th>Transparent</th><th>Translucent</th><th>Opaque</th></tr><tr><td>Light transmitted?</td><td><b>yes</b></td><td><b>yes</b></td><td><b>no</b></td></tr><tr><td>What happens to the light</td><td>it passes straight through, so rays from each point of an object stay together</td><td>it passes through but is <b>scattered</b> in many directions on the way</td><td>it is <b>reflected</b> or <b>absorbed</b>; none comes out of the other side</td></tr><tr><td>What you see</td><td>a clear view of what is behind</td><td>light and blurred shapes, with no clear image</td><td>nothing of what is behind; only the object itself</td></tr><tr><td>Examples</td><td>window glass, clean water, air</td><td>frosted glass, tracing paper, a thin white lampshade</td><td>wood, metal, brick</td></tr></table><p>AQA's specification puts it in one line: objects that transmit light are either transparent or translucent. So the first question to ask of any object is whether light gets through it at all. If it does, the second question is whether the light is scattered on the way.</p><p>Scattering is why a translucent object gives no clear image. Light from one point behind the object leaves the other side travelling in many directions, in the same way that a rough surface scatters light in <a href='#aqa-waves/reflection'>diffuse reflection</a>.</p><p>An opaque object can still have a colour. Its colour is set by the wavelengths it reflects most strongly, and the wavelengths it does not reflect are absorbed: see <a href='#aqa-waves/colour'>Colour: absorption and filters</a>. A coloured filter is transparent to some wavelengths and absorbs the others.</p>"
+    },
+    {
+     "kind": "worked",
+     "title": "Explaining what you see through frosted glass",
+     "question": "A bathroom window is made of frosted glass. The room is bright in daytime, but nobody outside can see in clearly. Explain both observations. (2 marks)",
+     "steps": [
+      "Frosted glass is <b>translucent</b>: it <b>transmits</b> light, so daylight gets into the room.",
+      "The light is <b>scattered</b> in many directions as it passes through, so the rays from each point of an object no longer stay together and no clear image can be seen."
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Transparent, translucent and opaque",
+     "questions": [
+      {
+       "id": "aq-wv-trans-q1",
+       "type": "choice",
+       "text": "Which word describes a sheet of tracing paper?",
+       "options": [
+        "Transparent",
+        "Translucent",
+        "Opaque",
+        "Specular"
+       ],
+       "correct": 1,
+       "explain": "Light passes through tracing paper, but it is scattered on the way, so you see light and blurred shapes with no clear image."
+      },
+      {
+       "id": "aq-wv-trans-q2",
+       "type": "choice",
+       "text": "A torch is shone at a block of material in a dark room. No light comes out of the other side. What does this show about the block?",
+       "options": [
+        "It is transparent",
+        "It is translucent",
+        "It is opaque",
+        "It is a filter"
+       ],
+       "correct": 2,
+       "explain": "An opaque object transmits no light. The light that falls on it is reflected or absorbed."
+      },
+      {
+       "id": "aq-wv-trans-q3",
+       "type": "written",
+       "text": "Give one similarity and one difference between a transparent object and a translucent object. (2)",
+       "model": "<ul><li>Similarity: both <b>transmit</b> light.</li><li>Difference: a translucent object <b>scatters</b> the light as it passes through, so you cannot see clearly through it. A transparent object lets the light pass straight through, so you can.</li></ul>",
+       "lines": 3
+      },
+      {
+       "id": "aq-wv-trans-q4",
+       "type": "written",
+       "text": "A gardener paints the glass of a greenhouse with a thin white wash for the summer. The plants inside still grow, but from outside they can only be seen as blurred green shapes. Explain why. (2)",
+       "model": "<ul><li>The painted glass is <b>translucent</b>: it still <b>transmits</b> light, so light reaches the plants.</li><li>The light is <b>scattered</b> as it passes through the wash, so no clear image of the plants is formed.</li></ul>",
+       "lines": 3
+      },
+      {
+       "id": "aq-wv-trans-q5",
+       "type": "written",
+       "text": "White light falls on an opaque green door. Describe what happens to the light. (2)",
+       "model": "<ul><li>The door <b>reflects</b> green light (the wavelengths of green are the ones reflected most strongly).</li><li>The other wavelengths are <b>absorbed</b>. No light is transmitted, because the door is opaque.</li></ul>",
+       "lines": 3
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "State what is meant by transparent, translucent and opaque, and give an example of each",
+    "Explain why you can see clearly through a transparent object and cannot through a translucent one",
+    "Describe what happens to the light that an opaque object does not reflect"
+   ],
+   "blurb": "Three words for what a material does to the light that falls on it. Transparent and translucent objects both transmit light; an opaque object transmits none.",
+   "tags": [
+    "P"
+   ],
+   "subtopic": [
+    "s2"
    ]
   },
   {
@@ -1744,6 +1911,665 @@
    ]
   },
   {
+   "id": "aq-black-body",
+   "band": "nn",
+   "title": "The perfect black body",
+   "spec": "4.6.3.1, 4.6.3.2",
+   "equations": [
+    "\\text{absorbs all the radiation incident on it}",
+    "\\text{reflects none, transmits none}",
+    "\\text{best possible emitter}"
+   ],
+   "parts": [
+    {
+     "kind": "explain",
+     "title": "What the words mean",
+     "html": "<p>All objects absorb and emit infrared radiation, whatever their temperature. A <b>perfect black body</b> is the limiting case. You can say what it is in three ways, and they all describe the same object:</p><ul><li>it <b>absorbs all of the radiation incident on it</b> (incident means falling on it);</li><li>it does <b>not reflect or transmit any</b> radiation;</li><li>it is the <b>best possible emitter</b> of radiation.</li></ul><p>AQA has asked what is meant by a perfect black body for one mark, and its mark scheme accepted any one of those three statements.</p><p><b>Why the best absorber is the best emitter.</b> A good absorber of radiation is also a good emitter. A matt black surface shows both in the <a href='#aqa-waves/radiation-practical'>required practical on surfaces</a>. A perfect black body absorbs everything, so nothing can emit better at the same temperature.</p><p><b>Black does not mean dark.</b> The name is about absorbing. A perfect black body still emits, and how much it emits at each wavelength depends only on its temperature (<a href='#aqa-waves/thermal-radiation'>Every body radiates: intensity and wavelength</a>). If it is hot enough it glows.</p><p><b>Reflected fraction.</b> A question may define a quantity for you, such as the fraction of the incident radiation that a surface reflects. For a perfect black body that fraction is 0, because it reflects nothing.</p>"
+    },
+    {
+     "kind": "explain",
+     "title": "A small hole in a hollow container",
+     "html": "<figure class='diagram'><svg viewBox='0 0 500 240' role='img'><line x1='120.0' y1='40.0' x2='380.0' y2='40.0' style='stroke:var(--ink);stroke-width:3'/><line x1='380.0' y1='40.0' x2='380.0' y2='200.0' style='stroke:var(--ink);stroke-width:3'/><line x1='120.0' y1='200.0' x2='380.0' y2='200.0' style='stroke:var(--ink);stroke-width:3'/><line x1='120.0' y1='40.0' x2='120.0' y2='104.0' style='stroke:var(--ink);stroke-width:3'/><line x1='120.0' y1='124.0' x2='120.0' y2='200.0' style='stroke:var(--ink);stroke-width:3'/><line x1='20.0' y1='150.0' x2='120.0' y2='114.0' style='stroke:var(--accent);stroke-width:2.4'/><polygon points='70.0,132.0 65.4,137.2 63.1,130.9' style='fill:var(--accent)'/><line x1='120.0' y1='114.0' x2='330.0' y2='40.0' style='stroke:var(--accent);stroke-width:2.4'/><polygon points='225.0,77.0 220.3,82.2 218.1,75.9' style='fill:var(--accent)'/><line x1='330.0' y1='40.0' x2='380.0' y2='92.0' style='stroke:var(--accent);stroke-width:2.0'/><polygon points='355.0,66.0 348.3,63.9 353.2,59.2' style='fill:var(--accent)'/><line x1='380.0' y1='92.0' x2='240.0' y2='200.0' style='stroke:var(--accent);stroke-width:1.6'/><polygon points='310.0,146.0 312.8,139.6 316.9,144.9' style='fill:var(--accent)'/><line x1='240.0' y1='200.0' x2='150.0' y2='40.0' style='stroke:var(--accent);stroke-width:1.2'/><polygon points='195.0,120.0 200.9,123.7 195.1,127.0' style='fill:var(--accent)'/><line x1='150.0' y1='40.0' x2='120.0' y2='70.0' style='stroke:var(--accent);stroke-width:0.8'/><polygon points='135.0,55.0 137.0,48.3 141.7,53.0' style='fill:var(--accent)'/><text x='60.0' y='100.0' text-anchor='middle' style='fill:var(--ink-2);font-size:12px;font-weight:normal;'>small hole</text><line x1='88.0' y1='104.0' x2='116.0' y2='112.0' style='stroke:var(--ink-2);stroke-width:1.2;stroke-dasharray:5 4'/><text x='250.0' y='226.0' text-anchor='middle' style='fill:var(--ink-2);font-size:12px;font-weight:normal;'>a little is absorbed at every reflection</text><text x='250.0' y='24.0' text-anchor='middle' style='fill:var(--ink-2);font-size:12px;font-weight:normal;'>inside of the container</text></svg><figcaption>Light that enters the small hole is reflected many times inside. A little is absorbed at every reflection, so almost none finds its way back out.</figcaption></figure><p>Make a small hole in the side of a closed tin can and the hole looks black, even if the inside of the can is shiny. The explanation has two steps:</p><ol><li>Light that goes in through the hole is <b>reflected many times</b> inside the can before it meets the hole again.</li><li>At <b>each reflection some of the light (energy) is absorbed</b>, so very little light leaves through the hole.</li></ol><p>AQA's mark scheme gave one mark for each of those two steps. The hole absorbs nearly all the radiation that falls on it, so the hole behaves almost like a perfect black body. The can itself does not.</p>"
+    },
+    {
+     "kind": "worked",
+     "title": "Why an opening looks black",
+     "question": "A potter's kiln is a hollow brick box with pale walls inside. When the kiln is cold, the small spy-hole in its door looks black. Explain why. (2 marks)",
+     "steps": [
+      "Light that enters the spy-hole is <b>reflected many times</b> by the walls inside the kiln before it can reach the hole again.",
+      "At <b>each reflection some of the light is absorbed</b>, so very little light comes back out of the hole, and the hole looks black.",
+      "Check: the answer says <b>many</b> reflections and says that energy is <b>absorbed at each one</b>. Both ideas are needed for both marks."
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "The perfect black body",
+     "questions": [
+      {
+       "id": "aq-wv-bb-q1",
+       "type": "written",
+       "text": "State what is meant by a perfect black body. (1)",
+       "model": "<ul><li>An object that <b>absorbs all of the radiation incident on it</b>. (Also correct: an object that does not reflect or transmit any radiation; or an object that is the best possible emitter of radiation.)</li></ul>",
+       "lines": 2
+      },
+      {
+       "id": "aq-wv-bb-q2",
+       "type": "choice",
+       "text": "Radiation falls on a perfect black body. How much of it is reflected?",
+       "options": [
+        "All of it",
+        "About half of it",
+        "None of it",
+        "Only the infrared"
+       ],
+       "correct": 2,
+       "explain": "A perfect black body absorbs all the radiation incident on it. It does not reflect or transmit any."
+      },
+      {
+       "id": "aq-wv-bb-q3",
+       "type": "choice",
+       "text": "Four objects are at the same temperature. Which emits the most radiation from each square metre of its surface?",
+       "options": [
+        "A shiny silver object",
+        "A white object",
+        "A perfect black body",
+        "A transparent object"
+       ],
+       "correct": 2,
+       "explain": "A good absorber is also a good emitter. A perfect black body is the best possible absorber, so it is the best possible emitter."
+      },
+      {
+       "id": "aq-wv-bb-q4",
+       "type": "written",
+       "text": "The windows of an unlit house across the street look black in the daytime, although the walls inside the rooms are painted in pale colours. Explain why. (2)",
+       "model": "<ul><li>Light that enters through a window is <b>reflected many times</b> inside the room before it reaches the window again.</li><li>At <b>each reflection some of the light is absorbed</b>, so very little light leaves through the window.</li></ul>",
+       "lines": 3,
+       "hint": "Treat the room as a hollow container and the window as the small hole."
+      },
+      {
+       "id": "aq-wv-bb-q5",
+       "type": "written",
+       "text": "A student says: \"A perfect black body cannot give out any radiation, because it is black.\" Explain why the student is wrong. (2)",
+       "model": "<ul><li>A perfect black body is defined by what it <b>absorbs</b>: all the radiation incident on it.</li><li>A good absorber is also a good <b>emitter</b>, so a perfect black body is the <b>best possible emitter</b>. All bodies emit radiation, whatever their temperature.</li></ul>",
+       "lines": 3
+      },
+      {
+       "id": "aq-wv-bb-q6",
+       "type": "group",
+       "text": "The graph shows how the intensity of the radiation emitted by a perfect black body depends on wavelength, at three temperatures.",
+       "parts": [
+        {
+         "id": "aq-wv-bb-q6a",
+         "type": "written",
+         "text": "Describe how the distribution of intensity changes as the temperature of the body increases. Use the graph. (3)",
+         "model": "<ul><li>The intensity of <b>every wavelength</b> increases.</li><li>The <b>shorter the wavelength, the more rapid</b> the increase in intensity.</li><li>The <b>peak intensity is at a shorter wavelength</b>.</li></ul>",
+         "lines": 4,
+         "hint": "Compare the three curves at one wavelength, then at a short and a long wavelength, then look at where each peak is.",
+         "label": "a"
+        },
+        {
+         "id": "aq-wv-bb-q6b",
+         "type": "choice",
+         "text": "A star emits its maximum intensity at a wavelength of 0.6 μm. Treat the star as a perfect black body. What is the best estimate of its surface temperature?",
+         "options": [
+          "Below 4000 °C",
+          "Between 4000 °C and 5000 °C",
+          "Between 5000 °C and 6000 °C",
+          "Above 6000 °C"
+         ],
+         "correct": 1,
+         "explain": "The 4000 °C curve peaks at about 0.68 μm and the 5000 °C curve at about 0.55 μm. A peak at 0.6 μm lies between them, so the temperature lies between 4000 °C and 5000 °C.",
+         "hint": "Find the wavelength of the peak of each curve.",
+         "label": "b"
+        },
+        {
+         "id": "aq-wv-bb-q6c",
+         "type": "written",
+         "text": "A fourth body is at 3000 °C. Describe how its curve would compare with the 4000 °C curve. (2)",
+         "model": "<ul><li>It would be <b>lower at every wavelength</b> (less intensity).</li><li>Its <b>peak would be at a longer wavelength</b> (further to the right, beyond 0.68 μm).</li></ul>",
+         "lines": 2,
+         "label": "c"
+        }
+       ],
+       "graph": {
+        "x": {
+         "label": "wavelength in μm",
+         "min": 0,
+         "max": 2,
+         "step": 0.5
+        },
+        "y": {
+         "label": "intensity in arbitrary units",
+         "min": 0,
+         "max": 10,
+         "step": 2
+        },
+        "series": [
+         {
+          "kind": "curve",
+          "points": [
+           [
+            0.1,
+            0.0
+           ],
+           [
+            0.15,
+            0.0
+           ],
+           [
+            0.2,
+            0.004
+           ],
+           [
+            0.25,
+            0.041
+           ],
+           [
+            0.3,
+            0.155
+           ],
+           [
+            0.35,
+            0.356
+           ],
+           [
+            0.4,
+            0.607
+           ],
+           [
+            0.45,
+            0.859
+           ],
+           [
+            0.5,
+            1.072
+           ],
+           [
+            0.55,
+            1.229
+           ],
+           [
+            0.6,
+            1.327
+           ],
+           [
+            0.65,
+            1.372
+           ],
+           [
+            0.7,
+            1.375
+           ],
+           [
+            0.75,
+            1.346
+           ],
+           [
+            0.8,
+            1.296
+           ],
+           [
+            0.85,
+            1.231
+           ],
+           [
+            0.9,
+            1.158
+           ],
+           [
+            0.95,
+            1.082
+           ],
+           [
+            1.0,
+            1.005
+           ],
+           [
+            1.05,
+            0.93
+           ],
+           [
+            1.1,
+            0.859
+           ],
+           [
+            1.15,
+            0.791
+           ],
+           [
+            1.2,
+            0.728
+           ],
+           [
+            1.25,
+            0.669
+           ],
+           [
+            1.3,
+            0.615
+           ],
+           [
+            1.35,
+            0.565
+           ],
+           [
+            1.4,
+            0.519
+           ],
+           [
+            1.45,
+            0.477
+           ],
+           [
+            1.5,
+            0.439
+           ],
+           [
+            1.55,
+            0.404
+           ],
+           [
+            1.6,
+            0.373
+           ],
+           [
+            1.65,
+            0.344
+           ],
+           [
+            1.7,
+            0.317
+           ],
+           [
+            1.75,
+            0.293
+           ],
+           [
+            1.8,
+            0.271
+           ],
+           [
+            1.85,
+            0.251
+           ],
+           [
+            1.9,
+            0.233
+           ],
+           [
+            1.95,
+            0.216
+           ],
+           [
+            2.0,
+            0.201
+           ]
+          ]
+         },
+         {
+          "kind": "curve",
+          "points": [
+           [
+            0.1,
+            0.0
+           ],
+           [
+            0.15,
+            0.005
+           ],
+           [
+            0.2,
+            0.105
+           ],
+           [
+            0.25,
+            0.524
+           ],
+           [
+            0.3,
+            1.299
+           ],
+           [
+            0.35,
+            2.205
+           ],
+           [
+            0.4,
+            2.999
+           ],
+           [
+            0.45,
+            3.556
+           ],
+           [
+            0.5,
+            3.858
+           ],
+           [
+            0.55,
+            3.945
+           ],
+           [
+            0.6,
+            3.875
+           ],
+           [
+            0.65,
+            3.701
+           ],
+           [
+            0.7,
+            3.467
+           ],
+           [
+            0.75,
+            3.204
+           ],
+           [
+            0.8,
+            2.933
+           ],
+           [
+            0.85,
+            2.667
+           ],
+           [
+            0.9,
+            2.415
+           ],
+           [
+            0.95,
+            2.181
+           ],
+           [
+            1.0,
+            1.967
+           ],
+           [
+            1.05,
+            1.772
+           ],
+           [
+            1.1,
+            1.596
+           ],
+           [
+            1.15,
+            1.439
+           ],
+           [
+            1.2,
+            1.298
+           ],
+           [
+            1.25,
+            1.172
+           ],
+           [
+            1.3,
+            1.059
+           ],
+           [
+            1.35,
+            0.959
+           ],
+           [
+            1.4,
+            0.869
+           ],
+           [
+            1.45,
+            0.789
+           ],
+           [
+            1.5,
+            0.717
+           ],
+           [
+            1.55,
+            0.653
+           ],
+           [
+            1.6,
+            0.596
+           ],
+           [
+            1.65,
+            0.545
+           ],
+           [
+            1.7,
+            0.498
+           ],
+           [
+            1.75,
+            0.457
+           ],
+           [
+            1.8,
+            0.419
+           ],
+           [
+            1.85,
+            0.385
+           ],
+           [
+            1.9,
+            0.355
+           ],
+           [
+            1.95,
+            0.327
+           ],
+           [
+            2.0,
+            0.302
+           ]
+          ]
+         },
+         {
+          "kind": "curve",
+          "points": [
+           [
+            0.1,
+            0.0
+           ],
+           [
+            0.15,
+            0.085
+           ],
+           [
+            0.2,
+            0.92
+           ],
+           [
+            0.25,
+            2.987
+           ],
+           [
+            0.3,
+            5.541
+           ],
+           [
+            0.35,
+            7.649
+           ],
+           [
+            0.4,
+            8.917
+           ],
+           [
+            0.45,
+            9.384
+           ],
+           [
+            0.5,
+            9.263
+           ],
+           [
+            0.55,
+            8.774
+           ],
+           [
+            0.6,
+            8.092
+           ],
+           [
+            0.65,
+            7.333
+           ],
+           [
+            0.7,
+            6.57
+           ],
+           [
+            0.75,
+            5.846
+           ],
+           [
+            0.8,
+            5.179
+           ],
+           [
+            0.85,
+            4.578
+           ],
+           [
+            0.9,
+            4.043
+           ],
+           [
+            0.95,
+            3.572
+           ],
+           [
+            1.0,
+            3.158
+           ],
+           [
+            1.05,
+            2.796
+           ],
+           [
+            1.1,
+            2.48
+           ],
+           [
+            1.15,
+            2.204
+           ],
+           [
+            1.2,
+            1.963
+           ],
+           [
+            1.25,
+            1.752
+           ],
+           [
+            1.3,
+            1.567
+           ],
+           [
+            1.35,
+            1.405
+           ],
+           [
+            1.4,
+            1.262
+           ],
+           [
+            1.45,
+            1.136
+           ],
+           [
+            1.5,
+            1.026
+           ],
+           [
+            1.55,
+            0.927
+           ],
+           [
+            1.6,
+            0.84
+           ],
+           [
+            1.65,
+            0.763
+           ],
+           [
+            1.7,
+            0.694
+           ],
+           [
+            1.75,
+            0.633
+           ],
+           [
+            1.8,
+            0.578
+           ],
+           [
+            1.85,
+            0.529
+           ],
+           [
+            1.9,
+            0.485
+           ],
+           [
+            1.95,
+            0.445
+           ],
+           [
+            2.0,
+            0.409
+           ]
+          ]
+         }
+        ],
+        "alt": "Three curves of intensity against wavelength for a black body at 4000, 5000 and 6000 degrees Celsius. Each rises steeply to a peak and falls away slowly. The hotter the body, the higher the whole curve and the shorter the wavelength of its peak: about 0.68, 0.55 and 0.46 micrometres.",
+        "labels": [
+         {
+          "x": 1.2,
+          "y": 7.4,
+          "text": "top curve: 6000 °C",
+          "anchor": "start"
+         },
+         {
+          "x": 1.2,
+          "y": 6.6,
+          "text": "middle curve: 5000 °C",
+          "anchor": "start"
+         },
+         {
+          "x": 1.2,
+          "y": 5.8,
+          "text": "bottom curve: 4000 °C",
+          "anchor": "start"
+         }
+        ]
+       }
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "State what is meant by a perfect black body",
+    "Explain why a perfect black body is also the best possible emitter",
+    "Explain why a small hole in a hollow container looks black",
+    "Use a graph of intensity against wavelength to compare bodies at different temperatures"
+   ],
+   "blurb": "A perfect black body absorbs all of the radiation that falls on it. Because a good absorber is also a good emitter, it is the best possible emitter too. No real object is perfect, but a small hole in a hollow container comes close.",
+   "tags": [
+    "P"
+   ],
+   "subtopic": [
+    "s3"
+   ]
+  },
+  {
    "from": "waves",
    "id": "wave-graphs-hard",
    "spec": "4.6.1.2",
@@ -1814,6 +2640,214 @@
    ]
   },
   {
+   "id": "aq-ps-gap-trace",
+   "band": "tricky",
+   "title": "The P–S time gap, and reading an ultrasound trace",
+   "spec": "4.6.1.5",
+   "equations": [
+    "s = vt",
+    "\\text{distance to earthquake} \\propto \\text{time between P and S arriving}",
+    "\\text{depth} = \\tfrac{1}{2} \\times v \\times t"
+   ],
+   "parts": [
+    {
+     "kind": "explain",
+     "title": "P first, S second: what the gap tells you",
+     "html": "<p>An earthquake sends out P-waves and S-waves at the same moment. P-waves travel faster, so at any seismometer the P-wave arrives first and the S-wave arrives later (what each wave is, and where it can travel, is in <a href='#aqa-waves/seismic'>Seismic waves and what they tell us about the Earth</a>).</p><p>Close to the earthquake the S-wave is only a little behind. Further away it has had longer to fall behind. If each wave keeps to a steady speed:</p><ul><li>the time for each wave to arrive is $t = \\dfrac{s}{v}$, so both times are proportional to the distance $s$;</li><li>so the <b>time between the two waves arriving is directly proportional to the distance</b> from the earthquake to the seismometer.</li></ul><p>AQA asked for this relationship for two marks. Its mark scheme gave both marks for saying that the distance is directly proportional to the time between the two waves arriving, and one mark for saying only that a greater distance means a greater time, or that there is a positive correlation. \"Directly proportional\" is the stronger statement: double the distance, double the gap.</p><p>This is how a seismometer station finds how far away an earthquake was without knowing when it happened: it only needs the gap.</p><p><b>Units.</b> Seismic speeds are usually given in km/s. Use km with km/s to get a time in seconds, or convert to m/s ($\\times 1000$) when a wavelength in metres is wanted from $v = f\\lambda$. In an AQA mark scheme for a wavelength calculation, a speed left in km/s still earned the substitution and rearrangement marks; only the final answer mark needed the converted value.</p>"
+    },
+    {
+     "kind": "worked",
+     "title": "The gap at one distance and at double the distance",
+     "question": "P-waves travel at 6 km/s and S-waves at 3.6 km/s through the rock near an earthquake. Calculate the time between the P-wave and the S-wave arriving at a seismometer 360 km away, and at one 720 km away.",
+     "steps": [
+      "P-wave: $t = \\dfrac{s}{v} = \\dfrac{360}{6} = 60$ s. (km divided by km/s gives seconds.)",
+      "S-wave: $t = \\dfrac{360}{3.6} = 100$ s.",
+      "Time between them $= 100 - 60 = 40$ s.",
+      "At 720 km both travel times double, so the gap doubles: $80$ s. Twice the distance gives twice the gap, which is what directly proportional means."
+     ]
+    },
+    {
+     "kind": "explain",
+     "title": "Reading the time from an ultrasound trace",
+     "html": "<figure class='diagram'><svg viewBox='0 0 480 230' role='img'><line x1='40.0' y1='30.0' x2='40.0' y2='190.0' style='stroke:var(--line);stroke-width:1'/><line x1='80.0' y1='30.0' x2='80.0' y2='190.0' style='stroke:var(--line);stroke-width:1'/><line x1='120.0' y1='30.0' x2='120.0' y2='190.0' style='stroke:var(--line);stroke-width:1'/><line x1='160.0' y1='30.0' x2='160.0' y2='190.0' style='stroke:var(--line);stroke-width:1'/><line x1='200.0' y1='30.0' x2='200.0' y2='190.0' style='stroke:var(--line);stroke-width:1'/><line x1='240.0' y1='30.0' x2='240.0' y2='190.0' style='stroke:var(--line);stroke-width:1'/><line x1='280.0' y1='30.0' x2='280.0' y2='190.0' style='stroke:var(--line);stroke-width:1'/><line x1='320.0' y1='30.0' x2='320.0' y2='190.0' style='stroke:var(--line);stroke-width:1'/><line x1='360.0' y1='30.0' x2='360.0' y2='190.0' style='stroke:var(--line);stroke-width:1'/><line x1='400.0' y1='30.0' x2='400.0' y2='190.0' style='stroke:var(--line);stroke-width:1'/><line x1='440.0' y1='30.0' x2='440.0' y2='190.0' style='stroke:var(--line);stroke-width:1'/><line x1='40.0' y1='30.0' x2='440.0' y2='30.0' style='stroke:var(--line);stroke-width:1'/><line x1='40.0' y1='70.0' x2='440.0' y2='70.0' style='stroke:var(--line);stroke-width:1'/><line x1='40.0' y1='110.0' x2='440.0' y2='110.0' style='stroke:var(--line);stroke-width:1'/><line x1='40.0' y1='150.0' x2='440.0' y2='150.0' style='stroke:var(--line);stroke-width:1'/><line x1='40.0' y1='190.0' x2='440.0' y2='190.0' style='stroke:var(--line);stroke-width:1'/><polyline points='40.0,150.0 80.0,150.0 80.0,54.0 85.0,150.0 280.0,150.0 280.0,98.0 285.0,150.0 440.0,150.0' style='fill:none;stroke:var(--accent);stroke-width:2.5'/><text x='84.0' y='22.0' text-anchor='middle' style='fill:var(--ink);font-size:12px;font-weight:normal;'>transmitted pulse</text><text x='284.0' y='22.0' text-anchor='middle' style='fill:var(--ink);font-size:12px;font-weight:normal;'>reflected pulse</text><text x='240.0' y='214.0' text-anchor='middle' style='fill:var(--ink);font-size:13px;font-weight:normal;'>time: each division is 5 μs</text></svg><figcaption>The screen of an oscilloscope connected to an ultrasound probe on a steel block. The first pulse is the one sent into the block. The second is its reflection from a crack.</figcaption></figure><p>Ultrasound is partly reflected at a boundary, such as a crack inside a metal block. A probe on the surface sends in a pulse and detects the reflection, and both pulses appear on a screen (the idea, and the halving, are in <a href='#aqa-waves/echo-distances'>Echoes and ultrasound: the distance is half</a>). The new skill is getting the time from the screen:</p><ol><li><b>Count the divisions</b> between the start of the transmitted pulse and the start of the reflected pulse.</li><li><b>Multiply by the time for each division</b> (printed beside the screen, often in μs).</li><li><b>Convert</b>: 1 μs $= 1 \\times 10^{-6}$ s; 1 ms $= 1 \\times 10^{-3}$ s.</li><li>The pulse went to the crack and back, so <b>depth</b> $= \\tfrac{1}{2} \\times v \\times t$.</li><li>Round as the question asks (often 2 significant figures).</li></ol><p>AQA set this for four marks: one for the time from the trace, one for the substitution with the half, one for the calculated value and one for rounding it to 2 significant figures. Its mark scheme gave three of the four marks to an answer that was correct except for the halving, and it let the later marks be scored when the squares were miscounted. So show every line.</p>"
+    },
+    {
+     "kind": "worked",
+     "title": "Depth of a crack from the trace",
+     "question": "The diagram shows the screen of an oscilloscope connected to an ultrasound probe on a steel block.<figure class='diagram'><svg viewBox='0 0 480 230' role='img'><line x1='40.0' y1='30.0' x2='40.0' y2='190.0' style='stroke:var(--line);stroke-width:1'/><line x1='80.0' y1='30.0' x2='80.0' y2='190.0' style='stroke:var(--line);stroke-width:1'/><line x1='120.0' y1='30.0' x2='120.0' y2='190.0' style='stroke:var(--line);stroke-width:1'/><line x1='160.0' y1='30.0' x2='160.0' y2='190.0' style='stroke:var(--line);stroke-width:1'/><line x1='200.0' y1='30.0' x2='200.0' y2='190.0' style='stroke:var(--line);stroke-width:1'/><line x1='240.0' y1='30.0' x2='240.0' y2='190.0' style='stroke:var(--line);stroke-width:1'/><line x1='280.0' y1='30.0' x2='280.0' y2='190.0' style='stroke:var(--line);stroke-width:1'/><line x1='320.0' y1='30.0' x2='320.0' y2='190.0' style='stroke:var(--line);stroke-width:1'/><line x1='360.0' y1='30.0' x2='360.0' y2='190.0' style='stroke:var(--line);stroke-width:1'/><line x1='400.0' y1='30.0' x2='400.0' y2='190.0' style='stroke:var(--line);stroke-width:1'/><line x1='440.0' y1='30.0' x2='440.0' y2='190.0' style='stroke:var(--line);stroke-width:1'/><line x1='40.0' y1='30.0' x2='440.0' y2='30.0' style='stroke:var(--line);stroke-width:1'/><line x1='40.0' y1='70.0' x2='440.0' y2='70.0' style='stroke:var(--line);stroke-width:1'/><line x1='40.0' y1='110.0' x2='440.0' y2='110.0' style='stroke:var(--line);stroke-width:1'/><line x1='40.0' y1='150.0' x2='440.0' y2='150.0' style='stroke:var(--line);stroke-width:1'/><line x1='40.0' y1='190.0' x2='440.0' y2='190.0' style='stroke:var(--line);stroke-width:1'/><polyline points='40.0,150.0 80.0,150.0 80.0,54.0 85.0,150.0 280.0,150.0 280.0,98.0 285.0,150.0 440.0,150.0' style='fill:none;stroke:var(--accent);stroke-width:2.5'/><text x='84.0' y='22.0' text-anchor='middle' style='fill:var(--ink);font-size:12px;font-weight:normal;'>transmitted pulse</text><text x='284.0' y='22.0' text-anchor='middle' style='fill:var(--ink);font-size:12px;font-weight:normal;'>reflected pulse</text><text x='240.0' y='214.0' text-anchor='middle' style='fill:var(--ink);font-size:13px;font-weight:normal;'>time: each division is 5 μs</text></svg><figcaption>The transmitted pulse and the pulse reflected from a crack in the steel block.</figcaption></figure>Each division on the time axis is 5 μs. Ultrasound travels at 5900 m/s in steel. Determine the depth of the crack below the surface. Give your answer to 2 significant figures. (4 marks)",
+     "steps": [
+      "The pulses start at division 1 and division 6: 5 divisions apart.",
+      "Time $= 5 \\times 5 = 25$ μs $= 25 \\times 10^{-6}$ s.",
+      "Depth $= \\tfrac{1}{2} \\times v \\times t = \\tfrac{1}{2} \\times 5900 \\times 25 \\times 10^{-6} = 0.07375$ m.",
+      "To 2 significant figures: $0.074$ m."
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Time gaps and traces",
+     "questions": [
+      {
+       "id": "aq-wv-ps-q1",
+       "type": "written",
+       "text": "A P-wave and an S-wave from the same earthquake arrive at a seismometer at different times. Describe the relationship between the distance from the earthquake to the seismometer and the time between the two waves arriving. (2)",
+       "model": "<ul><li>The distance is <b>directly proportional</b> to the time between the two waves arriving (worth both marks).</li><li>One mark only for: the greater the distance, the greater the time between them.</li></ul>",
+       "lines": 2
+      },
+      {
+       "id": "aq-wv-ps-q2",
+       "type": "choice",
+       "text": "Seismometer X records a gap of 20 s between the P-wave and the S-wave from an earthquake. Seismometer Y records a gap of 60 s from the same earthquake. How do their distances from the earthquake compare?",
+       "options": [
+        "Y is three times as far away as X",
+        "Y is one third as far away as X",
+        "Y is 40 km further away than X",
+        "They are the same distance away"
+       ],
+       "correct": 0,
+       "explain": "The gap is directly proportional to the distance. Three times the gap means three times the distance."
+      },
+      {
+       "id": "aq-wv-ps-q3",
+       "type": "group",
+       "text": "P-waves travel at 5 km/s and S-waves at 3 km/s through the rock in one region. Seismometer A is 450 km from an earthquake.",
+       "parts": [
+        {
+         "id": "aq-wv-ps-q3a",
+         "type": "numeric",
+         "text": "Calculate the time between the P-wave and the S-wave arriving at seismometer A.",
+         "answer": {
+          "value": 60,
+          "unit": "s"
+         },
+         "hint": "Find each travel time with $t = \\dfrac{s}{v}$, then subtract.",
+         "walkthrough": [
+          "P-wave: $t = \\dfrac{450}{5} = 90$ s",
+          "S-wave: $t = \\dfrac{450}{3} = 150$ s",
+          "Time between them $= 150 - 90 = 60$ s"
+         ],
+         "label": "a"
+        },
+        {
+         "id": "aq-wv-ps-q3b",
+         "type": "numeric",
+         "text": "Seismometer B records a time of 150 s between the two waves from the same earthquake. Calculate the distance from the earthquake to seismometer B.",
+         "answer": {
+          "value": 1125,
+          "unit": "km"
+         },
+         "hint": "The distance is directly proportional to the time gap. Use your answer to part (a).",
+         "walkthrough": [
+          "At A: 450 km gives a gap of 60 s.",
+          "Distance is directly proportional to the gap, so distance to B $= 450 \\times \\dfrac{150}{60}$",
+          "Distance to B $= 1125$ km"
+         ],
+         "label": "b"
+        }
+       ]
+      },
+      {
+       "id": "aq-wv-ps-q4",
+       "type": "numeric",
+       "text": "An S-wave has a frequency of 2.5 Hz and travels at 3.2 km/s. Calculate its wavelength in metres.",
+       "answer": {
+        "value": 1280,
+        "unit": "m"
+       },
+       "hint": "Convert km/s to m/s first, then rearrange $v = f\\lambda$.",
+       "walkthrough": [
+        "$v = 3.2$ km/s $= 3200$ m/s",
+        "$v = f\\lambda$, so $\\lambda = \\dfrac{v}{f} = \\dfrac{3200}{2.5}$",
+        "$\\lambda = 1280$ m"
+       ]
+      },
+      {
+       "id": "aq-wv-ps-q5",
+       "type": "group",
+       "text": "An ultrasound probe is placed on a brass bar to look for a crack. The diagram shows the screen. Each division on the time axis is 4 μs. Ultrasound travels at 4700 m/s in brass.<figure class='diagram'><svg viewBox='0 0 480 230' role='img'><line x1='40.0' y1='30.0' x2='40.0' y2='190.0' style='stroke:var(--line);stroke-width:1'/><line x1='80.0' y1='30.0' x2='80.0' y2='190.0' style='stroke:var(--line);stroke-width:1'/><line x1='120.0' y1='30.0' x2='120.0' y2='190.0' style='stroke:var(--line);stroke-width:1'/><line x1='160.0' y1='30.0' x2='160.0' y2='190.0' style='stroke:var(--line);stroke-width:1'/><line x1='200.0' y1='30.0' x2='200.0' y2='190.0' style='stroke:var(--line);stroke-width:1'/><line x1='240.0' y1='30.0' x2='240.0' y2='190.0' style='stroke:var(--line);stroke-width:1'/><line x1='280.0' y1='30.0' x2='280.0' y2='190.0' style='stroke:var(--line);stroke-width:1'/><line x1='320.0' y1='30.0' x2='320.0' y2='190.0' style='stroke:var(--line);stroke-width:1'/><line x1='360.0' y1='30.0' x2='360.0' y2='190.0' style='stroke:var(--line);stroke-width:1'/><line x1='400.0' y1='30.0' x2='400.0' y2='190.0' style='stroke:var(--line);stroke-width:1'/><line x1='440.0' y1='30.0' x2='440.0' y2='190.0' style='stroke:var(--line);stroke-width:1'/><line x1='40.0' y1='30.0' x2='440.0' y2='30.0' style='stroke:var(--line);stroke-width:1'/><line x1='40.0' y1='70.0' x2='440.0' y2='70.0' style='stroke:var(--line);stroke-width:1'/><line x1='40.0' y1='110.0' x2='440.0' y2='110.0' style='stroke:var(--line);stroke-width:1'/><line x1='40.0' y1='150.0' x2='440.0' y2='150.0' style='stroke:var(--line);stroke-width:1'/><line x1='40.0' y1='190.0' x2='440.0' y2='190.0' style='stroke:var(--line);stroke-width:1'/><polyline points='40.0,150.0 120.0,150.0 120.0,54.0 125.0,150.0 360.0,150.0 360.0,98.0 365.0,150.0 440.0,150.0' style='fill:none;stroke:var(--accent);stroke-width:2.5'/><text x='124.0' y='22.0' text-anchor='middle' style='fill:var(--ink);font-size:12px;font-weight:normal;'>transmitted pulse</text><text x='364.0' y='22.0' text-anchor='middle' style='fill:var(--ink);font-size:12px;font-weight:normal;'>reflected pulse</text><text x='240.0' y='214.0' text-anchor='middle' style='fill:var(--ink);font-size:13px;font-weight:normal;'>time: each division is 4 μs</text></svg><figcaption>The transmitted pulse and the pulse reflected from the crack.</figcaption></figure>",
+       "parts": [
+        {
+         "id": "aq-wv-ps-q5a",
+         "type": "choice",
+         "text": "What is the time between the transmitted pulse and the reflected pulse, in seconds?",
+         "options": [
+          "$2.4 \\times 10^{-5}$ s",
+          "$2.4 \\times 10^{-6}$ s",
+          "$2.4 \\times 10^{-2}$ s",
+          "$6 \\times 10^{-6}$ s"
+         ],
+         "correct": 0,
+         "explain": "The pulses are 6 divisions apart: $6 \\times 4 = 24$ μs. One microsecond is $1 \\times 10^{-6}$ s, so $24$ μs $= 2.4 \\times 10^{-5}$ s.",
+         "hint": "Count the divisions between the two pulses, multiply by the time for one division, then convert from μs.",
+         "label": "a"
+        },
+        {
+         "id": "aq-wv-ps-q5b",
+         "type": "numeric",
+         "text": "Determine the depth of the crack below the surface of the bar. Give your answer in metres to 2 significant figures.",
+         "answer": {
+          "value": 0.056,
+          "unit": "m",
+          "tolerance": 0.005
+         },
+         "hint": "The pulse travels to the crack and back, so depth $= \\tfrac{1}{2} \\times v \\times t$. Round to 2 significant figures.",
+         "walkthrough": [
+          "Time $= 24$ μs $= 24 \\times 10^{-6}$ s",
+          "Depth $= \\tfrac{1}{2} \\times v \\times t = \\tfrac{1}{2} \\times 4700 \\times 24 \\times 10^{-6}$",
+          "Depth $= 0.0564$ m",
+          "To 2 significant figures: $0.056$ m"
+         ],
+         "label": "b"
+        },
+        {
+         "id": "aq-wv-ps-q5c",
+         "type": "choice",
+         "text": "A student works out the depth of this crack as 0.11 m. Which mistake has the student made?",
+         "options": [
+          "Did not halve the distance",
+          "Did not convert from μs",
+          "Miscounted the divisions",
+          "Used the speed of sound in air"
+         ],
+         "correct": 0,
+         "explain": "$4700 \\times 24 \\times 10^{-6}$ is the distance to the crack and back. The depth is half of it.",
+         "label": "c"
+        }
+       ]
+      },
+      {
+       "id": "aq-wv-ps-q6",
+       "type": "numeric",
+       "text": "A boat's echo sounder shows the transmitted pulse at division 1 and the pulse reflected from the sea bed at division 5 of its screen. Each division is 20 ms. Sound travels at 1500 m/s in sea water. Calculate the depth of the water.",
+       "answer": {
+        "value": 60,
+        "unit": "m"
+       },
+       "hint": "Divisions apart × time for one division gives the time in ms. Convert to seconds, then halve the distance.",
+       "walkthrough": [
+        "Divisions apart $= 5 - 1 = 4$, so time $= 4 \\times 20 = 80$ ms $= 0.08$ s",
+        "Depth $= \\tfrac{1}{2} \\times v \\times t = \\tfrac{1}{2} \\times 1500 \\times 0.08$",
+        "Depth $= 60$ m"
+       ]
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "Describe how the time between the P-wave and the S-wave arriving depends on the distance to the earthquake",
+    "Use a known time gap and distance to find another distance",
+    "Read the time between two pulses from a trace: divisions × time for each division",
+    "Calculate a depth from a trace, converting μs or ms and halving"
+   ],
+   "blurb": "Two cases where the time comes from an instrument, not from the question. A seismometer records a P-wave and then an S-wave, and the gap between them gives the distance to the earthquake. An oscilloscope shows two ultrasound pulses, and the gap between them gives a depth.",
+   "tags": [
+    "H",
+    "P"
+   ],
+   "subtopic": [
+    "s1"
+   ]
+  },
+  {
    "from": "waves",
    "id": "core-practical-waves",
    "spec": "4.6.1.2 · RP 8",
@@ -1881,6 +2915,172 @@
      "Use a <b>narrow</b> ray (single slit) and mark its position with crosses <b>far apart</b>, so the line through them is accurate;",
      "Use a <b>narrow</b> ray (single slit): it is harder to judge where the centre of a wide ray is, so the uncertainty is larger. Mark its position with crosses <b>far apart</b>, so the line through them is accurate;"
     ]
+   ]
+  },
+  {
+   "id": "aq-rp9-errors",
+   "band": "tricky",
+   "title": "Required practical 9: the questions about errors",
+   "spec": "4.6.1.3, 4.6.2.2 · RP 9",
+   "equations": [
+    "\\text{uncertainty} = \\pm\\dfrac{\\text{range}}{2}",
+    "\\text{range} = \\text{largest} - \\text{smallest}"
+   ],
+   "parts": [
+    {
+     "kind": "explain",
+     "title": "A spread of readings: the type of error and its cause",
+     "html": "<p>In this practical you draw a ray diagram several times for the same angle of incidence and measure the angle of reflection (or refraction) each time. The readings never all agree. Two questions follow.</p><p><b>What type of error is it?</b> A <b>random</b> error. It makes each reading differ from the true value by a different amount, sometimes above and sometimes below, which is why the repeats are spread out. AQA's mark schemes gave the mark for \"random\", and one of them said that \"human error\" was insufficient.</p><p><b>What did the student do to cause it?</b> Name one specific thing that could come out differently each time:</p><ul><li><b>misjudging the centre of the ray</b> when marking it (a ray from a ray box has some width);</li><li><b>not putting the mirror or the ray box back in the same position</b> each time;</li><li>the student's <b>eye or head not being in the same position</b> for each reading (parallax);</li><li>the <b>protractor not being in the correct position</b>.</li></ul><p>The answer has to say what went wrong. In AQA's mark schemes \"measuring the angle incorrectly\" was insufficient, because it does not say how. One scheme said the same of \"moving the mirror\", which does not say that the mirror went back in a different place.</p><p>A <b>narrow ray</b> reduces the first cause. An AQA mark scheme gave one mark for saying that it is harder to judge where the centre of a wider ray is, and one for saying that this causes a larger uncertainty in the measurements (it allowed \"increasing random errors\").</p>"
+    },
+    {
+     "kind": "explain",
+     "title": "Uncertainty, resolution and judging a conclusion",
+     "html": "<p><b>Uncertainty from repeats.</b> Take the range of the repeat readings (largest minus smallest) and halve it:</p><p>$$\\text{uncertainty} = \\pm\\dfrac{\\text{largest} - \\text{smallest}}{2}$$</p><p>AQA's mark schemes also accepted a second route: calculate the mean, then take the difference between the mean and the reading furthest from it. Show the range or the mean in your working, because that step is the first mark.</p><p><b>Resolution.</b> A protractor marked every 1° has a resolution of 1°. It cannot be used to measure to one decimal place, so readings such as 13.2° and 13.6° should not be recorded from it: the protractor cannot measure the difference between them. Record each reading to the nearest degree.</p><p><b>Does the conclusion stand?</b> When a question asks whether you agree with a conclusion such as \"the angle of incidence equals the angle of reflection\", make a judgement and then quote the table. Either line can score:</p><table class='tbl'><tr><th>Judgement</th><th>Use of the data</th></tr><tr><td>Agree: within experimental accuracy the two angles are the same (or nearly the same).</td><td>Name an angle of incidence where at least one reading of the angle of reflection is exactly equal to it; or calculate a mean and compare it.</td></tr><tr><td>Not fully: the angle of reflection is usually a little different from the angle of incidence.</td><td>Name the angle of incidence where the readings are furthest out or most spread.</td></tr></table><p><b>Extra evidence</b> for the conclusion means results for <b>angles of incidence not yet measured</b>. AQA's mark scheme allowed a stated new angle, ignored \"repeat the measurements\" and said that changing the mirror was insufficient.</p><p><b>Diffuse reflection</b> with the same method: replace the mirror with an <b>irregular reflecting surface</b>. In AQA's mark scheme \"replace the mirror with paper\" was insufficient, and \"use a glass block\" was not accepted.</p>"
+    },
+    {
+     "kind": "worked",
+     "title": "Uncertainty from four repeats",
+     "question": "A student uses a convex lens to form an image on a screen. Without moving the object, the student measures the distance from the lens to the image four times: 23.5 cm, 24.1 cm, 24.9 cm, 24.3 cm. Calculate the uncertainty in the measurements. (2 marks)",
+     "steps": [
+      "Range $=$ largest $-$ smallest $= 24.9 - 23.5 = 1.4$ cm.",
+      "Uncertainty $= \\dfrac{1.4}{2} = \\pm 0.7$ cm.",
+      "Check by the other route: the mean is $24.2$ cm, and the readings furthest from it are $23.5$ cm and $24.9$ cm, each $0.7$ cm away. The two routes agree here."
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "The reflection and refraction practical",
+     "questions": [
+      {
+       "id": "aq-wv-rp9-q1",
+       "type": "group",
+       "text": "A student shines a ray from a ray box at a plane mirror, draws the ray diagram and measures the angle of reflection. The student does this four times for each angle of incidence. The table shows the results.<table class='tbl'><tr><th>Angle of incidence</th><th>Angle of reflection in tests 1 to 4</th></tr><tr><td>15°</td><td>14°, 16°, 15°, 17°</td></tr><tr><td>35°</td><td>36°, 34°, 35°, 33°</td></tr><tr><td>55°</td><td>53°, 57°, 56°, 54°</td></tr><tr><td>75°</td><td>70°, 78°, 74°, 82°</td></tr></table>",
+       "parts": [
+        {
+         "id": "aq-wv-rp9-q1a",
+         "type": "choice",
+         "text": "For each angle of incidence the angle of reflection has a range of values. What type of error causes this?",
+         "options": [
+          "Random error",
+          "Systematic error",
+          "Zero error",
+          "Human error"
+         ],
+         "correct": 0,
+         "explain": "A random error changes each reading by a different amount, so repeats are spread about the true value. A systematic or zero error would shift every reading the same way. \"Human error\" does not name a type of error.",
+         "label": "a"
+        },
+        {
+         "id": "aq-wv-rp9-q1b",
+         "type": "written",
+         "text": "Suggest what the student may have done to cause each angle of reflection to have a range of values. (1)",
+         "model": "<ul><li>Any one specific cause: misjudged where the <b>centre of the ray</b> was when marking it; did <b>not put the mirror (or the ray box) back in the same position</b> each time; did not have the eye in the same position for each reading; did not place the protractor in the correct position.</li></ul>",
+         "lines": 2,
+         "hint": "Say exactly what was done differently from one test to the next.",
+         "label": "b"
+        },
+        {
+         "id": "aq-wv-rp9-q1c",
+         "type": "numeric",
+         "text": "Calculate the uncertainty in the angle of reflection when the angle of incidence is 75°.",
+         "answer": {
+          "value": 6,
+          "unit": "°"
+         },
+         "hint": "Half the range of the four readings.",
+         "walkthrough": [
+          "Readings: 70°, 78°, 74°, 82°.",
+          "Range $= 82 - 70 = 12$°",
+          "Uncertainty $= \\dfrac{12}{2} = \\pm 6$°",
+          "(Or: mean $= 76$°, and the furthest reading is $6$° from it.)"
+         ],
+         "label": "c"
+        },
+        {
+         "id": "aq-wv-rp9-q1d",
+         "type": "written",
+         "text": "The student concludes that the angle of incidence is equal to the angle of reflection. Explain whether you agree. Use values from the table. (2)",
+         "model": "<ul><li>A judgement: within experimental accuracy the angle of reflection <b>is the same as</b> (or nearly the same as) the angle of incidence. (Also a fair judgement: the angle of reflection is usually a little different from the angle of incidence.)</li><li>Data to support it: at 15° and at 35° one of the four readings is exactly equal to the angle of incidence; or the mean at 55° is 55°; or at 75° the readings are spread from 70° to 82°, much more than at the other angles.</li></ul>",
+         "lines": 4,
+         "label": "d"
+        },
+        {
+         "id": "aq-wv-rp9-q1e",
+         "type": "written",
+         "text": "State what extra evidence the student could collect to support the conclusion. (1)",
+         "model": "<ul><li>Results for <b>angles of incidence that have not been measured yet</b>, for example 25°, 45° and 65°.</li></ul>",
+         "lines": 2,
+         "label": "e"
+        },
+        {
+         "id": "aq-wv-rp9-q1f",
+         "type": "written",
+         "text": "State one change to the apparatus that would let the student use the same method to investigate diffuse reflection. (1)",
+         "model": "<ul><li>Replace the mirror with an <b>irregular (rough) reflecting surface</b>.</li></ul>",
+         "lines": 2,
+         "label": "f"
+        }
+       ]
+      },
+      {
+       "id": "aq-wv-rp9-q2",
+       "type": "numeric",
+       "text": "In the refraction part of the practical a student measures the angle of refraction three times for one angle of incidence: 31°, 35°, 39°. Calculate the uncertainty in the angle of refraction.",
+       "answer": {
+        "value": 4,
+        "unit": "°"
+       },
+       "hint": "Find the range, then halve it.",
+       "walkthrough": [
+        "Range $= 39 - 31 = 8$°",
+        "Uncertainty $= \\dfrac{8}{2} = \\pm 4$°",
+        "(Or: mean $= 35$°, and $39 - 35 = 4$°.)"
+       ]
+      },
+      {
+       "id": "aq-wv-rp9-q3",
+       "type": "written",
+       "text": "A student uses a protractor marked every 1° and records three angles of refraction as 13.2°, 13.6° and 12.9°. Explain why the student should not have recorded the results in this way. (2)",
+       "model": "<ul><li>The <b>resolution</b> of the protractor is 1°.</li><li>So it <b>cannot be used to measure to one decimal place</b>: it cannot measure the difference between these readings.</li></ul>",
+       "lines": 3
+      },
+      {
+       "id": "aq-wv-rp9-q4",
+       "type": "written",
+       "text": "A ray box can be fitted with a wide slit or a narrow slit. Explain why the narrow slit gives better results. (2)",
+       "model": "<ul><li>It is <b>harder to judge where the centre of a wider ray is</b> (so a narrow ray can be marked more exactly).</li><li>A wide ray causes a <b>larger uncertainty</b> in the measured angles (larger random errors).</li></ul>",
+       "lines": 3
+      },
+      {
+       "id": "aq-wv-rp9-q5",
+       "type": "choice",
+       "text": "A student measures the angle of reflection four times for an angle of incidence of 40°. The readings are 43°, 43°, 44° and 43°. Which describes the readings?",
+       "options": [
+        "Precise but not accurate",
+        "Accurate but not precise",
+        "Accurate and precise",
+        "Neither accurate nor precise"
+       ],
+       "correct": 0,
+       "explain": "The four readings cluster closely, so they are precise. They are all about 3° above the angle of incidence, so they are not accurate. A shift of every reading in the same direction is a systematic error, for example a protractor that was not lined up with the normal."
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "Name the type of error that gives a spread of repeat readings, and suggest a specific cause",
+    "Calculate an uncertainty as half the range of the repeat readings",
+    "Say whether a set of results supports a conclusion, using values from the table",
+    "Explain why readings cannot be recorded to more decimal places than the resolution of the protractor allows",
+    "State how to change the apparatus to investigate diffuse reflection"
+   ],
+   "blurb": "Several of AQA's questions on the reflection and refraction practical have been about the quality of the results: what kind of error spread them out, what the student did to cause it, how big the uncertainty is, and whether the results support the conclusion.",
+   "tags": [
+    "P"
+   ],
+   "subtopic": [
+    "s1",
+    "s2"
    ]
   },
   {
@@ -2083,15 +3283,491 @@
    ]
   },
   {
+   "id": "aq-rp10-quality",
+   "band": "tricky",
+   "title": "Required practical 10: risk, precision and resolution",
+   "spec": "4.6.2.2 · RP 10",
+   "equations": [],
+   "parts": [
+    {
+     "kind": "explain",
+     "title": "Four questions about the experiment",
+     "html": "<p>The method is in <a href='#aqa-waves/radiation-practical'>Required practical: how a surface affects radiation</a>: a hollow metal cube with four different vertical sides is filled with boiling water, and an infrared detector is pointed at each side in turn.</p><table class='tbl'><tr><th>Question</th><th>What to write</th><th>What does not answer it</th></tr><tr><td>Boiling water is a hazard. How could the <b>risk of harm</b> be reduced?</td><td>A practical step that makes a scald less likely: <b>do the experiment standing up</b>; use <b>slightly cooler</b> water; <b>do not touch the hot cube</b>.</td><td>\"Use cold water\": the experiment would no longer work. An AQA mark scheme did not accept it. It said \"pour the water in carefully\" was insufficient and it ignored goggles and gloves.</td></tr><tr><td>What is the <b>control variable</b>?</td><td>The <b>distance between each side of the cube and the infrared detector</b>.</td><td>The type of surface (that is what you change) and the detector reading (that is what you measure).</td></tr><tr><td>Why can the four readings not show that the detector is <b>precise</b>?</td><td>The measurement for each surface has <b>not been repeated</b>, so there is nothing to show that repeat readings <b>cluster closely</b>.</td><td>Repeating \"to find a mean\", \"to spot anomalies\" or \"to make it more accurate\". Those are reasons to repeat, but they are not what precise means. An AQA mark scheme did not accept them.</td></tr><tr><td>How would a detector with a <b>coarser resolution</b> affect the conclusion?</td><td>Work out what the detector would read for each surface. If two readings become the same, the experiment can no longer tell those two surfaces apart, so a conclusion that ranks them cannot be made.</td><td>\"The conclusion is wrong\" without the readings. An AQA mark scheme said that was insufficient.</td></tr></table><p><b>Why standing up?</b> If the cube is knocked over, a student who is standing can step back. A seated student gets the water in the lap.</p><p><b>Resolution</b> is the smallest change in a quantity that an instrument can show. A detector with a resolution of 1 °C shows 72.4 °C and 71.8 °C both as 72 °C.</p>"
+    },
+    {
+     "kind": "worked",
+     "title": "What a coarser detector does to the conclusion",
+     "question": "A student fills a Leslie cube with boiling water and points an infrared detector at each side. The detector has a resolution of 0.1 °C.<table class='tbl'><tr><th>Type of surface</th><th>Detector reading in °C</th></tr><tr><td>Matt black</td><td>74.6</td></tr><tr><td>Shiny black</td><td>72.4</td></tr><tr><td>Matt white</td><td>71.8</td></tr><tr><td>Shiny silver</td><td>33.6</td></tr></table>The student concludes: \"A black surface always emits more infrared radiation than a white surface.\" Explain how using a detector with a resolution of 1 °C would have affected the conclusion. (2 marks)",
+     "steps": [
+      "Round each reading to the nearest 1 °C, as the coarser detector would show it: matt black 75, shiny black 72, matt white 72, shiny silver 34.",
+      "The shiny black and the matt white sides would <b>both read 72 °C</b>.",
+      "So the matt white side would appear to emit <b>the same amount</b> of infrared as the shiny black side, and the student <b>could not conclude</b> that a black surface always emits more than a white one."
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Risk, precision and resolution",
+     "questions": [
+      {
+       "id": "aq-wv-rp10-q1",
+       "type": "group",
+       "text": "A different student does the same experiment with another cube and a detector that has a resolution of 0.1 °C. The table shows the readings.<table class='tbl'><tr><th>Type of surface</th><th>Detector reading in °C</th></tr><tr><td>Matt black</td><td>70.9</td></tr><tr><td>Shiny black</td><td>69.2</td></tr><tr><td>Matt white</td><td>68.7</td></tr><tr><td>Shiny silver</td><td>30.4</td></tr></table>",
+       "parts": [
+        {
+         "id": "aq-wv-rp10-q1a",
+         "type": "written",
+         "text": "The cube is filled with boiling water. Suggest one way to reduce the risk of harm. (1)",
+         "model": "<ul><li>Any one sensible practical step: do the experiment <b>standing up</b>; use <b>slightly cooler</b> water; <b>do not touch</b> the hot cube.</li></ul>",
+         "lines": 2,
+         "label": "a"
+        },
+        {
+         "id": "aq-wv-rp10-q1b",
+         "type": "choice",
+         "text": "What is the control variable in this investigation?",
+         "options": [
+          "The type of surface",
+          "The reading on the detector",
+          "The distance between each side of the cube and the detector",
+          "The colour of the detector"
+         ],
+         "correct": 2,
+         "explain": "The type of surface is what is changed and the reading is what is measured. The detector must be the same distance from every side, or a side could read higher only because the detector was closer to it.",
+         "label": "b"
+        },
+        {
+         "id": "aq-wv-rp10-q1c",
+         "type": "written",
+         "text": "Give the reason why these four readings cannot be used to show that the detector gives precise readings. (1)",
+         "model": "<ul><li>The measurement for each surface has <b>not been repeated</b>, so there is no set of repeat readings to show that they <b>cluster closely</b>.</li></ul>",
+         "lines": 2,
+         "label": "c"
+        },
+        {
+         "id": "aq-wv-rp10-q1d",
+         "type": "numeric",
+         "text": "A detector with a resolution of 1 °C is used in place of this one. What would it read for the shiny black side?",
+         "answer": {
+          "value": 69,
+          "unit": "°C",
+          "tolerance": 0.001
+         },
+         "hint": "Round the reading to the nearest whole degree.",
+         "walkthrough": [
+          "The shiny black side read 69.2 °C on the detector with a resolution of 0.1 °C.",
+          "A detector with a resolution of 1 °C shows the nearest whole degree.",
+          "It would read 69 °C."
+         ],
+         "label": "d"
+        },
+        {
+         "id": "aq-wv-rp10-q1e",
+         "type": "written",
+         "text": "The student concludes: \"A shiny black surface emits more infrared radiation than a matt white surface.\" Explain how using the detector with a resolution of 1 °C would have affected this conclusion. (2)",
+         "model": "<ul><li>The student <b>could not make this conclusion</b>: the matt white surface would appear to emit the same amount of infrared as the shiny black surface.</li><li>The readings for the shiny black and the matt white sides would <b>both be 69 °C</b>.</li></ul>",
+         "lines": 3,
+         "label": "e"
+        }
+       ]
+      },
+      {
+       "id": "aq-wv-rp10-q2",
+       "type": "choice",
+       "text": "A student measures the reading for the matt black side five times and gets five values that are very close together. What does this show about the readings?",
+       "options": [
+        "They are precise",
+        "They are accurate",
+        "They have a high resolution",
+        "They have no systematic error"
+       ],
+       "correct": 0,
+       "explain": "Precise measurements are ones where repeat readings cluster closely. Whether they are close to the true value (accurate) is a different question."
+      },
+      {
+       "id": "aq-wv-rp10-q3",
+       "type": "written",
+       "text": "A student moves the detector closer to the cube when measuring the shiny silver side, because the reading was low. Explain why the results can no longer be compared fairly. (2)",
+       "model": "<ul><li>The <b>distance between the side of the cube and the detector</b> is the control variable and it has been changed.</li><li>The reading depends on the distance as well as on the surface, so a difference in the readings could be caused by the distance and not by the type of surface.</li></ul>",
+       "lines": 3
+      },
+      {
+       "id": "aq-wv-rp10-q4",
+       "type": "choice",
+       "text": "Which change would reduce the risk of harm from the boiling water and still let the experiment work?",
+       "options": [
+        "Filling the cube with cold water",
+        "Doing the experiment standing up",
+        "Moving the detector further away",
+        "Using a detector with a higher resolution"
+       ],
+       "correct": 1,
+       "explain": "Standing up means you can move away quickly if the cube is knocked over. Cold water removes the hazard but the sides would then emit too little infrared to compare. The detector changes do nothing about the hazard."
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "Suggest a sensible way to reduce the risk from the boiling water",
+    "State the control variable: the distance between each side of the cube and the detector",
+    "Explain why one reading for each surface cannot show that the detector is precise",
+    "Explain how the resolution of the detector affects a conclusion drawn from two close readings"
+   ],
+   "blurb": "Around the Leslie cube AQA asks about the experiment as an experiment: how to cut the risk from boiling water, what must be kept the same, what would show the readings are precise, and what a coarser detector would do to the conclusion.",
+   "subtopic": [
+    "s2"
+   ]
+  },
+  {
    "from": "light-and-em",
    "id": "thermal-balance",
    "spec": "4.6.3.2",
    "subtopic": [
     "s3"
    ]
+  },
+  {
+   "id": "aq-clouds-night",
+   "band": "tricky",
+   "title": "Clouds at night and the Earth's temperature",
+   "spec": "4.6.3.2",
+   "equations": [
+    "\\text{emits more than it absorbs} \\rightarrow \\text{cools}",
+    "\\text{absorbs more than it emits} \\rightarrow \\text{warms}"
+   ],
+   "parts": [
+    {
+     "kind": "explain",
+     "title": "A clear night and a cloudy night",
+     "html": "<figure class='diagram'><svg viewBox='0 0 520 256' role='img'><line x1='20.0' y1='220.0' x2='500.0' y2='220.0' style='stroke:var(--ink);stroke-width:3'/><text x='260.0' y='244.0' text-anchor='middle' style='fill:var(--ink-2);font-size:12px;font-weight:normal;'>Earth's surface at night</text><rect x='290' y='70' width='190' height='34' rx='17' style='fill:var(--accent);opacity:0.18;stroke:var(--line);stroke-width:1.5'/><text x='385.0' y='62.0' text-anchor='middle' style='fill:var(--ink-2);font-size:12px;font-weight:normal;'>thick cloud</text><line x1='90.0' y1='216.0' x2='90.0' y2='30.0' style='stroke:var(--accent);stroke-width:2'/><polygon points='90.0,123.0 93.4,129.1 86.6,129.1' style='fill:var(--accent)'/><line x1='130.0' y1='216.0' x2='130.0' y2='30.0' style='stroke:var(--accent);stroke-width:2'/><polygon points='130.0,123.0 133.4,129.1 126.6,129.1' style='fill:var(--accent)'/><line x1='170.0' y1='216.0' x2='170.0' y2='30.0' style='stroke:var(--accent);stroke-width:2'/><polygon points='170.0,123.0 173.4,129.1 166.6,129.1' style='fill:var(--accent)'/><text x='130.0' y='20.0' text-anchor='middle' style='fill:var(--ink);font-size:12px;font-weight:normal;'>emitted into space</text><circle cx='210' cy='196' r='4' style='fill:var(--ink)'/><text x='224.0' y='200.0' text-anchor='start' style='fill:var(--ink);font-size:14px;font-weight:bold;'>A</text><line x1='330.0' y1='216.0' x2='344.0' y2='106.0' style='stroke:var(--accent);stroke-width:2'/><polygon points='337.0,161.0 339.6,167.5 332.9,166.7' style='fill:var(--accent)'/><line x1='346.0' y1='106.0' x2='360.0' y2='216.0' style='stroke:var(--accent);stroke-width:2'/><polygon points='353.0,161.0 348.9,155.3 355.6,154.5' style='fill:var(--accent)'/><line x1='390.0' y1='216.0' x2='404.0' y2='106.0' style='stroke:var(--accent);stroke-width:2'/><polygon points='397.0,161.0 399.6,167.5 392.9,166.7' style='fill:var(--accent)'/><line x1='406.0' y1='106.0' x2='420.0' y2='216.0' style='stroke:var(--accent);stroke-width:2'/><polygon points='413.0,161.0 408.9,155.3 415.6,154.5' style='fill:var(--accent)'/><circle cx='452' cy='196' r='4' style='fill:var(--ink)'/><text x='466.0' y='200.0' text-anchor='start' style='fill:var(--ink);font-size:14px;font-weight:bold;'>B</text><text x='318.0' y='150.0' text-anchor='end' style='fill:var(--ink);font-size:12px;font-weight:normal;'>reflected back</text></svg><figcaption>At night the surface emits infrared radiation. Under a clear sky (A) most of it goes into space. Under thick cloud (B) much of it is reflected back towards the surface.</figcaption></figure><p>The rule is the one in <a href='#aqa-waves/thermal-balance'>Radiate what you absorb: constant temperature and the Earth</a>: a body that emits radiation faster than it absorbs radiation cools down. Apply it to the ground and the air just above it.</p><p><b>At night</b> no radiation arrives from the Sun, but the warm surface keeps emitting infrared. So <b>more radiation is emitted from the Earth than is absorbed from space</b>, and the surface and the air above it cool.</p><p><b>Cloud reflects radiation.</b> Under thick cloud, much of the radiation the surface emits is reflected back towards the Earth and absorbed again. Under a clear sky there is nothing to send it back, so <b>a larger proportion of the radiation is emitted into space</b>. The air under the clear sky cools faster.</p><p>AQA set this for three marks and its mark scheme gave one for each of those three points: more is emitted than absorbed at night; cloud reflects radiation; where there is no cloud a larger proportion is emitted into space.</p><p><b>In the daytime the same cloud works the other way.</b> It reflects radiation from the Sun back into space before it reaches the ground, so less is absorbed and a cloudy day is cooler than a clear one. Say which radiation you mean: from the Sun coming down, or from the surface going up.</p>"
+    },
+    {
+     "kind": "explain",
+     "title": "When the question defines a new quantity",
+     "html": "<p>These questions often start by defining something you have not met and then ask you to use it. One AQA question defined the <b>albedo</b> of an object: a measure of how much of the Sun's radiation the object reflects, compared with the total that falls on it. A perfect reflector has an albedo of 1.0 and a perfect absorber has an albedo of 0.0. You are not expected to know the word, only to use the definition:</p><table class='tbl'><tr><th>Surface</th><th>Fraction reflected</th><th>What that means</th></tr><tr><td>a <a href='#aqa-waves/aq-black-body'>perfect black body</a></td><td>0</td><td>absorbs all the radiation incident on it</td></tr><tr><td>the Earth's surface, on average</td><td>about 0.3</td><td>absorbs most of what reaches it</td></tr><tr><td>thick cloud</td><td>0.6 to 0.9</td><td>reflects most of what reaches it</td></tr></table><p>Thick cloud is a good reflector, and it reflects from both sides: sunlight from above, and the surface's own radiation from below.</p>"
+    },
+    {
+     "kind": "explain",
+     "title": "The Earth over two hundred years",
+     "html": "<p>The temperature of the Earth depends on the rate at which it absorbs radiation, the rate at which it emits radiation, and how much is reflected into space. When a graph or diagram shows these, compare them at the start and at the end:</p><ol><li><b>State the change</b>: the temperature has increased (or decreased).</li><li><b>Then</b>: the radiation absorbed from space was equal to the radiation emitted into space, so the temperature was constant.</li><li><b>Now</b>: less radiation is emitted than is absorbed, so there is a <b>net absorption</b> of radiation, and the temperature rises.</li></ol><p>AQA's mark scheme gave one mark for each of those three steps, and allowed \"energy\" in place of \"radiation\". Use numbers from the figure where it has them.</p>"
+    },
+    {
+     "kind": "worked",
+     "title": "Frost on a clear night",
+     "question": "Gardeners expect frost after a clear, still night but not after a cloudy one. Explain why the ground gets colder on a clear night than on a cloudy night. (3 marks)",
+     "steps": [
+      "At night the ground <b>emits more radiation than it absorbs</b>, so its temperature falls.",
+      "On a cloudy night the <b>cloud reflects radiation</b> back towards the ground, where it is absorbed again.",
+      "On a clear night a <b>larger proportion of the radiation is emitted into space</b>, so the ground loses energy faster and gets colder."
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Radiation balance in the atmosphere",
+     "questions": [
+      {
+       "id": "aq-wv-cloud-q1",
+       "type": "choice",
+       "text": "On a clear night the temperature of the ground falls. Which statement explains this?",
+       "options": [
+        "The ground emits more radiation than it absorbs",
+        "The ground absorbs more radiation than it emits",
+        "The ground stops emitting radiation",
+        "The ground emits and absorbs radiation at the same rate"
+       ],
+       "correct": 0,
+       "explain": "A body cools when it emits radiation faster than it absorbs it. At night nothing arrives from the Sun, but the ground still emits."
+      },
+      {
+       "id": "aq-wv-cloud-q2",
+       "type": "written",
+       "text": "Two deserts are at the same temperature at sunset. One has a clear sky all night and the other is covered by thick cloud. Explain which desert is colder at dawn. (3)",
+       "model": "<ul><li>At night more radiation is <b>emitted</b> from the ground than is <b>absorbed</b> from space, so both cool.</li><li>The cloud <b>reflects radiation</b> back towards the ground.</li><li>Under the clear sky a <b>larger proportion of the radiation is emitted into space</b>, so the desert with the clear sky is colder at dawn.</li></ul>",
+       "lines": 4
+      },
+      {
+       "id": "aq-wv-cloud-q3",
+       "type": "group",
+       "text": "The albedo of a surface is the radiation it reflects divided by the total radiation incident on it. Sunlight delivers 400 W to each square metre of a field of fresh snow, and the snow reflects 340 W of it.",
+       "parts": [
+        {
+         "id": "aq-wv-cloud-q3a",
+         "type": "numeric",
+         "text": "Calculate the albedo of the snow.",
+         "answer": {
+          "value": 0.85,
+          "unit": ""
+         },
+         "hint": "Reflected ÷ incident. The answer has no unit.",
+         "walkthrough": [
+          "Albedo $= \\dfrac{\\text{radiation reflected}}{\\text{radiation incident}} = \\dfrac{340}{400}$",
+          "Albedo $= 0.85$ (no unit)"
+         ],
+         "label": "a"
+        },
+        {
+         "id": "aq-wv-cloud-q3b",
+         "type": "numeric",
+         "text": "The sea has an albedo of 0.06. Calculate the power absorbed by each square metre of sea when the same 400 W falls on it. Assume none is transmitted.",
+         "answer": {
+          "value": 376,
+          "unit": "W"
+         },
+         "hint": "Find the fraction that is not reflected.",
+         "walkthrough": [
+          "Fraction reflected $= 0.06$, so fraction absorbed $= 1 - 0.06 = 0.94$",
+          "Power absorbed $= 0.94 \\times 400$",
+          "Power absorbed $= 376$ W"
+         ],
+         "label": "b"
+        },
+        {
+         "id": "aq-wv-cloud-q3c",
+         "type": "written",
+         "text": "Sea ice covered in snow melts and leaves open sea. Explain what this does to the temperature of the surface in sunlight. (2)",
+         "model": "<ul><li>The sea has a much lower albedo than snow, so it <b>reflects less</b> and <b>absorbs more</b> of the incident radiation.</li><li>The surface now absorbs radiation faster than before (faster than it emits), so its <b>temperature increases</b>.</li></ul>",
+         "lines": 3,
+         "label": "c"
+        }
+       ]
+      },
+      {
+       "id": "aq-wv-cloud-q4",
+       "type": "choice",
+       "text": "The albedo of a surface is the fraction of the incident radiation that it reflects. A perfect reflector has an albedo of 1 and a perfect absorber has an albedo of 0. What is the albedo of a perfect black body?",
+       "options": [
+        "0",
+        "0.5",
+        "1",
+        "It depends on its temperature"
+       ],
+       "correct": 0,
+       "explain": "Albedo is the fraction of the incident radiation that is reflected. A perfect black body absorbs all the radiation incident on it and reflects none."
+      },
+      {
+       "id": "aq-wv-cloud-q5",
+       "type": "written",
+       "text": "The graph shows the rate at which the Earth absorbs radiation from space and the rate at which it emits radiation into space, from 1800 to 2000. Explain how the temperature of the Earth and its atmosphere has changed over this time. Use the graph. (3)",
+       "model": "<ul><li>The temperature has <b>increased</b>.</li><li>In 1800 (and until about 1850) the radiation absorbed from space was <b>equal to</b> the radiation emitted into space, both 100 units, so the temperature was constant.</li><li>Since then <b>less radiation has been emitted</b> (97 units in 2000) than absorbed (100 units), so there is a <b>net absorption</b> of radiation.</li></ul>",
+       "lines": 4,
+       "hint": "Compare the two lines at the start and at the end.",
+       "graph": {
+        "x": {
+         "label": "year",
+         "min": 1800,
+         "max": 2000,
+         "step": 50
+        },
+        "y": {
+         "label": "rate of energy transfer in arbitrary units",
+         "min": 94,
+         "max": 102,
+         "step": 2
+        },
+        "series": [
+         {
+          "kind": "line",
+          "points": [
+           [
+            1800,
+            100
+           ],
+           [
+            2000,
+            100
+           ]
+          ]
+         },
+         {
+          "kind": "line",
+          "points": [
+           [
+            1800,
+            100
+           ],
+           [
+            1850,
+            100
+           ],
+           [
+            1900,
+            99.4
+           ],
+           [
+            1950,
+            98.4
+           ],
+           [
+            2000,
+            97
+           ]
+          ]
+         }
+        ],
+        "alt": "Two lines against year from 1800 to 2000. The radiation absorbed from space stays level at 100 units. The radiation emitted into space is 100 units until 1850 and then falls to 97 units by 2000.",
+        "labels": [
+         {
+          "x": 1990,
+          "y": 100.6,
+          "text": "absorbed from space",
+          "anchor": "end"
+         },
+         {
+          "x": 1990,
+          "y": 96.2,
+          "text": "emitted into space",
+          "anchor": "end"
+         }
+        ]
+       }
+      },
+      {
+       "id": "aq-wv-cloud-q6",
+       "type": "written",
+       "text": "A cloudy day is cooler than a clear day, but a cloudy night is warmer than a clear night. Explain both observations. (4)",
+       "model": "<p><b>4 marks</b> — one mark per row.</p><table class='tbl'><tr><th>Point</th><th>For</th><th>What you need to write</th></tr><tr><td><b>1</b></td><td>Day: reflection</td><td>Cloud <b>reflects radiation from the Sun</b> back into space.</td></tr><tr><td><b>2</b></td><td>Day: effect</td><td>So the ground <b>absorbs less</b> radiation and its temperature rises less.</td></tr><tr><td><b>3</b></td><td>Night: reflection</td><td>Cloud <b>reflects the radiation emitted by the ground</b> back towards the ground.</td></tr><tr><td><b>4</b></td><td>Night: effect</td><td>So a smaller proportion is emitted into space and the ground <b>cools more slowly</b>.</td></tr></table>",
+       "lines": 5
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "Explain why the Earth's surface cools at night, by comparing radiation emitted with radiation absorbed",
+    "Explain why a cloudy night stays warmer than a clear night",
+    "Use a given definition, such as the fraction of radiation a surface reflects, in an explanation",
+    "Use a graph of radiation absorbed and emitted to explain a change in the Earth's temperature"
+   ],
+   "blurb": "The same radiation balance, used on weather and climate. At night the ground emits more radiation than it absorbs, so it cools; cloud sends some of that radiation back. Over two centuries the Earth has emitted a little less than it absorbs, so it has warmed.",
+   "tags": [
+    "H",
+    "P"
+   ],
+   "subtopic": [
+    "s3"
+   ]
   }
  ],
- "types": [],
+ "types": [
+  {
+   "id": "aq-magnification",
+   "name": "Magnification of a lens: image height ÷ object height",
+   "equations": [
+    "magnification = image height / object height",
+    "no unit; both heights in mm, or both in cm"
+   ],
+   "boards": [
+    "Foundation",
+    "Higher"
+   ],
+   "method": "Magnification is the image height divided by the object height. It is on the AQA equation sheet. Put both heights in the same unit first (both in mm or both in cm), then divide: the units cancel, so the answer is a number with no unit. A magnification greater than 1 means the image is bigger than the object; less than 1 means it is smaller (diminished). To find a height instead: image height = magnification × object height, and object height = image height / magnification.",
+   "commonErrors": [
+    "Dividing the object height by the image height (the image height goes on top)",
+    "Dividing a height in cm by a height in mm without converting one of them",
+    "Writing a unit such as cm after the answer: magnification has no unit",
+    "Using the distances from the lens when the question gives the heights"
+   ],
+   "worked": {
+    "id": "aq-magnification-w",
+    "question": "In a ray diagram the object is 1.2 cm tall and the image formed by a convex lens is 4.2 cm tall. Calculate the magnification.",
+    "steps": [
+     "Known: image height = 4.2 cm, object height = 1.2 cm (same unit). Unknown: magnification.",
+     "magnification = image height / object height",
+     "magnification = 4.2 / 1.2",
+     "magnification = 3.5 (no unit)"
+    ],
+    "answer": {
+     "value": 3.5,
+     "unit": ""
+    }
+   },
+   "practice": [
+    {
+     "id": "aq-magnification-p1",
+     "question": "A stamp is 2 cm tall. Seen through a magnifying glass its image is 5 cm tall. Calculate the magnification.",
+     "hint": "Image height on top, object height underneath.",
+     "walkthrough": [
+      "image height = 5 cm, object height = 2 cm, find the magnification.",
+      "magnification = image height / object height = 5 / 2",
+      "magnification = 2.5 (no unit)"
+     ],
+     "answer": {
+      "value": 2.5,
+      "unit": ""
+     }
+    },
+    {
+     "id": "aq-magnification-p2",
+     "question": "A concave lens forms an image 4 mm tall of an object 16 mm tall. Calculate the magnification.",
+     "hint": "The image is smaller than the object, so expect an answer less than 1.",
+     "walkthrough": [
+      "image height = 4 mm, object height = 16 mm, find the magnification.",
+      "magnification = image height / object height = 4 / 16",
+      "magnification = 0.25 (no unit; less than 1, so the image is diminished)"
+     ],
+     "answer": {
+      "value": 0.25,
+      "unit": ""
+     }
+    },
+    {
+     "id": "aq-magnification-p3",
+     "question": "A convex lens gives a magnification of 4. The object is 1.5 cm tall. Calculate the height of the image in cm.",
+     "hint": "Rearrange: image height = magnification × object height.",
+     "walkthrough": [
+      "magnification = 4, object height = 1.5 cm, find the image height.",
+      "image height = magnification × object height = 4 × 1.5",
+      "image height = 6 cm"
+     ],
+     "answer": {
+      "value": 6,
+      "unit": "cm"
+     }
+    },
+    {
+     "id": "aq-magnification-p4",
+     "question": "An ant is 8 mm long. Its image through a lens is 3.6 cm long. Calculate the magnification.",
+     "hint": "Put both lengths in mm first: 3.6 cm = 36 mm.",
+     "walkthrough": [
+      "image = 3.6 cm = 36 mm, object = 8 mm, find the magnification.",
+      "magnification = image height / object height = 36 / 8",
+      "magnification = 4.5 (no unit)"
+     ],
+     "answer": {
+      "value": 4.5,
+      "unit": ""
+     }
+    },
+    {
+     "id": "aq-magnification-p5",
+     "question": "A watchmaker's lens gives a magnification of 12. The image of a screw is 3 cm long. Calculate the real length of the screw in mm.",
+     "hint": "object height = image height / magnification, then change cm to mm.",
+     "walkthrough": [
+      "magnification = 12, image = 3 cm = 30 mm, find the object length.",
+      "object height = image height / magnification = 30 / 12",
+      "object length = 2.5 mm"
+     ],
+     "answer": {
+      "value": 2.5,
+      "unit": "mm"
+     }
+    },
+    {
+     "id": "aq-magnification-p6",
+     "question": "A projector lens forms an image 1.2 m tall of a slide 24 mm tall. The slide is 36 mm wide. Calculate the width of the image in metres.",
+     "hint": "Find the magnification from the two heights (both in mm), then multiply the slide's width by it.",
+     "walkthrough": [
+      "image height = 1.2 m = 1200 mm, slide height = 24 mm.",
+      "magnification = 1200 / 24 = 50",
+      "image width = magnification × slide width = 50 × 36 = 1800 mm",
+      "image width = 1.8 m"
+     ],
+     "answer": {
+      "value": 1.8,
+      "unit": "m"
+     }
+    }
+   ]
+  }
+ ],
  "subtopics": [
   {
    "id": "s1",
@@ -2107,6 +3783,203 @@
    "id": "s3",
    "label": "4.6.3",
    "title": "Black body radiation (Physics only)"
+  }
+ ],
+ "facts": [
+  {
+   "q": "Equation for the magnification produced by a lens?",
+   "a": "$\\text{magnification} = \\dfrac{\\text{image height}}{\\text{object height}}$. It is on the AQA equation sheet.",
+   "section": "aq-magnification-nn"
+  },
+  {
+   "q": "Unit of magnification?",
+   "a": "None. It is a ratio of two heights, so the units cancel.",
+   "section": "aq-magnification-nn"
+  },
+  {
+   "q": "What must be true of the two heights before you divide?",
+   "a": "They are in the same unit: both in mm or both in cm.",
+   "section": "aq-magnification-nn"
+  },
+  {
+   "q": "A magnification of 0.5 means…",
+   "a": "The image is half the height of the object. The image is diminished.",
+   "section": "aq-magnification-nn"
+  },
+  {
+   "q": "How do you find the image height from the magnification?",
+   "a": "image height = magnification × object height.",
+   "section": "aq-magnification-nn"
+  },
+  {
+   "q": "What does a transparent object do to light?",
+   "a": "It transmits light without scattering it, so you can see clearly through it.",
+   "section": "aq-transparent-translucent"
+  },
+  {
+   "q": "What does a translucent object do to light?",
+   "a": "It transmits light but scatters it, so you cannot see a clear image through it.",
+   "section": "aq-transparent-translucent"
+  },
+  {
+   "q": "What does an opaque object do to light?",
+   "a": "It transmits none. The light is reflected or absorbed.",
+   "section": "aq-transparent-translucent"
+  },
+  {
+   "q": "Objects that transmit light are either…",
+   "a": "Transparent or translucent.",
+   "section": "aq-transparent-translucent"
+  },
+  {
+   "q": "One example each: transparent, translucent, opaque?",
+   "a": "Window glass; frosted glass or tracing paper; wood or metal.",
+   "section": "aq-transparent-translucent"
+  },
+  {
+   "q": "What is a perfect black body?",
+   "a": "An object that absorbs all of the radiation incident on it. It does not reflect or transmit any.",
+   "section": "aq-black-body"
+  },
+  {
+   "q": "How good an emitter is a perfect black body?",
+   "a": "The best possible. A good absorber is also a good emitter.",
+   "section": "aq-black-body"
+  },
+  {
+   "q": "Why does a small hole in a tin can look black?",
+   "a": "Light going in is reflected many times inside, and some is absorbed at each reflection, so very little comes back out.",
+   "section": "aq-black-body"
+  },
+  {
+   "q": "What fraction of incident radiation does a perfect black body reflect?",
+   "a": "None (0).",
+   "section": "aq-black-body"
+  },
+  {
+   "q": "A black body gets hotter. Three changes to its intensity–wavelength curve?",
+   "a": "The intensity of every wavelength increases; the increase is more rapid at shorter wavelengths; the peak is at a shorter wavelength.",
+   "section": "aq-black-body"
+  },
+  {
+   "q": "Does a perfect black body always look black?",
+   "a": "No. It emits radiation that depends on its temperature, so a hot one glows.",
+   "section": "aq-black-body"
+  },
+  {
+   "q": "Repeat readings of an angle are spread out. What type of error?",
+   "a": "Random error.",
+   "section": "aq-rp9-errors"
+  },
+  {
+   "q": "Two specific causes of the spread in the reflection practical?",
+   "a": "Misjudging the centre of the ray; not putting the mirror or the ray box back in the same position.",
+   "section": "aq-rp9-errors"
+  },
+  {
+   "q": "How do you calculate an uncertainty from repeat readings?",
+   "a": "Half the range: (largest − smallest) ÷ 2, written with a ± sign.",
+   "section": "aq-rp9-errors"
+  },
+  {
+   "q": "Why can a protractor marked in degrees not give a reading of 13.6°?",
+   "a": "Its resolution is 1°, so it cannot measure to one decimal place.",
+   "section": "aq-rp9-errors"
+  },
+  {
+   "q": "Extra evidence to support the law of reflection?",
+   "a": "Results for angles of incidence that have not been measured yet.",
+   "section": "aq-rp9-errors"
+  },
+  {
+   "q": "How do you change the reflection practical to study diffuse reflection?",
+   "a": "Replace the mirror with an irregular reflecting surface.",
+   "section": "aq-rp9-errors"
+  },
+  {
+   "q": "Why use a narrow ray?",
+   "a": "It is harder to judge where the centre of a wider ray is, which gives a larger uncertainty.",
+   "section": "aq-rp9-errors"
+  },
+  {
+   "q": "Leslie cube: one way to reduce the risk from the boiling water?",
+   "a": "Do the experiment standing up (or use slightly cooler water, or do not touch the hot cube).",
+   "section": "aq-rp10-quality"
+  },
+  {
+   "q": "Leslie cube: the control variable?",
+   "a": "The distance between each side of the cube and the infrared detector.",
+   "section": "aq-rp10-quality"
+  },
+  {
+   "q": "What would show that a detector gives precise readings?",
+   "a": "Repeat readings for the same surface that cluster closely.",
+   "section": "aq-rp10-quality"
+  },
+  {
+   "q": "What is the resolution of an instrument?",
+   "a": "The smallest change in the quantity that it can show.",
+   "section": "aq-rp10-quality"
+  },
+  {
+   "q": "Two readings, 72.4 °C and 71.8 °C, on a detector with a resolution of 1 °C?",
+   "a": "Both read 72 °C, so the two surfaces cannot be told apart.",
+   "section": "aq-rp10-quality"
+  },
+  {
+   "q": "Which arrives first at a seismometer, the P-wave or the S-wave?",
+   "a": "The P-wave. It travels faster.",
+   "section": "aq-ps-gap-trace"
+  },
+  {
+   "q": "How does the time between the P-wave and the S-wave arriving depend on the distance to the earthquake?",
+   "a": "The distance is directly proportional to the time between them arriving.",
+   "section": "aq-ps-gap-trace"
+  },
+  {
+   "q": "A seismometer twice as far from an earthquake records a P–S gap that is…",
+   "a": "Twice as long.",
+   "section": "aq-ps-gap-trace"
+  },
+  {
+   "q": "How do you get a time from an oscilloscope trace?",
+   "a": "Count the divisions between the two pulses and multiply by the time for each division.",
+   "section": "aq-ps-gap-trace"
+  },
+  {
+   "q": "Depth of a crack from an ultrasound trace?",
+   "a": "Depth $= \\tfrac{1}{2} \\times v \\times t$, because the pulse goes to the crack and back.",
+   "section": "aq-ps-gap-trace"
+  },
+  {
+   "q": "1 μs in seconds? 1 ms in seconds?",
+   "a": "$1 \\times 10^{-6}$ s; $1 \\times 10^{-3}$ s.",
+   "section": "aq-ps-gap-trace"
+  },
+  {
+   "q": "Why does the ground cool at night?",
+   "a": "It emits more radiation than it absorbs from space.",
+   "section": "aq-clouds-night"
+  },
+  {
+   "q": "Why is a cloudy night warmer than a clear night?",
+   "a": "Cloud reflects radiation back towards the Earth. Under a clear sky a larger proportion is emitted into space.",
+   "section": "aq-clouds-night"
+  },
+  {
+   "q": "Why is a cloudy day cooler than a clear day?",
+   "a": "Cloud reflects radiation from the Sun back into space, so the ground absorbs less.",
+   "section": "aq-clouds-night"
+  },
+  {
+   "q": "The Earth emits less radiation than it absorbs. What happens?",
+   "a": "There is a net absorption of radiation, so the temperature of the Earth and its atmosphere increases.",
+   "section": "aq-clouds-night"
+  },
+  {
+   "q": "Three things the temperature of the Earth depends on?",
+   "a": "The rate of absorption of radiation, the rate of emission of radiation, and the reflection of radiation into space.",
+   "section": "aq-clouds-night"
   }
  ]
 }

@@ -14,8 +14,8 @@
   "Do the practice questions <b>before</b> opening the hint or walkthrough. Write every calculation in EWAU layout on paper first, then type the answer to check it.",
   "For \"explain\" and \"state what is meant by\" questions, write your answer in full sentences, then compare it with the model answer word by word.",
   "Fill in the traffic-light self-check at the end of each section. Anything red or amber is what to revise next.",
-  "These sections are shared with the Edexcel course. Where a section says what a mark scheme or an examiners' report said and does not name the exam board, it is an <b>Edexcel</b> one. Where AQA's mark schemes word a mark differently, the section says so and names AQA.",
-  "Some symbols differ from the AQA equation sheet: these pages write distance and extension as $x$ where AQA writes $s$ and $e$."
+  "Most sections are shared with the Edexcel course; some were written for AQA alone, from AQA's own papers. Where a section says what a mark scheme or an examiners' report said and does not name the exam board, it is an <b>Edexcel</b> one. Where AQA's mark schemes word a mark differently, the section says so and names AQA.",
+  "Some symbols differ from the AQA equation sheet: the shared sections write distance and extension as $x$ where AQA writes $s$ and $e$. The sections written for AQA use AQA's symbols, and $g = 9.8$ N/kg."
  ],
  "bands": [
   {
@@ -1198,6 +1198,170 @@
    ]
   },
   {
+   "id": "aq-atomic-timeline",
+   "band": "nn",
+   "title": "The discovery timeline: electron, nucleus, proton, neutron",
+   "spec": "4.4.1.3",
+   "equations": [
+    "\\text{electron} \\rightarrow \\text{nucleus} \\rightarrow \\text{proton} \\rightarrow \\text{neutron}"
+   ],
+   "parts": [
+    {
+     "kind": "explain",
+     "title": "Four discoveries in order",
+     "html": "<figure class='diagram'><svg viewBox='0 0 640 155' role='img'><line x1='40.0' y1='70.0' x2='600.0' y2='70.0' style='stroke:var(--line);stroke-width:2'/><line x1='90.0' y1='60.0' x2='90.0' y2='80.0' style='stroke:var(--ink);stroke-width:2'/><text x='90.0' y='48.0' text-anchor='middle' style='fill:var(--ink);font-size:13px;font-weight:bold;'>1897</text><text x='90.0' y='100.0' text-anchor='middle' style='fill:var(--accent);font-size:13px;font-weight:bold;'>electron</text><text x='90.0' y='118.0' text-anchor='middle' style='fill:var(--ink-2);font-size:10.5px;font-weight:normal;'>plum pudding model</text><line x1='240.0' y1='60.0' x2='240.0' y2='80.0' style='stroke:var(--ink);stroke-width:2'/><text x='240.0' y='48.0' text-anchor='middle' style='fill:var(--ink);font-size:13px;font-weight:bold;'>1911</text><text x='240.0' y='100.0' text-anchor='middle' style='fill:var(--accent);font-size:13px;font-weight:bold;'>nucleus</text><text x='240.0' y='118.0' text-anchor='middle' style='fill:var(--ink-2);font-size:10.5px;font-weight:normal;'>nuclear model</text><line x1='400.0' y1='60.0' x2='400.0' y2='80.0' style='stroke:var(--ink);stroke-width:2'/><text x='400.0' y='48.0' text-anchor='middle' style='fill:var(--ink);font-size:13px;font-weight:bold;'>1920</text><text x='400.0' y='100.0' text-anchor='middle' style='fill:var(--accent);font-size:13px;font-weight:bold;'>proton</text><text x='400.0' y='118.0' text-anchor='middle' style='fill:var(--ink-2);font-size:10.5px;font-weight:normal;'>the charge of the nucleus</text><line x1='545.0' y1='60.0' x2='545.0' y2='80.0' style='stroke:var(--ink);stroke-width:2'/><text x='545.0' y='48.0' text-anchor='middle' style='fill:var(--ink);font-size:13px;font-weight:bold;'>1932</text><text x='545.0' y='100.0' text-anchor='middle' style='fill:var(--accent);font-size:13px;font-weight:bold;'>neutron</text><text x='545.0' y='118.0' text-anchor='middle' style='fill:var(--ink-2);font-size:10.5px;font-weight:normal;'>neutrons in the nucleus</text><text x='40.0' y='22.0' text-anchor='start' style='fill:var(--ink-2);font-size:11px;font-weight:normal;'>before: atoms as tiny spheres that could not be divided</text><text x='320.0' y='142.0' text-anchor='middle' style='fill:var(--ink-2);font-size:10.5px;font-weight:normal;'>Bohr adapts the nuclear model soon after the nucleus: electrons orbit at specific distances</text></svg><figcaption>The order of the four discoveries, with the model each one led to.</figcaption></figure><table class='tbl'><tr><th>Step</th><th>What was found</th><th>What it did to the model</th></tr><tr><td>Before</td><td>nothing smaller than an atom was known</td><td>atoms were thought to be <b>tiny spheres that could not be divided</b></td></tr><tr><td><b>Electron</b> (1897)</td><td>a negative particle much smaller than an atom</td><td>the atom can be divided, so the <b>plum pudding model</b>: a ball of positive charge with negative electrons embedded in it</td></tr><tr><td><b>Nucleus</b> (1911)</td><td>the results of the alpha particle scattering experiment</td><td>the <b>nuclear model</b> replaced the plum pudding model: the mass of the atom is concentrated at the centre, in a nucleus that is charged</td></tr><tr><td>Bohr</td><td>calculations that agreed with experimental observations</td><td>the nuclear model was adapted: electrons orbit the nucleus <b>at specific distances</b></td></tr><tr><td><b>Proton</b> (1920)</td><td>the positive charge of any nucleus is a whole number of smaller particles, each with the same positive charge</td><td>those particles were named <b>protons</b></td></tr><tr><td><b>Neutron</b> (1932)</td><td>James Chadwick's experimental work gave the evidence for neutrons in the nucleus</td><td>the nucleus contains protons and neutrons. This was about <b>20 years after</b> the nucleus became an accepted idea</td></tr></table><p>You are not asked for the details of Bohr's or Chadwick's experimental work. The evidence from the scattering experiment is in <a href='#aqa-atomic-structure/atomic-model'>How and why the model of the atom changed</a>.</p><p>An AQA question gave the four particles and the four years and asked for a line from each particle to its year. The mark scheme gave 2 marks for four correct lines and 1 mark for two or three, and a second line drawn from a particle lost the mark for that particle.</p>"
+    },
+    {
+     "kind": "explain",
+     "title": "One sentence for each change of model",
+     "html": "<table class='tbl'><tr><th>Asked for the difference between…</th><th>Write</th></tr><tr><td>the plum pudding model and the nuclear model</td><td>In the plum pudding model the positive charge is <b>spread through the whole atom</b>, with the electrons embedded in it. In the nuclear model the positive charge and most of the mass are <b>concentrated in a nucleus at the centre</b>, with the electrons orbiting it, so most of the atom is empty space.</td></tr><tr><td>the nuclear model and the Bohr model</td><td>In the Bohr model the electrons orbit the nucleus <b>at specific distances</b>. (In the nuclear model they could orbit at any distance.)</td></tr></table><p>AQA's mark scheme for the second of these gave the mark for electrons orbiting at specific distances, and allowed &quot;energy levels&quot; or &quot;shells&quot; in place of &quot;specific distances&quot;.</p><p>The general point, which can be asked about any of these steps: <b>new experimental evidence may lead to a scientific model being changed or replaced</b>. The old model could not explain the new evidence and the new model could.</p>"
+    },
+    {
+     "kind": "worked",
+     "title": "Putting discoveries in order",
+     "question": "A student writes: \"The plum pudding model has protons and electrons mixed together in a ball.\" Use the order of the discoveries to explain why the student is wrong, and describe the plum pudding model correctly. (3 marks)",
+     "steps": [
+      "<b>The order:</b> the plum pudding model came after the discovery of the <b>electron</b> and before the discovery of the nucleus. The <b>proton</b> was not discovered until after the nucleus, so the model cannot contain protons.",
+      "<b>The positive part:</b> in the plum pudding model the atom is a <b>ball of positive charge</b>. The positive charge is spread through the whole ball; it is not made of separate particles.",
+      "<b>The negative part:</b> the negative <b>electrons are embedded</b> in the ball."
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "The timeline",
+     "questions": [
+      {
+       "id": "aq-atom-time-q1",
+       "type": "group",
+       "text": "Choose the year in which each was discovered.",
+       "parts": [
+        {
+         "id": "aq-atom-time-q1a",
+         "type": "choice",
+         "text": "The nucleus",
+         "options": [
+          "1897",
+          "1911",
+          "1920",
+          "1932"
+         ],
+         "correct": 1,
+         "explain": "The nuclear model came from the alpha particle scattering experiment. It is second in the order, after the electron.",
+         "label": "a"
+        },
+        {
+         "id": "aq-atom-time-q1b",
+         "type": "choice",
+         "text": "The neutron",
+         "options": [
+          "1897",
+          "1911",
+          "1920",
+          "1932"
+         ],
+         "correct": 3,
+         "explain": "The neutron was last, about 20 years after the nucleus became an accepted idea.",
+         "label": "b"
+        },
+        {
+         "id": "aq-atom-time-q1c",
+         "type": "choice",
+         "text": "The electron",
+         "options": [
+          "1897",
+          "1911",
+          "1920",
+          "1932"
+         ],
+         "correct": 0,
+         "explain": "The electron was first. Its discovery showed that atoms could be divided and led to the plum pudding model.",
+         "label": "c"
+        },
+        {
+         "id": "aq-atom-time-q1d",
+         "type": "choice",
+         "text": "The proton",
+         "options": [
+          "1897",
+          "1911",
+          "1920",
+          "1932"
+         ],
+         "correct": 2,
+         "explain": "The proton was named after the nucleus was discovered, once the charge of a nucleus was found to be a whole number of equal positive charges.",
+         "label": "d"
+        }
+       ]
+      },
+      {
+       "id": "aq-atom-time-q2",
+       "type": "choice",
+       "text": "Which discovery led to the plum pudding model of the atom?",
+       "options": [
+        "the electron",
+        "the nucleus",
+        "the proton",
+        "the neutron"
+       ],
+       "correct": 0,
+       "explain": "Before the electron was discovered, atoms were thought to be tiny spheres that could not be divided. Finding a negative particle smaller than an atom meant the atom had parts, and the plum pudding model was the first model with electrons in it."
+      },
+      {
+       "id": "aq-atom-time-q3",
+       "type": "written",
+       "text": "What were atoms thought to be before the electron was discovered? (1)",
+       "model": "<ul><li><b>Tiny spheres that could not be divided.</b></li></ul>",
+       "lines": 1
+      },
+      {
+       "id": "aq-atom-time-q4",
+       "type": "written",
+       "text": "Describe the difference between the plum pudding model of the atom and the nuclear model of the atom. (2)",
+       "model": "<ul><li>Plum pudding model: the atom is a <b>ball of positive charge</b> with electrons embedded in it (the positive charge and the mass are spread through the whole atom).</li><li>Nuclear model: the positive charge and (most of) the mass are <b>concentrated in a nucleus at the centre</b>, with electrons orbiting it (and most of the atom is empty space).</li></ul>",
+       "lines": 3
+      },
+      {
+       "id": "aq-atom-time-q5",
+       "type": "written",
+       "text": "How is the Bohr model of the atom different from the nuclear model of the atom? (1)",
+       "model": "<ul><li>In the Bohr model the electrons orbit the nucleus <b>at specific distances</b> (energy levels or shells). In the nuclear model they could orbit at any distance.</li></ul>",
+       "lines": 2
+      },
+      {
+       "id": "aq-atom-time-q6",
+       "type": "choice",
+       "text": "James Chadwick's experimental work provided the evidence for which particle?",
+       "options": [
+        "the electron",
+        "the alpha particle",
+        "the proton",
+        "the neutron"
+       ],
+       "correct": 3,
+       "explain": "Chadwick's work showed that neutrons exist within the nucleus, about 20 years after the nucleus became an accepted scientific idea."
+      },
+      {
+       "id": "aq-atom-time-q7",
+       "type": "written",
+       "text": "The nuclear model replaced the plum pudding model. Explain why scientists replace one model with another. (2)",
+       "model": "<ul><li><b>New experimental evidence</b> is found (here, the results of the alpha particle scattering experiment)…</li><li>…which the old model <b>cannot explain</b> and the new model can, so the model is changed or replaced.</li></ul>",
+       "lines": 3
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "Put the electron, nucleus, proton and neutron in the order they were discovered",
+    "Say what atoms were thought to be before the electron was discovered",
+    "Link each discovery to the change it made to the model of the atom",
+    "Give the difference between the plum pudding model and the nuclear model, and between the nuclear model and the Bohr model"
+   ],
+   "blurb": "AQA asks for the order in which the parts of the atom were discovered and what each discovery did to the model. The order is the electron, then the nucleus, then the proton, then the neutron.",
+   "subtopic": [
+    "s1"
+   ]
+  },
+  {
    "from": "radioactivity",
    "id": "radiation-types",
    "spec": "4.4.2.1",
@@ -1305,6 +1469,298 @@
    ]
   },
   {
+   "id": "aq-atomic-decay-grid",
+   "band": "nn",
+   "title": "Decay equations the AQA way: boxes and the grid",
+   "spec": "4.4.2.2",
+   "equations": [
+    "\\text{alpha: mass number} - 4,\\ \\text{atomic number} - 2",
+    "\\text{beta: mass number the same},\\ \\text{atomic number} + 1"
+   ],
+   "parts": [
+    {
+     "kind": "explain",
+     "title": "Boxes",
+     "html": "<p>The rules for each decay are in <a href='#aqa-atomic-structure/decays'>Decay equations: what each decay does to A and Z</a>. This section is about the two ways AQA asks you to use them, and it needs alpha and beta decay only.</p><p>AQA prints the element symbols for you and writes the particles as ${}^{4}_{2}\\mathrm{He}$ for alpha and ${}^{\\;0}_{-1}\\mathrm{e}$ for beta. Your job is the missing numbers. Add up the top numbers on the right and they must equal the top number on the left. Do the same for the bottom numbers.</p><p>$${}^{226}_{88}\\mathrm{Ra} \\rightarrow {}^{\\,?\\,}_{86}\\mathrm{Rn} + {}^{4}_{2}\\mathrm{He}$$</p><p>Top: $226 = \\,? + 4$, so the box is 222. Bottom, as a check: $88 = 86 + 2$.</p><p>$${}^{131}_{53}\\mathrm{I} \\rightarrow {}^{131}_{\\,?\\,}\\mathrm{Xe} + {}^{\\;0}_{-1}\\mathrm{e}$$</p><p>Bottom: $53 = \\,? + (-1)$, so the box is 54. The $-1$ on the beta particle is what makes the atomic number go up.</p><p>Put each number in its own box. An AQA mark scheme for a beta decay with two boxes gave one mark for each number and accepted them in that order only, so the right two numbers in the wrong boxes scored nothing.</p>"
+    },
+    {
+     "kind": "explain",
+     "title": "The grid",
+     "html": "<figure class='diagram'><svg viewBox='0 0 520 290' role='img'><line x1='110.0' y1='236.0' x2='110.0' y2='60.0' style='stroke:var(--line);stroke-width:0.6'/><text x='110.0' y='254.0' text-anchor='middle' style='fill:var(--ink-2);font-size:11px;font-weight:normal;'>87</text><line x1='195.0' y1='236.0' x2='195.0' y2='60.0' style='stroke:var(--line);stroke-width:0.6'/><text x='195.0' y='254.0' text-anchor='middle' style='fill:var(--ink-2);font-size:11px;font-weight:normal;'>88</text><line x1='280.0' y1='236.0' x2='280.0' y2='60.0' style='stroke:var(--line);stroke-width:0.6'/><text x='280.0' y='254.0' text-anchor='middle' style='fill:var(--ink-2);font-size:11px;font-weight:normal;'>89</text><line x1='365.0' y1='236.0' x2='365.0' y2='60.0' style='stroke:var(--line);stroke-width:0.6'/><text x='365.0' y='254.0' text-anchor='middle' style='fill:var(--ink-2);font-size:11px;font-weight:normal;'>90</text><line x1='450.0' y1='236.0' x2='450.0' y2='60.0' style='stroke:var(--line);stroke-width:0.6'/><text x='450.0' y='254.0' text-anchor='middle' style='fill:var(--ink-2);font-size:11px;font-weight:normal;'>91</text><line x1='110.0' y1='236.0' x2='450.0' y2='236.0' style='stroke:var(--line);stroke-width:0.6'/><text x='100.0' y='240.0' text-anchor='end' style='fill:var(--ink-2);font-size:11px;font-weight:normal;'>226</text><line x1='110.0' y1='214.0' x2='450.0' y2='214.0' style='stroke:var(--line);stroke-width:0.6'/><line x1='110.0' y1='192.0' x2='450.0' y2='192.0' style='stroke:var(--line);stroke-width:0.6'/><text x='100.0' y='196.0' text-anchor='end' style='fill:var(--ink-2);font-size:11px;font-weight:normal;'>228</text><line x1='110.0' y1='170.0' x2='450.0' y2='170.0' style='stroke:var(--line);stroke-width:0.6'/><line x1='110.0' y1='148.0' x2='450.0' y2='148.0' style='stroke:var(--line);stroke-width:0.6'/><text x='100.0' y='152.0' text-anchor='end' style='fill:var(--ink-2);font-size:11px;font-weight:normal;'>230</text><line x1='110.0' y1='126.0' x2='450.0' y2='126.0' style='stroke:var(--line);stroke-width:0.6'/><line x1='110.0' y1='104.0' x2='450.0' y2='104.0' style='stroke:var(--line);stroke-width:0.6'/><text x='100.0' y='108.0' text-anchor='end' style='fill:var(--ink-2);font-size:11px;font-weight:normal;'>232</text><line x1='110.0' y1='82.0' x2='450.0' y2='82.0' style='stroke:var(--line);stroke-width:0.6'/><line x1='110.0' y1='60.0' x2='450.0' y2='60.0' style='stroke:var(--line);stroke-width:0.6'/><text x='100.0' y='64.0' text-anchor='end' style='fill:var(--ink-2);font-size:11px;font-weight:normal;'>234</text><text x='280.0' y='274.0' text-anchor='middle' style='fill:var(--ink);font-size:12px;font-weight:normal;'>atomic number</text><text x='22' y='148' text-anchor='middle' transform='rotate(-90 22 148)' style='fill:var(--ink);font-size:12px'>mass number</text><line x1='365.0' y1='104.0' x2='195.0' y2='192.0' style='stroke:var(--accent);stroke-width:2'/><polygon points='280.0,148.0 283.9,142.2 287.0,148.2' style='fill:var(--accent)'/><line x1='195.0' y1='192.0' x2='280.0' y2='192.0' style='stroke:var(--ink);stroke-width:2'/><polygon points='237.5,192.0 231.4,195.4 231.4,188.6' style='fill:var(--ink)'/><line x1='280.0' y1='192.0' x2='365.0' y2='192.0' style='stroke:var(--ink);stroke-width:2'/><polygon points='322.5,192.0 316.4,195.4 316.4,188.6' style='fill:var(--ink)'/><circle cx='365' cy='104' r='5' style='fill:var(--ink)'/><text x='375.0' y='96.0' text-anchor='start' style='fill:var(--ink);font-size:13px;font-weight:bold;'>W</text><circle cx='195' cy='192' r='5' style='fill:var(--ink)'/><text x='185.0' y='208.0' text-anchor='end' style='fill:var(--ink);font-size:13px;font-weight:bold;'>X</text><circle cx='280' cy='192' r='5' style='fill:var(--ink)'/><text x='280.0' y='214.0' text-anchor='middle' style='fill:var(--ink);font-size:13px;font-weight:bold;'>Y</text><circle cx='365' cy='192' r='5' style='fill:var(--ink)'/><text x='375.0' y='208.0' text-anchor='start' style='fill:var(--ink);font-size:13px;font-weight:bold;'>Z</text><text x='262.0' y='138.0' text-anchor='end' style='fill:var(--accent);font-size:11px;font-weight:normal;'>alpha: 2 to the left, 4 down</text><text x='280.0' y='180.0' text-anchor='middle' style='fill:var(--ink);font-size:11px;font-weight:normal;'>beta: 1 to the right, same height</text></svg><figcaption>Nucleus W decays by alpha emission to X. X decays by beta emission to Y, and Y by beta emission to Z.</figcaption></figure><p>On a grid with <b>atomic number</b> along the bottom and <b>mass number</b> up the side, every nucleus is one point.</p><table class='tbl'><tr><th>You are asked for</th><th>What to do on the grid</th></tr><tr><td>the number of neutrons</td><td>read both numbers for the point, then mass number − atomic number</td></tr><tr><td>two nuclei of the same element</td><td>find two points with the <b>same atomic number</b> (one directly above the other)</td></tr><tr><td>an alpha decay</td><td>the arrow ends <b>2 to the left and 4 down</b></td></tr><tr><td>a beta decay</td><td>the arrow ends <b>1 to the right, at the same height</b></td></tr></table><p>Read the scale on the mass number axis before you count squares: the gridlines are often 2 or 4 apart. When you draw an arrow, work out the two numbers for where it ends first. An AQA mark scheme for drawing an alpha decay arrow gave one mark for a line ending at the correct atomic number and one for the same line ending at the correct mass number.</p>"
+    },
+    {
+     "kind": "worked",
+     "title": "Back to the same element",
+     "question": "In the figure above, nucleus W emits an alpha particle, and then two beta particles are emitted one after the other. Explain why nucleus Z is the same element as nucleus W. (3 marks)",
+     "steps": [
+      "<b>The alpha decay:</b> one alpha decay <b>decreases the atomic number by 2</b> (90 to 88).",
+      "<b>The beta decays:</b> each beta decay increases the atomic number by 1, so two beta decays <b>increase the atomic number by 2</b> (88 to 90).",
+      "<b>So:</b> the atomic number of Z is the <b>same as the atomic number of W</b>, and the atomic number decides the element. (The mass number has fallen by 4, so Z is a different isotope of that element.)",
+      "AQA's mark scheme for an explanation like this gave the last mark only when the first two had been scored. The conclusion needs both changes written down first."
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Boxes and the grid",
+     "questions": [
+      {
+       "id": "aq-atom-grid-q1",
+       "type": "group",
+       "text": "The graph shows six nuclei, A to F, plotted by mass number and atomic number.",
+       "parts": [
+        {
+         "id": "aq-atom-grid-q1a",
+         "type": "numeric",
+         "text": "How many neutrons are there in nucleus A?",
+         "answer": {
+          "value": 146,
+          "unit": "",
+          "tolerance": 0.001
+         },
+         "hint": "Read the mass number and the atomic number of A, then subtract.",
+         "walkthrough": [
+          "A is at atomic number 92 and mass number 238.",
+          "Neutrons $= 238 - 92 = 146$"
+         ],
+         "label": "a"
+        },
+        {
+         "id": "aq-atom-grid-q1b",
+         "type": "choice",
+         "text": "Which nucleus is the same element as nucleus B?",
+         "options": [
+          "C",
+          "D",
+          "E",
+          "F"
+         ],
+         "correct": 2,
+         "explain": "B and E both have atomic number 90. Nuclei with the same atomic number have the same number of protons, so they are the same element.",
+         "label": "b"
+        },
+        {
+         "id": "aq-atom-grid-q1c",
+         "type": "choice",
+         "text": "Nucleus E decays by emitting an alpha particle. Which nucleus is formed?",
+         "options": [
+          "B",
+          "C",
+          "D",
+          "F"
+         ],
+         "correct": 3,
+         "explain": "Alpha decay takes 2 off the atomic number (90 to 88) and 4 off the mass number (230 to 226). That point is F.",
+         "label": "c"
+        },
+        {
+         "id": "aq-atom-grid-q1d",
+         "type": "choice",
+         "text": "Nucleus B decays by emitting a beta particle. Which nucleus is formed?",
+         "options": [
+          "A",
+          "C",
+          "D",
+          "E"
+         ],
+         "correct": 1,
+         "explain": "Beta decay adds 1 to the atomic number (90 to 91) and leaves the mass number at 234. That point is C.",
+         "label": "d"
+        },
+        {
+         "id": "aq-atom-grid-q1e",
+         "type": "written",
+         "text": "Nucleus A decays by emitting an alpha particle. Describe the arrow you would draw on the graph to show this decay. (2)",
+         "model": "<ul><li>The arrow starts at A and ends at <b>atomic number 90</b>.</li><li>The same arrow ends at <b>mass number 234</b> (so it ends on B).</li></ul>",
+         "lines": 2,
+         "label": "e"
+        }
+       ],
+       "graph": {
+        "x": {
+         "label": "atomic number",
+         "min": 86,
+         "max": 94,
+         "step": 1,
+         "minor": 1
+        },
+        "y": {
+         "label": "mass number",
+         "min": 222,
+         "max": 242,
+         "step": 4,
+         "minor": 4
+        },
+        "series": [
+         {
+          "kind": "data",
+          "points": [
+           [
+            92,
+            238
+           ],
+           [
+            90,
+            234
+           ],
+           [
+            91,
+            234
+           ],
+           [
+            92,
+            234
+           ],
+           [
+            90,
+            230
+           ],
+           [
+            88,
+            226
+           ]
+          ]
+         }
+        ],
+        "alt": "Six nuclei plotted on a grid of mass number against atomic number: A at 92 and 238, B at 90 and 234, C at 91 and 234, D at 92 and 234, E at 90 and 230, F at 88 and 226",
+        "marks": [
+         {
+          "x": 92,
+          "y": 238,
+          "label": "A",
+          "dx": 10,
+          "dy": -8
+         },
+         {
+          "x": 90,
+          "y": 234,
+          "label": "B",
+          "dx": -10,
+          "dy": -8
+         },
+         {
+          "x": 91,
+          "y": 234,
+          "label": "C",
+          "dx": 0,
+          "dy": -10
+         },
+         {
+          "x": 92,
+          "y": 234,
+          "label": "D",
+          "dx": 10,
+          "dy": -8
+         },
+         {
+          "x": 90,
+          "y": 230,
+          "label": "E",
+          "dx": -10,
+          "dy": -8
+         },
+         {
+          "x": 88,
+          "y": 226,
+          "label": "F",
+          "dx": -10,
+          "dy": -8
+         }
+        ]
+       }
+      },
+      {
+       "id": "aq-atom-grid-q2",
+       "type": "numeric",
+       "text": "What number goes in the box? ${}^{219}_{86}\\mathrm{Rn} \\rightarrow {}^{\\,?\\,}_{84}\\mathrm{Po} + {}^{4}_{2}\\mathrm{He}$",
+       "answer": {
+        "value": 215,
+        "unit": "",
+        "tolerance": 0.001
+       },
+       "hint": "The top numbers on the right must add up to the top number on the left.",
+       "walkthrough": [
+        "Top numbers: $219 = \\,? + 4$",
+        "$? = 219 - 4 = 215$",
+        "Check the bottom numbers: $86 = 84 + 2$"
+       ]
+      },
+      {
+       "id": "aq-atom-grid-q3",
+       "type": "numeric",
+       "text": "What number goes in the box? ${}^{137}_{55}\\mathrm{Cs} \\rightarrow {}^{137}_{\\,?\\,}\\mathrm{Ba} + {}^{\\;0}_{-1}\\mathrm{e}$",
+       "answer": {
+        "value": 56,
+        "unit": "",
+        "tolerance": 0.001
+       },
+       "hint": "The bottom numbers on the right must add up to 55. The beta particle counts as −1.",
+       "walkthrough": [
+        "Bottom numbers: $55 = \\,? + (-1)$",
+        "$? = 55 + 1 = 56$",
+        "Check the top numbers: $137 = 137 + 0$"
+       ]
+      },
+      {
+       "id": "aq-atom-grid-q4",
+       "type": "group",
+       "text": "A nucleus has atomic number 88 and mass number 228. It decays three times: it emits a beta particle, then an alpha particle, then another alpha particle.",
+       "parts": [
+        {
+         "id": "aq-atom-grid-q4a",
+         "type": "numeric",
+         "text": "What is the atomic number of the final nucleus?",
+         "answer": {
+          "value": 85,
+          "unit": "",
+          "tolerance": 0.001
+         },
+         "hint": "Beta adds 1 to the atomic number. Each alpha takes 2 off.",
+         "walkthrough": [
+          "Beta: $88 + 1 = 89$",
+          "Two alphas: $89 - 2 - 2 = 85$"
+         ],
+         "label": "a"
+        },
+        {
+         "id": "aq-atom-grid-q4b",
+         "type": "numeric",
+         "text": "What is the mass number of the final nucleus?",
+         "answer": {
+          "value": 220,
+          "unit": "",
+          "tolerance": 0.001
+         },
+         "hint": "Only the alpha decays change the mass number.",
+         "walkthrough": [
+          "Beta: no change, 228",
+          "Two alphas: $228 - 4 - 4 = 220$"
+         ],
+         "label": "b"
+        }
+       ]
+      },
+      {
+       "id": "aq-atom-grid-q5",
+       "type": "written",
+       "text": "A nucleus emits two alpha particles and then four beta particles. Explain why the final nucleus is the same element as the first nucleus. (3)",
+       "model": "<ul><li>Two alpha decays <b>decrease the atomic number by 4</b> (2 each).</li><li>Four beta decays <b>increase the atomic number by 4</b> (1 each).</li><li>So the atomic number of the final nucleus is the <b>same as the atomic number of the first nucleus</b> (same number of protons, same element).</li></ul>",
+       "lines": 4
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "Fill the boxes in an alpha or beta decay equation so that the mass numbers and the atomic numbers balance",
+    "Find the number of neutrons in a nucleus plotted on a grid of mass number against atomic number",
+    "Draw or follow the arrow for an alpha decay and for a beta decay on the grid",
+    "Explain why alpha and beta decays in the ratio one to two give a nucleus of the same element"
+   ],
+   "blurb": "AQA sets decay equations in two forms. In one the equation is printed with empty boxes for you to fill. In the other the nuclei are points on a grid of mass number against atomic number and you draw or follow the arrow for a decay.",
+   "subtopic": [
+    "s2"
+   ]
+  },
+  {
    "from": "radioactivity",
    "id": "half-life-nn",
    "spec": "4.4.2.3",
@@ -1404,6 +1860,151 @@
    ],
    "omitFacts": [
     "Two detectors of radiation"
+   ]
+  },
+  {
+   "id": "aq-atomic-dose",
+   "band": "nn",
+   "title": "Radiation dose in millisieverts",
+   "spec": "4.4.3.1",
+   "equations": [
+    "1000\\ \\text{mSv} = 1\\ \\text{Sv}",
+    "\\text{dose} = \\text{dose each hour} \\times \\text{number of hours}"
+   ],
+   "parts": [
+    {
+     "kind": "explain",
+     "title": "Dose, occupation and location",
+     "html": "<p><b>Radiation dose</b> is measured in <b>sieverts (Sv)</b>. A sievert is a very large dose, so questions use millisieverts: $1000$ mSv $= 1$ Sv. You are given the unit and do not need to learn it.</p><p>Everyone receives a dose from <a href='#aqa-atomic-structure/background'>background radiation</a> all the time. How big it is depends on two things.</p><table class='tbl'><tr><th></th><th>Higher dose</th><th>Why</th></tr><tr><td><b>Occupation</b></td><td>pilots and cabin crew</td><td>cosmic rays come from space; high in the air there is less atmosphere above the aircraft to absorb them</td></tr><tr><td></td><td>workers in nuclear power stations, people who work with X-rays or radioactive sources in hospitals</td><td>they work near sources of nuclear radiation or X-rays</td></tr><tr><td><b>Location</b></td><td>people living where the rocks are more radioactive (granite, for example)</td><td>rocks are a natural source of background radiation</td></tr><tr><td></td><td>people living at high altitude, or near the site of a nuclear accident or weapons test</td><td>more cosmic rays; fallout is a man-made source</td></tr></table><p><b>The calculation</b> is always the same idea: total dose = dose in each hour (or day, or year) × number of hours (or days, or years). To compare two people, work out one person's total dose first, then divide it by the other person's dose each day.</p><p>Watch the time units. One person's dose is often given for each hour and the other's for each day.</p>"
+    },
+    {
+     "kind": "worked",
+     "title": "Days for the same dose",
+     "question": "A member of cabin crew receives a dose of $0.005$ mSv from cosmic rays in each hour of flying. A hospital worker receives a dose of $0.004$ mSv from her work each day. Calculate the number of days it takes the hospital worker to receive the same dose as the cabin crew member receives on a 12-hour flight. (3 marks)",
+     "steps": [
+      "<b>Total dose on the flight:</b> $0.005 \\times 12 = 0.06$ mSv",
+      "<b>Divide by the dose each day:</b> $\\dfrac{0.06}{0.004}$",
+      "<b>Answer:</b> $= 15$ days",
+      "There is more than one route. An AQA mark scheme for a question like this gave the first mark for the total dose in the stated time, and also accepted finding the worker's dose each hour first, or dividing one person's dose each hour by the other person's dose each day and multiplying by the number of hours."
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Dose",
+     "questions": [
+      {
+       "id": "aq-atom-dose-q1",
+       "type": "numeric",
+       "text": "A pilot receives a dose of $0.0025$ mSv from cosmic rays in each hour of flying. Calculate the dose the pilot receives on a flight lasting 8 hours.",
+       "answer": {
+        "value": 0.02,
+        "unit": "mSv"
+       },
+       "hint": "Total dose = dose each hour × number of hours.",
+       "walkthrough": [
+        "<b>Working:</b> $0.0025 \\times 8$",
+        "<b>Answer:</b> $= 0.02$ mSv"
+       ]
+      },
+      {
+       "id": "aq-atom-dose-q2",
+       "type": "numeric",
+       "text": "In one town the average dose from background radiation is $2.7$ mSv each year. Give this dose in sieverts.",
+       "answer": {
+        "value": 0.0027,
+        "unit": "Sv"
+       },
+       "hint": "1000 mSv = 1 Sv, so divide by 1000.",
+       "walkthrough": [
+        "<b>Working:</b> $\\dfrac{2.7}{1000}$",
+        "<b>Answer:</b> $= 0.0027$ Sv"
+       ]
+      },
+      {
+       "id": "aq-atom-dose-q3",
+       "type": "numeric",
+       "text": "A guide in a cave receives a dose of $0.0045$ mSv in each hour underground. An office worker receives a dose of $0.006$ mSv from background radiation each day. Calculate the number of days it takes the office worker to receive the same dose as the guide receives in a 6-hour shift.",
+       "answer": {
+        "value": 4.5,
+        "unit": "days"
+       },
+       "hint": "Find the guide's total dose for the shift first. Then divide by the office worker's dose each day.",
+       "walkthrough": [
+        "<b>Guide's dose in the shift:</b> $0.0045 \\times 6 = 0.027$ mSv",
+        "<b>Divide by the dose each day:</b> $\\dfrac{0.027}{0.006}$",
+        "<b>Answer:</b> $= 4.5$ days"
+       ]
+      },
+      {
+       "id": "aq-atom-dose-q4",
+       "type": "numeric",
+       "text": "A medical scan gives a patient a dose of $5.4$ mSv. The average dose from background radiation where the patient lives is $2.7$ mSv each year. Calculate the number of years of background radiation that gives the same dose as the scan.",
+       "answer": {
+        "value": 2,
+        "unit": "years"
+       },
+       "hint": "Divide the dose from the scan by the dose each year.",
+       "walkthrough": [
+        "<b>Working:</b> $\\dfrac{5.4}{2.7}$",
+        "<b>Answer:</b> $= 2$ years"
+       ]
+      },
+      {
+       "id": "aq-atom-dose-q5",
+       "type": "numeric",
+       "text": "A person living in an area with granite rocks receives a dose of $7.3$ mSv from background radiation in one year (365 days). Calculate the average dose each day.",
+       "answer": {
+        "value": 0.02,
+        "unit": "mSv"
+       },
+       "hint": "Dose each day = dose in the year ÷ number of days.",
+       "walkthrough": [
+        "<b>Working:</b> $\\dfrac{7.3}{365}$",
+        "<b>Answer:</b> $= 0.02$ mSv"
+       ]
+      },
+      {
+       "id": "aq-atom-dose-q6",
+       "type": "choice",
+       "text": "Which person is likely to receive the largest dose from cosmic rays in a year?",
+       "options": [
+        "an airline pilot",
+        "a coal miner",
+        "a deep-sea diver",
+        "a shop worker"
+       ],
+       "correct": 0,
+       "explain": "Cosmic rays come from space. A pilot spends many hours high in the atmosphere, where there is less air above to absorb them. The miner and the diver are shielded by rock and water."
+      },
+      {
+       "id": "aq-atom-dose-q7",
+       "type": "written",
+       "text": "Two people of the same age receive different doses of radiation in a year. Give two reasons why this could be. (2)",
+       "model": "<ul><li>Their <b>occupations</b> differ: one may work with radioactive sources or X-rays, in a nuclear power station, or as aircrew.</li><li>They live in different <b>locations</b>: the rocks in one place may be more radioactive, or one may live at a higher altitude or nearer the site of a nuclear accident.</li></ul>",
+       "lines": 3
+      },
+      {
+       "id": "aq-atom-dose-q8",
+       "type": "written",
+       "text": "Explain why cabin crew receive a larger dose of radiation in a year than people who work on the ground at the airport. (2)",
+       "model": "<ul><li>Cabin crew are exposed to (more) <b>cosmic rays from space</b>.</li><li>High in the air there is <b>less atmosphere above them to absorb</b> the cosmic rays (and they spend many hours there).</li></ul>",
+       "lines": 3
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "Convert between millisieverts and sieverts",
+    "Calculate a total dose from a dose each hour (or each day) and a time",
+    "Find how long one person takes to receive the same dose as another",
+    "Explain why the dose a person receives depends on their occupation and on where they live"
+   ],
+   "blurb": "Radiation dose is a measure of the risk of harm from the radiation a person's body absorbs. It is measured in sieverts, and the doses in questions are in millisieverts. The unit is given in the question; the work is multiplying and comparing.",
+   "tags": [
+    "P"
+   ],
+   "subtopic": [
+    "s3"
    ]
   },
   {
@@ -1592,6 +2193,379 @@
    }
   },
   {
+   "id": "aq-atomic-half-life-hazard",
+   "band": "tricky",
+   "title": "Half-life and hazard: activity, then dose",
+   "spec": "4.4.3.2",
+   "equations": [
+    "\\text{shorter half-life} \\rightarrow \\text{greater activity} \\rightarrow \\text{greater dose each second}",
+    "\\text{shorter half-life} \\rightarrow \\text{activity decreases quickly} \\rightarrow \\text{risk of harm decreases quickly}"
+   ],
+   "parts": [
+    {
+     "kind": "explain",
+     "title": "Two chains",
+     "html": "<p>Take two samples with the same number of unstable nuclei. In the one with the <b>shorter half-life</b>, half of the nuclei decay in a shorter time, so more nuclei decay each second: it has the <b>greater activity</b>.</p><table class='tbl'><tr><th>Question</th><th>Chain to write</th></tr><tr><td>Which is the biggest risk to a person nearby <b>now</b>?</td><td>name the isotope with the shortest half-life → it has the <b>greatest activity</b> (emits the most radiation each second) → so the person absorbs the <b>greatest dose</b> of radiation each second</td></tr><tr><td>Why is waste with a shorter half-life less of a problem <b>later</b>?</td><td>its <b>activity decreases quickly</b> → so the <b>risk of harm decreases quickly</b> (it does not need to be stored or monitored for as long)</td></tr><tr><td>Why must waste with a long half-life be stored for so long?</td><td>its activity decreases slowly → it stays a risk of harm for a very long time</td></tr></table><p>The word that earns the marks is <b>activity</b>. An AQA mark scheme for a question on which isotope is the biggest risk gave the first mark for naming the isotope, and the marks for &quot;greatest activity&quot; and &quot;greatest dose of radiation absorbed&quot; only if the right isotope had been named. It ignored &quot;shortest half-life&quot; as a reason. Saying so only repeats the table. Another AQA mark scheme ignored &quot;the waste is radioactive for less time&quot;.</p><p><b>Standard form.</b> The half-lives are often given as a table in standard form. Compare the powers of ten first: $4.0 \\times 10^{-3}$ s is far shorter than $1.5 \\times 10^{1}$ s. Only compare the numbers in front when the powers are equal.</p><p>How the half-life is matched to a job is in <a href='#aqa-atomic-structure/choosing-source'>Choosing a source: type and half-life, with reasons</a>.</p>"
+    },
+    {
+     "kind": "explain",
+     "title": "A device with a trigger level",
+     "html": "<p>Some devices watch the count rate from a source and act when it falls below a set level. A smoke alarm sounds when smoke absorbs the alpha radiation and the count rate at its detector drops.</p><p>If the source had a short half-life, the count rate would fall by itself. Once it was below the trigger level the alarm would sound all the time. So the answer to &quot;why a long half-life?&quot; has two parts:</p><ol class='list'><li>a long half-life means the <b>count rate stays (approximately) constant</b>;</li><li>use the graph: say <b>when</b> the count rate of a short half-life source would fall below the trigger level, and that <b>after that the device would be triggered all the time</b>.</li></ol><p>An AQA mark scheme for a smoke alarm question of this kind said that &quot;so you don't have to replace the source&quot; was insufficient. The marks were for the constant count rate and for using the trigger level from the graph.</p>",
+     "tone": "warn"
+    },
+    {
+     "kind": "worked",
+     "title": "Why the alarm needs a long half-life",
+     "question": "A smoke alarm sounds when the count rate at its detector is below 40 counts per second. The graph shows how the count rate at the detector would change, with no smoke, if the alarm were built with a source that has a half-life of 4 years. Real smoke alarms use a source with a half-life of hundreds of years. Explain why. (2 marks)",
+     "steps": [
+      "<b>Long half-life:</b> with a half-life of hundreds of years the <b>count rate stays approximately constant</b> for the whole life of the alarm.",
+      "<b>Use the graph:</b> with the 4-year source the count rate falls to 40 counts per second after <b>8 years</b> (two half-lives). After that it is below the trigger level, so the <b>alarm would sound all the time</b>, with or without smoke."
+     ],
+     "graph": {
+      "x": {
+       "label": "time in years",
+       "min": 0,
+       "max": 16,
+       "step": 2
+      },
+      "y": {
+       "label": "count rate in counts per second",
+       "min": 0,
+       "max": 160,
+       "step": 40
+      },
+      "series": [
+       {
+        "kind": "curve",
+        "points": [
+         [
+          0.0,
+          160.0
+         ],
+         [
+          1.0,
+          134.5434
+         ],
+         [
+          2.0,
+          113.1371
+         ],
+         [
+          3.0,
+          95.1366
+         ],
+         [
+          4.0,
+          80.0
+         ],
+         [
+          5.0,
+          67.2717
+         ],
+         [
+          6.0,
+          56.5685
+         ],
+         [
+          7.0,
+          47.5683
+         ],
+         [
+          8.0,
+          40.0
+         ],
+         [
+          9.0,
+          33.6359
+         ],
+         [
+          10.0,
+          28.2843
+         ],
+         [
+          11.0,
+          23.7841
+         ],
+         [
+          12.0,
+          20.0
+         ],
+         [
+          13.0,
+          16.8179
+         ],
+         [
+          14.0,
+          14.1421
+         ],
+         [
+          15.0,
+          11.8921
+         ],
+         [
+          16.0,
+          10.0
+         ]
+        ]
+       },
+       {
+        "kind": "dashed",
+        "points": [
+         [
+          0,
+          40
+         ],
+         [
+          16,
+          40
+         ]
+        ]
+       }
+      ],
+      "alt": "Count rate at the detector falling from 160 counts per second, halving every 4 years, with a dashed line at 40 counts per second",
+      "labels": [
+       {
+        "x": 12.5,
+        "y": 50,
+        "text": "alarm sounds below this",
+        "anchor": "middle"
+       }
+      ]
+     }
+    },
+    {
+     "kind": "practice",
+     "title": "Half-life and hazard",
+     "questions": [
+      {
+       "id": "aq-atom-haz-q1",
+       "type": "group",
+       "text": "The table gives the half-lives of four isotopes. A sample of each contains the same number of unstable nuclei, and all four emit beta radiation.<table class='tbl'><tr><th>Isotope</th><th>Half-life in s</th></tr><tr><td>P</td><td>$7.1 \\times 10^{2}$</td></tr><tr><td>Q</td><td>$4.5 \\times 10^{9}$</td></tr><tr><td>R</td><td>$2.6 \\times 10^{-1}$</td></tr><tr><td>S</td><td>$1.9 \\times 10^{5}$</td></tr></table>",
+       "parts": [
+        {
+         "id": "aq-atom-haz-q1a",
+         "type": "choice",
+         "text": "Which isotope has the greatest activity?",
+         "options": [
+          "P",
+          "Q",
+          "R",
+          "S"
+         ],
+         "correct": 2,
+         "explain": "R has the shortest half-life ($2.6 \\times 10^{-1}$ s: the only negative power of ten), so its nuclei decay at the greatest rate.",
+         "label": "a"
+        },
+        {
+         "id": "aq-atom-haz-q1b",
+         "type": "written",
+         "text": "Explain which isotope would be the biggest risk to the health of a person standing near the samples, based only on the half-lives. (3)",
+         "model": "<ul><li>Isotope <b>R</b>.</li><li>It has the <b>greatest activity</b> (it emits the most radiation each second).</li><li>So the person absorbs the <b>greatest dose</b> of radiation (each second).</li></ul><p>Writing only that it has the shortest half-life repeats the table and is not a reason.</p>",
+         "lines": 4,
+         "label": "b"
+        },
+        {
+         "id": "aq-atom-haz-q1c",
+         "type": "choice",
+         "text": "The four samples are sealed in a store. Which one will stay a risk of harm for the longest time?",
+         "options": [
+          "P",
+          "Q",
+          "R",
+          "S"
+         ],
+         "correct": 1,
+         "explain": "Q has the longest half-life ($4.5 \\times 10^{9}$ s, more than a hundred years), so its activity decreases the most slowly.",
+         "label": "c"
+        }
+       ]
+      },
+      {
+       "id": "aq-atom-haz-q2",
+       "type": "written",
+       "text": "The radioactive waste from one process has a much shorter half-life than the waste from another. Explain one advantage of the waste with the shorter half-life. (2)",
+       "model": "<ul><li>Its <b>activity decreases quickly</b> (the nuclei decay at a greater rate).</li><li>So the <b>risk of harm decreases quickly</b> (it does not need to be stored, buried or monitored for as long).</li></ul>",
+       "lines": 3
+      },
+      {
+       "id": "aq-atom-haz-q3",
+       "type": "group",
+       "text": "A machine checks that cartons are full. A source is on one side of each carton and a detector on the other. The machine counts a carton as full when the count rate is below 60 counts per second. The graph shows how the count rate with an <b>empty</b> carton would change over the years if the source had a half-life of 3 years.",
+       "parts": [
+        {
+         "id": "aq-atom-haz-q3a",
+         "type": "numeric",
+         "text": "After how many years would the machine count every carton as full, even an empty one?",
+         "answer": {
+          "value": 6,
+          "unit": "years"
+         },
+         "hint": "Find where the curve meets the dashed line.",
+         "walkthrough": [
+          "The curve falls to 60 counts per second at 6 years (two half-lives).",
+          "After <b>6 years</b> an empty carton gives a count rate below the level, so it is counted as full."
+         ],
+         "label": "a"
+        },
+        {
+         "id": "aq-atom-haz-q3b",
+         "type": "numeric",
+         "text": "What is the count rate with an empty carton after 9 years?",
+         "answer": {
+          "value": 30,
+          "unit": "counts per second"
+         },
+         "hint": "Read the curve at 9 years, or halve 240 three times.",
+         "walkthrough": [
+          "9 years is three half-lives.",
+          "$240 \\rightarrow 120 \\rightarrow 60 \\rightarrow 30$ counts per second"
+         ],
+         "label": "b"
+        },
+        {
+         "id": "aq-atom-haz-q3c",
+         "type": "written",
+         "text": "The machine is built with a source that has a half-life of 30 years. Explain why. (2)",
+         "model": "<ul><li>A long half-life means the <b>count rate stays approximately constant</b> (over the years the machine is used).</li><li>With the 3-year source the count rate with an empty carton would be below 60 counts per second after <b>6 years</b>, so <b>every carton would be counted as full</b>.</li></ul>",
+         "lines": 3,
+         "label": "c"
+        }
+       ],
+       "graph": {
+        "x": {
+         "label": "time in years",
+         "min": 0,
+         "max": 12,
+         "step": 1
+        },
+        "y": {
+         "label": "count rate in counts per second",
+         "min": 0,
+         "max": 240,
+         "step": 60,
+         "minor": 6
+        },
+        "series": [
+         {
+          "kind": "curve",
+          "points": [
+           [
+            0.0,
+            240.0
+           ],
+           [
+            1.0,
+            190.4881
+           ],
+           [
+            2.0,
+            151.1905
+           ],
+           [
+            3.0,
+            120.0
+           ],
+           [
+            4.0,
+            95.2441
+           ],
+           [
+            5.0,
+            75.5953
+           ],
+           [
+            6.0,
+            60.0
+           ],
+           [
+            7.0,
+            47.622
+           ],
+           [
+            8.0,
+            37.7976
+           ],
+           [
+            9.0,
+            30.0
+           ],
+           [
+            10.0,
+            23.811
+           ],
+           [
+            11.0,
+            18.8988
+           ],
+           [
+            12.0,
+            15.0
+           ]
+          ]
+         },
+         {
+          "kind": "dashed",
+          "points": [
+           [
+            0,
+            60
+           ],
+           [
+            12,
+            60
+           ]
+          ]
+         }
+        ],
+        "alt": "Count rate at the detector with an empty carton falling from 240 counts per second, halving every 3 years, with a dashed line at 60 counts per second",
+        "labels": [
+         {
+          "x": 9.5,
+          "y": 72,
+          "text": "carton counted as full below this",
+          "anchor": "middle"
+         }
+        ]
+       }
+      },
+      {
+       "id": "aq-atom-haz-q4",
+       "type": "choice",
+       "text": "Which of these half-lives is the shortest?",
+       "options": [
+        "$3.1 \\times 10^{4}$ s",
+        "$8.9 \\times 10^{-2}$ s",
+        "$1.2 \\times 10^{-1}$ s",
+        "$9.9 \\times 10^{0}$ s"
+       ],
+       "correct": 1,
+       "explain": "Compare the powers of ten first. $10^{-2}$ is the smallest power, so $8.9 \\times 10^{-2}$ s (0.089 s) is the shortest, even though 8.9 is bigger than 1.2."
+      },
+      {
+       "id": "aq-atom-haz-q5",
+       "type": "written",
+       "text": "A hospital has to store a spilled radioactive liquid until it is safe to dispose of. The isotope in it has a half-life of 6 hours. Explain why the liquid needs storing for only a few days. (2)",
+       "model": "<ul><li>The half-life is short, so the <b>activity decreases quickly</b>.</li><li>So the <b>risk of harm decreases quickly</b>: after a few days (many half-lives) the activity is very low.</li></ul>",
+       "lines": 3
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "Pick out the shortest and longest half-life from data in standard form",
+    "Explain why the isotope with the shortest half-life is the biggest risk now, using activity and dose",
+    "Explain why material with a short half-life is a hazard for less time, using activity and risk of harm",
+    "Use a count rate graph and a trigger level to explain why a device needs a source with a long half-life"
+   ],
+   "blurb": "Half-lives run from a fraction of a second to billions of years. A question on the hazard is answered through the activity: say what the half-life does to the activity, then what the activity does to the dose or the risk. Restating the half-life scores nothing.",
+   "tags": [
+    "P"
+   ],
+   "subtopic": [
+    "s3"
+   ]
+  },
+  {
    "from": "radioactivity",
    "id": "half-life-hard",
    "spec": "4.4.2.3",
@@ -1609,6 +2583,620 @@
      "H"
     ]
    }
+  },
+  {
+   "id": "aq-atomic-net-decline",
+   "band": "tricky",
+   "title": "Net decline as a ratio",
+   "spec": "4.4.2.3",
+   "equations": [
+    "\\text{after } n \\text{ half-lives: } \\dfrac{\\text{amount left}}{\\text{amount at the start}} = \\dfrac{1}{2^{n}}"
+   ],
+   "parts": [
+    {
+     "kind": "explain",
+     "title": "What the ratio is",
+     "html": "<p>The <b>net decline</b> is how far the activity, the count rate, the number of nuclei or the mass of the isotope has fallen overall. As a ratio it compares what is left with what there was at the start.</p><table class='tbl'><tr><th>Half-lives</th><th>Left : start</th><th>As a fraction</th></tr><tr><td>1</td><td>1 : 2</td><td>$\\tfrac{1}{2}$</td></tr><tr><td>2</td><td>1 : 4</td><td>$\\tfrac{1}{4}$</td></tr><tr><td>3</td><td>1 : 8</td><td>$\\tfrac{1}{8}$</td></tr><tr><td>4</td><td>1 : 16</td><td>$\\tfrac{1}{16}$</td></tr><tr><td>5</td><td>1 : 32</td><td>$\\tfrac{1}{32}$</td></tr></table><p><b>Three steps, and each one is worth writing down.</b></p><ol class='list'><li><b>Number of half-lives</b> = time ÷ half-life. Write it as a line of working.</li><li><b>Halve</b> that many times to go forwards in time, or <b>double</b> that many times to go back to the start. Show the halving or doubling, for example $\\times 2 \\times 2 \\times 2$.</li><li><b>Answer</b>, as the ratio, the fraction or the amount the question asks for.</li></ol><p>An AQA mark scheme for a 3-mark question that worked back to a starting mass gave one mark for the number of half-lives, one for the doubling written out and one for the answer, and accepted the answer in standard form or as a decimal. A correct answer on its own scored all three marks, but an answer that is wrong with no working scores none.</p><p>The same halving with fractions and percentages is in <a href='#aqa-atomic-structure/half-life-hard'>Half-life the hard way</a>.</p>"
+    },
+    {
+     "kind": "worked",
+     "title": "Back to the start, in standard form",
+     "question": "An isotope has a half-life of 26 days. A sample now contains $3.5 \\times 10^{-6}$ g of the isotope. Calculate the mass of the isotope in the sample 78 days ago, and give the net decline in the mass over that time as a ratio. (4 marks)",
+     "steps": [
+      "<b>Number of half-lives:</b> $\\dfrac{78}{26} = 3$",
+      "<b>Going back, so double 3 times:</b> $3.5 \\times 10^{-6} \\times 2 \\times 2 \\times 2$",
+      "<b>Mass at the start:</b> $= 2.8 \\times 10^{-5}$ g",
+      "<b>Net decline:</b> the mass left is $\\tfrac{1}{8}$ of the mass at the start, a ratio of 1 : 8."
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Net decline",
+     "questions": [
+      {
+       "id": "aq-atom-decl-q1",
+       "type": "numeric",
+       "text": "The count rate from a sample is measured, and measured again 4 half-lives later. The net decline in the count rate is the ratio 1 : $x$. What is $x$?",
+       "answer": {
+        "value": 16,
+        "unit": ""
+       },
+       "hint": "Halve once for each half-life: 1 : 2, 1 : 4, …",
+       "walkthrough": [
+        "<b>Halve 4 times:</b> $2 \\times 2 \\times 2 \\times 2 = 16$",
+        "The count rate falls to $\\tfrac{1}{16}$ of its value at the start, so the ratio is 1 : 16."
+       ]
+      },
+      {
+       "id": "aq-atom-decl-q2",
+       "type": "choice",
+       "text": "The activity of a source is measured now and again three half-lives later. What is the ratio of the activity then to the activity now?",
+       "options": [
+        "1 : 3",
+        "1 : 6",
+        "1 : 8",
+        "1 : 9"
+       ],
+       "correct": 2,
+       "explain": "Three half-lives means halving three times: $\\tfrac{1}{2} \\times \\tfrac{1}{2} \\times \\tfrac{1}{2} = \\tfrac{1}{8}$. The number of half-lives is not the number you divide by."
+      },
+      {
+       "id": "aq-atom-decl-q3",
+       "type": "numeric",
+       "text": "An isotope has a half-life of 4.17 s. Calculate the time taken for the activity of a sample to fall to $\\tfrac{1}{8}$ of its starting value.",
+       "answer": {
+        "value": 12.51,
+        "unit": "s"
+       },
+       "hint": "How many times do you halve to reach one eighth? Multiply the half-life by that number.",
+       "walkthrough": [
+        "<b>Number of half-lives:</b> $\\tfrac{1}{2} \\rightarrow \\tfrac{1}{4} \\rightarrow \\tfrac{1}{8}$ is 3 half-lives",
+        "<b>Working:</b> $3 \\times 4.17$",
+        "<b>Answer:</b> $= 12.51$ s"
+       ]
+      },
+      {
+       "id": "aq-atom-decl-q4",
+       "type": "numeric",
+       "text": "An isotope has a half-life of 8 days. A sample contains $2.4 \\times 10^{-5}$ g of the isotope. Calculate the mass of the isotope that was in the sample 32 days earlier.",
+       "answer": {
+        "value": 0.000384,
+        "unit": "g"
+       },
+       "hint": "Find the number of half-lives. You are going back in time, so double that many times.",
+       "walkthrough": [
+        "<b>Number of half-lives:</b> $\\dfrac{32}{8} = 4$",
+        "<b>Double 4 times:</b> $2.4 \\times 10^{-5} \\times 2 \\times 2 \\times 2 \\times 2$",
+        "<b>Answer:</b> $= 3.84 \\times 10^{-4}$ g (or 0.000384 g)"
+       ]
+      },
+      {
+       "id": "aq-atom-decl-q5",
+       "type": "numeric",
+       "text": "The count rate from a source falls from 960 counts per second to 30 counts per second in 310 s. Calculate the half-life of the source.",
+       "answer": {
+        "value": 62,
+        "unit": "s"
+       },
+       "hint": "Find the ratio of the two count rates, then how many halvings give that ratio.",
+       "walkthrough": [
+        "<b>Net decline:</b> $\\dfrac{30}{960} = \\dfrac{1}{32}$",
+        "<b>Number of half-lives:</b> $32 = 2^{5}$, so 5 half-lives",
+        "<b>Half-life:</b> $\\dfrac{310}{5} = 62$ s"
+       ]
+      },
+      {
+       "id": "aq-atom-decl-q6",
+       "type": "group",
+       "text": "An isotope has a half-life of 21.5 s. The activity of a sample is 7200 Bq.",
+       "parts": [
+        {
+         "id": "aq-atom-decl-q6a",
+         "type": "numeric",
+         "text": "The net decline in the activity after 86 s is the ratio 1 : $x$. What is $x$?",
+         "answer": {
+          "value": 16,
+          "unit": ""
+         },
+         "hint": "Number of half-lives first: time ÷ half-life.",
+         "walkthrough": [
+          "<b>Number of half-lives:</b> $\\dfrac{86}{21.5} = 4$",
+          "<b>Halve 4 times:</b> $2^{4} = 16$, so the ratio is 1 : 16."
+         ],
+         "label": "a"
+        },
+        {
+         "id": "aq-atom-decl-q6b",
+         "type": "numeric",
+         "text": "Calculate the activity of the sample after 86 s.",
+         "answer": {
+          "value": 450,
+          "unit": "Bq"
+         },
+         "hint": "Divide the starting activity by the number from part (a).",
+         "walkthrough": [
+          "<b>Working:</b> $\\dfrac{7200}{16}$",
+          "<b>Answer:</b> $= 450$ Bq"
+         ],
+         "label": "b"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "Find the number of half-lives from a time and a half-life",
+    "Express the net decline after a number of half-lives as a ratio or a fraction",
+    "Work back from an amount now to the amount at the start by doubling",
+    "Do both with decimal half-lives and data in standard form"
+   ],
+   "blurb": "The Higher papers ask how far an emission has fallen after a number of half-lives, as a ratio. Count the half-lives, halve that many times, and write what is left compared with the start. The numbers are often awkward: half-lives with decimals and masses in standard form.",
+   "tags": [
+    "H"
+   ],
+   "subtopic": [
+    "s2"
+   ]
+  },
+  {
+   "id": "aq-atomic-tangent",
+   "band": "tricky",
+   "title": "Activity from a tangent to a graph of number of nuclei against time",
+   "spec": "4.4.2.3",
+   "equations": [
+    "\\text{activity} = \\text{gradient of the tangent to a graph of number of nuclei against time}"
+   ],
+   "parts": [
+    {
+     "kind": "explain",
+     "title": "Activity is a gradient",
+     "html": "<p><b>Activity is the rate at which a source of unstable nuclei decays.</b> On a graph of the number of undecayed nuclei against time, the rate at which that number falls is the <b>gradient</b>. The graph is a curve, so the gradient at one moment is the gradient of the <b>tangent</b> there.</p><ol class='list'><li><b>Draw the tangent</b> at the time asked for. Use a ruler. It touches the curve at that one point and does <b>not cross</b> the curve. Make it long: run it to both axes if you can.</li><li><b>Gradient</b> = change in number of nuclei ÷ change in time, read from the ends of your tangent.</li><li><b>Put the power of ten back.</b> If the axis says &quot;in millions&quot; or &quot;× $10^{20}$&quot;, the change in the number of nuclei needs that factor.</li><li><b>Give the unit: Bq</b> (becquerel). The graph slopes downwards; the activity is the size of the gradient, without the minus sign.</li></ol><p>An AQA mark scheme for a 4-mark question like this gave one mark for the tangent at the right time (it did not allow a line that crosses the graph line), one for an attempt at its gradient, one for an activity inside an allowed range, and one for the unit. The unit mark was for becquerel or Bq, and &quot;decays/second&quot; was ignored. Because tangents drawn by hand differ a little, a range of answers is accepted.</p>"
+    },
+    {
+     "kind": "worked",
+     "title": "Activity at 200 s",
+     "question": "The graph shows how the number of undecayed nuclei in a sample changes with time. The tangent to the curve at 200 s has been drawn. Determine the activity of the sample at 200 s. Give the unit. (4 marks)",
+     "steps": [
+      "<b>Tangent:</b> it touches the curve at 200 s and meets the axes at 8 million nuclei (at 0 s) and at 400 s.",
+      "<b>Change in number of nuclei:</b> 8 million $= 8 \\times 10^{6}$. <b>Change in time:</b> 400 s.",
+      "<b>Gradient:</b> $\\dfrac{8 \\times 10^{6}}{400} = 20000$",
+      "<b>Activity:</b> $20000$ <b>Bq</b> (20000 nuclei decay each second)."
+     ],
+     "graph": {
+      "x": {
+       "label": "time in s",
+       "min": 0,
+       "max": 600,
+       "step": 100
+      },
+      "y": {
+       "label": "number of nuclei in millions",
+       "min": 0,
+       "max": 12,
+       "step": 2
+      },
+      "series": [
+       {
+        "kind": "curve",
+        "points": [
+         [
+          0.0,
+          10.8731
+         ],
+         [
+          33.3333,
+          9.2039
+         ],
+         [
+          66.6667,
+          7.7909
+         ],
+         [
+          100.0,
+          6.5949
+         ],
+         [
+          133.3333,
+          5.5824
+         ],
+         [
+          166.6667,
+          4.7254
+         ],
+         [
+          200.0,
+          4.0
+         ],
+         [
+          233.3333,
+          3.3859
+         ],
+         [
+          266.6667,
+          2.8661
+         ],
+         [
+          300.0,
+          2.4261
+         ],
+         [
+          333.3333,
+          2.0537
+         ],
+         [
+          366.6667,
+          1.7384
+         ],
+         [
+          400.0,
+          1.4715
+         ],
+         [
+          433.3333,
+          1.2456
+         ],
+         [
+          466.6667,
+          1.0544
+         ],
+         [
+          500.0,
+          0.8925
+         ],
+         [
+          533.3333,
+          0.7555
+         ],
+         [
+          566.6667,
+          0.6395
+         ],
+         [
+          600.0,
+          0.5413
+         ]
+        ]
+       },
+       {
+        "kind": "tangent",
+        "points": [
+         [
+          0,
+          8
+         ],
+         [
+          400,
+          0
+         ]
+        ]
+       }
+      ],
+      "alt": "Number of undecayed nuclei in millions falling along a decay curve from about 10.9 million, with the tangent at 200 s drawn from 8 million at 0 s to zero at 400 s",
+      "marks": [
+       {
+        "x": 200,
+        "y": 4,
+        "label": "200 s",
+        "dx": 28,
+        "dy": -8
+       }
+      ]
+     }
+    },
+    {
+     "kind": "practice",
+     "title": "Tangents",
+     "questions": [
+      {
+       "id": "aq-atom-tan-q1",
+       "type": "numeric",
+       "text": "The graph shows how the number of undecayed nuclei in a sample changes with time. The tangent to the curve at 300 s has been drawn. Determine the activity of the sample at 300 s, in Bq.",
+       "answer": {
+        "value": 10000000,
+        "unit": "Bq"
+       },
+       "hint": "Read the two ends of the tangent. The vertical axis is in billions (× $10^{9}$).",
+       "walkthrough": [
+        "<b>Ends of the tangent:</b> 6 billion nuclei at 0 s, and zero at 600 s.",
+        "<b>Gradient:</b> $\\dfrac{6 \\times 10^{9}}{600}$",
+        "<b>Answer:</b> $= 1 \\times 10^{7}$ Bq"
+       ],
+       "graph": {
+        "x": {
+         "label": "time in s",
+         "min": 0,
+         "max": 900,
+         "step": 100
+        },
+        "y": {
+         "label": "number of nuclei in billions",
+         "min": 0,
+         "max": 10,
+         "step": 2
+        },
+        "series": [
+         {
+          "kind": "curve",
+          "points": [
+           [
+            0.0,
+            8.1548
+           ],
+           [
+            50.0,
+            6.9029
+           ],
+           [
+            100.0,
+            5.8432
+           ],
+           [
+            150.0,
+            4.9462
+           ],
+           [
+            200.0,
+            4.1868
+           ],
+           [
+            250.0,
+            3.5441
+           ],
+           [
+            300.0,
+            3.0
+           ],
+           [
+            350.0,
+            2.5394
+           ],
+           [
+            400.0,
+            2.1496
+           ],
+           [
+            450.0,
+            1.8196
+           ],
+           [
+            500.0,
+            1.5403
+           ],
+           [
+            550.0,
+            1.3038
+           ],
+           [
+            600.0,
+            1.1036
+           ],
+           [
+            650.0,
+            0.9342
+           ],
+           [
+            700.0,
+            0.7908
+           ],
+           [
+            750.0,
+            0.6694
+           ],
+           [
+            800.0,
+            0.5666
+           ],
+           [
+            850.0,
+            0.4796
+           ],
+           [
+            900.0,
+            0.406
+           ]
+          ]
+         },
+         {
+          "kind": "tangent",
+          "points": [
+           [
+            0,
+            6
+           ],
+           [
+            600,
+            0
+           ]
+          ]
+         }
+        ],
+        "alt": "Number of undecayed nuclei in billions falling along a decay curve from about 8.2 billion, with the tangent at 300 s drawn from 6 billion at 0 s to zero at 600 s",
+        "marks": [
+         {
+          "x": 300,
+          "y": 3,
+          "label": "300 s",
+          "dx": 28,
+          "dy": -8
+         }
+        ]
+       }
+      },
+      {
+       "id": "aq-atom-tan-q2",
+       "type": "choice",
+       "text": "A question asks for the activity of a sample and says \"Give the unit\". Which unit should be written?",
+       "options": [
+        "Bq",
+        "Sv",
+        "counts",
+        "s"
+       ],
+       "correct": 0,
+       "explain": "Activity is measured in becquerels, Bq. The sievert is the unit of radiation dose, and a count is one reading on a detector."
+      },
+      {
+       "id": "aq-atom-tan-q3",
+       "type": "written",
+       "text": "A student is asked to find the activity of a sample at 50 s from a curve of number of nuclei against time. The student draws a straight line from the point on the curve at 0 s to the point on the curve at 100 s and finds its gradient. Explain what the student should have drawn. (2)",
+       "model": "<ul><li>A <b>tangent</b> to the curve <b>at 50 s</b>: a straight line that touches the curve at that point…</li><li>…and <b>does not cross</b> the curve. (The student's line cuts the curve twice, so its gradient is an average over 100 s.)</li></ul>",
+       "lines": 3
+      },
+      {
+       "id": "aq-atom-tan-q4",
+       "type": "choice",
+       "text": "The activity of a sample is found from tangents to its graph of number of nuclei against time, first at 100 s and then at 500 s. How do the two values compare?",
+       "options": [
+        "the activity at 500 s is smaller",
+        "the activity at 500 s is larger",
+        "the two activities are equal",
+        "the activity at 500 s is zero"
+       ],
+       "correct": 0,
+       "explain": "The curve gets less steep as time goes on, so the gradient of the tangent is smaller later. There are fewer undecayed nuclei left, so fewer decay each second."
+      },
+      {
+       "id": "aq-atom-tan-q5",
+       "type": "numeric",
+       "text": "The graph shows how the power output of a nuclear reactor changes as it is started up. The tangent to the curve at 10 minutes has been drawn. Determine the rate of increase of the power output at 10 minutes, in MW per minute.",
+       "answer": {
+        "value": 200,
+        "unit": "MW/min"
+       },
+       "hint": "Gradient of the tangent = change in power ÷ change in time, from the two ends of the tangent.",
+       "walkthrough": [
+        "<b>Ends of the tangent:</b> 0 MW at 5 minutes and 2000 MW at 15 minutes.",
+        "<b>Gradient:</b> $\\dfrac{2000 - 0}{15 - 5}$",
+        "<b>Answer:</b> $= 200$ MW per minute"
+       ],
+       "graph": {
+        "x": {
+         "label": "time in minutes",
+         "min": 0,
+         "max": 15,
+         "step": 5
+        },
+        "y": {
+         "label": "power output in MW",
+         "min": 0,
+         "max": 3000,
+         "step": 500
+        },
+        "series": [
+         {
+          "kind": "curve",
+          "points": [
+           [
+            0.0,
+            135.3353
+           ],
+           [
+            1.0,
+            165.2989
+           ],
+           [
+            2.0,
+            201.8965
+           ],
+           [
+            3.0,
+            246.597
+           ],
+           [
+            4.0,
+            301.1942
+           ],
+           [
+            5.0,
+            367.8794
+           ],
+           [
+            6.0,
+            449.329
+           ],
+           [
+            7.0,
+            548.8116
+           ],
+           [
+            8.0,
+            670.32
+           ],
+           [
+            9.0,
+            818.7308
+           ],
+           [
+            10.0,
+            1000.0
+           ],
+           [
+            11.0,
+            1221.4028
+           ],
+           [
+            12.0,
+            1491.8247
+           ],
+           [
+            13.0,
+            1822.1188
+           ],
+           [
+            14.0,
+            2225.5409
+           ],
+           [
+            15.0,
+            2718.2818
+           ]
+          ]
+         },
+         {
+          "kind": "tangent",
+          "points": [
+           [
+            5,
+            0
+           ],
+           [
+            15,
+            2000
+           ]
+          ]
+         }
+        ],
+        "alt": "Power output of a reactor rising along a steepening curve to about 2700 MW at 15 minutes, with the tangent at 10 minutes drawn from zero at 5 minutes to 2000 MW at 15 minutes",
+        "marks": [
+         {
+          "x": 10,
+          "y": 1000,
+          "label": "10 min",
+          "dx": -30,
+          "dy": -8
+         }
+        ]
+       },
+       "tags": [
+        "P"
+       ]
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "Draw a tangent to a curve at a given time and find its gradient from a large triangle",
+    "Determine the activity of a sample from a graph of number of nuclei against time, and give the unit",
+    "Find a rate of change of power from a tangent to a power against time graph"
+   ],
+   "blurb": "A Higher question gives a curve of the number of nuclei against time and asks for the activity at one moment, with its unit. It is answered with a ruler and a pencil: a tangent, its gradient, and Bq.",
+   "tags": [
+    "H"
+   ],
+   "subtopic": [
+    "s2"
+   ]
   },
   {
    "from": "radioactivity",
@@ -1769,6 +3357,90 @@
    ]
   },
   {
+   "id": "aq-atomic-chain-reaction",
+   "band": "tricky",
+   "title": "Drawing a chain reaction",
+   "spec": "4.4.4.1",
+   "equations": [
+    "\\text{fission} \\rightarrow \\text{2 or 3 neutrons} \\rightarrow \\text{another fission} \\rightarrow \\text{2 or 3 more neutrons}"
+   ],
+   "parts": [
+    {
+     "kind": "explain",
+     "title": "Drawing a chain reaction",
+     "html": "<figure class='diagram'><svg viewBox='0 0 520 210' role='img'><circle cx='24' cy='120' r='4' style='fill:var(--ink)'/><line x1='30.0' y1='120.0' x2='78.0' y2='120.0' style='stroke:var(--ink-2);stroke-width:1.2'/><polygon points='54.0,120.0 47.9,123.4 47.9,116.6' style='fill:var(--ink-2)'/><circle cx='96' cy='120' r='15' style='fill:var(--accent);opacity:0.25;stroke:var(--accent);stroke-width:1.5'/><text x='96.0' y='152.0' text-anchor='middle' style='fill:var(--ink-2);font-size:10px;font-weight:normal;'>large nucleus</text><line x1='110.0' y1='112.0' x2='158.0' y2='78.0' style='stroke:var(--accent);stroke-width:1'/><circle cx='166' cy='72' r='9' style='fill:var(--accent);opacity:0.25;stroke:var(--accent);stroke-width:1.5'/><line x1='110.0' y1='128.0' x2='158.0' y2='162.0' style='stroke:var(--accent);stroke-width:1'/><circle cx='166' cy='168' r='9' style='fill:var(--accent);opacity:0.25;stroke:var(--accent);stroke-width:1.5'/><text x='166.0' y='196.0' text-anchor='middle' style='fill:var(--ink-2);font-size:10px;font-weight:normal;'>two fragments</text><line x1='112.0' y1='120.0' x2='250.0' y2='50.0' style='stroke:var(--ink-2);stroke-width:1.2'/><polygon points='181.0,85.0 177.0,90.8 174.0,84.8' style='fill:var(--ink-2)'/><circle cx='250' cy='50' r='4' style='fill:var(--ink)'/><line x1='112.0' y1='120.0' x2='262.0' y2='120.0' style='stroke:var(--ink-2);stroke-width:1.2'/><polygon points='187.0,120.0 180.9,123.4 180.9,116.6' style='fill:var(--ink-2)'/><circle cx='262' cy='120' r='4' style='fill:var(--ink)'/><line x1='112.0' y1='120.0' x2='250.0' y2='190.0' style='stroke:var(--ink-2);stroke-width:1.2'/><polygon points='181.0,155.0 174.0,155.2 177.0,149.2' style='fill:var(--ink-2)'/><circle cx='250' cy='190' r='4' style='fill:var(--ink)'/><circle cx='200' cy='30' r='9' style='fill:none;stroke:var(--ink);stroke-width:1.2'/><text x='200.0' y='34.0' text-anchor='middle' style='fill:var(--ink);font-size:11px;font-weight:bold;'>1</text><line x1='266.0' y1='120.0' x2='330.0' y2='120.0' style='stroke:var(--ink-2);stroke-width:1.2'/><polygon points='298.0,120.0 291.9,123.4 291.9,116.6' style='fill:var(--ink-2)'/><circle cx='348' cy='120' r='15' style='fill:var(--accent);opacity:0.25;stroke:var(--accent);stroke-width:1.5'/><circle cx='300' cy='100' r='9' style='fill:none;stroke:var(--ink);stroke-width:1.2'/><text x='300.0' y='104.0' text-anchor='middle' style='fill:var(--ink);font-size:11px;font-weight:bold;'>2</text><line x1='362.0' y1='112.0' x2='404.0' y2='80.0' style='stroke:var(--accent);stroke-width:1'/><circle cx='412' cy='74' r='9' style='fill:var(--accent);opacity:0.25;stroke:var(--accent);stroke-width:1.5'/><line x1='362.0' y1='128.0' x2='404.0' y2='160.0' style='stroke:var(--accent);stroke-width:1'/><circle cx='412' cy='166' r='9' style='fill:var(--accent);opacity:0.25;stroke:var(--accent);stroke-width:1.5'/><line x1='364.0' y1='120.0' x2='490.0' y2='80.0' style='stroke:var(--ink-2);stroke-width:1.2'/><polygon points='427.0,100.0 422.2,105.1 420.1,98.7' style='fill:var(--ink-2)'/><circle cx='490' cy='80' r='4' style='fill:var(--ink)'/><line x1='364.0' y1='120.0' x2='490.0' y2='160.0' style='stroke:var(--ink-2);stroke-width:1.2'/><polygon points='427.0,140.0 420.1,141.3 422.2,134.9' style='fill:var(--ink-2)'/><circle cx='490' cy='160' r='4' style='fill:var(--ink)'/><circle cx='500' cy='120' r='9' style='fill:none;stroke:var(--ink);stroke-width:1.2'/><text x='500.0' y='124.0' text-anchor='middle' style='fill:var(--ink);font-size:11px;font-weight:bold;'>3</text><text x='24.0' y='104.0' text-anchor='start' style='fill:var(--ink-2);font-size:10px;font-weight:normal;'>neutron</text></svg><figcaption>A chain reaction with the three things a drawing needs: (1) a large nucleus splitting into two fragments and releasing two or three neutrons; (2) one of those neutrons absorbed by another large nucleus; (3) that nucleus splitting and releasing two or three more neutrons.</figcaption></figure><p>You can be given the first neutron and the first large nucleus and asked to complete the diagram to show a chain reaction. What fission is and how the chain is controlled are in <a href='#aqa-atomic-structure/fission-reactor'>Fission, the chain reaction and the reactor</a>. A drawing needs three things, and an AQA mark scheme gave one mark for each:</p><ol class='list'><li>the nucleus <b>splitting into two fragments</b> and releasing <b>two or three neutrons</b>;</li><li><b>at least one</b> of those neutrons shown being <b>absorbed by another large nucleus</b>, which then splits;</li><li><b>two or three more neutrons</b> released from that second fission.</li></ol><p>Draw the fragments smaller than the nucleus they came from and roughly equal in size, draw the neutrons as small dots with arrows, and label what each shape is. A drawing that stops after the first fission shows fission but not a chain.</p>"
+    },
+    {
+     "kind": "worked",
+     "title": "Completing the diagram",
+     "question": "A diagram shows a neutron moving towards a large plutonium nucleus. Describe, in the order you would draw them, what to add so that the diagram shows a chain reaction. (3 marks)",
+     "steps": [
+      "<b>The first fission:</b> draw the nucleus <b>split into two fragments</b>, smaller than the nucleus and roughly equal in size, with <b>two or three neutrons</b> leaving as small dots with arrows.",
+      "<b>The link:</b> draw <b>another large nucleus</b> in the path of one of those neutrons, with the arrow ending on it to show the neutron being <b>absorbed</b>, and show that nucleus splitting into two fragments.",
+      "<b>The next generation:</b> draw <b>two or three more neutrons</b> leaving the second fission.",
+      "Label one neutron, one large nucleus and one fragment so the diagram can be read."
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Chain reactions",
+     "questions": [
+      {
+       "id": "aq-atom-tan-q6",
+       "type": "written",
+       "text": "A diagram shows one neutron about to be absorbed by a large uranium nucleus. Describe what you would add to the diagram to show a chain reaction. (3)",
+       "model": "<ul><li>The nucleus <b>splitting into two fragments</b> (smaller nuclei) and releasing <b>two or three neutrons</b>.</li><li><b>At least one</b> of these neutrons being <b>absorbed by another large nucleus</b>, which splits.</li><li><b>Two or three more neutrons</b> released from this second fission.</li></ul>",
+       "lines": 4
+      },
+      {
+       "id": "aq-atom-tan-q7",
+       "type": "choice",
+       "text": "A student's diagram shows a neutron being absorbed by a large nucleus, and the nucleus splitting into two fragments and three neutrons. What must be added for the diagram to show a chain reaction?",
+       "options": [
+        "one of the neutrons splitting another large nucleus",
+        "gamma rays leaving each of the two fragments",
+        "the two fragments joining together again",
+        "control rods absorbing all three of the neutrons"
+       ],
+       "correct": 0,
+       "explain": "A chain needs a second link: a neutron from the first fission causes another fission, and that fission releases neutrons of its own. Gamma rays are emitted in fission, but they do not carry the chain on."
+      },
+      {
+       "id": "aq-atom-chain-q1",
+       "type": "choice",
+       "text": "In a diagram of a chain reaction, how many neutrons should be drawn leaving each nucleus that splits?",
+       "options": [
+        "two or three",
+        "exactly one",
+        "none",
+        "five or six"
+       ],
+       "correct": 0,
+       "explain": "Each fission releases two or three neutrons. With only one drawn, the diagram cannot show the number of fissions growing."
+      },
+      {
+       "id": "aq-atom-chain-q2",
+       "type": "written",
+       "text": "A diagram of a chain reaction shows a small dot with an arrow pointing at a large circle. Two smaller circles and three small dots with arrows lead away from the large circle. One of these arrows ends on a second large circle. Describe what this diagram shows so far. (3)",
+       "model": "<ul><li>A <b>neutron is absorbed by a large nucleus</b> (the first dot and the large circle).</li><li>The nucleus <b>splits into two smaller nuclei</b> (fragments) and releases <b>three neutrons</b>.</li><li><b>One of the neutrons is absorbed by another large nucleus</b> (which will split in turn, carrying the chain on).</li></ul>",
+       "lines": 4
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "Draw a diagram of a chain reaction with the three things it needs",
+    "Say what each shape and arrow in a diagram of a chain reaction shows"
+   ],
+   "blurb": "You can be asked to draw, complete or read a diagram of a chain reaction. A drawing that stops after the first fission shows fission; the chain needs a second fission caused by a neutron from the first.",
+   "tags": [
+    "P"
+   ],
+   "subtopic": [
+    "s4"
+   ]
+  },
+  {
    "from": "radioactivity",
    "id": "fusion",
    "spec": "4.4.4.2",
@@ -1887,6 +3559,183 @@
    "id": "s4",
    "label": "4.4.4",
    "title": "Nuclear fission and fusion (Physics only)"
+  }
+ ],
+ "facts": [
+  {
+   "q": "How does AQA write an alpha particle and a beta particle in an equation?",
+   "a": "Alpha: ${}^{4}_{2}\\mathrm{He}$. Beta: ${}^{\\;0}_{-1}\\mathrm{e}$.",
+   "section": "aq-atomic-decay-grid"
+  },
+  {
+   "q": "A box is missing from a decay equation. What is the check?",
+   "a": "The mass numbers (top) add up to the same on both sides, and so do the atomic numbers (bottom).",
+   "section": "aq-atomic-decay-grid"
+  },
+  {
+   "q": "Alpha decay on a grid of mass number against atomic number?",
+   "a": "The arrow ends 2 to the left and 4 down.",
+   "section": "aq-atomic-decay-grid"
+  },
+  {
+   "q": "Beta decay on a grid of mass number against atomic number?",
+   "a": "The arrow ends 1 to the right at the same height.",
+   "section": "aq-atomic-decay-grid"
+  },
+  {
+   "q": "Neutrons in a nucleus plotted on the grid?",
+   "a": "Mass number − atomic number.",
+   "section": "aq-atomic-decay-grid"
+  },
+  {
+   "q": "Why does one alpha decay and then two beta decays give the same element?",
+   "a": "The alpha decay decreases the atomic number by 2 and the two beta decays increase it by 2, so the atomic number ends where it started.",
+   "section": "aq-atomic-decay-grid"
+  },
+  {
+   "q": "Order of discovery of the four parts of the atom?",
+   "a": "Electron, nucleus, proton, neutron.",
+   "section": "aq-atomic-timeline"
+  },
+  {
+   "q": "Years of discovery: electron, nucleus, proton, neutron?",
+   "a": "1897, 1911, 1920, 1932.",
+   "section": "aq-atomic-timeline"
+  },
+  {
+   "q": "What were atoms thought to be before the electron was discovered?",
+   "a": "Tiny spheres that could not be divided.",
+   "section": "aq-atomic-timeline"
+  },
+  {
+   "q": "Which discovery led to the plum pudding model?",
+   "a": "The electron.",
+   "section": "aq-atomic-timeline"
+  },
+  {
+   "q": "What did Bohr change in the nuclear model?",
+   "a": "Electrons orbit the nucleus at specific distances.",
+   "section": "aq-atomic-timeline"
+  },
+  {
+   "q": "Whose work gave the evidence for the neutron, and when?",
+   "a": "James Chadwick's, about 20 years after the nucleus became an accepted idea.",
+   "section": "aq-atomic-timeline"
+  },
+  {
+   "q": "Why is a scientific model changed or replaced?",
+   "a": "New experimental evidence is found that the old model cannot explain.",
+   "section": "aq-atomic-timeline"
+  },
+  {
+   "q": "Unit of radiation dose?",
+   "a": "The sievert (Sv). Questions use millisieverts and give the unit.",
+   "section": "aq-atomic-dose"
+  },
+  {
+   "q": "Millisieverts in a sievert?",
+   "a": "$1000$ mSv $= 1$ Sv.",
+   "section": "aq-atomic-dose"
+  },
+  {
+   "q": "Two things that change the dose a person receives from background radiation?",
+   "a": "Their occupation and their location.",
+   "section": "aq-atomic-dose"
+  },
+  {
+   "q": "Why do pilots receive a higher dose?",
+   "a": "Cosmic rays from space: high up there is less atmosphere above to absorb them.",
+   "section": "aq-atomic-dose"
+  },
+  {
+   "q": "How do you find the days for one person to receive the same dose as another?",
+   "a": "Work out the first person's total dose, then divide by the second person's dose each day.",
+   "section": "aq-atomic-dose"
+  },
+  {
+   "q": "What is the net decline after a number of half-lives, as a ratio?",
+   "a": "What is left compared with the start: 1 : $2^{n}$ after $n$ half-lives.",
+   "section": "aq-atomic-net-decline"
+  },
+  {
+   "q": "Net decline after 3 half-lives? After 5?",
+   "a": "1 : 8. 1 : 32.",
+   "section": "aq-atomic-net-decline"
+  },
+  {
+   "q": "First line of working in any net decline question?",
+   "a": "Number of half-lives = time ÷ half-life.",
+   "section": "aq-atomic-net-decline"
+  },
+  {
+   "q": "You know the mass now and need the mass three half-lives ago. What do you do?",
+   "a": "Double three times: $\\times 2 \\times 2 \\times 2$.",
+   "section": "aq-atomic-net-decline"
+  },
+  {
+   "q": "Same number of nuclei, shorter half-life. What about the activity?",
+   "a": "It is greater: more nuclei decay each second.",
+   "section": "aq-atomic-half-life-hazard"
+  },
+  {
+   "q": "Why is the isotope with the shortest half-life the biggest risk now?",
+   "a": "It has the greatest activity, so a person nearby absorbs the greatest dose of radiation each second.",
+   "section": "aq-atomic-half-life-hazard"
+  },
+  {
+   "q": "Advantage of waste with a shorter half-life?",
+   "a": "Its activity decreases quickly, so the risk of harm decreases quickly.",
+   "section": "aq-atomic-half-life-hazard"
+  },
+  {
+   "q": "Why does a smoke alarm need a source with a long half-life?",
+   "a": "The count rate stays approximately constant. With a short half-life it would fall below the trigger level and the alarm would sound all the time.",
+   "section": "aq-atomic-half-life-hazard"
+  },
+  {
+   "q": "Comparing half-lives in standard form: what do you look at first?",
+   "a": "The power of ten.",
+   "section": "aq-atomic-half-life-hazard"
+  },
+  {
+   "q": "How do you find activity from a graph of number of nuclei against time?",
+   "a": "Draw the tangent at that time and find its gradient.",
+   "section": "aq-atomic-tangent"
+  },
+  {
+   "q": "What must a tangent not do?",
+   "a": "Cross the curve. It touches it at one point.",
+   "section": "aq-atomic-tangent"
+  },
+  {
+   "q": "\"Determine the activity. Give the unit.\" Which unit?",
+   "a": "Bq (becquerel).",
+   "section": "aq-atomic-tangent"
+  },
+  {
+   "q": "The axis says \"number of nuclei in millions\". What must the gradient include?",
+   "a": "The factor of $10^{6}$.",
+   "section": "aq-atomic-tangent"
+  },
+  {
+   "q": "Three things a drawing of a chain reaction needs?",
+   "a": "A nucleus splitting into two fragments with two or three neutrons; one of those neutrons absorbed by another large nucleus; two or three more neutrons from that fission.",
+   "section": "aq-atomic-chain-reaction"
+  },
+  {
+   "q": "A drawing shows one nucleus splitting and three neutrons leaving. Why is it not a chain reaction yet?",
+   "a": "No neutron is shown being absorbed by another large nucleus and splitting it.",
+   "section": "aq-atomic-chain-reaction"
+  },
+  {
+   "q": "How many neutrons leave each fission in a drawing of a chain reaction?",
+   "a": "Two or three.",
+   "section": "aq-atomic-chain-reaction"
+  },
+  {
+   "q": "How should the two fragments be drawn?",
+   "a": "Smaller than the nucleus they came from and roughly equal in size.",
+   "section": "aq-atomic-chain-reaction"
   }
  ]
 }

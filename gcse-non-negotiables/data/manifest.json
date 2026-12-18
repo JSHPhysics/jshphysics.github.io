@@ -134,7 +134,7 @@
       "title": "Skills: units, maths and practical method",
       "order": 1000,
       "types": 0,
-      "sections": 16,
+      "sections": 20,
       "course": "aqa"
     },
     {
@@ -143,7 +143,7 @@
       "title": "Energy",
       "order": 1010,
       "types": 0,
-      "sections": 24,
+      "sections": 29,
       "course": "aqa"
     },
     {
@@ -152,7 +152,7 @@
       "title": "Electricity",
       "order": 1020,
       "types": 0,
-      "sections": 33,
+      "sections": 38,
       "course": "aqa"
     },
     {
@@ -161,7 +161,7 @@
       "title": "Particle model of matter",
       "order": 1030,
       "types": 0,
-      "sections": 18,
+      "sections": 22,
       "course": "aqa"
     },
     {
@@ -170,7 +170,7 @@
       "title": "Atomic structure",
       "order": 1040,
       "types": 0,
-      "sections": 18,
+      "sections": 25,
       "course": "aqa"
     },
     {
@@ -179,7 +179,7 @@
       "title": "Forces",
       "order": 1050,
       "types": 0,
-      "sections": 69,
+      "sections": 76,
       "course": "aqa"
     },
     {
@@ -187,8 +187,8 @@
       "file": "aqa-waves.json",
       "title": "Waves",
       "order": 1060,
-      "types": 0,
-      "sections": 33,
+      "types": 1,
+      "sections": 40,
       "course": "aqa"
     },
     {
@@ -197,7 +197,7 @@
       "title": "Magnetism and electromagnetism",
       "order": 1070,
       "types": 0,
-      "sections": 33,
+      "sections": 35,
       "course": "aqa"
     },
     {
@@ -206,7 +206,7 @@
       "title": "Space physics",
       "order": 1080,
       "types": 0,
-      "sections": 8,
+      "sections": 13,
       "course": "aqa"
     }
   ]

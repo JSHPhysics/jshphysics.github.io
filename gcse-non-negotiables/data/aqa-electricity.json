@@ -14,8 +14,8 @@
   "Do the practice questions <b>before</b> opening the hint or walkthrough. Write every calculation in EWAU layout on paper first, then type the answer to check it.",
   "For \"explain\" and \"state what is meant by\" questions, write your answer in full sentences, then compare it with the model answer word by word.",
   "Fill in the traffic-light self-check at the end of each section. Anything red or amber is what to revise next.",
-  "These sections are shared with the Edexcel course. Where a section says what a mark scheme or an examiners' report said and does not name the exam board, it is an <b>Edexcel</b> one. Where AQA's mark schemes word a mark differently, the section says so and names AQA.",
-  "Some symbols differ from the AQA equation sheet: these pages write distance and extension as $x$ where AQA writes $s$ and $e$."
+  "Most sections are shared with the Edexcel course; some were written for AQA alone, from AQA's own papers. Where a section says what a mark scheme or an examiners' report said and does not name the exam board, it is an <b>Edexcel</b> one. Where AQA's mark schemes word a mark differently, the section says so and names AQA.",
+  "Some symbols differ from the AQA equation sheet: the shared sections write distance and extension as $x$ where AQA writes $s$ and $e$. The sections written for AQA use AQA's symbols, and $g = 9.8$ N/kg."
  ],
  "bands": [
   {
@@ -1229,6 +1229,170 @@
    ]
   },
   {
+   "id": "aq-el-fuse-led-diode",
+   "band": "nn",
+   "title": "The fuse, diode and LED symbols, and the diode in required practical 4",
+   "spec": "4.2.1.1, 4.2.1.4 · RP 4",
+   "equations": [],
+   "parts": [
+    {
+     "kind": "explain",
+     "title": "Drawing the symbols",
+     "html": "<figure class='diagram'><svg viewBox='0 0 520 200' role='img'><rect x='54.0' y='43.0' width='32.0' height='14.0' style='fill:var(--bg);stroke:var(--ink);stroke-width:1.8'/><line x1='46.0' y1='50.0' x2='94.0' y2='50.0' style='stroke:var(--ink);stroke-width:1.8'/><text x='70.0' y='92.0' text-anchor='middle' style='fill:var(--ink-2);font-size:11px;font-weight:normal;'>fuse</text><circle cx='260.0' cy='50.0' r='15' style='fill:none;stroke:var(--ink);stroke-width:1.8'/><line x1='238.0' y1='50.0' x2='251.0' y2='50.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='269.0' y1='50.0' x2='282.0' y2='50.0' style='stroke:var(--ink);stroke-width:1.8'/><polygon points='251.0,41.0 251.0,59.0 269.0,50.0' style='fill:var(--bg);stroke:var(--ink);stroke-width:1.8'/><line x1='269.0' y1='41.0' x2='269.0' y2='59.0' style='stroke:var(--ink);stroke-width:1.8'/><text x='260.0' y='92.0' text-anchor='middle' style='fill:var(--ink-2);font-size:11px;font-weight:normal;'>diode</text><circle cx='450.0' cy='50.0' r='15' style='fill:none;stroke:var(--ink);stroke-width:1.8'/><line x1='428.0' y1='50.0' x2='441.0' y2='50.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='459.0' y1='50.0' x2='472.0' y2='50.0' style='stroke:var(--ink);stroke-width:1.8'/><polygon points='441.0,41.0 441.0,59.0 459.0,50.0' style='fill:var(--bg);stroke:var(--ink);stroke-width:1.8'/><line x1='459.0' y1='41.0' x2='459.0' y2='59.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='458.0' y1='35.0' x2='469.0' y2='23.0' style='stroke:var(--ink);stroke-width:1.4'/><polygon points='469.0,23.0 466.4,31.6 460.6,26.3' style='fill:var(--ink)'/><line x1='465.0' y1='41.0' x2='476.0' y2='29.0' style='stroke:var(--ink);stroke-width:1.4'/><polygon points='476.0,29.0 473.4,37.6 467.6,32.3' style='fill:var(--ink)'/><text x='450.0' y='92.0' text-anchor='middle' style='fill:var(--ink-2);font-size:11px;font-weight:normal;'>LED</text><line x1='48.0' y1='150.0' x2='61.0' y2='150.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='79.0' y1='150.0' x2='92.0' y2='150.0' style='stroke:var(--ink);stroke-width:1.8'/><polygon points='61.0,141.0 61.0,159.0 79.0,150.0' style='fill:var(--bg);stroke:var(--ink);stroke-width:1.8'/><line x1='79.0' y1='141.0' x2='79.0' y2='159.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='73.0' y1='137.0' x2='83.0' y2='126.0' style='stroke:var(--ink);stroke-width:1.4'/><polygon points='83.0,126.0 80.4,134.6 74.7,129.4' style='fill:var(--ink)'/><line x1='81.0' y1='139.0' x2='91.0' y2='128.0' style='stroke:var(--ink);stroke-width:1.4'/><polygon points='91.0,128.0 88.4,136.6 82.7,131.4' style='fill:var(--ink)'/><text x='70.0' y='192.0' text-anchor='middle' style='fill:var(--ink-2);font-size:11px;font-weight:normal;'>LED, also allowed</text><circle cx='260.0' cy='150.0' r='20' style='fill:none;stroke:var(--ink);stroke-width:1.8'/><line x1='236.0' y1='150.0' x2='244.0' y2='150.0' style='stroke:var(--ink);stroke-width:1.8'/><rect x='244.0' y='143.0' width='32.0' height='14.0' style='fill:var(--bg);stroke:var(--ink);stroke-width:1.8'/><line x1='276.0' y1='150.0' x2='284.0' y2='150.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='229.0' y1='125.0' x2='241.0' y2='136.0' style='stroke:var(--ink);stroke-width:1.4'/><polygon points='241.0,136.0 232.4,133.4 237.7,127.6' style='fill:var(--ink)'/><line x1='236.0' y1='118.0' x2='248.0' y2='129.0' style='stroke:var(--ink);stroke-width:1.4'/><polygon points='248.0,129.0 239.4,126.4 244.7,120.6' style='fill:var(--ink)'/><text x='260.0' y='192.0' text-anchor='middle' style='fill:var(--ink-2);font-size:11px;font-weight:normal;'>LDR</text><line x1='426.0' y1='150.0' x2='434.0' y2='150.0' style='stroke:var(--ink);stroke-width:1.8'/><rect x='434.0' y='143.0' width='32.0' height='14.0' style='fill:var(--bg);stroke:var(--ink);stroke-width:1.8'/><line x1='466.0' y1='150.0' x2='474.0' y2='150.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='428.0' y1='166.0' x2='436.0' y2='166.0' style='stroke:var(--ink);stroke-width:1.6'/><line x1='436.0' y1='166.0' x2='462.0' y2='138.0' style='stroke:var(--ink);stroke-width:1.6'/><text x='450.0' y='192.0' text-anchor='middle' style='fill:var(--ink-2);font-size:11px;font-weight:normal;'>thermistor</text></svg><figcaption>The symbols as AQA draws them. The LED without its circle was also allowed by an AQA mark scheme.</figcaption></figure><table class='tbl'><tr><th>Symbol</th><th>How to draw it</th><th>The slip to avoid</th></tr><tr><td><b>fuse</b></td><td>a rectangle with the wire drawn <b>straight through</b> it, end to end</td><td>stopping the wire at the ends of the rectangle: that is a resistor</td></tr><tr><td><b>diode</b></td><td>a triangle on the wire pointing the way the current can pass, with a <b>bar</b> across its tip, inside a circle</td><td>leaving off the bar</td></tr><tr><td><b>LED</b></td><td>the diode symbol with <b>two arrows pointing away</b> from it</td><td>arrows pointing in: arrows in mean light arriving, as on an LDR</td></tr><tr><td><b>LDR</b></td><td>a resistor inside a circle with two arrows pointing <b>towards</b> it</td><td>arrows pointing away</td></tr></table><p>The triangle of a diode or an LED points in the direction of the conventional current it allows, from the positive terminal of the supply round to the negative. The rest of the symbols are in <a href='#aqa-electricity/circuit-symbols'>Circuit diagrams, symbols and meters</a>.</p>"
+    },
+    {
+     "kind": "explain",
+     "title": "The diode in required practical 4",
+     "html": "<figure class='diagram'><svg viewBox='0 0 720 275' role='img'><line x1='60.0' y1='160.0' x2='60.0' y2='40.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='60.0' y1='40.0' x2='110.0' y2='40.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='110.0' y1='40.0' x2='121.0' y2='40.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='147.0' y1='40.0' x2='158.0' y2='40.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='121.0' y1='26.0' x2='121.0' y2='54.0' style='stroke:var(--ink);stroke-width:1.6'/><line x1='129.0' y1='33.0' x2='129.0' y2='47.0' style='stroke:var(--ink);stroke-width:4'/><line x1='129.0' y1='40.0' x2='139.0' y2='40.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='139.0' y1='26.0' x2='139.0' y2='54.0' style='stroke:var(--ink);stroke-width:1.6'/><line x1='147.0' y1='33.0' x2='147.0' y2='47.0' style='stroke:var(--ink);stroke-width:4'/><line x1='158.0' y1='40.0' x2='230.0' y2='40.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='230.0' y1='40.0' x2='238.0' y2='40.0' style='stroke:var(--ink);stroke-width:1.8'/><rect x='238.0' y='33.0' width='32.0' height='14.0' style='fill:var(--bg);stroke:var(--ink);stroke-width:1.8'/><line x1='270.0' y1='40.0' x2='278.0' y2='40.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='238.0' y1='53.0' x2='270.0' y2='27.0' style='stroke:var(--ink);stroke-width:1.8'/><polygon points='272.0,25.0 263.0,27.0 269.0,34.0' style='fill:var(--ink)'/><line x1='278.0' y1='40.0' x2='420.0' y2='40.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='420.0' y1='40.0' x2='420.0' y2='160.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='420.0' y1='160.0' x2='364.0' y2='160.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='316.0' y1='160.0' x2='364.0' y2='160.0' style='stroke:var(--ink);stroke-width:1.8'/><circle cx='340.0' cy='160.0' r='15' style='fill:var(--bg);stroke:var(--ink);stroke-width:1.8'/><text x='340.0' y='165.0' text-anchor='middle' style='fill:var(--ink);font-size:12px;font-weight:600;'>mA</text><line x1='316.0' y1='160.0' x2='264.0' y2='160.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='216.0' y1='160.0' x2='224.0' y2='160.0' style='stroke:var(--ink);stroke-width:1.8'/><rect x='224.0' y='153.0' width='32.0' height='14.0' style='fill:var(--bg);stroke:var(--ink);stroke-width:1.8'/><line x1='256.0' y1='160.0' x2='264.0' y2='160.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='216.0' y1='160.0' x2='162.0' y2='160.0' style='stroke:var(--ink);stroke-width:1.8'/><circle cx='140.0' cy='160.0' r='15' style='fill:none;stroke:var(--ink);stroke-width:1.8'/><line x1='118.0' y1='160.0' x2='131.0' y2='160.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='149.0' y1='160.0' x2='162.0' y2='160.0' style='stroke:var(--ink);stroke-width:1.8'/><polygon points='131.0,151.0 131.0,169.0 149.0,160.0' style='fill:var(--bg);stroke:var(--ink);stroke-width:1.8'/><line x1='149.0' y1='151.0' x2='149.0' y2='169.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='118.0' y1='160.0' x2='60.0' y2='160.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='100.0' y1='160.0' x2='100.0' y2='228.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='180.0' y1='160.0' x2='180.0' y2='228.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='100.0' y1='228.0' x2='116.0' y2='228.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='164.0' y1='228.0' x2='180.0' y2='228.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='116.0' y1='228.0' x2='128.0' y2='228.0' style='stroke:var(--ink);stroke-width:1.8'/><circle cx='140.0' cy='228.0' r='12' style='fill:var(--bg);stroke:var(--ink);stroke-width:1.8'/><text x='140.0' y='233.0' text-anchor='middle' style='fill:var(--ink);font-size:13px;font-weight:600;'>V</text><line x1='152.0' y1='228.0' x2='164.0' y2='228.0' style='stroke:var(--ink);stroke-width:1.8'/><circle cx='100.0' cy='160.0' r='2.8' style='fill:var(--ink);stroke:var(--ink);stroke-width:1.8'/><circle cx='180.0' cy='160.0' r='2.8' style='fill:var(--ink);stroke:var(--ink);stroke-width:1.8'/><text x='254.0' y='72.0' text-anchor='middle' style='fill:var(--ink-2);font-size:11px;font-weight:normal;'>variable resistor</text><text x='240.0' y='190.0' text-anchor='middle' style='fill:var(--ink-2);font-size:11px;font-weight:normal;'>protective resistor</text><text x='340.0' y='196.0' text-anchor='middle' style='fill:var(--ink-2);font-size:11px;font-weight:normal;'>milliammeter</text><text x='140.0' y='262.0' text-anchor='middle' style='fill:var(--ink-2);font-size:11px;font-weight:normal;'>voltmeter across the diode</text><text x='450.0' y='80.0' text-anchor='start' style='fill:var(--ink);font-size:11px;font-weight:normal;'>The protective resistor limits the</text><text x='450.0' y='96.0' text-anchor='start' style='fill:var(--ink);font-size:11px;font-weight:normal;'>current so the diode is not damaged.</text><text x='450.0' y='128.0' text-anchor='start' style='fill:var(--ink);font-size:11px;font-weight:normal;'>Reverse the connections to the</text><text x='450.0' y='144.0' text-anchor='start' style='fill:var(--ink);font-size:11px;font-weight:normal;'>supply for the negative values:</text><text x='450.0' y='160.0' text-anchor='start' style='fill:var(--ink);font-size:11px;font-weight:normal;'>the current then stays at zero.</text></svg><figcaption>The circuit for the diode. The battery's positive terminal is on the left, so the current goes through the diode in the direction of its arrow.</figcaption></figure><p>Required practical 4 is the current–potential difference graph for three components: a resistor at constant temperature, a filament lamp and a <b>diode</b>. The method for the first two is in <a href='#aqa-electricity/iv-practical'>Required practical: I–V characteristics of a resistor and a filament lamp</a>. For the diode the method is the same, with these changes.</p><table class='tbl'><tr><th>Change</th><th>Why</th></tr><tr><td>a <b>protective resistor</b> in series with the diode</td><td>once a diode conducts, its resistance is low and the current rises steeply; the resistor limits the current so the diode is not damaged</td></tr><tr><td>a <b>milliammeter</b> in place of the ammeter</td><td>the currents are small, so they are read in mA</td></tr><tr><td><b>small steps</b> of potential difference, such as 0.1 V</td><td>the current changes a lot over a small range of potential difference, so wide steps would miss the shape</td></tr><tr><td><b>reverse the connections</b> to the supply and repeat</td><td>to show that the current stays at zero in the reverse direction</td></tr></table><p><b>The result:</b> in the forward direction there is almost no current at first, then the current rises steeply. In the reverse direction the current is zero, because a diode has a <b>very high resistance in the reverse direction</b>. The current in a diode flows in one direction only. The graph is in <a href='#aqa-electricity/iv-characteristics'>I–V characteristics: resistor, filament lamp, diode</a>.</p><p>An AQA mark scheme for a six-mark method for the filament lamp in this practical listed: ammeter in series, voltmeter in parallel, a variable resistor (or a variable power pack, or a variable number of cells) to vary the current and the potential difference, a stated range and interval of potential difference, reversing the connections to the power supply for the negative values, repeat readings with a mean, and discarding anomalies. For the top level it needed a circuit that would work, if one was drawn, and a way of getting the negative values. For the diode, add the protective resistor and use the smaller steps.</p>"
+    },
+    {
+     "kind": "worked",
+     "title": "Resistance from a diode's readings",
+     "question": "In the forward direction the potential difference across a diode is 0.70 V and the milliammeter reads 14 mA. The connections to the supply are then reversed and the milliammeter reads 0 mA. Calculate the resistance of the diode in the forward direction and say what the second reading shows. (4 marks)",
+     "steps": [
+      "Convert the current: $14\\ \\text{mA} = 0.014$ A.",
+      "Substitute into $V = IR$: $0.70 = 0.014 \\times R$.",
+      "Rearrange and calculate: $R = \\dfrac{0.70}{0.014} = 50$ Ω.",
+      "A reading of zero in the reverse direction shows that the diode has a very high resistance in that direction, so the current flows one way only."
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Symbols and the diode",
+     "questions": [
+      {
+       "id": "aq-el-fuse-led-diode-q1",
+       "type": "choice",
+       "text": "Which describes the circuit symbol for a fuse?",
+       "options": [
+        "A rectangle with the wire drawn straight through it",
+        "A rectangle with the wire stopping at each end",
+        "A rectangle with a diagonal arrow through it",
+        "A circle with a cross inside it"
+       ],
+       "correct": 0,
+       "explain": "The wire carries on through the rectangle. A rectangle with the wire stopping at each end is a resistor, the diagonal arrow makes a variable resistor, and the circle with a cross is a lamp."
+      },
+      {
+       "id": "aq-el-fuse-led-diode-q2",
+       "type": "written",
+       "text": "Describe how to draw the circuit symbol for an LED. (2)",
+       "model": "<ul><li>The <b>diode</b> symbol: a triangle on the wire with a bar across its tip (AQA draws it inside a circle).</li><li><b>Two arrows pointing away</b> from it, to show light leaving.</li></ul>",
+       "lines": 2
+      },
+      {
+       "id": "aq-el-fuse-led-diode-q3",
+       "type": "choice",
+       "text": "A symbol is a resistor inside a circle, with two arrows pointing towards it. What is the component?",
+       "options": [
+        "A light-dependent resistor (LDR)",
+        "A light-emitting diode (LED)",
+        "A thermistor",
+        "A fuse"
+       ],
+       "correct": 0,
+       "explain": "Arrows pointing towards the symbol show light arriving, and the rectangle is a resistor: an LDR. The LED has a diode symbol and arrows pointing away."
+      },
+      {
+       "id": "aq-el-fuse-led-diode-q4",
+       "type": "choice",
+       "text": "In the diode circuit for required practical 4, what is the resistor in series with the diode for?",
+       "options": [
+        "To limit the current so the diode is not damaged",
+        "To measure the current in the diode",
+        "To make the current flow both ways",
+        "To keep the potential difference of the supply constant"
+       ],
+       "correct": 0,
+       "explain": "When a diode conducts its resistance is low, so without the resistor the current could become large enough to damage it."
+      },
+      {
+       "id": "aq-el-fuse-led-diode-q5",
+       "type": "written",
+       "text": "A student has recorded the forward readings for a diode and then reverses the connections to the power supply. Describe the milliammeter readings the student now gets as the potential difference is increased, and explain them. (2)",
+       "model": "<ul><li>The readings stay at <b>zero</b> (there is no current).</li><li>Because a diode has a <b>very high resistance in the reverse direction</b>; the current in a diode flows in one direction only.</li></ul>",
+       "lines": 3
+      },
+      {
+       "id": "aq-el-fuse-led-diode-q6",
+       "type": "numeric",
+       "text": "The potential difference across a diode is 0.80 V when the current in it is 40 mA. Calculate the resistance of the diode at this point.",
+       "answer": {
+        "value": 20,
+        "unit": "Ω"
+       },
+       "hint": "Convert mA to A, then $R = \\dfrac{V}{I}$.",
+       "walkthrough": [
+        "$40\\ \\text{mA} = 0.040$ A.",
+        "$R = \\dfrac{V}{I} = \\dfrac{0.80}{0.040} = 20$ Ω."
+       ]
+      },
+      {
+       "id": "aq-el-fuse-led-diode-q7",
+       "type": "group",
+       "text": "An LED is connected in series with a protective resistor to a 6.0 V battery. The LED is lit. The potential difference across the LED is 2.0 V and the current in it is 20 mA.",
+       "parts": [
+        {
+         "id": "aq-el-fuse-led-diode-q7a",
+         "type": "numeric",
+         "text": "Calculate the potential difference across the resistor.",
+         "answer": {
+          "value": 4,
+          "unit": "V"
+         },
+         "hint": "In series the potential difference of the supply is shared.",
+         "walkthrough": [
+          "$V = 6.0 - 2.0 = 4.0$ V."
+         ],
+         "label": "a"
+        },
+        {
+         "id": "aq-el-fuse-led-diode-q7b",
+         "type": "numeric",
+         "text": "Calculate the resistance of the resistor.",
+         "answer": {
+          "value": 200,
+          "unit": "Ω",
+          "tolerance": 0.001
+         },
+         "hint": "The current is the same in the resistor as in the LED. Convert it to A.",
+         "walkthrough": [
+          "$20\\ \\text{mA} = 0.020$ A, the same in the resistor because they are in series.",
+          "$R = \\dfrac{V}{I} = \\dfrac{4.0}{0.020} = 200$ Ω."
+         ],
+         "label": "b"
+        },
+        {
+         "id": "aq-el-fuse-led-diode-q7c",
+         "type": "choice",
+         "text": "The LED is taken out, turned round and put back. What does the LED do?",
+         "options": [
+          "It does not light",
+          "It lights more brightly",
+          "It lights as before",
+          "It flashes on and off"
+         ],
+         "correct": 0,
+         "explain": "An LED is a diode. Turned round, it is connected in the reverse direction, where its resistance is very high, so there is no current and no light.",
+         "label": "c"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "Draw the symbols for a fuse, a diode and an LED as AQA draws them",
+    "Describe how the circuit for the diode differs from the one for the resistor and the lamp",
+    "Describe and explain the current in a diode when the connections to the supply are reversed",
+    "Calculate the resistance of a diode at a point, with the current in mA"
+   ],
+   "blurb": "AQA asks you to draw single symbols for one mark each, and the fuse and the LED are the two that get forgotten. The diode is also the third component of required practical 4, and its circuit needs two things the lamp's circuit does not.",
+   "subtopic": [
+    "s1"
+   ]
+  },
+  {
    "from": "electricity-and-circuits",
    "id": "ldr-thermistor",
    "spec": "4.2.1.4",
@@ -1296,6 +1460,147 @@
      "Live carries the current to the appliance at 230 V;",
      "Live carries the alternating potential difference from the supply (230 V);"
     ]
+   ]
+  },
+  {
+   "id": "aq-el-mains-situations",
+   "band": "nn",
+   "title": "Mains situations: an earthed person, an open switch and a short circuit",
+   "spec": "4.2.3.2, 4.2.2",
+   "equations": [],
+   "parts": [
+    {
+     "kind": "explain",
+     "title": "The three situations",
+     "html": "<figure class='diagram'><svg viewBox='0 0 720 215' role='img'><text x='190.0' y='22.0' text-anchor='middle' style='fill:var(--ink);font-size:12px;font-weight:normal;'>switch open: no current, but still live</text><circle cx='40.0' cy='60.0' r='4' style='fill:var(--ink);stroke:var(--ink);stroke-width:1.8'/><circle cx='40.0' cy='150.0' r='4' style='fill:var(--ink);stroke:var(--ink);stroke-width:1.8'/><text x='40.0' y='44.0' text-anchor='middle' style='fill:var(--ink-2);font-size:11px;font-weight:normal;'>live</text><text x='40.0' y='172.0' text-anchor='middle' style='fill:var(--ink-2);font-size:11px;font-weight:normal;'>neutral</text><line x1='40.0' y1='60.0' x2='148.0' y2='60.0' style='stroke:var(--accent);stroke-width:3'/><line x1='148.0' y1='60.0' x2='160.0' y2='60.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='180.0' y1='60.0' x2='192.0' y2='60.0' style='stroke:var(--ink);stroke-width:1.8'/><circle cx='160.0' cy='60.0' r='2.5' style='fill:var(--ink);stroke:var(--ink);stroke-width:1.8'/><circle cx='180.0' cy='60.0' r='2.5' style='fill:var(--ink);stroke:var(--ink);stroke-width:1.8'/><line x1='160.0' y1='60.0' x2='178.0' y2='46.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='192.0' y1='60.0' x2='248.0' y2='60.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='248.0' y1='60.0' x2='259.0' y2='60.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='281.0' y1='60.0' x2='292.0' y2='60.0' style='stroke:var(--ink);stroke-width:1.8'/><circle cx='270.0' cy='60.0' r='11' style='fill:var(--bg);stroke:var(--ink);stroke-width:1.8'/><line x1='262.2' y1='52.2' x2='277.8' y2='67.8' style='stroke:var(--ink);stroke-width:1.8'/><line x1='262.2' y1='67.8' x2='277.8' y2='52.2' style='stroke:var(--ink);stroke-width:1.8'/><line x1='292.0' y1='60.0' x2='340.0' y2='60.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='340.0' y1='60.0' x2='340.0' y2='150.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='340.0' y1='150.0' x2='40.0' y2='150.0' style='stroke:var(--ink);stroke-width:1.8'/><text x='96.0' y='84.0' text-anchor='middle' style='fill:var(--accent);font-size:11px;font-weight:normal;'>at 230 V</text><text x='270.0' y='96.0' text-anchor='middle' style='fill:var(--ink-2);font-size:11px;font-weight:normal;'>lamp off</text><text x='200.0' y='140.0' text-anchor='middle' style='fill:var(--ink-2);font-size:11px;font-weight:normal;'>0 V</text><text x='570.0' y='22.0' text-anchor='middle' style='fill:var(--ink);font-size:12px;font-weight:normal;'>a switch in parallel: a short circuit</text><line x1='450.0' y1='110.0' x2='450.0' y2='50.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='450.0' y1='50.0' x2='490.0' y2='50.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='490.0' y1='50.0' x2='501.0' y2='50.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='527.0' y1='50.0' x2='538.0' y2='50.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='501.0' y1='36.0' x2='501.0' y2='64.0' style='stroke:var(--ink);stroke-width:1.6'/><line x1='509.0' y1='43.0' x2='509.0' y2='57.0' style='stroke:var(--ink);stroke-width:4'/><line x1='509.0' y1='50.0' x2='519.0' y2='50.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='519.0' y1='36.0' x2='519.0' y2='64.0' style='stroke:var(--ink);stroke-width:1.6'/><line x1='527.0' y1='43.0' x2='527.0' y2='57.0' style='stroke:var(--ink);stroke-width:4'/><line x1='538.0' y1='50.0' x2='606.0' y2='50.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='606.0' y1='50.0' x2='618.0' y2='50.0' style='stroke:var(--ink);stroke-width:1.8'/><circle cx='630.0' cy='50.0' r='12' style='fill:var(--bg);stroke:var(--ink);stroke-width:1.8'/><text x='630.0' y='55.0' text-anchor='middle' style='fill:var(--ink);font-size:13px;font-weight:600;'>A</text><line x1='642.0' y1='50.0' x2='654.0' y2='50.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='654.0' y1='50.0' x2='690.0' y2='50.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='690.0' y1='50.0' x2='690.0' y2='110.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='690.0' y1='110.0' x2='624.0' y2='110.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='576.0' y1='110.0' x2='584.0' y2='110.0' style='stroke:var(--ink);stroke-width:1.8'/><rect x='584.0' y='103.0' width='32.0' height='14.0' style='fill:var(--bg);stroke:var(--ink);stroke-width:1.8'/><line x1='616.0' y1='110.0' x2='624.0' y2='110.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='584.0' y1='123.0' x2='616.0' y2='97.0' style='stroke:var(--ink);stroke-width:1.8'/><polygon points='618.0,95.0 609.0,97.0 615.0,104.0' style='fill:var(--ink)'/><line x1='576.0' y1='110.0' x2='564.0' y2='110.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='516.0' y1='110.0' x2='524.0' y2='110.0' style='stroke:var(--ink);stroke-width:1.8'/><rect x='524.0' y='103.0' width='32.0' height='14.0' style='fill:var(--bg);stroke:var(--ink);stroke-width:1.8'/><line x1='556.0' y1='110.0' x2='564.0' y2='110.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='516.0' y1='110.0' x2='450.0' y2='110.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='570.0' y1='110.0' x2='570.0' y2='165.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='570.0' y1='165.0' x2='578.0' y2='165.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='578.0' y1='165.0' x2='590.0' y2='165.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='610.0' y1='165.0' x2='622.0' y2='165.0' style='stroke:var(--ink);stroke-width:1.8'/><circle cx='590.0' cy='165.0' r='2.5' style='fill:var(--ink);stroke:var(--ink);stroke-width:1.8'/><circle cx='610.0' cy='165.0' r='2.5' style='fill:var(--ink);stroke:var(--ink);stroke-width:1.8'/><line x1='590.0' y1='165.0' x2='608.0' y2='151.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='622.0' y1='165.0' x2='640.0' y2='165.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='640.0' y1='165.0' x2='640.0' y2='110.0' style='stroke:var(--ink);stroke-width:1.8'/><circle cx='570.0' cy='110.0' r='2.8' style='fill:var(--ink);stroke:var(--ink);stroke-width:1.8'/><circle cx='640.0' cy='110.0' r='2.8' style='fill:var(--ink);stroke:var(--ink);stroke-width:1.8'/><text x='540.0' y='136.0' text-anchor='middle' style='fill:var(--ink-2);font-size:10px;font-weight:normal;'>fixed</text><text x='600.0' y='192.0' text-anchor='middle' style='fill:var(--ink-2);font-size:11px;font-weight:normal;'>when closed: almost zero resistance,</text><text x='600.0' y='206.0' text-anchor='middle' style='fill:var(--ink-2);font-size:11px;font-weight:normal;'>so the current goes this way</text></svg><figcaption>Left: with the switch open the wire from the supply to the switch is still at 230 V. Right: closing a switch connected across the variable resistor short-circuits it.</figcaption></figure><table class='tbl'><tr><th>Situation</th><th>The explanation, link by link</th></tr><tr><td><b>A person touches a live wire</b> (an electrician changing a switch with the mains still connected)</td><td>The wire is <b>live</b>, at about 230 V. The person is <b>earthed</b> (at earth potential, 0 V). So there is a <b>large potential difference</b> between the live wire and the person, which causes a current through the person: an electric shock.</td></tr><tr><td><b>The switch is open</b> (the lamp is off)</td><td>The open switch breaks the circuit, so there is no current. The wire between the supply and the switch is still connected to the supply, so it is <b>still live</b>. Touching it puts about 230 V across you. Off at the switch does not mean disconnected from the mains.</td></tr><tr><td><b>A switch in parallel with a component</b> is closed</td><td>The closed switch has (effectively) <b>zero resistance</b>, so the potential difference across the component is effectively zero and the current in the component is <b>(almost) zero</b>. The switch has made a <b>short circuit</b>. The rest of the circuit now has less resistance, so the current from the supply increases.</td></tr></table><p>An AQA mark scheme gave three marks for the first chain: one wire in the switch is live; the electrician is earthed (or at earth potential); so there will be a large potential difference between the live wire and the electrician. It allowed \"one wire is at a potential of 230 V\" for the first mark.</p><p>In the mains, a short circuit is a live wire touching the neutral wire or anything earthed. The resistance of that path is very low, so the current is very large and the wires get hot enough to start a fire. What the fuse and the earth wire then do is in <a href='#aqa-electricity/mains-safety'>Mains safety explained: the chains the marks are on</a>.</p>"
+    },
+    {
+     "kind": "worked",
+     "title": "A switch across a lamp",
+     "question": "A 6.0 V battery is connected to a 12 Ω resistor and an 18 Ω lamp in series. A switch is connected in parallel with the lamp. Explain what happens to the lamp when the switch is closed, and calculate the current in the resistor before and after. (5 marks)",
+     "steps": [
+      "<b>The lamp:</b> the closed switch has effectively zero resistance, so the potential difference across the lamp is effectively zero.",
+      "So the current in the lamp is (almost) zero and the lamp goes out. The switch has short-circuited the lamp.",
+      "<b>Before:</b> $R_{total} = 12 + 18 = 30$ Ω, so $I = \\dfrac{V}{R} = \\dfrac{6.0}{30} = 0.20$ A.",
+      "<b>After:</b> only the 12 Ω resistor is left in the path, so $I = \\dfrac{6.0}{12} = 0.50$ A.",
+      "The current in the resistor has increased because the total resistance of the circuit has decreased."
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Mains situations",
+     "questions": [
+      {
+       "id": "aq-el-mains-situations-q1",
+       "type": "written",
+       "text": "A decorator unscrews the cover of a wall socket to paint behind it. The mains supply has not been disconnected. Explain why the decorator could get an electric shock. (3)",
+       "model": "<ul><li>One of the wires in the socket is <b>live</b> (at about 230 V).</li><li>The decorator is <b>earthed</b> (at earth potential, 0 V).</li><li>So there is a <b>large potential difference</b> between the live wire and the decorator if they touch it, which causes a current through the decorator.</li></ul>",
+       "lines": 4
+      },
+      {
+       "id": "aq-el-mains-situations-q2",
+       "type": "choice",
+       "text": "A ceiling lamp is switched off at the wall. The switch is in the live wire. Which part of the circuit is still at about 230 V?",
+       "options": [
+        "The wire between the supply and the switch",
+        "The wire between the switch and the lamp",
+        "The neutral wire",
+        "The earth wire"
+       ],
+       "correct": 0,
+       "explain": "The open switch disconnects the lamp from the live wire, so everything after the switch is no longer live. The wire that brings the supply to the switch is still connected to it, so it is still at about 230 V."
+      },
+      {
+       "id": "aq-el-mains-situations-q3",
+       "type": "written",
+       "text": "A homeowner turns a light off at the wall switch and then takes the switch apart to repair it. Explain why this is dangerous. (2)",
+       "model": "<ul><li>The switch being open only stops the current; the wire from the supply to the switch is <b>still live</b> (about 230 V).</li><li>The homeowner is at earth potential, so touching that wire puts a <b>large potential difference</b> across them and they get an electric shock. The circuit must be disconnected from the mains supply first.</li></ul>",
+       "lines": 3
+      },
+      {
+       "id": "aq-el-mains-situations-q4",
+       "type": "group",
+       "text": "A 9.0 V battery is connected in series with an ammeter, a 30 Ω fixed resistor and a variable resistor set to 60 Ω. A switch is connected in parallel with the variable resistor, as in the right-hand drawing above.",
+       "parts": [
+        {
+         "id": "aq-el-mains-situations-q4a",
+         "type": "numeric",
+         "text": "Calculate the ammeter reading with the switch open.",
+         "answer": {
+          "value": 0.1,
+          "unit": "A"
+         },
+         "hint": "Add the resistances, then $I = \\dfrac{V}{R}$.",
+         "walkthrough": [
+          "$R_{total} = 30 + 60 = 90$ Ω.",
+          "$I = \\dfrac{V}{R} = \\dfrac{9.0}{90} = 0.10$ A."
+         ],
+         "label": "a"
+        },
+        {
+         "id": "aq-el-mains-situations-q4b",
+         "type": "numeric",
+         "text": "Calculate the ammeter reading with the switch closed.",
+         "answer": {
+          "value": 0.3,
+          "unit": "A"
+         },
+         "hint": "What is the resistance of the closed switch?",
+         "walkthrough": [
+          "The closed switch has effectively zero resistance, so the total resistance is 30 Ω.",
+          "$I = \\dfrac{9.0}{30} = 0.30$ A."
+         ],
+         "label": "b"
+        },
+        {
+         "id": "aq-el-mains-situations-q4c",
+         "type": "written",
+         "text": "Explain how closing the switch affects the current in the variable resistor. (2)",
+         "model": "<ul><li>The current in the variable resistor becomes <b>(almost) zero</b>.</li><li>Because the switch has (effectively) <b>zero resistance</b>, so the potential difference across the variable resistor is (effectively) zero. Saying that the switch creates a short circuit is also allowed by AQA.</li></ul>",
+         "lines": 3,
+         "label": "c"
+        }
+       ]
+      },
+      {
+       "id": "aq-el-mains-situations-q5",
+       "type": "choice",
+       "text": "The insulation inside an old cable wears away and the live wire touches the neutral wire. What happens to the current in the cable?",
+       "options": [
+        "It becomes very large",
+        "It falls to zero",
+        "It stays the same",
+        "It reverses direction"
+       ],
+       "correct": 0,
+       "explain": "The wires touching make a path of very low resistance from live to neutral: a short circuit. With about 230 V across a very low resistance the current is very large, which heats the cable."
+      },
+      {
+       "id": "aq-el-mains-situations-q6",
+       "type": "numeric",
+       "text": "A person touches a live wire. The potential difference across the person is 230 V and the resistance of the person is 46 kΩ. Calculate the current in the person. Give your answer in mA.",
+       "answer": {
+        "value": 5,
+        "unit": "mA"
+       },
+       "hint": "Convert kΩ to Ω first, and convert the answer from A to mA.",
+       "walkthrough": [
+        "$R = 46\\ \\text{k}\\Omega = 46\\,000$ Ω.",
+        "$I = \\dfrac{V}{R} = \\dfrac{230}{46\\,000} = 0.0050$ A.",
+        "$0.0050\\ \\text{A} = 5.0$ mA."
+       ]
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "Explain why touching a live wire gives an earthed person an electric shock",
+    "Explain why a live wire can be dangerous when a switch in the circuit is open",
+    "Explain what a switch connected in parallel with a component does to the current in that component"
+   ],
+   "blurb": "Three situations to explain with potential difference. A person is at earth potential, so a live wire puts about 230 V across them. A switch that is open stops the current but leaves one side of itself live. A connection with almost no resistance takes the current away from whatever it is connected across.",
+   "subtopic": [
+    "s3"
    ]
   },
   {
@@ -1567,6 +1872,128 @@
    ]
   },
   {
+   "id": "aq-el-sphere-field",
+   "band": "nn",
+   "title": "The field of an isolated charged sphere",
+   "spec": "4.2.5.2",
+   "equations": [],
+   "parts": [
+    {
+     "kind": "explain",
+     "title": "Drawing the pattern",
+     "html": "<figure class='diagram'><svg viewBox='0 0 680 295' role='img'><text x='170.0' y='22.0' text-anchor='middle' style='fill:var(--ink);font-size:12px;font-weight:normal;'>positively charged sphere</text><line x1='200.0' y1='135.0' x2='270.0' y2='135.0' style='stroke:var(--ink);stroke-width:1.6'/><line x1='228.0' y1='135.0' x2='242.0' y2='135.0' style='stroke:var(--ink);stroke-width:1.6'/><polygon points='242.0,135.0 233.9,138.9 233.9,131.1' style='fill:var(--ink)'/><line x1='191.2' y1='156.2' x2='240.7' y2='205.7' style='stroke:var(--ink);stroke-width:1.6'/><line x1='211.0' y1='176.0' x2='220.9' y2='185.9' style='stroke:var(--ink);stroke-width:1.6'/><polygon points='220.9,185.9 212.4,182.9 217.9,177.4' style='fill:var(--ink)'/><line x1='170.0' y1='165.0' x2='170.0' y2='235.0' style='stroke:var(--ink);stroke-width:1.6'/><line x1='170.0' y1='193.0' x2='170.0' y2='207.0' style='stroke:var(--ink);stroke-width:1.6'/><polygon points='170.0,207.0 166.1,198.9 173.9,198.9' style='fill:var(--ink)'/><line x1='148.8' y1='156.2' x2='99.3' y2='205.7' style='stroke:var(--ink);stroke-width:1.6'/><line x1='129.0' y1='176.0' x2='119.1' y2='185.9' style='stroke:var(--ink);stroke-width:1.6'/><polygon points='119.1,185.9 122.1,177.4 127.6,182.9' style='fill:var(--ink)'/><line x1='140.0' y1='135.0' x2='70.0' y2='135.0' style='stroke:var(--ink);stroke-width:1.6'/><line x1='112.0' y1='135.0' x2='98.0' y2='135.0' style='stroke:var(--ink);stroke-width:1.6'/><polygon points='98.0,135.0 106.1,131.1 106.1,138.9' style='fill:var(--ink)'/><line x1='148.8' y1='113.8' x2='99.3' y2='64.3' style='stroke:var(--ink);stroke-width:1.6'/><line x1='129.0' y1='94.0' x2='119.1' y2='84.1' style='stroke:var(--ink);stroke-width:1.6'/><polygon points='119.1,84.1 127.6,87.1 122.1,92.6' style='fill:var(--ink)'/><line x1='170.0' y1='105.0' x2='170.0' y2='35.0' style='stroke:var(--ink);stroke-width:1.6'/><line x1='170.0' y1='77.0' x2='170.0' y2='63.0' style='stroke:var(--ink);stroke-width:1.6'/><polygon points='170.0,63.0 173.9,71.1 166.1,71.1' style='fill:var(--ink)'/><line x1='191.2' y1='113.8' x2='240.7' y2='64.3' style='stroke:var(--ink);stroke-width:1.6'/><line x1='211.0' y1='94.0' x2='220.9' y2='84.1' style='stroke:var(--ink);stroke-width:1.6'/><polygon points='220.9,84.1 217.9,92.6 212.4,87.1' style='fill:var(--ink)'/><circle cx='170' cy='135' r='30' style='fill:var(--bg);stroke:var(--ink);stroke-width:1.8'/><line x1='164.0' y1='135.0' x2='176.0' y2='135.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='170.0' y1='129.0' x2='170.0' y2='141.0' style='stroke:var(--ink);stroke-width:1.8'/><text x='170.0' y='262.0' text-anchor='middle' style='fill:var(--ink-2);font-size:11px;font-weight:normal;'>arrows away from the sphere</text><text x='510.0' y='22.0' text-anchor='middle' style='fill:var(--ink);font-size:12px;font-weight:normal;'>negatively charged sphere</text><line x1='540.0' y1='135.0' x2='610.0' y2='135.0' style='stroke:var(--ink);stroke-width:1.6'/><line x1='582.0' y1='135.0' x2='568.0' y2='135.0' style='stroke:var(--ink);stroke-width:1.6'/><polygon points='568.0,135.0 576.1,131.1 576.1,138.9' style='fill:var(--ink)'/><line x1='531.2' y1='156.2' x2='580.7' y2='205.7' style='stroke:var(--ink);stroke-width:1.6'/><line x1='560.9' y1='185.9' x2='551.0' y2='176.0' style='stroke:var(--ink);stroke-width:1.6'/><polygon points='551.0,176.0 559.5,179.0 554.0,184.5' style='fill:var(--ink)'/><line x1='510.0' y1='165.0' x2='510.0' y2='235.0' style='stroke:var(--ink);stroke-width:1.6'/><line x1='510.0' y1='207.0' x2='510.0' y2='193.0' style='stroke:var(--ink);stroke-width:1.6'/><polygon points='510.0,193.0 513.9,201.1 506.1,201.1' style='fill:var(--ink)'/><line x1='488.8' y1='156.2' x2='439.3' y2='205.7' style='stroke:var(--ink);stroke-width:1.6'/><line x1='459.1' y1='185.9' x2='469.0' y2='176.0' style='stroke:var(--ink);stroke-width:1.6'/><polygon points='469.0,176.0 466.0,184.5 460.5,179.0' style='fill:var(--ink)'/><line x1='480.0' y1='135.0' x2='410.0' y2='135.0' style='stroke:var(--ink);stroke-width:1.6'/><line x1='438.0' y1='135.0' x2='452.0' y2='135.0' style='stroke:var(--ink);stroke-width:1.6'/><polygon points='452.0,135.0 443.9,138.9 443.9,131.1' style='fill:var(--ink)'/><line x1='488.8' y1='113.8' x2='439.3' y2='64.3' style='stroke:var(--ink);stroke-width:1.6'/><line x1='459.1' y1='84.1' x2='469.0' y2='94.0' style='stroke:var(--ink);stroke-width:1.6'/><polygon points='469.0,94.0 460.5,91.0 466.0,85.5' style='fill:var(--ink)'/><line x1='510.0' y1='105.0' x2='510.0' y2='35.0' style='stroke:var(--ink);stroke-width:1.6'/><line x1='510.0' y1='63.0' x2='510.0' y2='77.0' style='stroke:var(--ink);stroke-width:1.6'/><polygon points='510.0,77.0 506.1,68.9 513.9,68.9' style='fill:var(--ink)'/><line x1='531.2' y1='113.8' x2='580.7' y2='64.3' style='stroke:var(--ink);stroke-width:1.6'/><line x1='560.9' y1='84.1' x2='551.0' y2='94.0' style='stroke:var(--ink);stroke-width:1.6'/><polygon points='551.0,94.0 554.0,85.5 559.5,91.0' style='fill:var(--ink)'/><circle cx='510' cy='135' r='30' style='fill:var(--bg);stroke:var(--ink);stroke-width:1.8'/><line x1='504.0' y1='135.0' x2='516.0' y2='135.0' style='stroke:var(--ink);stroke-width:1.8'/><text x='510.0' y='262.0' text-anchor='middle' style='fill:var(--ink-2);font-size:11px;font-weight:normal;'>arrows towards the sphere</text><text x='340.0' y='284.0' text-anchor='middle' style='fill:var(--ink-2);font-size:11px;font-weight:normal;'>straight lines that start on the surface, evenly spaced; they spread out, so the field gets weaker</text></svg><figcaption>The electric field of an isolated charged sphere. Isolated means there is no other charged object nearby to change the pattern.</figcaption></figure><ol><li>Draw the sphere and mark its charge, + or −.</li><li>Draw at least <b>eight straight lines</b> with a ruler. Each line <b>starts on the surface</b> of the sphere and points directly away from its centre, like the spokes of a wheel. No line goes inside the sphere.</li><li>Space the lines <b>evenly</b> round the sphere.</li><li>Put an <b>arrow</b> on each line: <b>away from</b> a positively charged sphere, <b>towards</b> a negatively charged one. The arrow is the direction of the force on a positive charge placed there.</li><li>Check that no two lines touch or cross.</li></ol><p>The lines are close together at the surface and further apart further out. That is how the drawing shows that the field is <b>strongest close to the sphere</b> and gets weaker with distance. You do not have to draw anything extra to show it.</p>"
+    },
+    {
+     "kind": "explain",
+     "title": "What the field does",
+     "html": "<p>A charged object creates an electric field around itself. AQA's wording for the field is <b>the region around a charged object where another charged object experiences a force</b>; an AQA mark scheme allowed \"space\" or \"area\" for \"region\".</p><table class='tbl'><tr><th>Question</th><th>Answer</th></tr><tr><td>How does the field strength change as the distance from the sphere increases?</td><td>It <b>decreases</b>.</td></tr><tr><td>What happens to a second charged object placed in the field?</td><td>It <b>experiences a force</b> without being touched: a non-contact force.</td></tr><tr><td>How does that force change as the objects get closer?</td><td>It gets <b>stronger</b> as the distance decreases.</td></tr><tr><td>Which way is the force?</td><td>Along the field line for a positively charged object, against it for a negatively charged one. Like charges repel, unlike charges attract.</td></tr></table><p>When the question asks what the object then does, finish the chain: like charges repel, so a force is exerted on the object away from the sphere, so the object accelerates away from the sphere.</p><p>A strong enough field makes the air conduct and a spark jumps. That chain is in <a href='#aqa-electricity/sparks'>Sparks and shocks: from a build-up of charge to a flow through the air</a>. A spark can jump further when the potential difference is larger, or when the air has a lower electrical resistance.</p>"
+    },
+    {
+     "kind": "worked",
+     "title": "A charged ball near a dome",
+     "question": "The metal dome of a static electricity generator is negatively charged. A small, light ball with a negative charge hangs on a thread near the dome. Explain why the ball swings away from the dome, and why it swings less far when the thread is moved further from the dome. (4 marks)",
+     "steps": [
+      "The charged dome creates an <b>electric field</b> around itself, and the ball is in that field.",
+      "The ball is charged, so it <b>experiences a force</b> in the field without touching the dome.",
+      "The dome and the ball are both negatively charged and like charges repel, so the force on the ball is <b>away from the dome</b> and the ball accelerates away from the dome.",
+      "Further from the dome the field is <b>weaker</b>, so the force on the ball is smaller and it swings less far."
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "The field of a sphere",
+     "questions": [
+      {
+       "id": "aq-el-sphere-field-q1",
+       "type": "written",
+       "text": "Describe how to draw the electric field pattern for an isolated, positively charged sphere. (3)",
+       "model": "<ul><li><b>Straight lines</b> that start on the surface of the sphere and point directly away from its centre (radial).</li><li>The lines are <b>evenly spaced</b> round the sphere and do not cross.</li><li><b>Arrows pointing away</b> from the sphere.</li></ul>",
+       "lines": 3
+      },
+      {
+       "id": "aq-el-sphere-field-q2",
+       "type": "choice",
+       "text": "Which way do the arrows point on the field lines of an isolated negatively charged sphere?",
+       "options": [
+        "Towards the sphere",
+        "Away from the sphere",
+        "Round the sphere in circles",
+        "From left to right across the sphere"
+       ],
+       "correct": 0,
+       "explain": "A field line shows the direction of the force on a positive charge. A positive charge is attracted to a negatively charged sphere, so the arrows point towards it."
+      },
+      {
+       "id": "aq-el-sphere-field-q3",
+       "type": "choice",
+       "text": "How does the electric field strength change as the distance from a charged sphere increases?",
+       "options": [
+        "It decreases",
+        "It increases",
+        "It stays the same",
+        "It decreases and then increases"
+       ],
+       "correct": 0,
+       "explain": "The field is strongest close to the charged object. The field lines spread out as they leave the sphere, which shows the field getting weaker."
+      },
+      {
+       "id": "aq-el-sphere-field-q4",
+       "type": "choice",
+       "text": "A student draws the field of a charged sphere as parallel, equally spaced lines. What would a pattern like that show?",
+       "options": [
+        "A field with the same strength everywhere",
+        "A field that gets weaker with distance",
+        "A field that gets stronger with distance",
+        "That there is no field"
+       ],
+       "correct": 0,
+       "explain": "Equal spacing everywhere means equal strength everywhere. The field of a sphere gets weaker with distance, so its lines must spread out from the surface."
+      },
+      {
+       "id": "aq-el-sphere-field-q5",
+       "type": "written",
+       "text": "A small positively charged ball is held near a large positively charged sphere and then released. Describe and explain what happens to the ball. (3)",
+       "model": "<ul><li>The ball is in the <b>electric field</b> of the sphere, so it <b>experiences a force</b> (a non-contact force).</li><li>Both are positively charged and <b>like charges repel</b>, so the force on the ball is <b>away from the sphere</b> and the ball <b>accelerates away</b> from the sphere.</li><li>As the ball gets further away the field is weaker, so the force on it (and its acceleration) <b>decreases</b>.</li></ul>",
+       "lines": 4
+      },
+      {
+       "id": "aq-el-sphere-field-q6",
+       "type": "written",
+       "text": "A student stands on an insulating mat and touches the negatively charged dome of a static electricity generator. Explain why the student's hair stands on end. (3)",
+       "model": "<ul><li><b>Electrons are transferred</b> from the dome to the student.</li><li>So the student's hair becomes <b>negatively charged</b>: every hair has the same charge.</li><li><b>Like charges repel</b>, so a force is exerted on each hair away from the other hairs (and from the head), so the hairs accelerate away from each other and stand on end.</li></ul><p>An AQA mark scheme did not accept an answer in which the student became positively charged.</p>",
+       "lines": 4
+      },
+      {
+       "id": "aq-el-sphere-field-q7",
+       "type": "choice",
+       "text": "A spark jumps between a charged dome and an earthed metal ball. The air between them is changed so that it has a lower electrical resistance. The potential difference is the same. The greatest distance the spark can jump…",
+       "options": [
+        "increases",
+        "decreases",
+        "stays the same",
+        "falls to zero"
+       ],
+       "correct": 0,
+       "explain": "Air with a lower electrical resistance becomes conducting more easily, so the same potential difference can drive a spark across a wider gap."
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "Draw the electric field pattern for an isolated positively or negatively charged sphere",
+    "State what an electric field is, in the words AQA uses",
+    "Describe how the field strength, and the force on a second charged object, change with distance",
+    "Use the field to explain why a charged object moves without being touched"
+   ],
+   "blurb": "The one field pattern AQA asks you to draw: straight lines out from a positively charged sphere, or in to a negatively charged one. The spreading of the lines is what tells you the field gets weaker with distance, and so does the force on a second charged object.",
+   "tags": [
+    "P"
+   ],
+   "subtopic": [
+    "s5"
+   ]
+  },
+  {
    "from": "static-electricity",
    "id": "keywords-static",
    "spec": "4.2.5",
@@ -1605,6 +2032,417 @@
    "omitFacts": [
     "bonding (bonding line)",
     "uniform field"
+   ]
+  },
+  {
+   "id": "aq-el-rp3",
+   "band": "tricky",
+   "title": "Required practical 3: what changes the resistance of a circuit",
+   "spec": "4.2.1.3 · RP 3",
+   "equations": [
+    "R = \\dfrac{V}{I}",
+    "R_{total} = R_1 + R_2 \\ \\text{(series)}"
+   ],
+   "parts": [
+    {
+     "kind": "explain",
+     "title": "Part one: the length of a wire",
+     "html": "<figure class='diagram'><svg viewBox='0 0 640 250' role='img'><rect x='110' y='158' width='440' height='14' style='fill:none;stroke:var(--ink-2);stroke-width:1.2'/><line x1='120.0' y1='158.0' x2='120.0' y2='165.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='162.0' y1='158.0' x2='162.0' y2='165.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='204.0' y1='158.0' x2='204.0' y2='165.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='246.0' y1='158.0' x2='246.0' y2='165.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='288.0' y1='158.0' x2='288.0' y2='165.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='330.0' y1='158.0' x2='330.0' y2='165.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='372.0' y1='158.0' x2='372.0' y2='165.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='414.0' y1='158.0' x2='414.0' y2='165.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='456.0' y1='158.0' x2='456.0' y2='165.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='498.0' y1='158.0' x2='498.0' y2='165.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='540.0' y1='158.0' x2='540.0' y2='165.0' style='stroke:var(--ink-2);stroke-width:1.2'/><text x='120.0' y='186.0' text-anchor='middle' style='fill:var(--ink-2);font-size:10px;font-weight:normal;'>0</text><text x='540.0' y='186.0' text-anchor='middle' style='fill:var(--ink-2);font-size:10px;font-weight:normal;'>100 cm</text><line x1='110.0' y1='150.0' x2='550.0' y2='150.0' style='stroke:var(--accent);stroke-width:3'/><line x1='120.0' y1='150.0' x2='120.0' y2='100.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='120.0' y1='100.0' x2='60.0' y2='100.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='60.0' y1='100.0' x2='60.0' y2='40.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='60.0' y1='40.0' x2='150.0' y2='40.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='150.0' y1='40.0' x2='161.0' y2='40.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='187.0' y1='40.0' x2='198.0' y2='40.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='161.0' y1='26.0' x2='161.0' y2='54.0' style='stroke:var(--ink);stroke-width:1.6'/><line x1='169.0' y1='33.0' x2='169.0' y2='47.0' style='stroke:var(--ink);stroke-width:4'/><line x1='169.0' y1='40.0' x2='179.0' y2='40.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='179.0' y1='26.0' x2='179.0' y2='54.0' style='stroke:var(--ink);stroke-width:1.6'/><line x1='187.0' y1='33.0' x2='187.0' y2='47.0' style='stroke:var(--ink);stroke-width:4'/><line x1='198.0' y1='40.0' x2='276.0' y2='40.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='276.0' y1='40.0' x2='288.0' y2='40.0' style='stroke:var(--ink);stroke-width:1.8'/><circle cx='300.0' cy='40.0' r='12' style='fill:var(--bg);stroke:var(--ink);stroke-width:1.8'/><text x='300.0' y='45.0' text-anchor='middle' style='fill:var(--ink);font-size:13px;font-weight:600;'>A</text><line x1='312.0' y1='40.0' x2='324.0' y2='40.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='324.0' y1='40.0' x2='372.0' y2='40.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='372.0' y1='40.0' x2='372.0' y2='150.0' style='stroke:var(--ink);stroke-width:1.8'/><circle cx='120.0' cy='150.0' r='3.5' style='fill:var(--ink);stroke:var(--ink);stroke-width:1.8'/><circle cx='372.0' cy='150.0' r='3.5' style='fill:var(--ink);stroke:var(--ink);stroke-width:1.8'/><line x1='120.0' y1='150.0' x2='120.0' y2='228.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='120.0' y1='228.0' x2='222.0' y2='228.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='222.0' y1='228.0' x2='234.0' y2='228.0' style='stroke:var(--ink);stroke-width:1.8'/><circle cx='246.0' cy='228.0' r='12' style='fill:var(--bg);stroke:var(--ink);stroke-width:1.8'/><text x='246.0' y='233.0' text-anchor='middle' style='fill:var(--ink);font-size:13px;font-weight:600;'>V</text><line x1='258.0' y1='228.0' x2='270.0' y2='228.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='270.0' y1='228.0' x2='372.0' y2='228.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='372.0' y1='228.0' x2='372.0' y2='150.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='124.0' y1='134.0' x2='368.0' y2='134.0' style='stroke:var(--ink-2);stroke-width:1.2;stroke-dasharray:5 4'/><text x='246.0' y='128.0' text-anchor='middle' style='fill:var(--ink-2);font-size:11px;font-weight:normal;'>length under test</text><text x='380.0' y='100.0' text-anchor='start' style='fill:var(--ink);font-size:11px;font-weight:normal;'>crocodile clip, moved along</text><text x='380.0' y='116.0' text-anchor='start' style='fill:var(--ink);font-size:11px;font-weight:normal;'>the wire to change the length</text><text x='470.0' y='140.0' text-anchor='middle' style='fill:var(--ink-2);font-size:11px;font-weight:normal;'>test wire</text></svg><figcaption>The wire is taped to a metre rule. One clip stays at 0 cm; the other is moved along.</figcaption></figure><ol><li><b>Circuit:</b> a cell or low-voltage supply, an <b>ammeter in series</b> with the wire, a <b>voltmeter in parallel</b> with the length under test.</li><li><b>Change</b> the length: move the crocodile clip. Use lengths from 10 cm to 100 cm in steps of 10 cm, read from the rule.</li><li><b>Measure</b> the current and the potential difference at each length, and calculate $R = \\dfrac{V}{I}$.</li><li><b>Constant temperature:</b> a current heats the wire, and a hotter wire has a higher resistance. Keep the current small and <b>switch off between readings</b>.</li><li><b>Repeat</b> each length, leave out any anomalous result, and calculate a <b>mean</b>.</li><li><b>Plot</b> resistance (y) against length (x).</li></ol><p>The result is a <b>straight line through the origin</b>: the resistance of the wire is <b>directly proportional</b> to its length. Double the length and the resistance doubles. Control variables: the same wire (same material, same thickness) and the same temperature.</p><p>If the line misses the origin by a little, look at the clips. A clip that does not sit exactly at 0 cm adds the same extra length to every reading, which is a <b>zero error</b>, and the contact between a clip and the wire has some resistance of its own.</p>",
+     "graph": {
+      "x": {
+       "label": "length of wire in cm",
+       "min": 0,
+       "max": 100,
+       "step": 20
+      },
+      "y": {
+       "label": "resistance in Ω",
+       "min": 0,
+       "max": 6,
+       "step": 1
+      },
+      "series": [
+       {
+        "kind": "line",
+        "points": [
+         [
+          0,
+          0
+         ],
+         [
+          100,
+          6.0
+         ]
+        ]
+       },
+       {
+        "kind": "data",
+        "points": [
+         [
+          20,
+          1.2
+         ],
+         [
+          40,
+          2.4
+         ],
+         [
+          60,
+          3.6
+         ],
+         [
+          80,
+          4.8
+         ],
+         [
+          100,
+          6.0
+         ]
+        ]
+       }
+      ],
+      "alt": "Resistance against length for a wire: a straight line through the origin."
+     }
+    },
+    {
+     "kind": "explain",
+     "title": "Part two: resistors in series and in parallel",
+     "html": "<figure class='diagram'><svg viewBox='0 0 640 255' role='img'><line x1='110.0' y1='40.0' x2='186.0' y2='40.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='186.0' y1='40.0' x2='194.0' y2='40.0' style='stroke:var(--ink);stroke-width:1.8'/><rect x='194.0' y='33.0' width='32.0' height='14.0' style='fill:var(--bg);stroke:var(--ink);stroke-width:1.8'/><line x1='226.0' y1='40.0' x2='234.0' y2='40.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='234.0' y1='40.0' x2='310.0' y2='40.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='110.0' y1='90.0' x2='186.0' y2='90.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='186.0' y1='90.0' x2='194.0' y2='90.0' style='stroke:var(--ink);stroke-width:1.8'/><rect x='194.0' y='83.0' width='32.0' height='14.0' style='fill:var(--bg);stroke:var(--ink);stroke-width:1.8'/><line x1='226.0' y1='90.0' x2='234.0' y2='90.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='234.0' y1='90.0' x2='310.0' y2='90.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='110.0' y1='140.0' x2='186.0' y2='140.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='186.0' y1='140.0' x2='194.0' y2='140.0' style='stroke:var(--ink);stroke-width:1.8'/><rect x='194.0' y='133.0' width='32.0' height='14.0' style='fill:var(--bg);stroke:var(--ink);stroke-width:1.8'/><line x1='226.0' y1='140.0' x2='234.0' y2='140.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='234.0' y1='140.0' x2='310.0' y2='140.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='110.0' y1='40.0' x2='110.0' y2='205.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='310.0' y1='40.0' x2='310.0' y2='205.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='110.0' y1='205.0' x2='195.0' y2='205.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='225.0' y1='205.0' x2='310.0' y2='205.0' style='stroke:var(--ink);stroke-width:1.8'/><circle cx='210.0' cy='205.0' r='15' style='fill:var(--bg);stroke:var(--ink);stroke-width:1.8'/><text x='210.0' y='210.0' text-anchor='middle' style='fill:var(--ink);font-size:14px;font-weight:600;'>Ω</text><circle cx='110.0' cy='90.0' r='2.8' style='fill:var(--ink);stroke:var(--ink);stroke-width:1.8'/><circle cx='110.0' cy='140.0' r='2.8' style='fill:var(--ink);stroke:var(--ink);stroke-width:1.8'/><circle cx='310.0' cy='90.0' r='2.8' style='fill:var(--ink);stroke:var(--ink);stroke-width:1.8'/><circle cx='310.0' cy='140.0' r='2.8' style='fill:var(--ink);stroke:var(--ink);stroke-width:1.8'/><text x='210.0' y='242.0' text-anchor='middle' style='fill:var(--ink-2);font-size:11px;font-weight:normal;'>ohmmeter</text><text x='350.0' y='70.0' text-anchor='start' style='fill:var(--ink);font-size:11px;font-weight:normal;'>No cell or power supply:</text><text x='350.0' y='86.0' text-anchor='start' style='fill:var(--ink);font-size:11px;font-weight:normal;'>the ohmmeter is connected</text><text x='350.0' y='102.0' text-anchor='start' style='fill:var(--ink);font-size:11px;font-weight:normal;'>straight across the combination</text><text x='350.0' y='118.0' text-anchor='start' style='fill:var(--ink);font-size:11px;font-weight:normal;'>and reads its total resistance.</text></svg><figcaption>Three identical resistors in parallel with an ohmmeter across them.</figcaption></figure><p>There are two ways to measure the total resistance of a combination.</p><ul><li><b>With an ammeter and a voltmeter:</b> connect the combination to a cell, with the ammeter in series with the whole combination and the voltmeter across the whole combination. Then $R_{total} = \\dfrac{V}{I}$.</li><li><b>With an ohmmeter:</b> connect it straight across the combination, with no cell in the circuit, and read the total resistance.</li></ul><table class='tbl'><tr><th>Combination</th><th>What you find</th></tr><tr><td>resistors in <b>series</b></td><td>the total resistance is the <b>sum</b>: $R_{total} = R_1 + R_2$. Each resistor added increases the total.</td></tr><tr><td>resistors in <b>parallel</b></td><td>the total resistance is <b>less than the smallest</b> resistor. Each resistor added decreases the total.</td></tr><tr><td>$n$ <b>identical</b> resistors in parallel</td><td>the total resistance is inversely proportional to $n$: two give half the resistance of one, three give a third.</td></tr></table><p>You are not asked to calculate the total resistance of resistors in parallel, only to say that it goes down and why. The rules themselves are in <a href='#aqa-electricity/circuits-nn'>Series and parallel circuits: the rules</a>.</p>",
+     "graph": {
+      "x": {
+       "label": "number of resistors in parallel",
+       "min": 0,
+       "max": 6,
+       "step": 1
+      },
+      "y": {
+       "label": "mean total resistance in Ω",
+       "min": 0,
+       "max": 90,
+       "step": 15
+      },
+      "series": [
+       {
+        "kind": "curve",
+        "points": [
+         [
+          1.0,
+          90.0
+         ],
+         [
+          1.5,
+          60.0
+         ],
+         [
+          2.0,
+          45.0
+         ],
+         [
+          2.5,
+          36.0
+         ],
+         [
+          3.0,
+          30.0
+         ],
+         [
+          3.5,
+          25.71
+         ],
+         [
+          4.0,
+          22.5
+         ],
+         [
+          4.5,
+          20.0
+         ],
+         [
+          5.0,
+          18.0
+         ],
+         [
+          5.5,
+          16.36
+         ],
+         [
+          6.0,
+          15.0
+         ]
+        ]
+       },
+       {
+        "kind": "data",
+        "points": [
+         [
+          1,
+          90.0
+         ],
+         [
+          2,
+          45.0
+         ],
+         [
+          3,
+          30.0
+         ],
+         [
+          4,
+          22.5
+         ],
+         [
+          5,
+          18.0
+         ],
+         [
+          6,
+          15.0
+         ]
+        ]
+       }
+      ],
+      "alt": "Mean total resistance against number of identical resistors in parallel: a curve that falls, steeply at first."
+     }
+    },
+    {
+     "kind": "explain",
+     "title": "Handling the results",
+     "html": "<table class='tbl'><tr><th>Asked for</th><th>What to do</th></tr><tr><td>a <b>missing reading</b>, given the mean</td><td>mean $\\times$ number of readings = the sum of the readings. Subtract the readings you have.</td></tr><tr><td>whether an extra reading improves the <b>precision</b></td><td>Precise results <b>show little variation</b>: they are close to each other and to the mean. Compare the new reading with the mean. A reading further from the mean than the others increases the range, so the results are less precise.</td></tr><tr><td>show that two quantities are <b>inversely proportional</b></td><td>Multiply them together for <b>three pairs</b> of values from the graph. If the product is the same each time, say so: the product is constant, so they are inversely proportional.</td></tr><tr><td>show that two quantities are <b>directly proportional</b></td><td>A straight line <b>through the origin</b>, or the same ratio $y \\div x$ for three pairs of values.</td></tr></table><p>An AQA mark scheme for a question on this practical gave one mark for \"precise results show little variation\" and one for saying that the fourth result was further away from the mean than the other values. It allowed \"the range of values has increased\" and it ignored \"the 4th result was an anomaly\".</p><p>The same scheme gave three marks for the inverse proportion: one for two pairs of values with the same product, one for a third pair, and one for the statement that the product is constant. Two statements such as \"when the number of resistors doubles, the resistance halves\" could earn two of the three marks; the numbers from the graph were needed for the third.</p>"
+    },
+    {
+     "kind": "worked",
+     "title": "Showing an inverse proportion",
+     "question": "A student connects identical resistors in parallel and measures the mean total resistance: 2 resistors give 30 Ω, 3 give 20 Ω and 5 give 12 Ω. The student concludes that the number of resistors is inversely proportional to the mean total resistance. Explain why the student is correct. (3 marks)",
+     "steps": [
+      "For an inverse proportion the <b>product</b> of the two quantities is constant. Test it with the data.",
+      "First two pairs: $2 \\times 30 = 60$ and $3 \\times 20 = 60$.",
+      "A third pair: $5 \\times 12 = 60$.",
+      "Conclusion: number of resistors $\\times$ mean total resistance is the same (60 Ω) for all three pairs, so the product is constant and the student is correct."
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Required practical 3",
+     "questions": [
+      {
+       "id": "aq-el-rp3-q1",
+       "type": "written",
+       "text": "Describe a method to investigate how the resistance of a wire depends on its length. You should include the circuit you would use. (6)",
+       "model": "<p>AQA marks a six-mark method in levels: the method has to work and be in a sensible order. A full answer has these points.</p><ul><li><b>Circuit:</b> the wire in series with a cell (or low-voltage supply) and an <b>ammeter</b>; a <b>voltmeter in parallel</b> with the length of wire being tested.</li><li><b>Change the length</b> with a crocodile clip moved along the wire; measure the length between the clips with a metre rule.</li><li>Use a <b>range</b> of lengths, such as 10 cm to 100 cm in steps of 10 cm.</li><li>At each length <b>measure the current and the potential difference</b> and calculate $R = \\dfrac{V}{I}$.</li><li>Keep the <b>temperature constant</b>: a small current, and switch off between readings.</li><li><b>Repeat</b>, discard anomalies and calculate a <b>mean</b> resistance for each length; plot resistance against length.</li></ul>",
+       "lines": 8
+      },
+      {
+       "id": "aq-el-rp3-q2",
+       "type": "choice",
+       "text": "In the wire investigation the circuit is switched off between readings. What is this for?",
+       "options": [
+        "To keep the temperature of the wire constant",
+        "To make the wire longer",
+        "To stop the voltmeter reading zero",
+        "To increase the current in the wire"
+       ],
+       "correct": 0,
+       "explain": "A current heats the wire and a hotter wire has a higher resistance. Switching off between readings lets the wire stay at the same temperature, so only the length changes."
+      },
+      {
+       "id": "aq-el-rp3-q3",
+       "type": "group",
+       "text": "A student tests a different wire. With the clips 50 cm apart the voltmeter reads 1.5 V and the ammeter reads 0.60 A.",
+       "parts": [
+        {
+         "id": "aq-el-rp3-q3a",
+         "type": "numeric",
+         "text": "Calculate the resistance of the 50 cm length.",
+         "answer": {
+          "value": 2.5,
+          "unit": "Ω"
+         },
+         "hint": "$R = \\dfrac{V}{I}$",
+         "walkthrough": [
+          "$R = \\dfrac{V}{I} = \\dfrac{1.5}{0.60} = 2.5$ Ω."
+         ],
+         "label": "a"
+        },
+        {
+         "id": "aq-el-rp3-q3b",
+         "type": "numeric",
+         "text": "The resistance is directly proportional to the length. Calculate the resistance of 80 cm of the same wire.",
+         "answer": {
+          "value": 4,
+          "unit": "Ω"
+         },
+         "hint": "Compare the two lengths.",
+         "walkthrough": [
+          "$\\dfrac{80}{50} = 1.6$, so the resistance is 1.6 times as big.",
+          "$R = 1.6 \\times 2.5 = 4.0$ Ω."
+         ],
+         "label": "b"
+        }
+       ]
+      },
+      {
+       "id": "aq-el-rp3-q4",
+       "type": "numeric",
+       "text": "A student measures the total resistance of four resistors in parallel three times. The first two readings are 22.6 Ω and 22.1 Ω. The mean of the three readings is 22.4 Ω. Calculate the third reading.",
+       "answer": {
+        "value": 22.5,
+        "unit": "Ω"
+       },
+       "hint": "Mean $\\times$ 3 = the sum of the three readings.",
+       "walkthrough": [
+        "Sum of the three readings $= 3 \\times 22.4 = 67.2$ Ω.",
+        "Third reading $= 67.2 - 22.6 - 22.1 = 22.5$ Ω."
+       ]
+      },
+      {
+       "id": "aq-el-rp3-q5",
+       "type": "written",
+       "text": "A student measures a total resistance three times. The readings are 22.6 Ω, 22.1 Ω and 22.5 Ω, with a mean of 22.4 Ω. The student takes a fourth reading to improve the precision of the results. The fourth reading is 23.1 Ω. Explain why this does not improve the precision. (2)",
+       "model": "<ul><li>Precise results <b>show little variation</b> (they are close together).</li><li>The fourth reading is <b>further from the mean</b> (22.4 Ω) than the other three, so the range of the readings has increased.</li></ul>",
+       "lines": 3
+      },
+      {
+       "id": "aq-el-rp3-q6",
+       "type": "written",
+       "text": "The graph shows the mean total resistance of identical resistors connected in parallel. Use three pairs of values from the graph to show that the number of resistors is inversely proportional to the mean total resistance. (3)",
+       "model": "<ul><li>Two pairs with the same product, for example $2 \\times 45 = 90$ and $3 \\times 30 = 90$.</li><li>A third pair: $6 \\times 15 = 90$.</li><li>Number of resistors $\\times$ resistance is <b>constant</b> (90 Ω), so the two are inversely proportional.</li></ul>",
+       "lines": 4,
+       "graph": {
+        "x": {
+         "label": "number of resistors in parallel",
+         "min": 0,
+         "max": 6,
+         "step": 1
+        },
+        "y": {
+         "label": "mean total resistance in Ω",
+         "min": 0,
+         "max": 90,
+         "step": 15
+        },
+        "series": [
+         {
+          "kind": "curve",
+          "points": [
+           [
+            1.0,
+            90.0
+           ],
+           [
+            1.5,
+            60.0
+           ],
+           [
+            2.0,
+            45.0
+           ],
+           [
+            2.5,
+            36.0
+           ],
+           [
+            3.0,
+            30.0
+           ],
+           [
+            3.5,
+            25.71
+           ],
+           [
+            4.0,
+            22.5
+           ],
+           [
+            4.5,
+            20.0
+           ],
+           [
+            5.0,
+            18.0
+           ],
+           [
+            5.5,
+            16.36
+           ],
+           [
+            6.0,
+            15.0
+           ]
+          ]
+         },
+         {
+          "kind": "data",
+          "points": [
+           [
+            1,
+            90.0
+           ],
+           [
+            2,
+            45.0
+           ],
+           [
+            3,
+            30.0
+           ],
+           [
+            4,
+            22.5
+           ],
+           [
+            5,
+            18.0
+           ],
+           [
+            6,
+            15.0
+           ]
+          ]
+         }
+        ],
+        "alt": "Mean total resistance against number of identical resistors in parallel: a curve that falls, steeply at first."
+       }
+      },
+      {
+       "id": "aq-el-rp3-q7",
+       "type": "numeric",
+       "text": "A 15 Ω resistor and a 33 Ω resistor are connected in series. An ohmmeter is connected across the pair. What should it read?",
+       "answer": {
+        "value": 48,
+        "unit": "Ω"
+       },
+       "hint": "In series the total resistance is the sum.",
+       "walkthrough": [
+        "$R_{total} = R_1 + R_2 = 15 + 33 = 48$ Ω."
+       ]
+      },
+      {
+       "id": "aq-el-rp3-q8",
+       "type": "choice",
+       "text": "An ohmmeter reads 40 Ω across one resistor. A second resistor is then connected in parallel with the first. The reading is now…",
+       "options": [
+        "less than 40 Ω",
+        "exactly 40 Ω",
+        "more than 40 Ω",
+        "zero"
+       ],
+       "correct": 0,
+       "explain": "A resistor added in parallel gives the charge another path, so the total current is greater for the same potential difference and the total resistance is lower. The total is always less than the smallest resistor."
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "Describe how to find out how the resistance of a wire depends on its length, with the circuit",
+    "Explain how the wire is kept at a constant temperature, and why",
+    "Describe how to measure the total resistance of resistors in series and in parallel, with meters or with an ohmmeter",
+    "Find a missing reading from a mean, and say whether a new reading improves the precision",
+    "Use three pairs of values to show that two quantities are inversely proportional"
+   ],
+   "blurb": "Two investigations under one heading: how the resistance of a wire depends on its length, and how the total resistance changes when resistors are joined in series and in parallel. The questions are mostly about handling the results: a mean, precision, and showing a proportion with numbers.",
+   "subtopic": [
+    "s1",
+    "s2"
    ]
   },
   {
@@ -1708,6 +2546,522 @@
      "<p><b>Exploring the variation</b> (10.21): to",
      "<p><b>Exploring the variation</b>: to"
     ]
+   ]
+  },
+  {
+   "id": "aq-el-sensor-calcs",
+   "band": "tricky",
+   "title": "Sensor circuits with numbers, and answers in the units asked for",
+   "spec": "4.2.1.4, 4.2.2, 4.2.4",
+   "equations": [
+    "R_{total} = R_1 + R_2",
+    "V = IR",
+    "P = VI",
+    "P = I^2R",
+    "Q = It",
+    "E = QV"
+   ],
+   "parts": [
+    {
+     "kind": "explain",
+     "title": "Graph first, then two equations",
+     "html": "<p>When a question says <b>determine</b>, expect to take a value from a graph and then calculate with it. For a sensor in series with a fixed resistor:</p><ol><li><b>Read</b> the resistance of the thermistor (or LDR) from the graph at the temperature (or light intensity) given. Draw the lines on the graph.</li><li><b>Add</b> the two resistances: $R_{total} = R_1 + R_2$.</li><li><b>Current:</b> use $V = IR$ with the potential difference of the <b>supply</b> and the <b>total</b> resistance.</li><li><b>Potential difference across one component:</b> use $V = IR$ again with that current and the resistance of <b>that component</b>.</li></ol><p><b>The ratio route.</b> Components in series share the potential difference of the supply in proportion to their resistances. A component with a quarter of the total resistance has a quarter of the supply's potential difference. Both routes give the same answer, and an AQA mark scheme for a five-mark question of this kind set out both.</p><p>A value read from a graph is marked with a tolerance. The same scheme allowed a small range for the thermistor's resistance and for the final answer, and a student who misread the graph could still score the later marks for correct working.</p>",
+     "graph": {
+      "x": {
+       "label": "temperature in °C",
+       "min": 0,
+       "max": 80,
+       "step": 20
+      },
+      "y": {
+       "label": "resistance in Ω",
+       "min": 0,
+       "max": 500,
+       "step": 100
+      },
+      "series": [
+       {
+        "kind": "curve",
+        "points": [
+         [
+          0,
+          500
+         ],
+         [
+          10,
+          310
+         ],
+         [
+          20,
+          200
+         ],
+         [
+          30,
+          140
+         ],
+         [
+          40,
+          100
+         ],
+         [
+          50,
+          76
+         ],
+         [
+          60,
+          60
+         ],
+         [
+          70,
+          48
+         ],
+         [
+          80,
+          40
+         ]
+        ]
+       }
+      ],
+      "alt": "Resistance of a thermistor against temperature: 500 ohms at 0 degrees, falling to 40 ohms at 80 degrees.",
+      "marks": [
+       {
+        "x": 20,
+        "y": 200,
+        "label": "20 °C, 200 Ω",
+        "drop": true
+       }
+      ]
+     }
+    },
+    {
+     "kind": "worked",
+     "title": "A thermistor in series",
+     "question": "The thermistor whose graph is shown above is connected in series with a 600 Ω resistor and a 12 V battery. Determine the potential difference across the thermistor when its temperature is 20 °C. (5 marks)",
+     "steps": [
+      "From the graph, at 20 °C the resistance of the thermistor is 200 Ω.",
+      "$R_{total} = 600 + 200 = 800$ Ω.",
+      "Current: $12 = I \\times 800$, so $I = \\dfrac{12}{800} = 0.015$ A.",
+      "Across the thermistor: $V = IR = 0.015 \\times 200$.",
+      "$V = 3.0$ V.",
+      "<b>Check by ratio:</b> the thermistor has $\\dfrac{200}{800} = \\dfrac{1}{4}$ of the total resistance, so it has $\\dfrac{1}{4} \\times 12 = 3.0$ V."
+     ]
+    },
+    {
+     "kind": "explain",
+     "title": "Showing an inverse proportion from a graph",
+     "html": "<p>The graph shows the current in a circuit as the resistance of a variable resistor is changed. To show that the current is <b>inversely proportional</b> to the resistance, multiply the two for three points on the curve:</p><p>$12 \\times 0.30 = 3.6$, $\\quad 18 \\times 0.20 = 3.6$, $\\quad 36 \\times 0.10 = 3.6$.</p><p>The product of current and resistance is the same each time, so it is a constant and the current is inversely proportional to the resistance. Here the constant is the potential difference across the variable resistor, 3.6 V, because $V = IR$.</p><p>An AQA mark scheme gave one mark for \"the product of current and resistance = a constant\" and one for calculating the constant using three or more pairs of values. A statement that doubling one quantity halves the other was allowed one mark only if no other mark had been scored.</p>",
+     "graph": {
+      "x": {
+       "label": "resistance in Ω",
+       "min": 0,
+       "max": 60,
+       "step": 12
+      },
+      "y": {
+       "label": "current in A",
+       "min": 0,
+       "max": 0.4,
+       "step": 0.1
+      },
+      "series": [
+       {
+        "kind": "curve",
+        "points": [
+         [
+          9.0,
+          0.4
+         ],
+         [
+          13.25,
+          0.2717
+         ],
+         [
+          17.5,
+          0.2057
+         ],
+         [
+          21.75,
+          0.1655
+         ],
+         [
+          26.0,
+          0.1385
+         ],
+         [
+          30.25,
+          0.119
+         ],
+         [
+          34.5,
+          0.1043
+         ],
+         [
+          38.75,
+          0.0929
+         ],
+         [
+          43.0,
+          0.0837
+         ],
+         [
+          47.25,
+          0.0762
+         ],
+         [
+          51.5,
+          0.0699
+         ],
+         [
+          55.75,
+          0.0646
+         ],
+         [
+          60.0,
+          0.06
+         ]
+        ]
+       },
+       {
+        "kind": "data",
+        "points": [
+         [
+          12,
+          0.3
+         ],
+         [
+          18,
+          0.2
+         ],
+         [
+          36,
+          0.1
+         ],
+         [
+          60,
+          0.06
+         ]
+        ]
+       }
+      ],
+      "alt": "Current against resistance of a variable resistor: a falling curve through 0.30 amps at 12 ohms and 0.10 amps at 36 ohms."
+     }
+    },
+    {
+     "kind": "explain",
+     "title": "Prefixes, standard form and significant figures",
+     "html": "<table class='tbl'><tr><th>Given</th><th>Means</th><th>Example</th></tr><tr><td>mW, mA, ms</td><td>milli, $\\times 10^{-3}$</td><td>$450\\ \\text{mW} = 0.45$ W; $300\\ \\text{ms} = 0.300$ s</td></tr><tr><td>μC</td><td>micro, $\\times 10^{-6}$</td><td>$3.0\\ \\mu\\text{C} = 3.0 \\times 10^{-6}$ C</td></tr><tr><td>kV, kΩ, kW, kJ</td><td>kilo, $\\times 10^{3}$</td><td>$2.5\\ \\text{kV} = 2500$ V</td></tr><tr><td>MJ, MW</td><td>mega, $\\times 10^{6}$</td><td>$1.8\\ \\text{MJ} = 1\\,800\\,000$ J</td></tr></table><p><b>Convert first</b>, on a line of its own, then substitute. In AQA mark schemes for four-mark calculations the conversion was the first mark, and the marks for substitution, rearrangement and the answer could still be given to a student who had not converted. So a forgotten prefix costs a mark, and the rest of the working still counts if it is written down.</p><p><b>Standard form.</b> A very small or very large answer is written as a number between 1 and 10 multiplied by a power of ten: $0.0000020\\ \\text{C} = 2.0 \\times 10^{-6}$ C. On a calculator, enter $3.0 \\times 10^{-6}$ with the $\\times 10^x$ key and put the number in brackets when you divide by it.</p><p><b>Significant figures.</b> When the question says \"give your answer to 2 significant figures\", the rounding is a mark of its own. Write the unrounded value from your calculator first, then the rounded one: $1.2857 \\times 10^{-3}$ A, then $1.3 \\times 10^{-3}$ A.</p>"
+    },
+    {
+     "kind": "worked",
+     "title": "A power in milliwatts",
+     "question": "The power dissipated in a metal contact is 450 mW when the current in it is 1.5 A. Calculate the resistance of the contact. (4 marks)",
+     "steps": [
+      "Convert: $450\\ \\text{mW} = 0.45$ W.",
+      "Choose the equation with power, current and resistance, $P = I^2R$, and substitute: $0.45 = 1.5^2 \\times R$.",
+      "Rearrange: $R = \\dfrac{0.45}{1.5^2}$.",
+      "$R = 0.20$ Ω."
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Sensor circuits and units",
+     "questions": [
+      {
+       "id": "aq-el-sensor-calcs-q1",
+       "type": "group",
+       "text": "The thermistor whose graph is shown is connected in series with a 500 Ω resistor and a 9.0 V battery. The temperature of the thermistor is 40 °C.",
+       "parts": [
+        {
+         "id": "aq-el-sensor-calcs-q1a",
+         "type": "numeric",
+         "text": "Determine the resistance of the thermistor at 40 °C.",
+         "answer": {
+          "value": 100,
+          "unit": "Ω",
+          "tolerance": 0.1
+         },
+         "hint": "Go up from 40 °C to the curve and across to the resistance axis.",
+         "walkthrough": [
+          "From the graph, at 40 °C the resistance is 100 Ω."
+         ],
+         "label": "a"
+        },
+        {
+         "id": "aq-el-sensor-calcs-q1b",
+         "type": "numeric",
+         "text": "Calculate the current in the circuit. Give your answer in mA.",
+         "answer": {
+          "value": 15,
+          "unit": "mA",
+          "tolerance": 0.03
+         },
+         "hint": "Add the resistances, then use $V = IR$ with the 9.0 V of the battery.",
+         "walkthrough": [
+          "$R_{total} = 500 + 100 = 600$ Ω.",
+          "$I = \\dfrac{V}{R_{total}} = \\dfrac{9.0}{600} = 0.015$ A.",
+          "$0.015\\ \\text{A} = 15$ mA."
+         ],
+         "label": "b"
+        },
+        {
+         "id": "aq-el-sensor-calcs-q1c",
+         "type": "numeric",
+         "text": "Calculate the potential difference across the thermistor.",
+         "answer": {
+          "value": 1.5,
+          "unit": "V",
+          "tolerance": 0.1
+         },
+         "hint": "$V = IR$ with the current in A and the thermistor's resistance.",
+         "walkthrough": [
+          "$V = IR = 0.015 \\times 100 = 1.5$ V.",
+          "By ratio: $\\dfrac{100}{600} \\times 9.0 = 1.5$ V."
+         ],
+         "label": "c"
+        }
+       ],
+       "graph": {
+        "x": {
+         "label": "temperature in °C",
+         "min": 0,
+         "max": 80,
+         "step": 20
+        },
+        "y": {
+         "label": "resistance in Ω",
+         "min": 0,
+         "max": 500,
+         "step": 100
+        },
+        "series": [
+         {
+          "kind": "curve",
+          "points": [
+           [
+            0,
+            500
+           ],
+           [
+            10,
+            310
+           ],
+           [
+            20,
+            200
+           ],
+           [
+            30,
+            140
+           ],
+           [
+            40,
+            100
+           ],
+           [
+            50,
+            76
+           ],
+           [
+            60,
+            60
+           ],
+           [
+            70,
+            48
+           ],
+           [
+            80,
+            40
+           ]
+          ]
+         }
+        ],
+        "alt": "Resistance of a thermistor against temperature: 500 ohms at 0 degrees, falling to 40 ohms at 80 degrees.",
+        "marks": [
+         {
+          "x": 20,
+          "y": 200,
+          "label": "20 °C, 200 Ω",
+          "drop": true
+         }
+        ]
+       }
+      },
+      {
+       "id": "aq-el-sensor-calcs-q2",
+       "type": "group",
+       "text": "An LDR is connected in series with a 3000 Ω resistor and a 9.0 V battery.",
+       "parts": [
+        {
+         "id": "aq-el-sensor-calcs-q2a",
+         "type": "numeric",
+         "text": "The potential difference across the LDR is 6.0 V. What is the resistance of the LDR?",
+         "answer": {
+          "value": 6000,
+          "unit": "Ω",
+          "tolerance": 0.001
+         },
+         "hint": "Find the potential difference across the fixed resistor, then compare the two.",
+         "walkthrough": [
+          "The fixed resistor has $9.0 - 6.0 = 3.0$ V across it.",
+          "The LDR has twice the potential difference of the resistor, so it has twice the resistance: $2 \\times 3000 = 6000$ Ω."
+         ],
+         "label": "a"
+        },
+        {
+         "id": "aq-el-sensor-calcs-q2b",
+         "type": "written",
+         "text": "Give the reason for your answer to part (a). (1)",
+         "model": "<ul><li>The potential difference is <b>shared in proportion to the resistance</b> (the component with twice the potential difference has twice the resistance). A correct calculation of the current and then the resistance is also a reason.</li></ul>",
+         "lines": 2,
+         "label": "b"
+        },
+        {
+         "id": "aq-el-sensor-calcs-q2c",
+         "type": "choice",
+         "text": "The light intensity decreases. What happens to the potential difference across the LDR and to the current in it?",
+         "options": [
+          "The potential difference increases and the current decreases",
+          "The potential difference increases and the current increases",
+          "The potential difference decreases and the current decreases",
+          "The potential difference decreases and the current increases"
+         ],
+         "correct": 0,
+         "explain": "Less light means a higher LDR resistance. The total resistance is higher, so the current decreases. The LDR now has a bigger share of the total resistance, so it has a bigger share of the 9.0 V.",
+         "label": "c"
+        },
+        {
+         "id": "aq-el-sensor-calcs-q2d",
+         "type": "numeric",
+         "text": "Calculate the current in the LDR when its resistance is 4000 Ω. Give your answer to 2 significant figures.",
+         "answer": {
+          "value": 0.0013,
+          "unit": "A"
+         },
+         "hint": "Use the total resistance. The answer is small: write it in standard form.",
+         "walkthrough": [
+          "$R_{total} = 3000 + 4000 = 7000$ Ω.",
+          "$I = \\dfrac{V}{R_{total}} = \\dfrac{9.0}{7000} = 1.2857 \\times 10^{-3}$ A.",
+          "To 2 significant figures: $I = 1.3 \\times 10^{-3}$ A (0.0013 A)."
+         ],
+         "label": "d"
+        }
+       ]
+      },
+      {
+       "id": "aq-el-sensor-calcs-q3",
+       "type": "written",
+       "text": "A student records the current in a circuit for four settings of a variable resistor: 10 Ω, 0.48 A; 16 Ω, 0.30 A; 24 Ω, 0.20 A; 40 Ω, 0.12 A. Explain how the results show that the current is inversely proportional to the resistance. (2)",
+       "model": "<ul><li>The <b>product</b> of current and resistance is a <b>constant</b>.</li><li>Shown with three or more pairs: $10 \\times 0.48 = 4.8$, $16 \\times 0.30 = 4.8$, $24 \\times 0.20 = 4.8$.</li></ul>",
+       "lines": 3
+      },
+      {
+       "id": "aq-el-sensor-calcs-q4",
+       "type": "numeric",
+       "text": "A battery has a power output of 180 mW when the current in it is 0.060 A. Calculate the potential difference across the battery.",
+       "answer": {
+        "value": 3,
+        "unit": "V"
+       },
+       "hint": "Convert mW to W, then use $P = VI$.",
+       "walkthrough": [
+        "$180\\ \\text{mW} = 0.180$ W.",
+        "$P = VI$, so $0.180 = V \\times 0.060$.",
+        "$V = \\dfrac{0.180}{0.060} = 3.0$ V."
+       ]
+      },
+      {
+       "id": "aq-el-sensor-calcs-q5",
+       "type": "numeric",
+       "text": "A fuse wire melts when there is a charge flow of 1.8 C in 300 ms. Calculate the current in the fuse wire.",
+       "answer": {
+        "value": 6,
+        "unit": "A"
+       },
+       "hint": "Convert ms to s, then use $Q = It$.",
+       "walkthrough": [
+        "$300\\ \\text{ms} = 0.300$ s.",
+        "$Q = It$, so $1.8 = I \\times 0.300$.",
+        "$I = \\dfrac{1.8}{0.300} = 6.0$ A."
+       ]
+      },
+      {
+       "id": "aq-el-sensor-calcs-q6",
+       "type": "numeric",
+       "text": "In an X-ray tube, 0.36 J of energy is transferred when 3.0 μC of charge flows through the tube. Calculate the potential difference across the tube. Give your answer in kV.",
+       "answer": {
+        "value": 120,
+        "unit": "kV",
+        "tolerance": 0.001
+       },
+       "hint": "Convert μC to C, use $E = QV$, then convert V to kV.",
+       "walkthrough": [
+        "$3.0\\ \\mu\\text{C} = 3.0 \\times 10^{-6}$ C.",
+        "$E = QV$, so $0.36 = 3.0 \\times 10^{-6} \\times V$.",
+        "$V = \\dfrac{0.36}{3.0 \\times 10^{-6}} = 120\\,000$ V.",
+        "$120\\,000\\ \\text{V} = 120$ kV."
+       ]
+      },
+      {
+       "id": "aq-el-sensor-calcs-q7",
+       "type": "numeric",
+       "text": "A power station transfers $7.5 \\times 10^{9}$ J of energy at a potential difference of 230 V. Calculate the charge flow. Give your answer to 3 significant figures.",
+       "answer": {
+        "value": 32600000,
+        "unit": "C",
+        "tolerance": 0.001
+       },
+       "hint": "Use $E = QV$. Write the calculator value first, then round it.",
+       "walkthrough": [
+        "$E = QV$, so $7.5 \\times 10^{9} = Q \\times 230$.",
+        "$Q = \\dfrac{7.5 \\times 10^{9}}{230} = 32\\,608\\,696$ C.",
+        "To 3 significant figures: $Q = 3.26 \\times 10^{7}$ C."
+       ]
+      },
+      {
+       "id": "aq-el-sensor-calcs-q8",
+       "type": "numeric",
+       "text": "A heater has a power of 1.2 kW and a resistance of 48 Ω. Calculate the current in the heater.",
+       "answer": {
+        "value": 5,
+        "unit": "A"
+       },
+       "hint": "Convert kW to W and use $P = I^2R$. The last step is a square root.",
+       "walkthrough": [
+        "$1.2\\ \\text{kW} = 1200$ W.",
+        "$P = I^2R$, so $1200 = I^2 \\times 48$.",
+        "$I^2 = \\dfrac{1200}{48} = 25$.",
+        "$I = \\sqrt{25} = 5.0$ A."
+       ]
+      },
+      {
+       "id": "aq-el-sensor-calcs-q9",
+       "type": "choice",
+       "text": "Which is 2.5 μC written in coulombs?",
+       "options": [
+        "$2.5 \\times 10^{-6}$ C",
+        "$2.5 \\times 10^{-3}$ C",
+        "$2.5 \\times 10^{3}$ C",
+        "$2.5 \\times 10^{6}$ C"
+       ],
+       "correct": 0,
+       "explain": "Micro means one millionth, $\\times 10^{-6}$. Milli is $\\times 10^{-3}$."
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "Read the resistance of a thermistor or LDR from a graph and use it in a series circuit",
+    "Find the potential difference across one component, by current or by ratio",
+    "Use three pairs of values from a graph to show that current is inversely proportional to resistance",
+    "Convert mW, ms, μC, kV and kΩ before substituting",
+    "Give an answer in standard form and to the number of significant figures asked for"
+   ],
+   "blurb": "A thermistor or LDR question with numbers has three stages: read the resistance from a graph, find the current in the series circuit, then find the potential difference across one component. The same papers give data in mW, ms, μC and kV and ask for answers in standard form or to a stated number of significant figures.",
+   "subtopic": [
+    "s1",
+    "s2",
+    "s4"
    ]
   },
   {
@@ -2025,6 +3379,153 @@
    "id": "s5",
    "label": "4.2.5",
    "title": "Static electricity (Physics only)"
+  }
+ ],
+ "facts": [
+  {
+   "q": "Required practical 3: how does the resistance of a wire depend on its length?",
+   "a": "It is directly proportional to the length: a straight line through the origin.",
+   "section": "aq-el-rp3"
+  },
+  {
+   "q": "Why is the current kept small and the circuit switched off between readings of a wire's resistance?",
+   "a": "To keep the wire at a constant temperature. A hotter wire has a higher resistance.",
+   "section": "aq-el-rp3"
+  },
+  {
+   "q": "How is an ohmmeter connected?",
+   "a": "Straight across the component or combination, with no cell or power supply in the circuit.",
+   "section": "aq-el-rp3"
+  },
+  {
+   "q": "What happens to the total resistance when another resistor is added in parallel?",
+   "a": "It decreases, and it is always less than the smallest resistor.",
+   "section": "aq-el-rp3"
+  },
+  {
+   "q": "What do precise results look like?",
+   "a": "They show little variation: the repeats are close to each other and to the mean.",
+   "section": "aq-el-rp3"
+  },
+  {
+   "q": "How do you show from data that two quantities are inversely proportional?",
+   "a": "Multiply them for three pairs of values. The product is the same each time (constant).",
+   "section": "aq-el-rp3"
+  },
+  {
+   "q": "Why does an earthed person get a shock from a live wire?",
+   "a": "The wire is at about 230 V and the person is at earth potential (0 V), so there is a large potential difference across the person.",
+   "section": "aq-el-mains-situations"
+  },
+  {
+   "q": "A lamp is switched off at the wall. Is any wire still live?",
+   "a": "Yes. The wire between the supply and the switch is still at about 230 V.",
+   "section": "aq-el-mains-situations"
+  },
+  {
+   "q": "What is a short circuit?",
+   "a": "A connection of almost zero resistance across a component or across the supply. The current takes that path.",
+   "section": "aq-el-mains-situations"
+  },
+  {
+   "q": "A closed switch is connected in parallel with a resistor. What is the current in the resistor?",
+   "a": "(Almost) zero, because the potential difference across the resistor is effectively zero.",
+   "section": "aq-el-mains-situations"
+  },
+  {
+   "q": "What must be done before working on a mains switch or socket?",
+   "a": "Disconnect the circuit from the mains supply. Switching off at the switch is not enough.",
+   "section": "aq-el-mains-situations"
+  },
+  {
+   "q": "How is the fuse symbol drawn?",
+   "a": "A rectangle with the wire drawn straight through it.",
+   "section": "aq-el-fuse-led-diode"
+  },
+  {
+   "q": "How does the LED symbol differ from the diode symbol?",
+   "a": "It has two arrows pointing away from it.",
+   "section": "aq-el-fuse-led-diode"
+  },
+  {
+   "q": "Which way do the arrows point on an LDR symbol?",
+   "a": "Towards the symbol (light arriving). AQA draws the resistor inside a circle.",
+   "section": "aq-el-fuse-led-diode"
+  },
+  {
+   "q": "Which three components are tested in required practical 4?",
+   "a": "A resistor at constant temperature, a filament lamp and a diode.",
+   "section": "aq-el-fuse-led-diode"
+  },
+  {
+   "q": "Why is a resistor put in series with the diode in required practical 4?",
+   "a": "To limit the current so the diode is not damaged.",
+   "section": "aq-el-fuse-led-diode"
+  },
+  {
+   "q": "What is the current in a diode connected in the reverse direction, and why?",
+   "a": "Zero, because the diode has a very high resistance in the reverse direction.",
+   "section": "aq-el-fuse-led-diode"
+  },
+  {
+   "q": "A thermistor is in series with a fixed resistor. How do you find the potential difference across the thermistor?",
+   "a": "Read its resistance from the graph, add the resistances, find the current from the supply's potential difference and the total resistance, then use $V = IR$ for the thermistor.",
+   "section": "aq-el-sensor-calcs"
+  },
+  {
+   "q": "How is the potential difference of the supply shared between two components in series?",
+   "a": "In proportion to their resistances.",
+   "section": "aq-el-sensor-calcs"
+  },
+  {
+   "q": "How do you show from a graph that current is inversely proportional to resistance?",
+   "a": "Current $\\times$ resistance gives the same value for three or more pairs of readings.",
+   "section": "aq-el-sensor-calcs"
+  },
+  {
+   "q": "What does the prefix micro (μ) mean?",
+   "a": "$\\times 10^{-6}$. So 2.0 μC is $2.0 \\times 10^{-6}$ C.",
+   "section": "aq-el-sensor-calcs"
+  },
+  {
+   "q": "How many seconds is 400 ms?",
+   "a": "0.400 s. Milli means $\\times 10^{-3}$.",
+   "section": "aq-el-sensor-calcs"
+  },
+  {
+   "q": "A question says \"give your answer to 2 significant figures\". What do you write?",
+   "a": "The unrounded calculator value first, then the value rounded to 2 significant figures.",
+   "section": "aq-el-sensor-calcs"
+  },
+  {
+   "q": "What does \"determine\" usually mean in a calculation question?",
+   "a": "Take a value from a graph (or other data given), then calculate with it.",
+   "section": "aq-el-sensor-calcs"
+  },
+  {
+   "q": "Describe the field lines of an isolated positively charged sphere.",
+   "a": "Straight lines from the surface, evenly spaced, pointing directly away from the sphere, with arrows away from it.",
+   "section": "aq-el-sphere-field"
+  },
+  {
+   "q": "Which way do the arrows point for a negatively charged sphere?",
+   "a": "Towards the sphere.",
+   "section": "aq-el-sphere-field"
+  },
+  {
+   "q": "What is an electric field (AQA's wording)?",
+   "a": "The region around a charged object where another charged object experiences a force.",
+   "section": "aq-el-sphere-field"
+  },
+  {
+   "q": "How does the electric field strength change with distance from a charged sphere?",
+   "a": "It decreases. The field is strongest close to the sphere.",
+   "section": "aq-el-sphere-field"
+  },
+  {
+   "q": "How does the force between two charged objects change as they get closer?",
+   "a": "It gets stronger.",
+   "section": "aq-el-sphere-field"
   }
  ]
 }

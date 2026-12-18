@@ -14,8 +14,8 @@
   "Do the practice questions <b>before</b> opening the hint or walkthrough. Write every calculation in EWAU layout on paper first, then type the answer to check it.",
   "For \"explain\" and \"state what is meant by\" questions, write your answer in full sentences, then compare it with the model answer word by word.",
   "Fill in the traffic-light self-check at the end of each section. Anything red or amber is what to revise next.",
-  "These sections are shared with the Edexcel course. Where a section says what a mark scheme or an examiners' report said and does not name the exam board, it is an <b>Edexcel</b> one. Where AQA's mark schemes word a mark differently, the section says so and names AQA.",
-  "Some symbols differ from the AQA equation sheet: these pages write distance and extension as $x$ where AQA writes $s$ and $e$."
+  "Most sections are shared with the Edexcel course; some were written for AQA alone, from AQA's own papers. Where a section says what a mark scheme or an examiners' report said and does not name the exam board, it is an <b>Edexcel</b> one. Where AQA's mark schemes word a mark differently, the section says so and names AQA.",
+  "Some symbols differ from the AQA equation sheet: the shared sections write distance and extension as $x$ where AQA writes $s$ and $e$. The sections written for AQA use AQA's symbols, and $g = 9.8$ N/kg."
  ],
  "bands": [
   {
@@ -1743,6 +1743,125 @@
    ]
   },
   {
+   "id": "aq-mag-devices",
+   "band": "tricky",
+   "title": "Reading a diagram of an electromagnetic device: the lock, the relay and the bell",
+   "spec": "4.7.2.1",
+   "equations": [
+    "\\text{current in the coil} \\rightarrow \\text{magnetic field} \\rightarrow \\text{iron part attracted} \\rightarrow \\text{it moves}"
+   ],
+   "parts": [
+    {
+     "kind": "explain",
+     "title": "Four things to find on the diagram",
+     "html": "<table class='tbl'><tr><th>Find</th><th>What it does</th></tr><tr><td>the <b>coil</b> (solenoid) and the circuit it is in</td><td>with a current in it, it has a magnetic field; with an iron core it is an electromagnet (see <a href='#aqa-magnetism/solenoid'>The solenoid</a>)</td></tr><tr><td>the <b>iron part that can move</b> (a bolt, an armature)</td><td>iron is a magnetic material, so the coil's field attracts it; it stops being attracted when the current stops</td></tr><tr><td>the <b>spring</b> (or a springy strip)</td><td>holds the iron part in place with no current, and returns it afterwards</td></tr><tr><td>the <b>job</b> the movement does</td><td>pulls a bolt out of a door frame, pushes two contacts together, makes a hammer hit a gong</td></tr></table><p>The explanation is then the same four steps for every device:</p><ol class='steps'><li>There is a <b>current in the solenoid</b> (the circuit is complete).</li><li>The current <b>creates a magnetic field</b>: the solenoid, and any iron core in it, is magnetised.</li><li>The magnetic field <b>attracts the iron part</b> (a bolt, an armature), so there is a force on the iron part towards the solenoid.</li><li>The iron part <b>moves</b>, and its movement does the job: it frees a door, pushes two contacts together, or swings a hammer.</li></ol><p>AQA set this for a door lock worked by a solenoid, for three marks. The mark scheme gave one mark for a current in the solenoid or circuit, one for the current creating a magnetic field (it allowed \"the solenoid is magnetised\"), and one for the field attracting the bolt. Start with the current. \"The switch is closed\" is in the question, so it is not yet an answer.</p><p><b>Switched off</b>, run the steps backwards: no current, so no magnetic field (iron loses its magnetism quickly), so no force from the solenoid on the iron part, so the spring pushes it back.</p><p>The moving part is <b>iron</b> because iron is a magnetic material that is magnetised easily and loses its magnetism easily. Copper, brass and aluminium are not magnetic, so the coil would not attract them. An iron part is attracted whichever way round the battery is connected: reversing the current swaps the poles of the solenoid, and the iron is attracted to either pole.</p>"
+    },
+    {
+     "kind": "explain",
+     "title": "The three devices",
+     "html": "<figure class='diagram'><svg viewBox='0 0 640 240' role='img'><rect x='520' y='40' width='80' height='70' style='fill:var(--line);opacity:0.25;stroke:var(--ink-2);stroke-width:1.4'/><rect x='520' y='140' width='80' height='70' style='fill:var(--line);opacity:0.25;stroke:var(--ink-2);stroke-width:1.4'/><rect x='560' y='110' width='40' height='30' style='fill:var(--line);opacity:0.25;stroke:var(--ink-2);stroke-width:1.4'/><text x='560.0' y='228.0' text-anchor='middle' style='fill:var(--ink-2);font-size:12px;font-weight:normal;'>door frame</text><line x1='170.0' y1='110.0' x2='300.0' y2='110.0' style='stroke:var(--ink-2);stroke-width:1.4'/><line x1='170.0' y1='140.0' x2='300.0' y2='140.0' style='stroke:var(--ink-2);stroke-width:1.4'/><ellipse cx='190.0' cy='125' rx='7' ry='26' style='fill:none;stroke:var(--ink);stroke-width:2'/><ellipse cx='203.0' cy='125' rx='7' ry='26' style='fill:none;stroke:var(--ink);stroke-width:2'/><ellipse cx='216.0' cy='125' rx='7' ry='26' style='fill:none;stroke:var(--ink);stroke-width:2'/><ellipse cx='229.0' cy='125' rx='7' ry='26' style='fill:none;stroke:var(--ink);stroke-width:2'/><ellipse cx='242.0' cy='125' rx='7' ry='26' style='fill:none;stroke:var(--ink);stroke-width:2'/><ellipse cx='255.0' cy='125' rx='7' ry='26' style='fill:none;stroke:var(--ink);stroke-width:2'/><ellipse cx='268.0' cy='125' rx='7' ry='26' style='fill:none;stroke:var(--ink);stroke-width:2'/><ellipse cx='281.0' cy='125' rx='7' ry='26' style='fill:none;stroke:var(--ink);stroke-width:2'/><text x='235.0' y='172.0' text-anchor='middle' style='fill:var(--ink-2);font-size:12px;font-weight:normal;'>solenoid</text><rect x='272' y='116' width='280' height='18' style='fill:var(--accent);opacity:0.35;stroke:var(--ink-2);stroke-width:1.4'/><text x='470.0' y='104.0' text-anchor='middle' style='fill:var(--ink);font-size:12px;font-weight:normal;'>iron bolt</text><rect x='400' y='104' width='10' height='42' style='fill:var(--line);opacity:0.6;stroke:var(--ink-2);stroke-width:1.4'/><line x1='308.0' y1='100.0' x2='308.0' y2='150.0' style='stroke:var(--ink);stroke-width:3'/><path d='M 310.0 125.0 L 317.5 134.0 L 325.0 116.0 L 332.5 134.0 L 340.0 116.0 L 347.5 134.0 L 355.0 116.0 L 362.5 134.0 L 370.0 116.0 L 377.5 134.0 L 385.0 116.0 L 392.5 134.0 L 400.0 125.0' style='fill:none;stroke:var(--ink);stroke-width:1.8'/><text x='355.0' y='166.0' text-anchor='middle' style='fill:var(--ink-2);font-size:12px;font-weight:normal;'>spring</text><line x1='190.0' y1='151.0' x2='190.0' y2='215.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='190.0' y1='215.0' x2='60.0' y2='215.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='60.0' y1='215.0' x2='60.0' y2='60.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='60.0' y1='60.0' x2='88.0' y2='60.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='88.0' y1='60.0' x2='100.0' y2='60.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='120.0' y1='60.0' x2='132.0' y2='60.0' style='stroke:var(--ink);stroke-width:1.8'/><circle cx='100.0' cy='60.0' r='2.5' style='fill:var(--ink);stroke:var(--ink);stroke-width:1.8'/><circle cx='120.0' cy='60.0' r='2.5' style='fill:var(--ink);stroke:var(--ink);stroke-width:1.8'/><line x1='100.0' y1='60.0' x2='118.0' y2='46.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='132.0' y1='60.0' x2='176.0' y2='60.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='176.0' y1='60.0' x2='187.0' y2='60.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='213.0' y1='60.0' x2='224.0' y2='60.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='187.0' y1='46.0' x2='187.0' y2='74.0' style='stroke:var(--ink);stroke-width:1.6'/><line x1='195.0' y1='53.0' x2='195.0' y2='67.0' style='stroke:var(--ink);stroke-width:4'/><line x1='195.0' y1='60.0' x2='205.0' y2='60.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='205.0' y1='46.0' x2='205.0' y2='74.0' style='stroke:var(--ink);stroke-width:1.6'/><line x1='213.0' y1='53.0' x2='213.0' y2='67.0' style='stroke:var(--ink);stroke-width:4'/><line x1='224.0' y1='60.0' x2='281.0' y2='60.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='281.0' y1='60.0' x2='281.0' y2='99.0' style='stroke:var(--ink);stroke-width:1.8'/><text x='110.0' y='36.0' text-anchor='middle' style='fill:var(--ink-2);font-size:12px;font-weight:normal;'>switch</text><text x='200.0' y='36.0' text-anchor='middle' style='fill:var(--ink-2);font-size:12px;font-weight:normal;'>battery</text></svg><figcaption>A door lock. The spring holds the iron bolt in the door frame. With the switch closed, the solenoid pulls the bolt out of the frame.</figcaption></figure><p><b>The lock.</b> With the switch open, the spring holds the bolt in the slot in the door frame and the door is locked. With the switch closed, the solenoid attracts the bolt. When the force from the solenoid is larger than the force from the spring, there is a resultant force on the bolt towards the solenoid, and the bolt slides out of the frame.</p><figure class='diagram'><svg viewBox='0 0 640 260' role='img'><line x1='94.0' y1='205.0' x2='40.0' y2='205.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='40.0' y1='205.0' x2='40.0' y2='60.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='40.0' y1='60.0' x2='70.0' y2='60.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='70.0' y1='60.0' x2='85.0' y2='60.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='95.0' y1='60.0' x2='110.0' y2='60.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='85.0' y1='46.0' x2='85.0' y2='74.0' style='stroke:var(--ink);stroke-width:1.6'/><line x1='95.0' y1='53.0' x2='95.0' y2='67.0' style='stroke:var(--ink);stroke-width:4'/><line x1='110.0' y1='60.0' x2='138.0' y2='60.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='138.0' y1='60.0' x2='150.0' y2='60.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='170.0' y1='60.0' x2='182.0' y2='60.0' style='stroke:var(--ink);stroke-width:1.8'/><circle cx='150.0' cy='60.0' r='2.5' style='fill:var(--ink);stroke:var(--ink);stroke-width:1.8'/><circle cx='170.0' cy='60.0' r='2.5' style='fill:var(--ink);stroke:var(--ink);stroke-width:1.8'/><line x1='150.0' y1='60.0' x2='168.0' y2='46.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='182.0' y1='60.0' x2='184.0' y2='60.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='184.0' y1='60.0' x2='184.0' y2='205.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='184.0' y1='205.0' x2='176.0' y2='205.0' style='stroke:var(--ink);stroke-width:1.8'/><text x='125.0' y='30.0' text-anchor='middle' style='fill:var(--ink);font-size:12px;font-weight:normal;'>circuit 1 (small current)</text><rect x='80' y='196' width='146' height='18' style='fill:var(--line);opacity:0.5;stroke:var(--ink-2);stroke-width:1.4'/><ellipse cx='100.0' cy='205' rx='6' ry='20' style='fill:none;stroke:var(--ink);stroke-width:2'/><ellipse cx='114.0' cy='205' rx='6' ry='20' style='fill:none;stroke:var(--ink);stroke-width:2'/><ellipse cx='128.0' cy='205' rx='6' ry='20' style='fill:none;stroke:var(--ink);stroke-width:2'/><ellipse cx='142.0' cy='205' rx='6' ry='20' style='fill:none;stroke:var(--ink);stroke-width:2'/><ellipse cx='156.0' cy='205' rx='6' ry='20' style='fill:none;stroke:var(--ink);stroke-width:2'/><ellipse cx='170.0' cy='205' rx='6' ry='20' style='fill:none;stroke:var(--ink);stroke-width:2'/><text x='135.0' y='246.0' text-anchor='middle' style='fill:var(--ink-2);font-size:12px;font-weight:normal;'>coil on an iron core</text><rect x='238' y='84' width='10' height='146' style='fill:var(--accent);opacity:0.4;stroke:var(--ink-2);stroke-width:1.4'/><circle cx='243.0' cy='150.0' r='4' style='fill:var(--ink)'/><text x='254.0' y='154.0' text-anchor='start' style='fill:var(--ink-2);font-size:11px;font-weight:normal;'>pivot</text><text x='256.0' y='222.0' text-anchor='start' style='fill:var(--ink);font-size:12px;font-weight:normal;'>iron armature</text><line x1='196.0' y1='86.0' x2='196.0' y2='112.0' style='stroke:var(--ink);stroke-width:3'/><path d='M 198.0 99.0 L 203.0 105.0 L 208.0 93.0 L 213.0 105.0 L 218.0 93.0 L 223.0 105.0 L 228.0 93.0 L 233.0 105.0 L 238.0 99.0' style='fill:none;stroke:var(--ink);stroke-width:1.8'/><text x='217.0' y='82.0' text-anchor='middle' style='fill:var(--ink-2);font-size:11px;font-weight:normal;'>spring</text><line x1='262.0' y1='60.0' x2='262.0' y2='128.0' style='stroke:var(--ink);stroke-width:2.6'/><line x1='276.0' y1='60.0' x2='276.0' y2='128.0' style='stroke:var(--ink);stroke-width:2.6'/><rect x='254' y='50' width='30' height='12' style='fill:var(--line);opacity:0.6;stroke:var(--ink-2);stroke-width:1.4'/><text x='292.0' y='100.0' text-anchor='start' style='fill:var(--ink-2);font-size:12px;font-weight:normal;'>contacts</text><line x1='262.0' y1='50.0' x2='262.0' y2='28.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='262.0' y1='28.0' x2='600.0' y2='28.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='600.0' y1='28.0' x2='600.0' y2='170.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='600.0' y1='170.0' x2='542.0' y2='170.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='496.0' y1='170.0' x2='508.0' y2='170.0' style='stroke:var(--ink);stroke-width:1.8'/><circle cx='520.0' cy='170.0' r='12' style='fill:var(--bg);stroke:var(--ink);stroke-width:1.8'/><text x='520.0' y='175.0' text-anchor='middle' style='fill:var(--ink);font-size:13px;font-weight:600;'>M</text><line x1='532.0' y1='170.0' x2='544.0' y2='170.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='498.0' y1='170.0' x2='424.0' y2='170.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='376.0' y1='170.0' x2='387.0' y2='170.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='413.0' y1='170.0' x2='424.0' y2='170.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='387.0' y1='156.0' x2='387.0' y2='184.0' style='stroke:var(--ink);stroke-width:1.6'/><line x1='395.0' y1='163.0' x2='395.0' y2='177.0' style='stroke:var(--ink);stroke-width:4'/><line x1='395.0' y1='170.0' x2='405.0' y2='170.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='405.0' y1='156.0' x2='405.0' y2='184.0' style='stroke:var(--ink);stroke-width:1.6'/><line x1='413.0' y1='163.0' x2='413.0' y2='177.0' style='stroke:var(--ink);stroke-width:4'/><line x1='376.0' y1='170.0' x2='320.0' y2='170.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='320.0' y1='170.0' x2='320.0' y2='44.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='320.0' y1='44.0' x2='276.0' y2='44.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='276.0' y1='44.0' x2='276.0' y2='50.0' style='stroke:var(--ink);stroke-width:1.8'/><text x='460.0' y='60.0' text-anchor='middle' style='fill:var(--ink);font-size:12px;font-weight:normal;'>circuit 2 (large current)</text><text x='400.0' y='200.0' text-anchor='middle' style='fill:var(--ink-2);font-size:12px;font-weight:normal;'>power supply</text><text x='520.0' y='200.0' text-anchor='middle' style='fill:var(--ink-2);font-size:12px;font-weight:normal;'>motor</text></svg><figcaption>A relay. The armature turns on its pivot: the electromagnet pulls its lower end in, so its upper end pushes the contacts together.</figcaption></figure><p><b>The relay</b> is a switch worked by an electromagnet. Closing the switch in circuit 1 gives a current in the coil, the iron core is magnetised and attracts the lower end of the iron armature. The armature turns on its pivot, its upper end pushes the two contacts together, and circuit 2 is complete. A small current in circuit 1 switches on a large current in circuit 2, so the switch a person touches, and the wires to it, carry only the small current.</p><figure class='diagram'><svg viewBox='0 0 640 275' role='img'><rect x='318' y='28' width='24' height='14' style='fill:var(--line);opacity:0.6;stroke:var(--ink-2);stroke-width:1.4'/><line x1='330.0' y1='42.0' x2='330.0' y2='216.0' style='stroke:var(--ink);stroke-width:2.6'/><rect x='333' y='110' width='16' height='50' style='fill:var(--accent);opacity:0.4;stroke:var(--ink-2);stroke-width:1.4'/><circle cx='330.0' cy='222.0' r='7' style='fill:var(--ink)'/><text x='322.0' y='180.0' text-anchor='end' style='fill:var(--ink-2);font-size:12px;font-weight:normal;'>springy metal strip</text><text x='322.0' y='228.0' text-anchor='end' style='fill:var(--ink-2);font-size:12px;font-weight:normal;'>hammer</text><text x='322.0' y='139.0' text-anchor='end' style='fill:var(--ink);font-size:12px;font-weight:normal;'>iron armature</text><circle cx='375' cy='222' r='16' style='fill:none;stroke:var(--ink);stroke-width:2.4'/><text x='398.0' y='227.0' text-anchor='start' style='fill:var(--ink-2);font-size:12px;font-weight:normal;'>gong</text><rect x='262' y='78' width='20' height='24' style='fill:var(--line);opacity:0.6;stroke:var(--ink-2);stroke-width:1.4'/><line x1='282.0' y1='90.0' x2='328.0' y2='90.0' style='stroke:var(--ink);stroke-width:3.2'/><text x='272.0' y='70.0' text-anchor='middle' style='fill:var(--ink-2);font-size:12px;font-weight:normal;'>contact screw</text><rect x='360' y='126' width='126' height='18' style='fill:var(--line);opacity:0.5;stroke:var(--ink-2);stroke-width:1.4'/><ellipse cx='380.0' cy='135' rx='6' ry='20' style='fill:none;stroke:var(--ink);stroke-width:2'/><ellipse cx='394.0' cy='135' rx='6' ry='20' style='fill:none;stroke:var(--ink);stroke-width:2'/><ellipse cx='408.0' cy='135' rx='6' ry='20' style='fill:none;stroke:var(--ink);stroke-width:2'/><ellipse cx='422.0' cy='135' rx='6' ry='20' style='fill:none;stroke:var(--ink);stroke-width:2'/><ellipse cx='436.0' cy='135' rx='6' ry='20' style='fill:none;stroke:var(--ink);stroke-width:2'/><ellipse cx='450.0' cy='135' rx='6' ry='20' style='fill:none;stroke:var(--ink);stroke-width:2'/><text x='440.0' y='178.0' text-anchor='middle' style='fill:var(--ink-2);font-size:12px;font-weight:normal;'>electromagnet</text><line x1='262.0' y1='90.0' x2='40.0' y2='90.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='40.0' y1='90.0' x2='40.0' y2='255.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='40.0' y1='255.0' x2='116.0' y2='255.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='116.0' y1='255.0' x2='127.0' y2='255.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='153.0' y1='255.0' x2='164.0' y2='255.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='127.0' y1='241.0' x2='127.0' y2='269.0' style='stroke:var(--ink);stroke-width:1.6'/><line x1='135.0' y1='248.0' x2='135.0' y2='262.0' style='stroke:var(--ink);stroke-width:4'/><line x1='135.0' y1='255.0' x2='145.0' y2='255.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='145.0' y1='241.0' x2='145.0' y2='269.0' style='stroke:var(--ink);stroke-width:1.6'/><line x1='153.0' y1='248.0' x2='153.0' y2='262.0' style='stroke:var(--ink);stroke-width:4'/><line x1='164.0' y1='255.0' x2='208.0' y2='255.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='208.0' y1='255.0' x2='220.0' y2='255.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='240.0' y1='255.0' x2='252.0' y2='255.0' style='stroke:var(--ink);stroke-width:1.8'/><circle cx='220.0' cy='255.0' r='2.5' style='fill:var(--ink);stroke:var(--ink);stroke-width:1.8'/><circle cx='240.0' cy='255.0' r='2.5' style='fill:var(--ink);stroke:var(--ink);stroke-width:1.8'/><line x1='220.0' y1='255.0' x2='238.0' y2='241.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='252.0' y1='255.0' x2='500.0' y2='255.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='500.0' y1='255.0' x2='500.0' y2='135.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='500.0' y1='135.0' x2='456.0' y2='135.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='342.0' y1='36.0' x2='374.0' y2='36.0' style='stroke:var(--ink);stroke-width:1.8'/><line x1='374.0' y1='36.0' x2='374.0' y2='115.0' style='stroke:var(--ink);stroke-width:1.8'/><text x='140.0' y='234.0' text-anchor='middle' style='fill:var(--ink-2);font-size:12px;font-weight:normal;'>battery</text><text x='230.0' y='234.0' text-anchor='middle' style='fill:var(--ink-2);font-size:12px;font-weight:normal;'>switch</text></svg><figcaption>An electric bell. The current reaches the coil through the contact screw and the springy strip, so the circuit is broken each time the armature is pulled across.</figcaption></figure><p><b>The bell</b> has one more idea: the armature is part of its own circuit. Follow the current from the battery: through the contact screw, into the springy strip, along the strip to the coil and back to the battery.</p><ol class='steps'><li>The switch is pressed, so there is a current in the coil and the electromagnet attracts the iron armature.</li><li>The armature moves towards the electromagnet and the hammer hits the gong.</li><li>The strip has moved away from the contact screw, so the circuit is broken and the current stops.</li><li>The electromagnet loses its magnetic field, and the springy strip pulls the armature back.</li><li>The strip touches the contact screw again, the circuit is complete, and the steps repeat for as long as the switch is held.</li></ol>"
+    },
+    {
+     "kind": "worked",
+     "title": "The lock in three marks, then two more",
+     "question": "The diagram of the door lock above shows the switch open. (a) Explain why the door unlocks when the switch is closed. (3 marks) (b) Explain why the door locks again when the switch is opened. (2 marks)",
+     "steps": [
+      "(a) There is a <b>current in the solenoid</b>.",
+      "The current <b>creates a magnetic field</b> around the solenoid.",
+      "The field <b>attracts the iron bolt</b>, so the bolt is pulled out of the door frame (the force from the solenoid is larger than the force from the spring).",
+      "(b) There is <b>no current</b> in the solenoid, so there is <b>no magnetic field</b> and no force attracting the bolt.",
+      "The <b>spring pushes the bolt back</b> into the door frame."
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Explaining devices",
+     "questions": [
+      {
+       "id": "aq-mag-dev-q1",
+       "type": "choice",
+       "text": "The armature of a relay must be attracted by the electromagnet when there is a current in the coil, and released when the current stops. Which material should the armature be made from?",
+       "options": [
+        "Iron",
+        "Copper",
+        "Aluminium",
+        "Brass"
+       ],
+       "correct": 0,
+       "explain": "Iron is a magnetic material, so the electromagnet attracts it, and it loses its magnetism quickly when the current stops. Copper, aluminium and brass are not magnetic.",
+       "hint": "Which of these is a magnetic material?"
+      },
+      {
+       "id": "aq-mag-dev-q2",
+       "type": "written",
+       "text": "Look at the diagram of the relay. Explain why the motor in circuit 2 starts when the switch in circuit 1 is closed. (4)",
+       "model": "<ul><li>There is a <b>current in the coil</b> (circuit 1 is complete).</li><li>The current <b>creates a magnetic field</b>: the iron core is magnetised.</li><li>The electromagnet <b>attracts the (lower end of the) iron armature</b>, so the armature turns on its pivot.</li><li>The upper end of the armature <b>pushes the contacts together</b>, so circuit 2 is complete and there is a current in the motor.</li></ul>",
+       "lines": 5,
+       "hint": "Current, field, attraction, then what the movement does."
+      },
+      {
+       "id": "aq-mag-dev-q3",
+       "type": "written",
+       "text": "The switch in circuit 1 of the relay is opened. Explain why the motor stops. (3)",
+       "model": "<ul><li>There is <b>no current in the coil</b>, so the electromagnet has <b>no magnetic field</b> (the iron core loses its magnetism).</li><li>The armature is no longer attracted, so the <b>spring pulls it back</b>.</li><li>The <b>contacts separate</b>, so circuit 2 is broken and there is no current in the motor.</li></ul>",
+       "lines": 4
+      },
+      {
+       "id": "aq-mag-dev-q4",
+       "type": "written",
+       "text": "Look at the diagram of the electric bell. Explain why the hammer hits the gong again and again while the switch is held closed. (5)",
+       "model": "<ul><li>There is a current in the coil, so the electromagnet has a magnetic field and <b>attracts the iron armature</b>.</li><li>The armature moves towards the electromagnet and the <b>hammer hits the gong</b>.</li><li>The springy strip moves away from the contact screw, so the <b>circuit is broken</b> and the current stops.</li><li>The electromagnet <b>loses its magnetic field</b>, so the springy strip <b>pulls the armature back</b>.</li><li>The strip touches the contact screw, the <b>circuit is complete again</b>, and the process repeats.</li></ul>",
+       "lines": 6,
+       "hint": "Follow the current: what breaks the circuit, and what makes it again?"
+      },
+      {
+       "id": "aq-mag-dev-q5",
+       "type": "written",
+       "text": "In the door lock, the solenoid has to pull the bolt against the force of the spring. A new, heavier door needs a larger resultant force on the bolt towards the solenoid. Give two ways the resultant force on the bolt could be increased. (2)",
+       "model": "<ul><li><b>Increase the current</b> in the solenoid, for example with a larger potential difference across it or lower-resistance wire in the solenoid.</li><li><b>Add more turns</b> to the solenoid.</li><li>Or use a <b>spring with a lower spring constant</b> (a weaker spring): the force from the spring on the bolt, away from the solenoid, is smaller, so the resultant force is larger.</li></ul><p>Any two. When AQA asked this about a door lock, the mark scheme gave these three answers. It did not allow \"increase the number of coils\": write <b>turns</b>.</p>",
+       "lines": 3
+      },
+      {
+       "id": "aq-mag-dev-q6",
+       "type": "written",
+       "text": "Two iron nails lie side by side inside a solenoid, both pointing along it. When the current is switched on, the nails move apart. Explain why. (2)",
+       "model": "<ul><li>The nails <b>become induced magnets</b> (they are magnetised by the field of the solenoid).</li><li>They are magnetised the same way round, so they have the <b>same polarity at each end</b>: like poles are side by side, so there is a force of repulsion on each nail, away from the other.</li></ul><p>For a question like this, AQA's mark scheme ignored \"they repel\" on its own, because that only repeats that the nails move apart, and it did not accept \"they become charged\".</p>",
+       "lines": 3,
+       "hint": "What does the field of the solenoid do to each piece of iron?"
+      },
+      {
+       "id": "aq-mag-dev-q7",
+       "type": "choice",
+       "text": "The battery in the door lock is turned round, so the current in the solenoid is in the opposite direction. The switch is closed. What happens to the iron bolt?",
+       "options": [
+        "It is pulled out of the door frame, as before",
+        "It is pushed further into the door frame",
+        "It does not move",
+        "It moves in and out again and again"
+       ],
+       "correct": 0,
+       "explain": "Reversing the current swaps the poles of the solenoid. Iron is not a permanent magnet: it becomes an induced magnet and is attracted to either pole, so the bolt is still pulled towards the solenoid.",
+       "hint": "What kind of magnet does the iron bolt become?"
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "Find the coil, the iron part, the spring and the job on a diagram of a device",
+    "Explain in three steps why the iron part moves when the switch is closed",
+    "Explain why the iron part moves back when the switch is opened",
+    "Explain how a relay switches a second circuit and why an electric bell keeps ringing",
+    "Give ways to increase the force on the iron part"
+   ],
+   "blurb": "AQA gives you a diagram of a device you may never have seen and asks you to explain how it works. Every one of them is a coil that attracts a piece of iron when there is a current in it, and a spring that pulls the iron back when the current stops. Find those parts on the diagram, then write the steps in order.",
+   "tags": [
+    "P"
+   ],
+   "subtopic": [
+    "s2"
+   ]
+  },
+  {
    "from": "magnetism-and-motor-effect",
    "id": "flhr-diagrams",
    "spec": "4.7.2.2",
@@ -1792,6 +1911,211 @@
    ]
   },
   {
+   "id": "aq-mag-two-equations",
+   "band": "tricky",
+   "title": "Two equations in one question: F = BIl with F = ma or a moment, and the transformer pair",
+   "spec": "4.7.2.2, 4.7.3.4, 4.5.4, 4.5.6.2",
+   "equations": [
+    "F = B I l \\rightarrow a = \\dfrac{F}{m} \\rightarrow \\Delta v = a t",
+    "M = F d \\rightarrow B = \\dfrac{F}{I l}",
+    "\\dfrac{V_p}{V_s} = \\dfrac{n_p}{n_s} \\rightarrow V_s I_s = V_p I_p"
+   ],
+   "parts": [
+    {
+     "kind": "explain",
+     "title": "The three chains",
+     "html": "<table class='tbl'><tr><th>The question gives</th><th>First</th><th>Then</th></tr><tr><td>$B$, $I$, $l$, a <b>mass</b> and a <b>time</b>; asks for a velocity</td><td>$F = BIl$ for the force on the wire</td><td>$a = F \\div m$ (mass in kg), then $\\Delta v = a t$</td></tr><tr><td>a <b>moment</b> and a distance from a pivot, with $I$ and $l$; asks for $B$ (Physics only)</td><td>$M = F d$, so $F = M \\div d$ for the force on the wire</td><td>$B = F \\div (I l)$, unit T</td></tr><tr><td><b>turns</b> on both coils, one potential difference and a <b>power</b>; asks for a current (Physics only)</td><td>$\\dfrac{V_p}{V_s} = \\dfrac{n_p}{n_s}$ for the missing potential difference</td><td>$V_s I_s = V_p I_p$, where each side is a power</td></tr></table><p>The quantity that links the two equations is the one you are not asked for: the force in the first two chains, a potential difference in the third. Work it out, write it down with its unit, and carry it into the next equation.</p><figure class='diagram'><svg viewBox='0 0 560 220' role='img'><rect x='180' y='40' width='250' height='150' style='fill:none;stroke:var(--ink-2);stroke-width:1.2;stroke-dasharray:5 4'/><text x='205.0' y='63.0' text-anchor='middle' style='fill:var(--ink-2);font-size:15px;font-weight:normal;'>×</text><text x='205.0' y='183.0' text-anchor='middle' style='fill:var(--ink-2);font-size:15px;font-weight:normal;'>×</text><text x='250.0' y='63.0' text-anchor='middle' style='fill:var(--ink-2);font-size:15px;font-weight:normal;'>×</text><text x='250.0' y='183.0' text-anchor='middle' style='fill:var(--ink-2);font-size:15px;font-weight:normal;'>×</text><text x='295.0' y='63.0' text-anchor='middle' style='fill:var(--ink-2);font-size:15px;font-weight:normal;'>×</text><text x='295.0' y='183.0' text-anchor='middle' style='fill:var(--ink-2);font-size:15px;font-weight:normal;'>×</text><text x='340.0' y='63.0' text-anchor='middle' style='fill:var(--ink-2);font-size:15px;font-weight:normal;'>×</text><text x='340.0' y='183.0' text-anchor='middle' style='fill:var(--ink-2);font-size:15px;font-weight:normal;'>×</text><text x='385.0' y='63.0' text-anchor='middle' style='fill:var(--ink-2);font-size:15px;font-weight:normal;'>×</text><text x='385.0' y='125.0' text-anchor='middle' style='fill:var(--ink-2);font-size:15px;font-weight:normal;'>×</text><text x='385.0' y='183.0' text-anchor='middle' style='fill:var(--ink-2);font-size:15px;font-weight:normal;'>×</text><text x='305.0' y='30.0' text-anchor='middle' style='fill:var(--ink-2);font-size:12px;font-weight:normal;'>magnetic field into the page</text><line x1='60.0' y1='80.0' x2='500.0' y2='80.0' style='stroke:var(--ink);stroke-width:3'/><line x1='60.0' y1='160.0' x2='500.0' y2='160.0' style='stroke:var(--ink);stroke-width:3'/><text x='52.0' y='85.0' text-anchor='end' style='fill:var(--ink);font-size:15px;font-weight:normal;'>+</text><text x='52.0' y='165.0' text-anchor='end' style='fill:var(--ink);font-size:15px;font-weight:normal;'>−</text><text x='500.0' y='72.0' text-anchor='end' style='fill:var(--ink-2);font-size:12px;font-weight:normal;'>rail</text><text x='500.0' y='180.0' text-anchor='end' style='fill:var(--ink-2);font-size:12px;font-weight:normal;'>rail</text><line x1='250.0' y1='62.0' x2='250.0' y2='178.0' style='stroke:var(--ink);stroke-width:6'/><text x='250.0' y='208.0' text-anchor='middle' style='fill:var(--ink);font-size:12px;font-weight:normal;'>rod</text><line x1='236.0' y1='100.0' x2='236.0' y2='142.0' style='stroke:var(--ink);stroke-width:1.8'/><polygon points='236.0,142.0 232.1,133.9 239.9,133.9' style='fill:var(--ink)'/><text x='228.0' y='125.0' text-anchor='end' style='fill:var(--ink);font-size:12px;font-weight:normal;'>current</text><line x1='256.0' y1='120.0' x2='340.0' y2='120.0' style='stroke:var(--accent);stroke-width:2.6'/><polygon points='340.0,120.0 331.9,123.9 331.9,116.1' style='fill:var(--accent)'/><text x='346.0' y='112.0' text-anchor='start' style='fill:var(--ink);font-size:12px;font-weight:normal;'>force</text></svg><figcaption>A metal rod resting on two rails, seen from above. The current in the rod is at right angles to the magnetic field, so there is a force on the rod along the rails.</figcaption></figure><p><b>How the marks fall.</b> AQA set a rod on rails for 6 marks: the substitution into $F = BIl$, the force, the mass in kg, the substitution into $F = ma$, the acceleration, and the velocity each had a mark. The mark scheme said the $F = ma$ marks could still be given when the mass was not converted or the force was wrong. So a slip on line 2 costs one mark if lines 3 to 6 are written out, and all of them if only a final answer is written. The scheme's answer was the unrounded value, with the value to 2 or 3 significant figures allowed.</p><figure class='diagram'><svg viewBox='0 0 560 210' role='img'><rect x='430' y='78' width='60' height='64' style='fill:var(--accent);opacity:0.15;stroke:var(--ink-2);stroke-width:1.4'/><text x='460.0' y='68.0' text-anchor='middle' style='fill:var(--ink-2);font-size:12px;font-weight:normal;'>magnetic field</text><line x1='80.0' y1='110.0' x2='448.0' y2='110.0' style='stroke:var(--ink);stroke-width:3'/><polygon points='280,112 266,140 294,140' style='fill:none;stroke:var(--ink);stroke-width:1.8'/><text x='280.0' y='156.0' text-anchor='middle' style='fill:var(--ink-2);font-size:12px;font-weight:normal;'>pivot</text><circle cx='460' cy='110' r='10' style='fill:var(--bg,transparent);stroke:var(--ink);stroke-width:1.8'/><line x1='454.5' y1='104.5' x2='465.5' y2='115.5' style='stroke:var(--ink);stroke-width:1.8'/><line x1='454.5' y1='115.5' x2='465.5' y2='104.5' style='stroke:var(--ink);stroke-width:1.8'/><line x1='460.0' y1='124.0' x2='460.0' y2='178.0' style='stroke:var(--accent);stroke-width:2.6'/><polygon points='460.0,178.0 456.1,169.9 463.9,169.9' style='fill:var(--accent)'/><text x='460.0' y='196.0' text-anchor='middle' style='fill:var(--ink);font-size:12px;font-weight:normal;'>force on the wire</text><rect x='172' y='94' width='16' height='14' style='fill:var(--line);opacity:0.7;stroke:var(--ink-2);stroke-width:1.4'/><line x1='180.0' y1='114.0' x2='180.0' y2='168.0' style='stroke:var(--accent);stroke-width:2.6'/><polygon points='180.0,168.0 176.1,159.9 183.9,159.9' style='fill:var(--accent)'/><text x='180.0' y='186.0' text-anchor='middle' style='fill:var(--ink);font-size:12px;font-weight:normal;'>weight</text><line x1='180.0' y1='40.0' x2='180.0' y2='90.0' style='stroke:var(--ink-2);stroke-width:1.2;stroke-dasharray:5 4'/><line x1='280.0' y1='40.0' x2='280.0' y2='106.0' style='stroke:var(--ink-2);stroke-width:1.2;stroke-dasharray:5 4'/><line x1='460.0' y1='40.0' x2='460.0' y2='56.0' style='stroke:var(--ink-2);stroke-width:1.2;stroke-dasharray:5 4'/><line x1='230.0' y1='48.0' x2='184.0' y2='48.0' style='stroke:var(--ink-2);stroke-width:1.2'/><polygon points='184.0,48.0 192.1,44.1 192.1,51.9' style='fill:var(--ink-2)'/><line x1='230.0' y1='48.0' x2='276.0' y2='48.0' style='stroke:var(--ink-2);stroke-width:1.2'/><polygon points='276.0,48.0 267.9,51.9 267.9,44.1' style='fill:var(--ink-2)'/><line x1='370.0' y1='48.0' x2='284.0' y2='48.0' style='stroke:var(--ink-2);stroke-width:1.2'/><polygon points='284.0,48.0 292.1,44.1 292.1,51.9' style='fill:var(--ink-2)'/><line x1='370.0' y1='48.0' x2='456.0' y2='48.0' style='stroke:var(--ink-2);stroke-width:1.2'/><polygon points='456.0,48.0 447.9,51.9 447.9,44.1' style='fill:var(--ink-2)'/><text x='230.0' y='38.0' text-anchor='middle' style='fill:var(--ink-2);font-size:11px;font-weight:normal;'>weight to pivot</text><text x='370.0' y='38.0' text-anchor='middle' style='fill:var(--ink-2);font-size:11px;font-weight:normal;'>pivot to wire</text></svg><figcaption>A current balance. The force on the wire in the magnetic field turns the bar one way; a small weight on the other side turns it back until it balances.</figcaption></figure><p><b>The current balance (Physics only).</b> When the bar balances, the moment of the weight about the pivot equals the moment of the force on the wire. If the question gives that moment, divide it by the distance from the pivot to <b>the wire</b> to get the force on the wire. In AQA's question (6 marks) the last mark was for the unit: the mark scheme accepted tesla or T and did not accept a lower-case t.</p><p><b>The assumption.</b> $F = BIl$ is for a conductor at right angles to the field. Asked to state one assumption in a calculation with it, write that <b>the wire is at right angles to the magnetic field</b>. An AQA mark scheme also allowed: the field is uniform, the current is constant, the wire is straight.</p><p><b>The transformer pair</b> is taught, with a worked example, in <a href='#aqa-magnetism/transformer-hard'>Transformer calculations the hard way</a>. The Physics Equations Sheet writes the turns as $n_p$ and $n_s$ (this page also uses $N_p$ and $N_s$; they mean the same) and the power equation as $V_s I_s = V_p I_p$. AQA's 5-mark questions state that the transformer is 100% efficient, which is what lets you write power output = power input. The mark schemes accepted either route: the potential difference from the turns and then the current from the power, or a current from the power first.</p>"
+    },
+    {
+     "kind": "worked",
+     "title": "Force, then acceleration, then velocity",
+     "question": "A brass rod rests across two horizontal rails in a magnetic field, as in the diagram. When the switch is closed the current in the rod is 2.4 A and the rod accelerates uniformly from rest for 0.20 s before it leaves the field. Mass of rod = 6.0 g; length of rod in the field = 0.060 m; magnetic flux density = 0.25 T. Calculate the maximum possible velocity of the rod as it leaves the field. (6 marks)",
+     "steps": [
+      "Force on the rod: $F = B I l = 0.25 \\times 2.4 \\times 0.060$.",
+      "$F = 0.036$ N.",
+      "Convert the mass: $6.0$ g $= 0.0060$ kg.",
+      "Resultant force $= $ mass $\\times$ acceleration: $0.036 = 0.0060 \\times a$.",
+      "$a = 0.036 \\div 0.0060 = 6.0$ m/s².",
+      "From rest, $\\Delta v = a t = 6.0 \\times 0.20 = 1.2$ m/s. It is the maximum possible because friction on the rails would make the resultant force smaller than the force from the field."
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Chains of two and three equations",
+     "questions": [
+      {
+       "id": "aq-mag-chain-q1",
+       "type": "group",
+       "text": "A copper rod rests across two horizontal rails in a magnetic field of flux density 0.40 T. The length of rod in the field is 0.080 m and its mass is 12 g. The current in the rod is 1.5 A.",
+       "parts": [
+        {
+         "id": "aq-mag-chain-q1a",
+         "type": "numeric",
+         "text": "Calculate the force on the rod.",
+         "answer": {
+          "value": 0.048,
+          "unit": "N"
+         },
+         "hint": "$F = BIl$; every value is already in its SI unit.",
+         "walkthrough": [
+          "$F = B I l = 0.40 \\times 1.5 \\times 0.080$",
+          "$F = 0.048$ N"
+         ],
+         "label": "a"
+        },
+        {
+         "id": "aq-mag-chain-q1b",
+         "type": "numeric",
+         "text": "Calculate the acceleration of the rod. Take the force from part (a) as the resultant force.",
+         "answer": {
+          "value": 4,
+          "unit": "m/s²"
+         },
+         "hint": "Convert the mass to kg first.",
+         "walkthrough": [
+          "$12$ g $= 0.012$ kg",
+          "$a = F \\div m = 0.048 \\div 0.012$",
+          "$a = 4.0$ m/s²"
+         ],
+         "label": "b"
+        },
+        {
+         "id": "aq-mag-chain-q1c",
+         "type": "numeric",
+         "text": "The rod starts from rest and stays in the field for 0.25 s. Calculate its velocity as it leaves the field.",
+         "answer": {
+          "value": 1,
+          "unit": "m/s"
+         },
+         "hint": "$\\Delta v = at$.",
+         "walkthrough": [
+          "$\\Delta v = a t = 4.0 \\times 0.25$",
+          "$v = 1.0$ m/s"
+         ],
+         "label": "c"
+        }
+       ]
+      },
+      {
+       "id": "aq-mag-chain-q2",
+       "type": "numeric",
+       "text": "A light aluminium rod of mass 2.5 g lies across two rails. A 5.0 cm length of the rod is in a magnetic field of flux density 0.15 T, at right angles to it. A current of 800 mA is switched on and the rod accelerates uniformly from rest for 0.12 s. Calculate the maximum possible velocity of the rod. (6 marks)",
+       "answer": {
+        "value": 0.288,
+        "unit": "m/s"
+       },
+       "hint": "Three conversions, then force, acceleration, velocity.",
+       "walkthrough": [
+        "Convert: $800$ mA $= 0.80$ A; $5.0$ cm $= 0.050$ m; $2.5$ g $= 0.0025$ kg",
+        "$F = B I l = 0.15 \\times 0.80 \\times 0.050 = 0.0060$ N",
+        "$a = F \\div m = 0.0060 \\div 0.0025 = 2.4$ m/s²",
+        "$\\Delta v = a t = 2.4 \\times 0.12 = 0.288$ m/s (0.29 m/s to 2 significant figures)"
+       ]
+      },
+      {
+       "id": "aq-mag-chain-q3",
+       "type": "numeric",
+       "text": "In a current balance like the one in the diagram, a wire 4.0 cm long sits in a magnetic field, 12 cm from the pivot, and carries a current of 2.5 A. The bar balances when a small weight on the other side gives a moment of $6.0 \\times 10^{-4}$ N m about the pivot. Calculate the magnetic flux density at the wire. (5 marks)",
+       "answer": {
+        "value": 0.05,
+        "unit": "T"
+       },
+       "hint": "The moment of the force on the wire equals the moment of the weight: $M = Fd$ gives $F$, then $F = BIl$.",
+       "walkthrough": [
+        "Convert: $12$ cm $= 0.12$ m; $4.0$ cm $= 0.040$ m",
+        "$M = F d$: $6.0 \\times 10^{-4} = F \\times 0.12$",
+        "$F = 6.0 \\times 10^{-4} \\div 0.12 = 0.0050$ N",
+        "$F = B I l$: $0.0050 = B \\times 2.5 \\times 0.040$",
+        "$B = 0.0050 \\div (2.5 \\times 0.040) = 0.050$ T"
+       ],
+       "tags": [
+        "H",
+        "P"
+       ]
+      },
+      {
+       "id": "aq-mag-chain-q4",
+       "type": "choice",
+       "text": "Which is the correct symbol for the unit of magnetic flux density?",
+       "options": [
+        "T",
+        "t",
+        "N m",
+        "N/kg"
+       ],
+       "correct": 0,
+       "explain": "The unit is the tesla, symbol T (a capital). When AQA asked for the unit, the mark scheme accepted \"tesla\" or T and did not accept a lower-case t. N m is the unit of a moment and N/kg is the unit of gravitational field strength."
+      },
+      {
+       "id": "aq-mag-chain-q5",
+       "type": "written",
+       "text": "A student calculates the force on a power cable in the Earth's magnetic field using $F = BIl$. State one assumption the student has made. (1)",
+       "model": "<ul><li>The cable is <b>at right angles to the magnetic field</b>.</li></ul><p>An AQA mark scheme also allowed: the field is uniform; the current is constant; the cable is straight.</p>",
+       "lines": 2
+      },
+      {
+       "id": "aq-mag-chain-q6",
+       "type": "numeric",
+       "text": "A transformer is connected to the 230 V mains supply. It has 1500 turns on its primary coil and 60 turns on its secondary coil. The power output of the transformer is 18.4 W. The transformer is 100% efficient. Calculate the current in the secondary coil. (5 marks)",
+       "answer": {
+        "value": 2,
+        "unit": "A"
+       },
+       "hint": "The turns give the potential difference across the secondary coil; then power output = potential difference × current.",
+       "walkthrough": [
+        "$\\dfrac{V_p}{V_s} = \\dfrac{n_p}{n_s}$: $\\dfrac{230}{V_s} = \\dfrac{1500}{60}$",
+        "$V_s = 230 \\times \\dfrac{60}{1500} = 9.2$ V",
+        "Power output $= V_s I_s$: $18.4 = 9.2 \\times I_s$",
+        "$I_s = 18.4 \\div 9.2 = 2.0$ A",
+        "The other route: $I_p = 18.4 \\div 230 = 0.08$ A, then $V_s I_s = V_p I_p$ with $V_s = 9.2$ V gives the same $I_s$."
+       ],
+       "tags": [
+        "H",
+        "P"
+       ]
+      },
+      {
+       "id": "aq-mag-chain-q7",
+       "type": "numeric",
+       "text": "A hot-wire cutter uses a transformer to give a large current in a short wire. The transformer has 600 turns on its primary coil and 5 turns on its secondary coil. The current in the secondary coil is 150 A when the power output is 300 W. The transformer is 100% efficient. Calculate the current in the primary coil. (5 marks)",
+       "answer": {
+        "value": 1.25,
+        "unit": "A"
+       },
+       "hint": "Find the potential difference across the secondary coil from the power, then the primary potential difference from the turns, then use the power again.",
+       "walkthrough": [
+        "Power output $= V_s I_s$: $300 = V_s \\times 150$, so $V_s = 2.0$ V",
+        "$\\dfrac{V_p}{V_s} = \\dfrac{n_p}{n_s}$: $\\dfrac{V_p}{2.0} = \\dfrac{600}{5}$",
+        "$V_p = 2.0 \\times 600 \\div 5 = 240$ V",
+        "100% efficient, so $V_p I_p = 300$ W: $240 \\times I_p = 300$",
+        "$I_p = 300 \\div 240 = 1.25$ A"
+       ],
+       "tags": [
+        "H",
+        "P"
+       ]
+      }
+     ],
+     "intro": "The current-balance and transformer questions are Physics only. Every equation here is on the Physics Equations Sheet."
+    }
+   ],
+   "checklist": [
+    "Use $F = BIl$, then $F = ma$, then $\\Delta v = at$ to find a speed",
+    "Use a moment to find a force, then $F = BIl$ to find the magnetic flux density, and give its unit (Physics only)",
+    "State an assumption made when the force on a wire is calculated",
+    "Use the turns ratio and then the power equation in one transformer question (Physics only)",
+    "Convert g, cm and mA before substituting, and write every line of working"
+   ],
+   "blurb": "AQA's longest calculations in this topic are worth 5 or 6 marks and need two or three equations from the Physics Equations Sheet, one after the other. The force from $F = BIl$ goes into $F = ma$, or it comes out of a moment first. A transformer question finds a potential difference from the turns and then a current from the power. Each line of working has its own mark. In AQA's rod-on-rails question a wrong number on one line did not lose the marks for the working on the later lines, so write every line.",
+   "tags": [
+    "H"
+   ],
+   "subtopic": [
+    "s2",
+    "s3"
+   ]
+  },
+  {
    "from": "magnetism-and-motor-effect",
    "id": "dc-motor",
    "spec": "4.7.2.3",
@@ -1818,6 +2142,130 @@
      "(the two forces give a turning effect about the axle)",
      "(the turning effects, or moments, of the two forces about the axle act in the same direction)"
     ]
+   ]
+  },
+  {
+   "id": "aq-mag-speaker-six",
+   "band": "tricky",
+   "title": "The loudspeaker 6-mark question: from a varying current to a sound wave",
+   "spec": "4.7.2.4",
+   "equations": [
+    "\\text{varying current} \\rightarrow \\text{varying force on the coil} \\rightarrow \\text{coil and cone vibrate} \\rightarrow \\text{pressure variations in the air}"
+   ],
+   "parts": [
+    {
+     "kind": "explain",
+     "title": "What the top level needs",
+     "html": "<p>Six-mark questions are marked in three levels. For this question AQA's mark scheme described them like this:</p><table class='tbl'><tr><th>Level</th><th>Marks</th><th>What the answer is like</th></tr><tr><td>3</td><td>5 to 6</td><td>a <b>detailed</b> explanation <b>linking variations in current to the pressure variations of a sound wave</b>, in a <b>logical sequence</b></td></tr><tr><td>2</td><td>3 to 4</td><td>a number of relevant points, but not made precisely; a link between the loudspeaker and a sound wave is made</td></tr><tr><td>1</td><td>1 to 2</td><td>some relevant points, but fragmented, with no logical structure</td></tr></table><p>So an answer that stops at \"the cone moves and makes a sound\" has not reached the sound wave, and an answer that only describes sound has not explained the loudspeaker. Write both halves.</p><p><b>First half: current to force.</b> This is the standard explanation (the figure is in <a href='#aqa-magnetism/speaker-microphone'>Loudspeaker and microphone</a>):</p><ol class='steps'><li>There is a current in the coil.</li><li>This creates a magnetic field around the coil.</li><li>The coil is in the permanent magnetic field of the magnets, and the two fields interact.</li><li>This causes a resultant force on the coil.</li><li>The direction of the force is the same on either side of the coil.</li><li>So the coil moves forwards or backwards. You can find the direction using Fleming's left-hand rule.</li><li>With an alternating current, the force alternates back and forth at the same frequency as the current.</li></ol><p><b>Second half: coil to sound wave.</b></p><ol class='steps'><li>The varying current makes the coil <b>vibrate</b>.</li><li>The coil is fixed to the cone, so the vibrating coil makes the <b>cone vibrate</b>.</li><li>The vibrating cone makes the <b>air molecules move</b>.</li><li>The movement of the air molecules produces the <b>pressure variations</b> in the air that are the sound wave.</li><li>The air molecules bunch together to form <b>compressions</b> and spread apart to form <b>rarefactions</b>.</li></ol><figure class='diagram'><svg viewBox='0 0 640 205' role='img'><rect x='34' y='84' width='22' height='32' style='fill:var(--line);opacity:0.5;stroke:var(--ink-2);stroke-width:1.4'/><text x='45.0' y='136.0' text-anchor='middle' style='fill:var(--ink-2);font-size:11px;font-weight:normal;'>coil</text><line x1='56.0' y1='88.0' x2='108.0' y2='44.0' style='stroke:var(--ink);stroke-width:2.4'/><line x1='56.0' y1='112.0' x2='108.0' y2='156.0' style='stroke:var(--ink);stroke-width:2.4'/><text x='82.0' y='176.0' text-anchor='middle' style='fill:var(--ink-2);font-size:12px;font-weight:normal;'>cone</text><line x1='70.0' y1='100.0' x2='96.0' y2='100.0' style='stroke:var(--accent);stroke-width:2'/><polygon points='96.0,100.0 87.9,103.9 87.9,96.1' style='fill:var(--accent)'/><line x1='70.0' y1='100.0' x2='60.0' y2='100.0' style='stroke:var(--accent);stroke-width:2'/><polygon points='60.0,100.0 68.1,96.1 68.1,103.9' style='fill:var(--accent)'/><line x1='130.0' y1='50.0' x2='130.0' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='139.3' y1='50.0' x2='139.3' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='148.4' y1='50.0' x2='148.4' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='157.1' y1='50.0' x2='157.1' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='165.3' y1='50.0' x2='165.3' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='172.9' y1='50.0' x2='172.9' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='179.8' y1='50.0' x2='179.8' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='186.0' y1='50.0' x2='186.0' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='191.3' y1='50.0' x2='191.3' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='195.9' y1='50.0' x2='195.9' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='199.9' y1='50.0' x2='199.9' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='203.3' y1='50.0' x2='203.3' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='206.3' y1='50.0' x2='206.3' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='209.1' y1='50.0' x2='209.1' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='211.8' y1='50.0' x2='211.8' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='214.6' y1='50.0' x2='214.6' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='217.8' y1='50.0' x2='217.8' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='221.4' y1='50.0' x2='221.4' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='225.5' y1='50.0' x2='225.5' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='230.4' y1='50.0' x2='230.4' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='236.0' y1='50.0' x2='236.0' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='242.4' y1='50.0' x2='242.4' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='249.5' y1='50.0' x2='249.5' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='257.4' y1='50.0' x2='257.4' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='265.8' y1='50.0' x2='265.8' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='274.6' y1='50.0' x2='274.6' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='283.8' y1='50.0' x2='283.8' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='293.1' y1='50.0' x2='293.1' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='302.3' y1='50.0' x2='302.3' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='311.3' y1='50.0' x2='311.3' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='319.9' y1='50.0' x2='319.9' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='327.9' y1='50.0' x2='327.9' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='335.3' y1='50.0' x2='335.3' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='342.0' y1='50.0' x2='342.0' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='347.8' y1='50.0' x2='347.8' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='352.9' y1='50.0' x2='352.9' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='357.3' y1='50.0' x2='357.3' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='361.1' y1='50.0' x2='361.1' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='364.4' y1='50.0' x2='364.4' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='367.3' y1='50.0' x2='367.3' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='370.0' y1='50.0' x2='370.0' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='372.7' y1='50.0' x2='372.7' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='375.6' y1='50.0' x2='375.6' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='378.9' y1='50.0' x2='378.9' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='382.7' y1='50.0' x2='382.7' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='387.1' y1='50.0' x2='387.1' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='392.2' y1='50.0' x2='392.2' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='398.0' y1='50.0' x2='398.0' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='404.7' y1='50.0' x2='404.7' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='412.1' y1='50.0' x2='412.1' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='420.1' y1='50.0' x2='420.1' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='428.7' y1='50.0' x2='428.7' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='437.7' y1='50.0' x2='437.7' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='446.9' y1='50.0' x2='446.9' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='456.2' y1='50.0' x2='456.2' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='465.4' y1='50.0' x2='465.4' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='474.2' y1='50.0' x2='474.2' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='482.6' y1='50.0' x2='482.6' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='490.5' y1='50.0' x2='490.5' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='497.6' y1='50.0' x2='497.6' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='504.0' y1='50.0' x2='504.0' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='509.6' y1='50.0' x2='509.6' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='514.5' y1='50.0' x2='514.5' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='518.6' y1='50.0' x2='518.6' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='522.2' y1='50.0' x2='522.2' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='525.4' y1='50.0' x2='525.4' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='528.2' y1='50.0' x2='528.2' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='530.9' y1='50.0' x2='530.9' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='533.7' y1='50.0' x2='533.7' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='536.7' y1='50.0' x2='536.7' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='540.1' y1='50.0' x2='540.1' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='544.1' y1='50.0' x2='544.1' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='548.7' y1='50.0' x2='548.7' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='554.0' y1='50.0' x2='554.0' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='560.2' y1='50.0' x2='560.2' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='567.1' y1='50.0' x2='567.1' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='574.7' y1='50.0' x2='574.7' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='582.9' y1='50.0' x2='582.9' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='591.6' y1='50.0' x2='591.6' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='600.7' y1='50.0' x2='600.7' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><line x1='610.0' y1='50.0' x2='610.0' y2='150.0' style='stroke:var(--ink-2);stroke-width:1.2'/><text x='210.0' y='36.0' text-anchor='middle' style='fill:var(--ink);font-size:11px;font-weight:normal;'>compression</text><text x='370.0' y='36.0' text-anchor='middle' style='fill:var(--ink);font-size:11px;font-weight:normal;'>compression</text><text x='530.0' y='36.0' text-anchor='middle' style='fill:var(--ink);font-size:11px;font-weight:normal;'>compression</text><text x='290.0' y='172.0' text-anchor='middle' style='fill:var(--ink);font-size:11px;font-weight:normal;'>rarefaction</text><text x='450.0' y='172.0' text-anchor='middle' style='fill:var(--ink);font-size:11px;font-weight:normal;'>rarefaction</text><line x1='470.0' y1='190.0' x2='600.0' y2='190.0' style='stroke:var(--ink-2);stroke-width:1.4'/><polygon points='600.0,190.0 591.9,193.9 591.9,186.1' style='fill:var(--ink-2)'/><text x='460.0' y='194.0' text-anchor='end' style='fill:var(--ink-2);font-size:11px;font-weight:normal;'>the sound wave travels this way</text></svg><figcaption>The cone pushes the air in front of it. Where the molecules are bunched together the pressure is higher (a compression); where they are spread apart it is lower (a rarefaction).</figcaption></figure><p><b>The links.</b> \"Variations\" is the word to notice in the question. Say what each change in the current does:</p><table class='tbl'><tr><th>The current…</th><th>so the force on the coil…</th><th>so the sound wave…</th></tr><tr><td>reverses direction</td><td>reverses direction: the coil moves out, then in</td><td>has a compression, then a rarefaction</td></tr><tr><td>is larger</td><td>is larger: the coil and cone move further</td><td>has larger pressure variations (a louder sound)</td></tr><tr><td>varies more times each second (a higher frequency)</td><td>changes direction more often: the cone vibrates at the frequency of the current</td><td>has the same, higher frequency (a higher pitch)</td></tr></table><p><b>Headphones</b> are small moving-coil loudspeakers held close to the ear. The specification names them, and the explanation is the same one.</p>"
+    },
+    {
+     "kind": "worked",
+     "title": "A Level 3 answer",
+     "question": "A radio sends a varying current to its moving-coil loudspeaker. The coil of the loudspeaker sits in the gap between the poles of a permanent magnet and is fixed to a paper cone. Explain how the loudspeaker converts the current in the circuit to a sound wave. (6 marks)",
+     "steps": [
+      "The current in the circuit is <b>varying</b>, and it passes through the coil.",
+      "There is a current in the coil.",
+      "This creates a magnetic field around the coil.",
+      "The coil is in the permanent magnetic field of the magnets, and the two fields interact.",
+      "This causes a resultant force on the coil.",
+      "The direction of the force is the same on either side of the coil.",
+      "So the coil moves forwards or backwards. You can find the direction using Fleming's left-hand rule.",
+      "With an alternating current, the force alternates back and forth at the same frequency as the current.",
+      "Reversing the current reverses the force, and a larger current gives a larger force.",
+      "So the varying current makes the coil vibrate, and the coil makes the cone vibrate.",
+      "The vibrating cone makes the air molecules move, which produces the pressure variations of a sound wave.",
+      "The air molecules bunch together to form compressions and spread apart to form rarefactions."
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "From current to sound",
+     "questions": [
+      {
+       "id": "aq-mag-spk-q1",
+       "type": "written",
+       "text": "Each earpiece of a pair of headphones is a small moving-coil loudspeaker. A phone sends a varying current to the earpiece. The listener turns the volume up, so the current is larger, and then plays a note of higher frequency. Explain how each change in the current changes the sound wave from the earpiece. (4)",
+       "model": "<ul><li>A larger current gives a <b>larger force on the coil</b>.</li><li>So the coil and cone move further, and the <b>pressure variations</b> in the air are <b>larger</b>: the sound is louder.</li><li>At a higher frequency the current reverses more times each second, so the <b>force on the coil reverses more times each second</b> (the force alternates at the same frequency as the current).</li><li>So the cone vibrates at the higher frequency, and the compressions and rarefactions leave it more often: the sound wave has the <b>same, higher frequency</b> (a higher pitch).</li></ul>",
+       "lines": 6,
+       "hint": "Take the size of the current first, then its frequency. For each: the force, the cone, the air."
+      },
+      {
+       "id": "aq-mag-spk-q2",
+       "type": "written",
+       "text": "A student writes: \"There is a current in the coil, so the coil vibrates and makes a sound.\" Write the steps that are missing between the current in the coil and the coil vibrating. (3)",
+       "model": "<p>The missing steps are steps 2 to 7 of the standard explanation. Any three of them, in this order, answer the question:</p><ul><li>This creates a magnetic field around the coil.</li><li>The coil is in the permanent magnetic field of the magnets, and the two fields interact.</li><li>This causes a resultant force on the coil.</li><li>The direction of the force is the same on either side of the coil.</li><li>So the coil moves forwards or backwards. You can find the direction using Fleming's left-hand rule.</li><li>With an alternating current, the force alternates back and forth at the same frequency as the current.</li></ul>",
+       "lines": 6
+      },
+      {
+       "id": "aq-mag-spk-q3",
+       "type": "written",
+       "text": "Describe how the vibrating cone of a loudspeaker produces a sound wave in the air. (3)",
+       "model": "<ul><li>The vibrating cone makes the <b>air molecules</b> next to it <b>move</b>.</li><li>The movement of the air molecules produces <b>pressure variations</b> in the air.</li><li>The molecules bunch together to form <b>compressions</b> and spread apart to form <b>rarefactions</b>, which travel away from the cone as the sound wave.</li></ul>",
+       "lines": 4
+      },
+      {
+       "id": "aq-mag-spk-q4",
+       "type": "choice",
+       "text": "The current in the coil of a loudspeaker is made larger. Its frequency stays the same. How does the sound change?",
+       "options": [
+        "It is louder, with the same pitch",
+        "It is louder, with a higher pitch",
+        "It has a higher pitch, with the same loudness",
+        "It does not change"
+       ],
+       "correct": 0,
+       "explain": "The size of the current affects the size of the force on the coil. A larger force moves the coil and cone further, so the pressure variations are larger and the sound is louder. The cone still vibrates at the frequency of the current, so the pitch is the same."
+      },
+      {
+       "id": "aq-mag-spk-q5",
+       "type": "choice",
+       "text": "The frequency of the current in the coil of a loudspeaker is doubled. The size of the current stays the same. What happens to the frequency of the sound wave?",
+       "options": [
+        "It doubles",
+        "It halves",
+        "It stays the same",
+        "It becomes four times as large"
+       ],
+       "correct": 0,
+       "explain": "The force on the coil alternates at the same frequency as the current, so the coil and cone vibrate at that frequency and the pressure variations in the air have that frequency too."
+      },
+      {
+       "id": "aq-mag-spk-q6",
+       "type": "written",
+       "text": "A steady direct current is passed through the coil of a loudspeaker. The cone moves once and then stays still, and no continuous sound is heard. Explain why. (3)",
+       "model": "<ul><li>A steady current gives a <b>constant force</b> on the coil, in <b>one direction</b>.</li><li>So the coil and cone move one way and stay there: the cone does <b>not vibrate</b>.</li><li>With no vibration there are <b>no pressure variations</b> in the air (no compressions and rarefactions), so there is no sound wave.</li></ul>",
+       "lines": 4,
+       "hint": "What must the force keep doing for the cone to vibrate?"
+      },
+      {
+       "id": "aq-mag-spk-q7",
+       "type": "choice",
+       "text": "Which list is in the order in which things happen in a loudspeaker?",
+       "options": [
+        "varying current in the coil → varying force on the coil → cone vibrates → air molecules move → pressure variations",
+        "varying current in the coil → cone vibrates → varying force on the coil → pressure variations → air molecules move",
+        "pressure variations → air molecules move → cone vibrates → varying force on the coil → varying current in the coil",
+        "varying force on the coil → varying current in the coil → air molecules move → cone vibrates → pressure variations"
+       ],
+       "correct": 0,
+       "explain": "The current comes first and causes the force. The force makes the coil and cone vibrate, the cone moves the air molecules, and their movement is the pressure variation. The list that starts with pressure variations has the loudspeaker's steps backwards."
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "Write the motor effect chain for the loudspeaker, ending with the force on the coil",
+    "Carry the explanation on from the coil to the cone, the air molecules and the pressure variations",
+    "Link the size and the frequency of the current to the loudness and the pitch of the sound",
+    "Explain how headphones work in the same way"
+   ],
+   "blurb": "AQA's 6-mark question on this part of the course asked how a loudspeaker converts the current in a circuit to a sound wave. The answer has two halves: the motor effect chain that ends with a force on the coil, and the chain from the vibrating coil to compressions and rarefactions in the air. The top level needs both halves, in order, with each change in the current linked to a change in the sound.",
+   "tags": [
+    "H",
+    "P"
+   ],
+   "subtopic": [
+    "s2"
    ]
   },
   {
@@ -1934,58 +2382,6 @@
   },
   {
    "from": "electromagnetic-induction",
-   "id": "mic-vs-speaker",
-   "spec": "4.7.2.4, 4.7.3.3",
-   "subtopic": [
-    "s2",
-    "s3"
-   ],
-   "tags": [
-    "H",
-    "P"
-   ],
-   "blurb": "AQA's six-mark question in this part of the course asked how a loudspeaker converts the current in a circuit to a sound wave. The top level needed a detailed explanation, in a logical order, linking the variations in current to the pressure variations of the sound wave. The microphone has been set as shorter questions, so both chains are here side by side.",
-   "replace": [
-    [
-     "so the cone vibrates and produces a sound wave of that frequency.",
-     "so the cone vibrates and makes the air molecules move, producing the pressure variations (compressions and rarefactions) of a sound wave of that frequency."
-    ],
-    [
-     "and the cone vibrates, producing sound of that frequency.",
-     "and the cone vibrates and makes the air molecules move, producing the pressure variations (compressions and rarefactions) of a sound wave of that frequency."
-    ],
-    [
-     "The microphone is the one to practise.",
-     "On that Edexcel question the microphone was the weaker half."
-    ],
-    [
-     "<p>The June 2023 report (Q10(c)): Level 1 gave basic facts;",
-     "<p>AQA's six-mark question asked how a loudspeaker converts current in an electrical circuit to a sound wave. Six-mark questions are marked in three levels, and the top level here needed a detailed explanation linking the variations in current to the pressure variations of a sound wave, in a logical sequence. So carry the answer on past the cone: the varying current makes the coil vibrate, the coil makes the cone vibrate, the cone makes the air molecules move, and the molecules bunch together (compressions) and spread apart (rarefactions). A larger current gives a larger force.</p><p>An Edexcel paper set the comparison of the two devices. The June 2023 report (Q10(c)): Level 1 gave basic facts;"
-    ],
-    [
-     "so the cone vibrates and makes a <b>sound wave of that frequency</b></td>",
-     "so the cone vibrates and makes the air molecules move, producing the pressure variations of a <b>sound wave of that frequency</b></td>"
-    ],
-    [
-     "closed circuit",
-     "complete circuit"
-    ],
-    [
-     "(electromagnetic induction); a current",
-     "(the generator effect); a current"
-    ],
-    [
-     "<li>Six-mark questions are marked in three levels. The top level (5–6 marks) needs the field interaction for the speaker AND induction from a coil moving in a field for the microphone; one device may be thinner than the other if both are there.</li>",
-     "<li>Six-mark questions are marked in three levels. On the Edexcel comparison question the top level (5–6 marks) needed the field interaction for the speaker AND induction from a coil moving in a field for the microphone. AQA's six-mark question was on the loudspeaker alone, and its top level needed the variations in current linked to the pressure variations of the sound wave.</li>"
-    ],
-    [
-     "Know what Level 3 needs for each device",
-     "Link the variations in current to the pressure variations of the sound wave"
-    ]
-   ]
-  },
-  {
-   "from": "electromagnetic-induction",
    "id": "transformer-six",
    "spec": "4.7.3.4",
    "subtopic": [
@@ -2057,6 +2453,103 @@
    "id": "s3",
    "label": "4.7.3",
    "title": "Induced potential, transformers and the National Grid (Higher tier, Physics only)"
+  }
+ ],
+ "facts": [
+  {
+   "q": "Explain why the iron bolt of a solenoid lock moves when the switch is closed (3 steps).",
+   "a": "There is a current in the solenoid. The current creates a magnetic field. The field attracts the iron bolt.",
+   "section": "aq-mag-devices"
+  },
+  {
+   "q": "Why does the iron part of an electromagnetic device move back when the switch is opened?",
+   "a": "No current, so no magnetic field, so nothing attracts the iron part; the spring returns it.",
+   "section": "aq-mag-devices"
+  },
+  {
+   "q": "Why is the moving part of a lock, relay or bell made of iron?",
+   "a": "Iron is a magnetic material that is easily magnetised and loses its magnetism quickly when the current stops.",
+   "section": "aq-mag-devices"
+  },
+  {
+   "q": "What does a relay do?",
+   "a": "A small current in the coil of one circuit attracts an iron armature, which pushes contacts together and switches on a second circuit (often one with a large current).",
+   "section": "aq-mag-devices"
+  },
+  {
+   "q": "Why does an electric bell keep ringing while the switch is held?",
+   "a": "When the armature is attracted it moves away from the contact screw and breaks its own circuit; the electromagnet switches off, the strip springs back, remakes the circuit, and it repeats.",
+   "section": "aq-mag-devices"
+  },
+  {
+   "q": "Give three ways to increase the resultant force on the bolt of a solenoid lock.",
+   "a": "Increase the current in the solenoid; add more turns (say turns, not coils); use a spring with a lower spring constant.",
+   "section": "aq-mag-devices"
+  },
+  {
+   "q": "Two iron rods inside a solenoid move apart when the current is switched on. Why?",
+   "a": "Both become induced magnets with the same polarity at each end, so like poles are side by side and each rod is pushed away from the other.",
+   "section": "aq-mag-devices"
+  },
+  {
+   "q": "A question gives $B$, $I$, $l$, a mass and a time and asks for a velocity. Which equations, in which order?",
+   "a": "$F = BIl$ for the force, $a = F \\div m$ for the acceleration (mass in kg), then $\\Delta v = at$.",
+   "section": "aq-mag-two-equations"
+  },
+  {
+   "q": "(Physics only) A current balance question gives a moment. How do you get the magnetic flux density?",
+   "a": "$F = M \\div d$ with the distance from the pivot to the wire, then $B = F \\div (Il)$.",
+   "section": "aq-mag-two-equations"
+  },
+  {
+   "q": "What is the unit of magnetic flux density, and how is its symbol written?",
+   "a": "The tesla, T: a capital letter. An AQA mark scheme did not accept a lower-case t.",
+   "section": "aq-mag-two-equations"
+  },
+  {
+   "q": "State one assumption made when $F = BIl$ is used.",
+   "a": "The wire is at right angles to the magnetic field. (Also allowed by an AQA mark scheme: the field is uniform, the current is constant, the wire is straight.)",
+   "section": "aq-mag-two-equations"
+  },
+  {
+   "q": "In a 6-mark chain calculation, why write every line?",
+   "a": "Each substitution and each value has its own mark, and an AQA mark scheme still gave the later marks when an earlier value was wrong or a mass was not converted.",
+   "section": "aq-mag-two-equations"
+  },
+  {
+   "q": "(Physics only) A transformer question gives the turns, one potential difference and a power, and asks for a current. Which equations?",
+   "a": "$V_p / V_s = n_p / n_s$ for the missing potential difference, then $V_s I_s = V_p I_p$ (each side is the power, if the transformer is 100% efficient).",
+   "section": "aq-mag-two-equations"
+  },
+  {
+   "q": "What must a top-level answer to the 6-mark loudspeaker question do?",
+   "a": "Give a detailed explanation, in a logical sequence, that links the variations in the current to the pressure variations of the sound wave.",
+   "section": "aq-mag-speaker-six"
+  },
+  {
+   "q": "In a loudspeaker, what happens to the force on the coil when the current reverses, and when it gets larger?",
+   "a": "Reversing the current reverses the force. A larger current gives a larger force.",
+   "section": "aq-mag-speaker-six"
+  },
+  {
+   "q": "Give the steps from the vibrating coil of a loudspeaker to the sound wave.",
+   "a": "The coil makes the cone vibrate; the cone makes the air molecules move; their movement produces pressure variations: compressions where they bunch together, rarefactions where they spread apart.",
+   "section": "aq-mag-speaker-six"
+  },
+  {
+   "q": "What sets the frequency of the sound from a loudspeaker?",
+   "a": "The frequency of the current: the force on the coil alternates at the same frequency as the current, so the cone vibrates at that frequency.",
+   "section": "aq-mag-speaker-six"
+  },
+  {
+   "q": "Why does a steady direct current in a loudspeaker give no continuous sound?",
+   "a": "The force on the coil is constant and in one direction, so the cone does not vibrate and there are no pressure variations.",
+   "section": "aq-mag-speaker-six"
+  },
+  {
+   "q": "How do headphones produce sound?",
+   "a": "In the same way as a moving-coil loudspeaker: the motor effect converts variations in current to pressure variations in the air.",
+   "section": "aq-mag-speaker-six"
   }
  ]
 }

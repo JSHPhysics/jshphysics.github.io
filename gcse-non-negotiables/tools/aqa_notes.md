@@ -3,10 +3,11 @@
 ## Rules for this course
 
 - The AQA pages are AQA GCSE Physics **8463** (the specification the author supplied, "AQA-8463-SP-2016"). Combined Science: Trilogy students use the same pages and skip everything badged **P**.
-- **An AQA page borrows; it does not copy.** Each section on an AQA page is an entry in `tools/build_aqa.py` naming the Edexcel topic file and section it comes from. The app makes the copy when the page loads (`resolveBorrowed()` in `app.js`; "Courses and borrowed sections" in `SCHEMA.md`). To change the physics or a question, edit the Edexcel module as `REVISING.md` says and rebuild that topic: the AQA page follows. To change what AQA shows (order, spec reference, H / P tags, what is left out), edit `build_aqa.py`, then `python3 tools/build_aqa.py && python3 tools/build_manifest.py`.
-- **Ids are shared.** A borrowed question has the same id on both courses, so a student's progress carries over and a `# ref` quoted from an AQA page names the Edexcel question. AQA-only sections, when they are written, use ids beginning `aq-` and must be unique across the whole site.
+- **An AQA page borrows; it does not copy.** Each shared section on an AQA page is an entry in `tools/build_aqa.py` naming the Edexcel topic file and section it comes from. The app makes the copy when the page loads (`resolveBorrowed()` in `app.js`; "Courses and borrowed sections" in `SCHEMA.md`). To change the physics or a question, edit the Edexcel module as `REVISING.md` says and rebuild that topic: the AQA page follows. To change what AQA shows (order, spec reference, H / P tags, what is left out), edit `build_aqa.py`, then `python3 tools/build_aqa.py && python3 tools/build_manifest.py`.
+- **Ids are shared.** A borrowed question has the same id on both courses, so a student's progress carries over and a `# ref` quoted from an AQA page names the Edexcel question. AQA-only sections use ids beginning `aq-` and must be unique across the whole site.
 - **Tiers and Physics-only come from the AQA specification**, not from Edexcel's. Where they differ the entry sets `tags` (see the table below).
-- **New AQA content needs approval first**, like any new section: the draft list is at the end of this file. Nothing on it has been written.
+- **New AQA content needs approval first**, like any new section. The list at the end of this file was approved in full on 2026-12-18 and is written.
+- **AQA-only sections live in `tools/aqa_new_<page>.py`**, one file a page: `PAGE`, `SECTIONS` (written with `revlib`, each with its `subtopic` and, optionally, `after`: the section it follows), `FACTS`, and optionally `TYPES` and `REMOVE` (borrowed sections it replaces). `build_aqa.py` puts them among the borrowed sections. They use AQA's symbols ($s$, $e$, $E_k$, $E_p$, $E_e$, $p$) and $g = 9.8$ N/kg. To revise one, edit the module and rebuild; the evidence for each is in `tools/aqa_evidence/new_<page>.md`.
 - **Whose mark scheme.** A sentence that says what a mark scheme or report said and does not name the board is Edexcel's (each AQA page says so in "How to use this topic"). A sentence about AQA's marking names AQA, says in full what the scheme did, and gives no year or question number, because the AQA papers were read from Physics & Maths Tutor's topic packs, which do not say which series a question is from. Where an Edexcel statement shares a paragraph with an AQA one it is named as Edexcel's.
 - **AQA adjustments live in `tools/aqa_adj_<page>.py`**, one file a page (two for Forces). Each holds `ADJ = {page: {section: {...}}}` with `replace` pairs (exact Edexcel text → AQA text), `omit`, `omit_parts`, `omit_facts`, `question_tags`, `tags`, `note`, `blurb`, `title`. `build_aqa.py` merges them into its entries and **fails if a replacement's text is no longer in the Edexcel section**, so an edit to an Edexcel module that touches an adjusted sentence shows up at the next build: bring the pair up to date. The evidence for every adjustment is in `tools/aqa_evidence/<page>.md`.
 - **g.** The practice questions use 10 N/kg (the stored answers are Edexcel's). AQA prints the value in the question, usually 9.8 N/kg; the Energy and Forces pages say so in "How to use this topic", and no AQA text tells students to know 10.
@@ -14,7 +15,7 @@
 
 ## What was built (2026-12-18)
 
-Nine AQA pages, all borrowed:
+Nine AQA pages, as first built (all borrowed; the sections written for AQA since are under "The AQA-only sections"):
 
 | Page | AQA | Sections | Sub-topic picker |
 |---|---|---|---|
@@ -147,7 +148,40 @@ The independent check confirmed about 230 statements about AQA's schemes and spe
 
 Two Edexcel faults turned up and were fixed in the modules: `t2-n7-q2` and `t2-kw-q4` explained their answers by "the last option" / "the first option", which the shuffle makes wrong.
 
-## Checks
+## The AQA-only sections (2026-12-18)
+
+The author approved the whole list at the end of this file. 47 sections were written (393 questions counting group parts, 273 flashcards, one calculation type, `aq-magnification`), one writer per page working from AQA's Higher papers and mark schemes and the specification, then a separate blind check of each page by an agent given only the finished JSON, `SCHEMA.md`, the specification and the papers. The blind checks recomputed every numeric answer and confirmed every AQA marking claim against its scheme: no stored answer and no correct index was wrong; about 100 findings were fixed (tolerances that let a wrong whole number or a $g = 10$ answer through, questions that repeated a worked example, claims that said "AQA's mark schemes" from one question, tags, two circuit drawings, hints that gave the answer). Each `tools/aqa_evidence/new_<page>.md` has the scheme words behind each section and an "After the independent check" table.
+
+| Page | Sections now | Written for AQA (code: id) |
+|---|---|---|
+| `aqa-skills` | 20 | A1 `aq-equation-sheet` · A2 `aq-how-aqa-marks` · A3 `aq-required-practicals` · A4 `aq-ws-marks` |
+| `aqa-energy` | 29 | E2 `aq-energy-insulation-practical` (P) · E3 `aq-energy-resources-compare` · E4 `aq-energy-science-limits` · E6 `aq-energy-elastic-chains` · E7 `aq-energy-power-context` |
+| `aqa-electricity` | 38 | L1 `aq-el-rp3` · L2 `aq-el-mains-situations` · L3 `aq-el-fuse-led-diode` · L4 `aq-el-sensor-calcs` · L5 `aq-el-sphere-field` (P) |
+| `aqa-particle-model` | 22 | M1 `aq-internal-energy` · M2 `aq-density-measurements` · M3 `aq-heating-graphs-compare` · M4 `aq-more-gas` (H P) |
+| `aqa-atomic-structure` | 25 | R1 `aq-atomic-decay-grid` · R2 `aq-atomic-net-decline` (H) · R3 `aq-atomic-dose` (P) · R4 `aq-atomic-half-life-hazard` (P) · R6 `aq-atomic-timeline` · R7 `aq-atomic-tangent` (H) and `aq-atomic-chain-reaction` (P) |
+| `aqa-forces` | 76 | F1 `aq-forces-centre-of-mass` · F2 `aq-forces-inertia` (H) · F3 `aq-forces-braking` · F4 `aq-forces-vt-squares` (H) · F5 `aq-forces-rp7-stopwatch` · F6 `aq-forces-resting-on-bottom` (H P) · F7 `aq-forces-chained-calculations` (P) |
+| `aqa-waves` | 40 | W1 `aq-magnification-nn` (P, with the type) · W2 `aq-transparent-translucent` (P) · W3 `aq-black-body` (P) · W4 `aq-rp9-errors` (P) · W5 `aq-rp10-quality` · W6 `aq-ps-gap-trace` (H P) · W7 `aq-clouds-night` (H P) |
+| `aqa-magnetism` | 35 | G1 `aq-mag-devices` (P) · G2 `aq-mag-two-equations` (H) · G3 `aq-mag-speaker-six` (H P), which takes the place of the borrowed `mic-vs-speaker` |
+| `aqa-space` | 13 | S1 `aq-space-big-bang` · S2 `aq-space-not-understood` · S4 `aq-space-elements` · S5 `aq-space-compare-stars` · S6 `aq-space-orbit-calc` (all P) |
+
+**Where a section differs from the approved list**, for the author to rule on:
+
+- **Tags taken from the specification or the paper, not the list.** G1 is P (4.7.2.1 says "Physics only"; the list had no tag). M4 is H P (the paper printed its question "HT only"; the list had P). W5 has no P (required practical 10 is in 4.6.2.2, not Physics only; the list had P). F7 is P as a whole (moments and pressure are both Physics only). The tangent for activity is H (the paper printed it "HT only", and the specification's only tangent statement is Higher), which also hides its question on the unit Bq from Foundation.
+- **R7 became two sections**, so the chain reaction (4.4.4, Physics only) can hide for Combined Science while the tangent stays.
+- **R1 stands beside the borrowed `decays`**, which still carries the rules, gamma, neutron emission and the calculation types.
+- **R2**: no AQA question in the files uses "net decline"; it is read as what is left compared with the start (1 : 8 after three half-lives).
+- **A1** says "the equation sheet you are given" and never that an equation is recalled, following the standing rule. The 2016 specification's appendix lists 23 equations as recalled and 12 as given; the author should confirm the full sheet applies to his students' series.
+- **Parts that rest on the specification alone** (no paper in the files set them) make no marking claim: E4; the thickness half of E2; the wire-length half of L1 and the diode method in L3; W1's calculation and W2; S4 and the dark matter and dark energy lines of S2; occupation and location in R3; the dangers of large decelerations and the force estimate in F3; the relay and bell in G1.
+- **The papers' figures were not in the text files**, so every drawing and graph is new, built from the question and scheme wording. AQA's plain diode symbol (drawn here in a circle, as AQA draws the LED) was not seen in any paper and should be checked against AQA's symbol chart.
+- **Albedo** is used in two W7 questions and defined in each stem, as AQA's question did; it is not a specification term.
+- **Symbols.** The new sections use AQA's; the borrowed sections beside them still use Edexcel's (question 2 of the list is still open, as are questions 3 to 5).
+- **Limits of the app met on the way**: a worked example, explain part, checklist line or flashcard cannot carry a tag (Physics-only or Higher lines inside a both-tier section say so in words); a question cannot carry a drawing (figures sit in a part above the practice); a group tagged H leaves an empty stem on Foundation (Higher questions are single questions); a wide table inside a question stem does not scroll on a phone (stems use two-column tables or lists).
+- **Reported by the writers and not written** (not on the approved list): on Electricity, choosing the best thermistor from a graph, why a lamp's power does not quadruple when the pd doubles, switches adding parallel branches; on Particle model, the pressure–volume experiment as a practical; on Atomic structure, why beta or gamma would not work in a smoke alarm, identifying alpha by range from a count-rate graph; on Waves, the levelled compare on hearing and age, extrapolating a best-fit line; on Energy, charging lanes in the road and the minimum kinetic energy for a loop. AQA mixed-topic pages are also still unwritten.
+- No AQA examiners' report and no Foundation paper has been read; the text was not put through the humanizer skill.
+
+Checks: `build_aqa.py` and `build_manifest.py` clean; `check_topic.js` passes on all nine AQA pages on both tiers (plain-text maths, every stored answer through the UI, KaTeX, phone width, booklet); a scan of the new sections for dead links, paper-set names, "recall" and stray backslashes is clean.
+
+## Checks (the adjustment round)
 
 - `python3 tools/build_aqa.py` (every replacement finds its text) and `python3 tools/build_manifest.py` (all 25 topic files pass, including the borrowing checks).
 - `node tools/check_topic.js <aqa page> --filter Foundation` passes on all nine AQA pages after the adjustments, and on Edexcel `motion-and-forces`: every stored numeric and choice answer marks correct on Higher and on Foundation, no KaTeX errors, nothing wider than a 390 px screen, the booklet offers its notes mode. `check_topic.js` skips borrowed sections in its plain-text-maths step, so the AQA text's maths was checked by the reviewers and by a scan of the resolved pages for unbalanced `$`.
@@ -156,7 +190,7 @@ Two Edexcel faults turned up and were fixed in the modules: `t2-n7-q2` and `t2-k
 
 ## Not done
 
-- **Nothing new was written.** The papers show what AQA asks that no page has; that is the draft list below, still waiting for approval.
+- (Since done: the AQA-only sections, next heading.)
 - **No AQA examiners' report was read** (aqa.org.uk is not reachable from here, and Physics & Maths Tutor's packs are questions and schemes only), and no Foundation paper.
 - **The Skills page was not reviewed against papers** (there is no AQA topic for it).
 - **Symbols.** AQA writes $s$ for distance ($W = Fs$, $v^2 - u^2 = 2as$), $e$ for extension ($F = ke$, $E_e = \tfrac{1}{2}ke^2$), $E_k$, $E_p$, lower-case $p$ for pressure, and $\Delta E = mc\Delta\theta$. The borrowed sections keep Edexcel's $x$, KE, GPE and $P$; each page says so. $E = IVt$ stays in one equation strip, one flashcard and the `ept` calculation type, beside a sentence saying AQA's sheet gives $P = VI$ and $E = Pt$.
@@ -166,9 +200,9 @@ Two Edexcel faults turned up and were fixed in the modules: `t2-n7-q2` and `t2-k
 - **"closed circuit" became "complete circuit"** inside the author's induction chain on the AQA page only (AQA underlines "complete circuit"). The chains are otherwise word for word.
 - The mixed-topic pages have no AQA version.
 
-## Draft for approval: sections AQA needs that Edexcel does not have
+## The approved list: sections AQA needs that Edexcel does not have
 
-Nothing below is written. The first list was drafted from the specification; this one has been revised against the papers. "Asked" says what the Higher papers (2018–2024) set; "spec only" means the specification has it and no paper in the files asked it. N = non-negotiable, T = tricky bit.
+Approved in full by the author on 2026-12-18 ("Write the whole list") and written the same day; see "The AQA-only sections" above. The list is kept as approved. The first list was drafted from the specification; this one has been revised against the papers. "Asked" says what the Higher papers (2018–2024) set; "spec only" means the specification has it and no paper in the files asked it. N = non-negotiable, T = tricky bit.
 
 **Skills**
 
