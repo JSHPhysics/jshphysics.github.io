@@ -14,8 +14,9 @@
   "Do the practice questions <b>before</b> opening the hint or walkthrough. Write every calculation in EWAU layout on paper first, then type the answer to check it.",
   "For \"explain\" and \"state what is meant by\" questions, write your answer in full sentences, then compare it with the model answer word by word.",
   "Fill in the traffic-light self-check at the end of each section. Anything red or amber is what to revise next.",
-  "These sections are shared with the Edexcel course. Where a section says what a mark scheme or an examiners' report said, it is an <b>Edexcel</b> one. The physics is the same for AQA, but an AQA mark scheme may word its marks differently.",
-  "Some symbols differ from the AQA equation sheet: these pages write distance and extension as $x$ where AQA writes $s$ and $e$."
+  "These sections are shared with the Edexcel course. Where a section says what a mark scheme or an examiners' report said and does not name the exam board, it is an <b>Edexcel</b> one. Where AQA's mark schemes word a mark differently, the section says so and names AQA.",
+  "Some symbols differ from the AQA equation sheet: these pages write distance and extension as $x$ where AQA writes $s$ and $e$.",
+  "These questions use $g = 10$ N/kg. AQA papers give the value in the question, usually 9.8 N/kg: in the exam, use the value the question gives."
  ],
  "bands": [
   {
@@ -673,20 +674,12 @@
    "#aqa-forces/levers-hard'"
   ],
   [
-   "#forces-and-their-effects/winch'",
-   "#aqa-forces/winch'"
-  ],
-  [
    "#forces-and-matter/pressure-hard'",
    "#aqa-forces/pressure-hard'"
   ],
   [
    "#forces-and-matter/pressure-graphs'",
    "#aqa-forces/pressure-graphs'"
-  ],
-  [
-   "#forces-and-matter/upthrust-hard'",
-   "#aqa-forces/upthrust-hard'"
   ],
   [
    "#forces-and-matter/floating-words'",
@@ -969,10 +962,6 @@
    "#aqa-magnetism/field-diagrams-mag'"
   ],
   [
-   "#magnetism-and-motor-effect/earth-magnet'",
-   "#aqa-magnetism/earth-magnet'"
-  ],
-  [
    "#magnetism-and-motor-effect/electromagnet-practical'",
    "#aqa-magnetism/electromagnet-practical'"
   ],
@@ -1139,6 +1128,14 @@
   [
    "Topic 1",
    "the Skills page"
+  ],
+  [
+   "the the ",
+   "the "
+  ],
+  [
+   "The the ",
+   "The "
   ]
  ],
  "sections": [
@@ -1178,6 +1175,20 @@
    "spec": "4.1.1.2",
    "subtopic": [
     "s1"
+   ],
+   "replace": [
+    [
+     "g = 10\\ \\text{N/kg}",
+     "g \\text{ is given in the question}"
+    ],
+    [
+     "gravitational field strength (10 N/kg on Earth)",
+     "gravitational field strength (given in the question; AQA papers usually print 9.8 N/kg)"
+    ],
+    [
+     "10 N/kg (also written 10 m/s²).",
+     "Use the value the question gives. AQA papers usually print 9.8 N/kg; the practice questions on this page give 10 N/kg."
+    ]
    ]
   },
   {
@@ -1210,6 +1221,20 @@
    "spec": "4.1.2.1",
    "subtopic": [
     "s2"
+   ],
+   "replace": [
+    [
+     "The spec wording: <b>mechanical processes become wasteful when they cause a rise in temperature, dissipating energy by heating the surroundings.</b>",
+     "AQA's wording: <b>in all system changes energy is dissipated, so that it is stored in less useful ways.</b> This energy is often described as being \"wasted\"."
+    ],
+    [
+     "The June 2024 scheme (2H Q9(b)(ii)) <b>ignores</b> unqualified \"energy is lost / wasted\", \"not 100% efficient\" and arguments about sound; earlier schemes let \"lost\" through, so never rely on it.",
+     "In June 2024 an Edexcel mark scheme (2H Q9(b)(ii)) <b>ignored</b> unqualified \"energy is lost / wasted\" and arguments about sound; earlier Edexcel schemes let \"lost\" through, so never rely on it. An AQA question asked why a pod thrown upwards by stretched bungee cords reaches a lower height than the calculation gives. AQA's mark scheme gave one mark for naming air resistance, allowed \"the energy transfer is not 100% efficient\" or \"some energy is dissipated\" for the second mark, and ignored \"energy is wasted\"."
+    ],
+    [
+     "\"Energy is lost\", \"not 100% efficient\", \"sound\" — ignored in 2024 unless qualified;",
+     "\"Energy is lost\", \"energy is wasted\", \"sound\" — ignored unless qualified;"
+    ]
    ]
   },
   {
@@ -1218,6 +1243,21 @@
    "spec": "4.1.2.1",
    "subtopic": [
     "s2"
+   ],
+   "questionTags": {
+    "en-n10-q5": [
+     "P"
+    ]
+   },
+   "replace": [
+    [
+     "What is thermal conductivity?",
+     "What does a higher thermal conductivity mean?"
+    ],
+    [
+     "How quickly energy is transferred through a material by heating. Metals high; air, foam, wool low.",
+     "A higher rate of energy transfer by conduction through the material. Metals high; air, foam, wool low."
+    ]
    ]
   },
   {
@@ -1227,6 +1267,34 @@
    "as": "thermal-insulation",
    "subtopic": [
     "s2"
+   ],
+   "replace": [
+    [
+     " The <b>vacuum flask</b> removes the air altogether between its double walls (no conduction or convection) and silvers the surfaces (less radiation).",
+     ""
+    ],
+    [
+     "The spec's examples:",
+     "Examples:"
+    ],
+    [
+     "In the SHC practical (T6) the beaker",
+     "In the specific heat capacity practical the beaker"
+    ],
+    [
+     "Give examples: lagging, loft insulation, double glazing, a vacuum flask",
+     "Give examples: lagging, loft insulation, double glazing, a lid"
+    ],
+    [
+     "double glazing, a lid, a vacuum flask.",
+     "double glazing, a lid."
+    ]
+   ],
+   "omit": [
+    "pm-n8-q3"
+   ],
+   "omitFacts": [
+    "How does a vacuum flask reduce transfer"
    ]
   },
   {
@@ -1235,7 +1303,12 @@
    "spec": "4.1.2.1",
    "subtopic": [
     "s2"
-   ]
+   ],
+   "questionTags": {
+    "fe-n9-q1": [
+     "H"
+    ]
+   }
   },
   {
    "from": "energy-and-work",
@@ -1251,6 +1324,59 @@
    "spec": "4.1.3",
    "subtopic": [
     "s3"
+   ],
+   "blurb": "The energy resources AQA names, whether each is renewable, and what each is used for: transport, electricity generation or heating. AQA also asks you to compare resources: how reliable each is, and what its use does to the environment.",
+   "replace": [
+    [
+     "One replaced as fast as it is used — will not run out: bio-fuel, wind, hydroelectricity, tides, the Sun.",
+     "One that is being (or can be) replenished as it is used — will not run out: bio-fuel, wind, hydroelectricity, geothermal, tides, the Sun, water waves."
+    ],
+    [
+     "replaced as fast as it is used",
+     "being (or can be) replenished as it is used"
+    ],
+    [
+     "The seven sources named in the spec?",
+     "The energy resources AQA names?"
+    ],
+    [
+     "Fossil fuels, nuclear fuel, bio-fuel, wind, hydroelectricity, the tides, the Sun.",
+     "Fossil fuels (coal, oil and gas), nuclear fuel, bio-fuel, wind, hydroelectricity, geothermal, the tides, the Sun and water waves."
+    ],
+    [
+     "Name the seven sources on the spec and say which are renewable",
+     "Name the energy resources AQA lists and say which are renewable"
+    ],
+    [
+     "Describe how each source is used to generate electricity or for heating / transport",
+     "State what each resource is used for: transport, electricity generation or heating"
+    ],
+    [
+     "The seven sources",
+     "The energy resources"
+    ],
+    [
+     "<b>Nuclear fuel</b> (uranium)",
+     "<b>Nuclear fuel</b> (uranium or plutonium)"
+    ],
+    [
+     "<td>reliable, quick to start / floods valleys, few suitable sites</td>",
+     "<td>no fuel, quick to start / output depends on rainfall, floods valleys</td>"
+    ],
+    [
+     "<td>no fuel, works anywhere sunny / nothing at night, weather-dependent</td></tr></table><p>Most power stations work the same way: <b>something heats water → steam → spins a turbine → turns a generator</b>. Wind, hydro and tidal skip the steam and turn the turbine directly. Solar cells skip the turbine altogether.</p>",
+     "<td>no fuel, no carbon dioxide / low power output, so a large area of land is needed; nothing at night</td></tr><tr><td><b>Geothermal</b></td><td>Yes</td><td>Hot rocks underground heat water, for heating buildings or for generating electricity</td><td>reliable, no fuel / few suitable sites</td></tr><tr><td><b>Water waves</b></td><td>Yes</td><td>The motion of waves at sea drives a generator</td><td>no fuel, no carbon dioxide / output depends on the weather, few suitable sites</td></tr></table>"
+    ]
+   ],
+   "omitParts": [
+    1
+   ],
+   "omit": [
+    "en-n11-q3",
+    "en-n11-q6"
+   ],
+   "omitFacts": [
+    "How does a fossil-fuel power station work"
    ]
   },
   {
@@ -1266,7 +1392,21 @@
     [
      "Edexcel wants stores and pathways.",
      "The answer names stores and pathways."
+    ],
+    [
+     "<tr><td><b>Thermal conductivity</b></td><td>A measure of how <b>quickly energy is transferred through a material</b> by heating; low conductivity = good insulator.</td><td>\"how hot it gets\"</td></tr>",
+     ""
+    ],
+    [
+     "replaced as fast as it is used",
+     "being (or can be) replenished as it is used"
     ]
+   ],
+   "omit": [
+    "en-kw-q9"
+   ],
+   "omitFacts": [
+    "State what is meant by: thermal conductivity"
    ]
   },
   {
@@ -1275,6 +1415,20 @@
    "spec": "4.1.1.1",
    "subtopic": [
     "s1"
+   ],
+   "replace": [
+    [
+     "GPE turns into KE",
+     "KE turns into GPE"
+    ],
+    [
+     "Situation (spec 3.5)",
+     "Situation (AQA 4.1.1.1)"
+    ],
+    [
+     "A short answer such as \"GPE to KE\" scores both marks: in November 2020 (1H Q2(a)) the mark scheme accepted \"chemical to (G)PE\" and \"KE to GPE in lifting\".",
+     "The bob loses height and gains speed, so energy goes from the gravitational potential store to the kinetic store: \"KE turns into GPE\" has the direction backwards. A short answer the right way round, such as \"GPE to KE\", does score."
+    ]
    ]
   },
   {
@@ -1299,6 +1453,12 @@
    "spec": "4.1.1.4",
    "subtopic": [
     "s1"
+   ],
+   "replace": [
+    [
+     "<b>Measuring your own power</b> (the suggested practical):",
+     "<b>Measuring your own power</b>:"
+    ]
    ]
   },
   {
@@ -1307,7 +1467,22 @@
    "spec": "4.1.2.2",
    "subtopic": [
     "s2"
-   ]
+   ],
+   "replace": [
+    [
+     "<b>Increasing efficiency</b> (spec 3.12)",
+     "<b>Increasing efficiency</b> (Higher tier)"
+    ],
+    [
+     "Explain how the efficiency of a device can be increased (reduce the wasted transfer)",
+     "Explain how the efficiency of a device can be increased (reduce the wasted transfer; Higher tier)"
+    ]
+   ],
+   "questionTags": {
+    "en-t6-q6": [
+     "H"
+    ]
+   }
   },
   {
    "from": "energy-and-work",
@@ -1323,7 +1498,26 @@
    "spec": "4.1.2.1",
    "subtopic": [
     "s2"
-   ]
+   ],
+   "replace": [
+    [
+     "unqualified \"energy is lost / wasted\", \"not 100% efficient\" and arguments about sound.",
+     "unqualified \"energy is lost / wasted\" and arguments about sound."
+    ],
+    [
+     "Never write \"energy is lost\", \"not 100% efficient\" or \"sound\" as the whole answer",
+     "Never write \"energy is lost\", \"energy is wasted\" or \"sound\" as the whole answer"
+    ],
+    [
+     "the phrases the mark schemes reject",
+     "the phrases that do not score on their own"
+    ]
+   ],
+   "questionTags": {
+    "en-t8-q6": [
+     "H"
+    ]
+   }
   },
   {
    "from": "energy-and-work",
@@ -1331,6 +1525,20 @@
    "spec": "4.1.3",
    "subtopic": [
     "s3"
+   ],
+   "replace": [
+    [
+     "<b>carbon dioxide</b> (climate change) and other pollution,",
+     "<b>carbon dioxide</b> (climate change),"
+    ],
+    [
+     "<p>You do not need to compare sources against each other — just read the data and explain the change.</p>",
+     ""
+    ],
+    [
+     " than coal (it is \"cleaner\"), so",
+     " than coal, so"
+    ]
    ]
   },
   {
@@ -1348,6 +1556,12 @@
    "subtopic": [
     "s1",
     "s2"
+   ],
+   "replace": [
+    [
+     "applied to the two suggested practicals in these topics:",
+     "applied to two practicals in this topic:"
+    ]
    ]
   }
  ],

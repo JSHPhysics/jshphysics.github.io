@@ -626,7 +626,7 @@ section_n7 = {
                 choice("t2-n7-q1", "Which is the best estimate of walking speed?", ["0.15 m/s", "1.5 m/s", "15 m/s", "150 m/s"], 1,
                        "About 1.5 m/s — roughly 5 km/h. 15 m/s would be faster than an Olympic sprinter."),
                 choice("t2-n7-q2", "What is the approximate speed of sound in air?", ["34 m/s", "340 m/s", "3400 m/s", "300 000 000 m/s"], 1,
-                       "About 340 m/s. The last option is the speed of light."),
+                       "About 340 m/s. 300 000 000 m/s is the speed of light."),
                 choice("t2-n7-q3", "A car is driving along a motorway. Which is the best estimate of its speed?", ["3 m/s", "13 m/s", "30 m/s", "300 m/s"], 2,
                        "70 mph is about 30 m/s. 13 m/s is the 30 mph town limit."),
                 numeric("t2-n7-q4", "A ball is dropped from a tall building. Calculate its speed after 3 s. (Ignore air resistance.)", sf(q7_4), "m/s",

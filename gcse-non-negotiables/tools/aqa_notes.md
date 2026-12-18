@@ -7,7 +7,9 @@
 - **Ids are shared.** A borrowed question has the same id on both courses, so a student's progress carries over and a `# ref` quoted from an AQA page names the Edexcel question. AQA-only sections, when they are written, use ids beginning `aq-` and must be unique across the whole site.
 - **Tiers and Physics-only come from the AQA specification**, not from Edexcel's. Where they differ the entry sets `tags` (see the table below).
 - **New AQA content needs approval first**, like any new section: the draft list is at the end of this file. Nothing on it has been written.
-- **Mark-scheme wording on these pages is Edexcel's.** Every "the mark scheme gave…" sentence in a borrowed section cites an Edexcel 1PH0 paper. Each AQA page says so in "How to use this topic". No AQA mark scheme or examiners' report has been read for these pages (see "Not done").
+- **Whose mark scheme.** A sentence that says what a mark scheme or report said and does not name the board is Edexcel's (each AQA page says so in "How to use this topic"). A sentence about AQA's marking names AQA, says in full what the scheme did, and gives no year or question number, because the AQA papers were read from Physics & Maths Tutor's topic packs, which do not say which series a question is from. Where an Edexcel statement shares a paragraph with an AQA one it is named as Edexcel's.
+- **AQA adjustments live in `tools/aqa_adj_<page>.py`**, one file a page (two for Forces). Each holds `ADJ = {page: {section: {...}}}` with `replace` pairs (exact Edexcel text → AQA text), `omit`, `omit_parts`, `omit_facts`, `question_tags`, `tags`, `note`, `blurb`, `title`. `build_aqa.py` merges them into its entries and **fails if a replacement's text is no longer in the Edexcel section**, so an edit to an Edexcel module that touches an adjusted sentence shows up at the next build: bring the pair up to date. The evidence for every adjustment is in `tools/aqa_evidence/<page>.md`.
+- **g.** The practice questions use 10 N/kg (the stored answers are Edexcel's). AQA prints the value in the question, usually 9.8 N/kg; the Energy and Forces pages say so in "How to use this topic", and no AQA text tells students to know 10.
 - Edexcel is the default course. The switch is on the home page; the choice is kept in `localStorage["gcse-nn-course"]`.
 
 ## What was built (2026-12-18)
@@ -21,9 +23,9 @@ Nine AQA pages, all borrowed:
 | `aqa-electricity` | 4.2 | 33 | 4.2.1 to 4.2.5 |
 | `aqa-particle-model` | 4.3 | 18 | 4.3.1 · 4.3.2 · 4.3.3 |
 | `aqa-atomic-structure` | 4.4 | 18 | 4.4.1 to 4.4.4 |
-| `aqa-forces` | 4.5 | 71 | 4.5.1 to 4.5.7 |
+| `aqa-forces` | 4.5 | 69 | 4.5.1 to 4.5.7 |
 | `aqa-waves` | 4.6 | 33 | 4.6.1 · 4.6.2 · 4.6.3 |
-| `aqa-magnetism` | 4.7 | 34 | 4.7.1 · 4.7.2 · 4.7.3 |
+| `aqa-magnetism` | 4.7 | 33 | 4.7.1 · 4.7.2 · 4.7.3 |
 | `aqa-space` | 4.8 | 8 | 4.8.1 · 4.8.2 |
 
 Within a page the non-negotiables come first and the tricky bits second, each in AQA spec order. Each section's kicker is its AQA reference (and the required practical, "RP 5", where it is one).
@@ -68,6 +70,8 @@ One section is on two pages because the specification has it twice: the energy s
 | Both mixed-topic pages | They are built on the blends Edexcel's two papers set. AQA splits its papers differently (Paper 1 is 4.1 to 4.4, Paper 2 is 4.5 to 4.8). |
 
 ### Left out of a borrowed section
+
+This table and the two after it record the first build, from the specification alone. The paper review that followed left out more, re-tagged more and dropped three more sections (`winch`, `upthrust-hard`, `earth-magnet`); the full list is in `tools/aqa_evidence/`.
 
 | Section | Questions and cards left out | Note shown on the AQA page |
 |---|---|---|
@@ -120,88 +124,136 @@ Not changed, and for the author to rule on:
 
 After these, a scan of all nine resolved pages finds no "Edexcel", "Topic N" or "core practical".
 
+## The AQA papers, and what they changed (2026-12-18)
+
+At the author's request the Higher-tier AQA questions and mark schemes from 2018 onwards were downloaded from Physics & Maths Tutor's AQA topic pages and read against every AQA page except Skills: 35 question papers with their mark schemes (70 files; "Set B" 2018–2021, one file a topic, and "Set C" 2022–2024, one file a sub-topic; nothing before 2018 and no Foundation papers). The papers are AQA's copyright and are **not in this repository**. The files do not name the series, so evidence is cited as "Set-B Q3(a)" or "Set-C Red Shift Q2(a)".
+
+How it was done, page by page: (1) a reviewer read every paper and scheme for the topic against the page and the specification and reported what was wrong for AQA, what AQA words differently, what is not on 8463, what is missing, and where tags disagree; (2) the same reviewer wrote the page's adjustment file; (3) a second reviewer, who had not seen the first one's reasoning, checked every changed sentence against the papers and the specification (the SOP's blind check); (4) the first reviewer fixed what the check found. The record of each change, with the scheme words quoted, and of each check finding is in `tools/aqa_evidence/`.
+
+| Page | Text changes | Questions left out | Evidence file | The main things |
+|---|---|---|---|---|
+| Energy | 40 | 4 | `energy.md` | g given in the question; nine resources (geothermal, water waves) and "comparing is not on the spec" removed; "not 100% efficient" is allowed by AQA; how-it-generates material out; thermal-conductivity definition out |
+| Electricity | 119 | 7 | `electricity.md` | 6-mark methods are marked in levels; series-parallel is not required practical 3; charging and spark wording; plates and uniform fields, bonding, lightning conductors out; $P = VI$ then $E = Pt$ |
+| Particle model | 62 | 3 | `particle.md` | the displacement can is a method, not a trap; repeats are credited; "particles are closer together" first in the compression chain; required practical 1 without the melting-ice half; kelvin and upthrust-by-density out |
+| Atomic structure | 112 | 6 | `atomic.md` | smoke-alarm half-life reason; gamma rays and "nuclei, not atoms" in fission; alpha scattering as repulsion; precautions for dose and for contamination; positron, β⁺, PET, moderator, fusion conditions, film badges out |
+| Forces | 208 | 22 | `forces_1.md`, `forces_2.md` | "deformation" and "limit of proportionality"; vector-diagram and free-body marking; collisions first for atmospheric pressure; "apply the force further from the pivot"; "rate of change of momentum decreases" in safety features; centripetal force, lever classes, gear ratios, Archimedes out; `winch` and `upthrust-hard` dropped |
+| Waves | 121 | 5 | `waves.md` | magnification is on AQA's sheet; convex / concave / diminished; AQA's uses and hazards; lens power, infrasound, TIR out; ripple-speed instruments; the refraction method is levelled |
+| Magnetism | 115 | 10 | `magnetism.md` | the dynamo answer is the field chain; transformer starts with the changing field around the primary coil; "complete circuit", "generator effect"; the conversion mark in $F = BIl$; neutral points, hard and soft materials, $F = BIlN$ out; `earth-magnet` dropped |
+| Space physics | 79 | 6 | `space.md` | "size" is AQA's word; the orbit chain in AQA's order; star stability and stage verbs; "stretched" out; geostationary and polar orbits, comets, CMB, Steady State, $z = \Delta\lambda/\lambda$ out |
+
+Tags were re-set from the AQA specification wherever the papers or the check showed a mismatch; where a section mixes tiers or sciences the section is left untagged and its questions carry the tags. The per-question list is in each evidence file.
+
+The independent check confirmed about 230 statements about AQA's schemes and specification and found no physics error. Its 37 errors were of five kinds: a claim about "AQA's mark schemes" that rested on one question; an Edexcel scheme left unnamed beside an AQA sentence; a tag the specification does not support; a title, checklist line or pointer left behind by a removal; and section numbers (T3, N6) that mean a different section on the AQA page (37 of those, now links by name). All were fixed or, where the checker was wrong or the point is the author's to rule on, recorded as left.
+
+Two Edexcel faults turned up and were fixed in the modules: `t2-n7-q2` and `t2-kw-q4` explained their answers by "the last option" / "the first option", which the shuffle makes wrong.
+
 ## Checks
 
-- `python3 tools/build_manifest.py`: all 25 topic files pass, including the borrowing checks.
-- `node tools/check_topic.js <aqa page> --filter Foundation` passes on all nine pages: every stored numeric and choice answer marks correct on Higher and on Foundation (Forces alone is 330 numeric and 132 choice), no KaTeX errors, nothing wider than a 390 px screen, the booklet offers its notes mode.
-- The same script passes on the Edexcel pages `waves`, `energy-and-work` and `mixed-paper-1` and on one A-level page after the app change.
-- By hand in a headless browser: the switch on the home page, the sub-topic picker, search within the AQA course, a `# ref` on an AQA page, and a link to an Edexcel page opened while AQA was chosen (it switches course).
+- `python3 tools/build_aqa.py` (every replacement finds its text) and `python3 tools/build_manifest.py` (all 25 topic files pass, including the borrowing checks).
+- `node tools/check_topic.js <aqa page> --filter Foundation` passes on all nine AQA pages after the adjustments, and on Edexcel `motion-and-forces`: every stored numeric and choice answer marks correct on Higher and on Foundation, no KaTeX errors, nothing wider than a 390 px screen, the booklet offers its notes mode. `check_topic.js` skips borrowed sections in its plain-text-maths step, so the AQA text's maths was checked by the reviewers and by a scan of the resolved pages for unbalanced `$`.
+- A scan of the resolved AQA pages: no link to a section the page does not have, no "Topic N", "core practical", Edexcel specification number, paper set name or stale section number.
+- Earlier, for the switch itself: the Edexcel pages `waves`, `energy-and-work` and `mixed-paper-1` and one A-level page pass; by hand in a headless browser the switch on the home page, the sub-topic picker, search within the AQA course, a `# ref` on an AQA page, and a link to an Edexcel page opened while AQA was chosen.
 
 ## Not done
 
-- **No AQA mark scheme or examiners' report was read.** This environment cannot reach aqa.org.uk, and the author's question database is Edexcel only. So SOP steps 2 and 5 have not been done for AQA, and no AQA page claims anything about AQA marking.
-- **Symbols.** AQA writes $s$ for distance in $W = Fs$ and $v^2 - u^2 = 2as$, $e$ for extension in $F = ke$ and $E_e = \tfrac{1}{2}ke^2$, and $E_k$, $E_p$. The borrowed sections use Edexcel's $x$, KE and GPE. Each AQA page says so in "How to use this topic". Changing them needs AQA versions of those sections or the author's ruling that the equation sheet makes it harmless.
-- **"Stores and pathways".** The energy sections teach Edexcel's eight stores and four pathways. AQA's specification names stores and says energy is transferred by heating, by work done by forces and by work done when a current flows; it does not use the word "pathway".
-- **No blind re-check by a separate agent**: no physics or answer was written or changed.
-- The Edexcel pages' lede and "how to use" text were not touched.
+- **Nothing new was written.** The papers show what AQA asks that no page has; that is the draft list below, still waiting for approval.
+- **No AQA examiners' report was read** (aqa.org.uk is not reachable from here, and Physics & Maths Tutor's packs are questions and schemes only), and no Foundation paper.
+- **The Skills page was not reviewed against papers** (there is no AQA topic for it).
+- **Symbols.** AQA writes $s$ for distance ($W = Fs$, $v^2 - u^2 = 2as$), $e$ for extension ($F = ke$, $E_e = \tfrac{1}{2}ke^2$), $E_k$, $E_p$, lower-case $p$ for pressure, and $\Delta E = mc\Delta\theta$. The borrowed sections keep Edexcel's $x$, KE, GPE and $P$; each page says so. $E = IVt$ stays in one equation strip, one flashcard and the `ept` calculation type, beside a sentence saying AQA's sheet gives $P = VI$ and $E = Pt$.
+- **"Stores and pathways".** Kept as the author's framing. AQA's schemes mark plain energy names ("gravitational potential energy is transferred to kinetic energy"); one distractor that AQA would have credited was changed.
+- **Things an adjustment cannot reach**: flashcards, worked examples and explanation parts cannot be tagged (a few Higher or Physics-only ones show to everyone); a calculation type's Foundation/Higher badge is Edexcel's (`tx-power` shows on Foundation though transformers are Higher on AQA); drawings are Edexcel's (the symbol chart has no fuse; the field figure still shows parallel plates, with a caption saying AQA asks only for the isolated sphere).
+- **Kept although not on 8463, for the author to rule on**: Sankey diagrams and the eight stores; the planet order, asteroid belt and "cleared its orbit"; fuse ratings, circuit breakers, double insulation, charging by induction and the electron–ion collision model; the electromagnet and falling-magnet investigations (not AQA required practicals); a three-sentence paragraph on radiation dose in `dangers` (Waves) and one on comparing planets, moons and satellites in `orbits`, both from the specification.
+- **"closed circuit" became "complete circuit"** inside the author's induction chain on the AQA page only (AQA underlines "complete circuit"). The chains are otherwise word for word.
+- The mixed-topic pages have no AQA version.
 
 ## Draft for approval: sections AQA needs that Edexcel does not have
 
-Nothing below is written. For each, the specification reference and what it would hold. N = non-negotiable, T = tricky bit.
+Nothing below is written. The first list was drafted from the specification; this one has been revised against the papers. "Asked" says what the Higher papers (2018–2024) set; "spec only" means the specification has it and no paper in the files asked it. N = non-negotiable, T = tricky bit.
 
 **Skills**
 
-- A1 (N) The AQA equation sheet: choosing the right equation, in AQA's symbols. Replaces the Edexcel equation-list section.
-- A2 (T) AQA command words. Needs AQA papers to write honestly.
+- A1 (N) The AQA equation sheet: choosing the right equation, in AQA's symbols ($s$, $e$, $E_k$, $E_p$, $p$). Replaces the Edexcel equation-list section. Asked in every paper: "Use the Physics Equations Sheet."
+- A2 (T) How AQA marks: calculation marks go conversion, substitution, rearrangement, answer (a missed conversion costs one mark only; the unit or standard form is its own mark when asked); "ignore", "do not accept" and dependent marks; two- and three-level questions for 4 and 6 marks. With AQA's command words (Compare, Describe, Explain, Give, Estimate).
 - A3 (N) The ten required practicals: one table saying what each is and where its section is.
+- A4 (T) Working-scientifically marks set inside topic questions: peer review ("detects false claims / mistakes / bias"; "proves a theory" ignored), why a prediction counts as accurate, why theories change, resolution, zero error, random error, uncertainty as half the range, precision. Asked in Space, Waves, Particle model, Forces.
 
 **Energy 4.1**
 
-- E1 (N) Thermal conductivity and how fast a building cools: wall thickness and conductivity (4.1.2.1). The two borrowed insulation sections mention conductivity but not the building.
-- E2 (T, P) Required practical 2: thermal insulators, both halves (the material; the thickness or number of layers).
-- E3 (N) Comparing energy resources: what each is used for (transport, electricity, heating), reliability, environmental impact (4.1.3). The Edexcel page deliberately stops at trends.
-- E4 (T) "Science can identify the problem but not always solve it": the 4.1.3 evaluate question (political, social, ethical, economic).
-- E5 (T, H) Ways to increase the efficiency of an intended transfer (4.1.2.2), if `efficiency-hard` does not already do it in AQA's terms.
+- E2 (T, P) Required practical 2, as AQA sets it: time for a fixed temperature drop; material, then thickness or number of layers ("do not accept thickness of material" as the control was one scheme's line). Asked.
+- E3 (N) Comparing energy resources: use (transport, electricity, heating), reliability, environmental impact, with geothermal and water waves. Asked five times across the two sets. This is the largest gap on the page.
+- E4 (T) "Science can identify the problem but not always solve it" (political, social, ethical, economic). Spec only.
+- E6 (T) Elastic energy handed on to height or speed: the two 6-mark chained calculations ($E_e \to E_p$, $E_e \to E_k$). Asked.
+- E7 (T) Power in context: the wind-turbine factor of eight, why true stair-climbing power is greater than the calculated value, the cyclist going uphill. Asked.
+- Dropped from the first list: E1 (building walls: `insulation` already has it) and E5 (increasing efficiency: `efficiency-hard` has it, now tagged Higher).
 
 **Electricity 4.2**
 
-- L1 (T) Required practical 3: resistance and the length of a wire at constant temperature; resistors in series and in parallel.
-- L2 (N) Check of `mains` against 4.2.3.2: why a live wire is dangerous with the switch open; the danger of any connection between live and earth. Add only what is missing.
+- L1 (T) Required practical 3: resistance and the length of a wire; resistors in series and in parallel (one paper used an ohmmeter). Asked; nothing on the page is this practical.
+- L2 (N) Mains: "the electrician is earthed", a live wire with the switch open, a short-circuiting switch. Asked.
+- L3 (N) Fuse and LED symbols in AQA's form, and the diode in required practical 4. Asked. Needs a new symbol drawing.
+- L4 (T) Sensor-circuit calculations from a graph; inverse proportion shown by a constant product from three pairs of readings; answers in mW, ms, μC, kV and standard form. Asked.
+- L5 (N, P) The field of an isolated charged sphere, with a drawing that has no parallel plates. Asked.
 
 **Particle model 4.3**
 
-- M1 (N) Internal energy: the total kinetic and potential energy of the particles; heating raises the temperature or changes the state (4.3.2.1). Edexcel mentions it in passing.
+- M1 (N) Internal energy: total kinetic and potential energy of the particles; heating raises the temperature or changes the state. Asked as an explanation question.
+- M2 (T) Required practical 5 through measurement quality: resolution, zero error, eye position, thin string, precision. Asked.
+- M3 (T) Heating graphs: comparing gradients and the lengths of the flat parts; a latent-heat experiment with "value too high / too low"; estimating a burner's power from $E = mL$. Asked.
+- M4 (T, P) More gas pumped in at constant volume and temperature. Asked.
 
 **Atomic structure 4.4**
 
-- R1 (N) An AQA version of the decay-equations section: alpha, beta, gamma and neutron emission, with no beta-plus anywhere.
-- R2 (T, H) Net decline as a ratio after a number of half-lives (4.4.2.3).
-- R3 (N, P) Radiation dose: sieverts and millisieverts, and how background dose depends on job and place (4.4.3.1; the same unit comes up in 4.6.2.3).
-- R4 (T, P) Half-life and hazard: why a short or a long half-life changes the risk (4.4.3.2).
-- R5 (T) Why findings on the effects of radiation are published and peer reviewed (4.4.2.4).
+- R1 (N) An AQA decay-equations section: alpha and beta on a mass-number / atomic-number grid, no beta-plus anywhere. Asked.
+- R2 (T, H) Net decline as a ratio after a number of half-lives. Spec; one question.
+- R3 (N, P) Radiation dose: the mSv calculation, and how dose depends on job and place. Asked.
+- R4 (T, P) Half-life and hazard. Spec; partly in `choosing-source`.
+- R6 (N) The discovery timeline (electron, nucleus, proton, neutron) as AQA asks it. Asked.
+- R7 (T) Activity from the tangent to a number–time graph, with Bq as its own mark; drawing a chain reaction. Asked.
+- Dropped: R5 (peer review) moves into A4.
 
 **Forces 4.5**
 
-- F1 (N) Centre of mass, and measuring weight with a newtonmeter (4.5.1.3).
-- F2 (N, H) Inertia (4.5.6.2.1).
-- F3 (T) Braking: work done by friction, the brakes' temperature, why large decelerations are dangerous; (H) estimating the force in a typical stop (4.5.6.3.4).
-- F4 (T, H) Distance from a velocity–time graph by counting squares (4.5.6.1.5), if `vt-graphs` and `graphs-hard` do not do it.
+- F1 (N) Centre of mass, and measuring weight with a newtonmeter. Asked (definition).
+- F2 (N, H) Inertia. Asked.
+- F3 (T) Braking: "work is done due to friction" ("friction" alone was ignored), the brakes' temperature, why large decelerations are dangerous; (H) estimating the force. Asked.
+- F4 (T, H) Distance from a velocity–time graph by counting squares. Asked; `vt-graphs` and `graphs-hard` do not do it.
+- F5 (T) Required practical 7 as AQA sets it: tension in the string as the force, acceleration from distance and time, uncertainty as half the range, the effect of tilting the runway. Asked.
+- F6 (T, H, P) An object resting on the bottom of a liquid: weight, upthrust and normal contact force, and why the resultant is zero; the same liquid level in connected tubes. Asked.
+- F7 (T) The two 6-mark chained calculations: moment → force → spring constant → $E_e$; $p = F/A$ → $p = h\rho g$. Asked.
 
 **Waves 4.6**
 
-- W1 (N, P) Lenses for AQA: convex and concave, principal focus, focal length, the two lens symbols, real and virtual; magnification = image height ÷ object height, with a new calculation type `magnification`.
-- W2 (N, P) Transparent, translucent and opaque, with specular and diffuse reflection (4.6.2.6). `reflection` has specular and diffuse; nothing has translucent.
-- W3 (N, P) The perfect black body (4.6.3.1).
-- W4 (T, P) Required practical 9 in AQA's form: reflection from different surfaces, refraction by different substances.
+- W1 (N, P) A `magnification` calculation type (the lens section itself now uses AQA's words). Asked.
+- W2 (N, P) Transparent, translucent and opaque. Spec only.
+- W3 (N, P) The perfect black body. Asked twice.
+- W4 (T, P) Required practical 9 through its errors: "random", a named cause, uncertainty as half the range, protractor resolution. Asked three times.
+- W5 (T, P) Required practical 10: risk, precision and resolution; AQA's own data has shiny black above matt white. Asked.
+- W6 (T, H, P) The P–S time gap and distance; reading an ultrasound trace. Asked.
+- W7 (T, H, P) Clouds at night and the Earth's temperature. Asked.
 
 **Magnetism 4.7**
 
-- G1 (T, P) Reading a diagram of an electromagnetic device (relay, electric bell) and explaining how it works (4.7.2.1).
+- G1 (T) Reading a diagram of an electromagnetic device and explaining how it works (a solenoid door lock was set; relay, bell). Asked; the paper did not mark it Physics only.
+- G2 (T, H) The two-equation chains: $F = BIl$ with $F = ma$ or with a moment; turns ratio then power. 5 to 6 marks. Asked.
+- G3 (T, H, P) The loudspeaker 6-mark question in AQA's form (current variations linked to the pressure variations of the sound wave), in place of the Edexcel microphone comparison. Asked.
 
 **Space physics 4.8**
 
-- S1 (N) The Big Bang and the expanding universe, AQA's way: red-shift is the evidence; the universe began very small, hot and dense. No Steady State, no CMB.
-- S2 (T) What is not understood: supernova observations since 1998 (galaxies receding ever faster), dark matter, dark energy.
-- S3 (N) The Milky Way, and how the Sun formed from a nebula (4.8.1.1), if `solar-system` and `star-cycles` leave a gap.
-- S4 (T) Where the elements come from: fusion in stars up to iron, heavier elements in a supernova, which also scatters them (4.8.1.2).
+- S1 (N) The Big Bang and the expanding universe: "hot and dense" ("very small" alone is ignored); speed directly proportional to distance; "the furthest galaxies are moving the fastest", so the universe is expanding from one point; two galaxies' spectra against the Sun's. Asked in both sets. This is the largest gap on the page.
+- S2 (T) What is not understood: expanding at an ever greater rate; dark matter and dark energy (they appear only as allowed examples of why theories change). Asked once.
+- S4 (T) Where the elements come from. Spec only.
+- S5 (T) The 6-mark "Compare" of the two life cycles, and reading a temperature–luminosity diagram (4 marks). Asked.
+- S6 (T) The orbit calculation from a graph: complete orbits in 24 hours (round down). Asked.
+- Dropped: S3 (the Milky Way is one sentence; `star-cycles` covers the Sun's formation).
 
 **Flashcards**: four to eight for each new section, filed under it.
 
-**Mixed-topic pages**: AQA versions would need AQA papers (see "Not done").
+**Mixed-topic pages**: the papers show AQA sets other topics inside a question (waves and induction inside space questions; springs inside moments). AQA versions would come after the sections above.
 
 Questions for the author:
 
 1. Approve, cut or add to the list above.
-2. Should the sections that stay Edexcel-flavoured (symbols, "pathways", Edexcel mark-scheme sentences) get AQA versions, or is the note on each page enough?
-3. Is a Skills page in front of 4.1 to 4.8 wanted, or should those sections be dropped from AQA?
-4. The one-line "For AQA" notes: keep, reword or remove.
+2. Symbols: keep Edexcel's $x$, KE, GPE and $P$ with the note on each page, or make AQA versions of the sections that use them?
+3. The "kept although not on 8463" list under "Not done": keep or cut each.
+4. `tx-power` on Foundation, and the things that cannot be tagged: accept, or should the app let a flashcard or a part carry a tag?
+5. Is a Skills page in front of 4.1 to 4.8 wanted, or should those sections be dropped from AQA?

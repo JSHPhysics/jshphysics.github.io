@@ -14,7 +14,7 @@
   "Do the practice questions <b>before</b> opening the hint or walkthrough. Write every calculation in EWAU layout on paper first, then type the answer to check it.",
   "For \"explain\" and \"state what is meant by\" questions, write your answer in full sentences, then compare it with the model answer word by word.",
   "Fill in the traffic-light self-check at the end of each section. Anything red or amber is what to revise next.",
-  "These sections are shared with the Edexcel course. Where a section says what a mark scheme or an examiners' report said, it is an <b>Edexcel</b> one. The physics is the same for AQA, but an AQA mark scheme may word its marks differently.",
+  "These sections are shared with the Edexcel course. Where a section says what a mark scheme or an examiners' report said and does not name the exam board, it is an <b>Edexcel</b> one. Where AQA's mark schemes word a mark differently, the section says so and names AQA.",
   "Some symbols differ from the AQA equation sheet: these pages write distance and extension as $x$ where AQA writes $s$ and $e$."
  ],
  "bands": [
@@ -673,20 +673,12 @@
    "#aqa-forces/levers-hard'"
   ],
   [
-   "#forces-and-their-effects/winch'",
-   "#aqa-forces/winch'"
-  ],
-  [
    "#forces-and-matter/pressure-hard'",
    "#aqa-forces/pressure-hard'"
   ],
   [
    "#forces-and-matter/pressure-graphs'",
    "#aqa-forces/pressure-graphs'"
-  ],
-  [
-   "#forces-and-matter/upthrust-hard'",
-   "#aqa-forces/upthrust-hard'"
   ],
   [
    "#forces-and-matter/floating-words'",
@@ -969,10 +961,6 @@
    "#aqa-magnetism/field-diagrams-mag'"
   ],
   [
-   "#magnetism-and-motor-effect/earth-magnet'",
-   "#aqa-magnetism/earth-magnet'"
-  ],
-  [
    "#magnetism-and-motor-effect/electromagnet-practical'",
    "#aqa-magnetism/electromagnet-practical'"
   ],
@@ -1139,6 +1127,14 @@
   [
    "Topic 1",
    "the Skills page"
+  ],
+  [
+   "the the ",
+   "the "
+  ],
+  [
+   "The the ",
+   "The "
   ]
  ],
  "sections": [
@@ -1148,6 +1144,12 @@
    "spec": "4.7.1.1",
    "subtopic": [
     "s1"
+   ],
+   "replace": [
+    [
+     "induces the opposite pole in the material (N2).",
+     "induces the opposite pole in the material (see <a href='#aqa-magnetism/permanent-induced'>permanent and induced magnets</a>)."
+    ]
    ]
   },
   {
@@ -1156,6 +1158,27 @@
    "spec": "4.7.1.1",
    "subtopic": [
     "s1"
+   ],
+   "replace": [
+    [
+     "that is why it is also called a <b>temporary</b> magnet.</p>",
+     "that is why it is also called a <b>temporary</b> magnet. An AQA mark scheme said that \"temporary magnet\" alone was insufficient as the meaning of an induced magnet: say that it becomes a magnet when it is placed in a magnetic field.</p>"
+    ],
+    [
+     "<b>hard</b> magnetic material: hard to magnetise",
+     "hard to magnetise"
+    ],
+    [
+     "<b>soft</b> magnetic material: easy to magnetise",
+     "easy to magnetise"
+    ],
+    [
+     "Iron is a <b>soft</b> magnetic material, so when",
+     "Iron is easy to magnetise and demagnetise, so when"
+    ]
+   ],
+   "omit": [
+    "mg-n2-q5"
    ]
   },
   {
@@ -1172,7 +1195,39 @@
    "spec": "4.7.1.2",
    "subtopic": [
     "s1"
-   ]
+   ],
+   "omit": [
+    "mg-n4-q2",
+    "mg-n4-q5"
+   ],
+   "omitFacts": [
+    "Which magnetic pole is near geographic north"
+   ],
+   "replace": [
+    [
+     "\\text{geographic north} = \\text{a magnetic S pole}",
+     "\\text{points north everywhere} \\rightarrow \\text{the Earth has a magnetic field}"
+    ],
+    [
+     " Because a compass's <b>N pole</b> is attracted to it, the pole near <b>geographic north is a magnetic S pole</b>.",
+     ""
+    ],
+    [
+     "so the <b>Earth has a magnetic field</b> — the Earth's <b>core must be magnetic</b>, acting like a bar magnet inside the Earth.",
+     "so the <b>Earth has a magnetic field</b>."
+    ],
+    [
+     "The needle's N pole is attracted to an <b>unlike pole</b>, so the magnetic pole near geographic north is a <b>magnetic S pole</b>.",
+     "The field has the shape of a bar magnet's field, so the <b>core of the Earth must be magnetic</b>, as if there were a bar magnet inside the Earth."
+    ],
+    [
+     "State which magnetic pole is near geographic north, and why a compass points north",
+     "Explain why a compass points north"
+    ]
+   ],
+   "note": "AQA's specification asks how a compass gives evidence that the Earth has a magnetic field and that its core must be magnetic. It does not ask which magnetic pole is near geographic north.",
+   "noteTitle": "For AQA",
+   "blurb": "A plotting compass is a small magnet on a pivot: its N pole points along the field at that spot, so moving it step by step traces a field line. Away from any magnet it points north, because the Earth has a magnetic field. That is evidence that the Earth's core is magnetic."
   },
   {
    "from": "magnetism-and-motor-effect",
@@ -1188,6 +1243,24 @@
    "spec": "4.7.2.1",
    "subtopic": [
     "s2"
+   ],
+   "replace": [
+    [
+     "Each turn has the circular field of N5.",
+     "Each turn has the circular field of a current in a wire (see <a href='#aqa-magnetism/wire-field'>the straight wire</a>)."
+    ],
+    [
+     "switches off with the current (N2).",
+     "switches off with the current (see <a href='#aqa-magnetism/permanent-induced'>permanent and induced magnets</a>)."
+    ],
+    [
+     " The spec's own words (12.9): the fields from individual coils \"<b>add together</b> to form a very strong almost uniform field along the centre\" and \"<b>cancel</b> to give a weaker field outside\".</p>",
+     " AQA's specification says that the magnetic field inside a solenoid is \"strong and uniform\", and that the field around a solenoid has a similar shape to that of a bar magnet.</p>"
+    ],
+    [
+     "<b>Reverse the current</b> and the poles swap.</p>",
+     "<b>Reverse the current</b> and the poles swap. Write more <b>turns</b>: an AQA mark scheme did not allow \"increase the number of coils\".</p>"
+    ]
    ]
   },
   {
@@ -1196,7 +1269,23 @@
    "spec": "4.7.2.2",
    "subtopic": [
     "s2"
-   ]
+   ],
+   "replace": [
+    [
+     "(direction from Fleming's left-hand rule, N8)",
+     "(direction from <a href='#aqa-magnetism/flhr'>Fleming's left-hand rule</a>)"
+    ],
+    [
+     "or more wire in the field (N9).</p>",
+     "or more wire in the field (see <a href='#aqa-magnetism/motor-force-nn'>the size of the force</a>).</p>"
+    ],
+    [
+     "</b> (12.11) — not \"the magnet pushes the wire\"",
+     "</b> — not \"the magnet pushes the wire\""
+    ]
+   ],
+   "note": "In AQA's \"explain\" questions on the motor effect, the mark schemes gave no mark for naming Fleming's left-hand rule; one of them ignored it. The rule is still how you find the direction of the force, and it is marked when the question asks you to use it.",
+   "noteTitle": "For AQA"
   },
   {
    "from": "magnetism-and-motor-effect",
@@ -1204,6 +1293,12 @@
    "spec": "4.7.2.2",
    "subtopic": [
     "s2"
+   ],
+   "replace": [
+    [
+     "<b>mutually perpendicular</b>: the rule represents \"the relative directions of the force, the current and the magnetic field for cases where they are mutually perpendicular\" (12.12).",
+     "<b>mutually perpendicular</b>. AQA's specification says the rule represents \"the relative orientation of the force, the current in the conductor and the magnetic field\"."
+    ]
    ]
   },
   {
@@ -1212,6 +1307,35 @@
    "spec": "4.7.2.2",
    "subtopic": [
     "s2"
+   ],
+   "replace": [
+    [
+     "The June 2023 report (Q5(c)(ii)):",
+     "Edexcel's June 2023 report (Q5(c)(ii)):"
+    ],
+    [
+     "the June 2024 scheme (Q5(b)(iii)) gave one mark",
+     "Edexcel's June 2024 scheme (Q5(b)(iii)) gave one mark"
+    ],
+    [
+     "B \\text{ in tesla (T)} = \\text{N/A m}",
+     "B \\text{ in tesla (T)}"
+    ],
+    [
+     "in <b>tesla</b> (T); 1 T = 1 N/A m, i.e. the field in which 1 m of wire carrying 1 A feels 1 N — a large unit",
+     "in <b>tesla</b> (T); 1 T is the field in which 1 m of wire carrying 1 A, at right angles to the field, feels a force of 1 N. It is a large unit"
+    ],
+    [
+     "with full marks for a correct answer without working.</p>",
+     "with full marks for a correct answer without working. AQA's mark schemes for 4-mark $F = BIl$ questions gave the unit conversion a mark of its own (16 mA = 0.016 A, for example), then one mark each for the substitution, the rearrangement and the answer. The later marks were still given when the conversion was missed.</p>"
+    ],
+    [
+     "Tesla, T (= N/A m).",
+     "Tesla, T."
+    ]
+   ],
+   "omit": [
+    "mg-n9-q5"
    ]
   },
   {
@@ -1221,6 +1345,17 @@
    "subtopic": [
     "s1",
     "s2"
+   ],
+   "blurb": "One-mark definitions in the form of words the mark schemes credit. The bold words are the ones the marks are attached to. The last four terms (motor effect onwards) are Higher only.",
+   "replace": [
+    [
+     "<td>\"a weak magnet\"</td>",
+     "<td>\"a weak magnet\"; \"a temporary magnet\" on its own</td>"
+    ],
+    [
+     "T (= N/A m)",
+     "T"
+    ]
    ]
   },
   {
@@ -1233,6 +1368,50 @@
    "tags": [
     "H",
     "P"
+   ],
+   "replace": [
+    [
+     "an open coil and a closed coil",
+     "an open coil and a coil in a complete circuit"
+    ],
+    [
+     "Open coil vs closed coil?",
+     "Open coil vs a coil in a complete circuit?"
+    ],
+    [
+     "what matters is that the conductor experiences a <b>changing magnetic field</b>. The standard",
+     "what matters is that the conductor experiences a <b>changing magnetic field</b>. This is electromagnetic induction; AQA calls it the <b>generator effect</b>. The standard"
+    ],
+    [
+     "closed circuit",
+     "complete circuit"
+    ],
+    [
+     "the circuit is closed",
+     "the circuit is complete"
+    ],
+    [
+     "the <b>closed</b> circuit",
+     "the <b>complete</b> circuit"
+    ],
+    [
+     "\\text{current if closed}",
+     "\\text{current if complete circuit}"
+    ],
+    [
+     " <b>On a large scale</b>: a power-station generator turns a coil (or turns magnets past coils) continuously, driven by a turbine, so the coil experiences a continuously changing field and a pd is induced continuously — the same physics as the meter kick, just never stopping.</p>",
+     "</p>"
+    ],
+    [
+     "Describe how electricity is generated on a large scale",
+     "Name the effect: the generator effect"
+    ]
+   ],
+   "omit": [
+    "ei-n1-q6"
+   ],
+   "omitFacts": [
+    "How does a power station generate continuously"
    ]
   },
   {
@@ -1245,6 +1424,24 @@
    "tags": [
     "H",
     "P"
+   ],
+   "replace": [
+    [
+     "\"very few\" gave this (T2).</p>",
+     "\"very few\" gave this (see <a href='#aqa-magnetism/dynamo-harder'>why the dynamo gets harder to turn</a>).</p>"
+    ],
+    [
+     "<b>The field opposes the change</b> (13.2): when",
+     "<b>The field opposes the change</b>: when"
+    ],
+    [
+     "13.2: the induced current's field",
+     "The induced current's field"
+    ],
+    [
+     "closed circuit",
+     "complete circuit"
+    ]
    ]
   },
   {
@@ -1270,7 +1467,51 @@
    "tags": [
     "H",
     "P"
-   ]
+   ],
+   "replace": [
+    [
+     "sound moves a diaphragm with a coil on it through the field, the coil experiences",
+     "sound makes a diaphragm vibrate, the coil fixed to it vibrates in the field, the coil experiences"
+    ],
+    [
+     "the diaphragm moves further and faster, so a larger pd",
+     "the diaphragm vibrates with a larger amplitude, so a larger pd"
+    ],
+    [
+     "Coil moved by sound in a field: a pd is induced.",
+     "The sound makes the coil vibrate in a magnetic field, so a pd is induced."
+    ],
+    [
+     "pushing the air in and out and making a <b>sound wave of the same frequency</b> as the current;",
+     "making the air molecules move. This produces the pressure variations of a sound wave (compressions where the molecules bunch together, rarefactions where they spread apart): a <b>sound wave of the same frequency</b> as the current;"
+    ],
+    [
+     "makes the <b>diaphragm vibrate</b>; the <b>coil attached to it moves</b> back and forth through the magnetic field of the permanent magnet;",
+     "makes the <b>diaphragm vibrate</b>; the diaphragm makes the <b>coil attached to it vibrate</b>, so the coil moves through the magnetic field of the permanent magnet;"
+    ],
+    [
+     " The June 2023 6-marker (Q10(c), compare the two) reached Level 3 only with the <b>interaction of the coil's field and the magnet's field</b> for the speaker <b>and</b> \"electromagnetic induction as a result of a coil moving in a magnetic field\" for the microphone (the microphone-versus-loudspeaker section).</p>",
+     " AQA's mark schemes for the microphone wanted <b>vibrate</b> for both the diaphragm and the coil: \"diaphragm moves\" was insufficient, and \"moves the coil up and down\" was not accepted. AQA calls this the <b>generator effect</b>.</p>"
+    ],
+    [
+     "makes the <b>diaphragm vibrate</b>, and the coil fixed to it <b>moves with it</b>.",
+     "makes the <b>diaphragm vibrate</b>, and the diaphragm makes the coil fixed to it <b>vibrate</b>."
+    ],
+    [
+     "closed circuit",
+     "complete circuit"
+    ],
+    [
+     "Electromagnetic induction",
+     "The generator effect (electromagnetic induction)"
+    ],
+    [
+     "(electromagnetic induction).</li>",
+     "(the generator effect).</li>"
+    ]
+   ],
+   "note": "In AQA's \"explain\" questions on the loudspeaker, the mark schemes gave no mark for naming Fleming's left-hand rule. The rule is still how you find the direction of the force, and it is marked when the question asks you to use it.",
+   "noteTitle": "For AQA"
   },
   {
    "from": "electromagnetic-induction",
@@ -1282,6 +1523,44 @@
    "tags": [
     "H",
     "P"
+   ],
+   "replace": [
+    [
+     "<p>The June 2025 scheme (Q6(a)(i), 3 marks):",
+     "<p>Edexcel's June 2025 scheme (Q6(a)(i), 3 marks):"
+    ],
+    [
+     "the 2019 scheme (Q6(b)(i))",
+     "Edexcel's 2019 scheme (Q6(b)(i))"
+    ],
+    [
+     "in the same ratio as the turns (N6),",
+     "in the same ratio as the turns (see <a href='#aqa-magnetism/turns-ratio'>the turns ratio</a>),"
+    ],
+    [
+     "<b>current changes the other way</b> (N8):",
+     "<b>current changes the other way</b> (see <a href='#aqa-magnetism/transformer-power'>power in and out of a transformer</a>):"
+    ],
+    [
+     "ignored \"alternating voltage\" for that mark. The core",
+     "ignored \"alternating voltage\" for that mark. AQA's mark scheme for the same explanation gave the first mark for a changing magnetic field <b>around the primary coil</b>, the second for a changing magnetic field <b>in the core</b>, and the third for an alternating potential difference <b>induced</b> across the secondary coil. The core"
+    ],
+    [
+     "<b>What it does</b> (13.6): changes",
+     "<b>What it does</b>: changes"
+    ],
+    [
+     "produces a magnetic field in the iron core that is <b>changing</b> (continuously reversing).",
+     "causes a <b>changing magnetic field around the primary coil</b>, and so a magnetic field in the iron core that is <b>changing</b> (continuously reversing)."
+    ],
+    [
+     "An alternating current in the primary coil produces a changing magnetic field in the core;",
+     "An alternating current in the primary coil causes a changing magnetic field around the primary coil and in the core;"
+    ],
+    [
+     "Alternating current in the primary → changing magnetic field in the iron core →",
+     "Alternating current in the primary → changing magnetic field around the primary coil → changing magnetic field in the iron core →"
+    ]
    ]
   },
   {
@@ -1294,6 +1573,12 @@
    "tags": [
     "H",
     "P"
+   ],
+   "replace": [
+    [
+     "(that one needs currents — N8)",
+     "(that one needs currents: see <a href='#aqa-magnetism/transformer-power'>power in and out of a transformer</a>)"
+    ]
    ]
   },
   {
@@ -1306,18 +1591,35 @@
    "tags": [
     "H",
     "P"
+   ],
+   "replace": [
+    [
+     "the spec words it \"for transformers with 100% efficiency\".",
+     "AQA's specification says \"If transformers were 100% efficient, the electrical power output would equal the electrical power input.\""
+    ]
    ]
   },
   {
    "from": "electromagnetic-induction",
    "id": "transmission-loss",
-   "spec": "4.7.3.4, 4.2.4.3",
+   "spec": "4.2.4.3, 4.7.3.4",
    "subtopic": [
     "s3"
    ],
-   "tags": [
-    "H",
-    "P"
+   "tags": [],
+   "replace": [
+    [
+     " The transformer equations (N6, N8) supply the pd and current on each side.</p>",
+     "</p>"
+    ],
+    [
+     "(1) $P = IV$ — or, if the paper gives it, $V_p I_p = V_s I_s$ (June 2018 2H Q9(c)): stepping the pd up",
+     "(1) $P = IV$: stepping the pd up"
+    ],
+    [
+     "That is 13.11P: the advantage of high-voltage transmission,",
+     "That is the advantage of high-voltage transmission,"
+    ]
    ]
   },
   {
@@ -1330,6 +1632,17 @@
    "tags": [
     "H",
     "P"
+   ],
+   "blurb": "One-mark definitions in the form of words the mark schemes credit. On the AQA course this section is Higher tier and Physics only. The National Grid is also in the Electricity topic, for both tiers.",
+   "replace": [
+    [
+     "<td><b>Electromagnetic induction</b></td>",
+     "<td><b>Electromagnetic induction</b> (the <b>generator effect</b>)</td>"
+    ],
+    [
+     "the circuit is closed",
+     "the circuit is complete"
+    ]
    ]
   },
   {
@@ -1338,6 +1651,12 @@
    "spec": "4.7.1.1",
    "subtopic": [
     "s1"
+   ],
+   "replace": [
+    [
+     " (the Higher-only link, 12.11)",
+     ""
+    ]
    ]
   },
   {
@@ -1355,14 +1674,58 @@
    "subtopic": [
     "s1",
     "s2"
-   ]
-  },
-  {
-   "from": "magnetism-and-motor-effect",
-   "id": "earth-magnet",
-   "spec": "4.7.1.2",
-   "subtopic": [
-    "s1"
+   ],
+   "blurb": "A field-diagram question is usually two marks: one for the shape, one for the direction. The shapes to know are the bar magnet, two unlike poles facing, the straight wire, and the solenoid. What loses the mark: lines that cross or touch, no arrows, arrows into N, lines that stop in mid-air.",
+   "replace": [
+    [
+     "(June 2023 Q5(a) and the general schemes)",
+     "(Edexcel's June 2023 Q5(a) and its other schemes)"
+    ],
+    [
+     "<td>out of N, into S</td><td>N3</td>",
+     "<td>out of N, into S</td><td><a href='#aqa-magnetism/field-lines'>Magnetic field lines</a></td>"
+    ],
+    [
+     "<td>N → S across the gap</td><td>N3</td>",
+     "<td>N → S across the gap</td><td><a href='#aqa-magnetism/field-lines'>Magnetic field lines</a></td>"
+    ],
+    [
+     "<td>right-hand grip rule</td><td>N5</td>",
+     "<td>right-hand grip rule</td><td><a href='#aqa-magnetism/wire-field'>The straight wire</a></td>"
+    ],
+    [
+     "<td>through the inside and out of the N end</td><td>N6</td>",
+     "<td>through the inside and out of the N end</td><td><a href='#aqa-magnetism/solenoid'>The solenoid</a></td>"
+    ],
+    [
+     "The five patterns and the marking",
+     "The four patterns and the marking"
+    ],
+    [
+     "<tr><td><b>N facing N</b> (or S facing S)</td><td>lines <b>curve away</b> from each other; a <b>neutral point</b> midway where the field is zero (no lines)</td><td>out of both N poles</td><td>—</td></tr>",
+     ""
+    ],
+    [
+     "Field lines inside the magnet are not needed at GCSE and are ignored if drawn.</p>",
+     "Field lines inside the magnet are not needed at GCSE and are ignored if drawn.</p><p>AQA's mark schemes also gave one mark for the pattern and one for the direction. For a straight wire the pattern mark was for at least three circles. For a solenoid it was for field lines going in, through and out of the solenoid.</p>"
+    ],
+    [
+     "Draw the five standard field patterns",
+     "Draw the four standard field patterns"
+    ],
+    [
+     "Describe the field between two like poles",
+     "Describe the field of a straight wire and of a solenoid"
+    ]
+   ],
+   "omitParts": [
+    1
+   ],
+   "omit": [
+    "mg-t3-q2"
+   ],
+   "omitFacts": [
+    "Field between two like poles facing"
    ]
   },
   {
@@ -1371,6 +1734,12 @@
    "spec": "4.7.2.1",
    "subtopic": [
     "s2"
+   ],
+   "replace": [
+    [
+     "hence the 2025 test for permanent magnetism (T2).</p>",
+     "hence the 2025 test for permanent magnetism (see <a href='#aqa-magnetism/magnet-test'>Is it a magnet?</a>).</p>"
+    ]
    ]
   },
   {
@@ -1387,6 +1756,39 @@
    "spec": "4.7.2.2",
    "subtopic": [
     "s2"
+   ],
+   "title": "F = BIl the hard way: rearranging and the length in the field",
+   "blurb": "The harder $F = BIl$ questions hide one of two things: the length is only the part of the wire inside the field, or the current comes from another equation first ($V = IR$). Watch the units as well: AQA has given the current in mA.",
+   "replace": [
+    [
+     "<p>The June 2024 scheme (Q5(b)(iii), 2 marks):",
+     "<p>Edexcel's June 2024 scheme (Q5(b)(iii), 2 marks):"
+    ],
+    [
+     "<tr><td>A coil of <b>N turns</b> with one side in the field</td><td>the force on that side is $N$ times the force on one wire: $F = B I l N$ — the question will say so, or ask for the force on one wire</td></tr>",
+     ""
+    ],
+    [
+     "<tr><td>An <b>unfamiliar equation</b> is given</td><td>June 2025 Q7(c): an equation linking $B$ and distance $d$ — substitute and rearrange exactly as you would for $F = B I l$; finding the constant and stopping scored 1 of 3</td></tr>",
+     ""
+    ],
+    [
+     "that line is a mark on its own if the arithmetic goes wrong.</p>",
+     "that line is a mark on its own if the arithmetic goes wrong.</p><p>AQA's mark schemes for 4-mark $F = BIl$ questions gave one mark for the unit conversion, one for the substitution, one for the rearrangement and one for the answer.</p>"
+    ],
+    [
+     "Use an unfamiliar given equation with the same care as a familiar one",
+     "Find the current from $V = IR$ first when it is not given"
+    ]
+   ],
+   "omit": [
+    "mg-t6-q4",
+    "mg-t6-q5",
+    "mg-t6-q6"
+   ],
+   "omitFacts": [
+    "Force on a coil side with N turns",
+    "The 2025 unfamiliar equation"
    ]
   },
   {
@@ -1398,6 +1800,24 @@
    ],
    "tags": [
     "H"
+   ],
+   "replace": [
+    [
+     "The June 2025 scheme (Q6(c)) had three marks",
+     "Edexcel's June 2025 scheme (Q6(c)) had three marks"
+    ],
+    [
+     "The two forces make a <b>turning effect</b> about the axle.</p>",
+     "The two forces have <b>turning effects (moments)</b> about the axle that act in the same direction (both clockwise, or both anticlockwise), so the coil rotates.</p>"
+    ],
+    [
+     "because \"the motor does not produce a current\".</p>",
+     "because \"the motor does not produce a current\". AQA's mark scheme for \"explain why the coil rotates continuously\" gave one mark for the two halves of the commutator swapping from one brush to the other each half-revolution, and one mark for the commutator reversing the current in the coil (or keeping the forces in the same direction).</p>"
+    ],
+    [
+     "(the two forces give a turning effect about the axle)",
+     "(the turning effects, or moments, of the two forces about the axle act in the same direction)"
+    ]
    ]
   },
   {
@@ -1410,6 +1830,23 @@
    "tags": [
     "H",
     "P"
+   ],
+   "replace": [
+    [
+     "closed circuit",
+     "complete circuit"
+    ],
+    [
+     "the circuit is closed",
+     "the circuit is complete"
+    ],
+    [
+     "\\text{current if closed}",
+     "\\text{current if complete circuit}"
+    ]
+   ],
+   "omit": [
+    "ei-t1-q4"
    ]
   },
   {
@@ -1422,6 +1859,65 @@
    "tags": [
     "H",
     "P"
+   ],
+   "blurb": "A bicycle dynamo turning a voltmeter turns freely; connect a lamp and the handle stiffens. AQA asks it the other way round: disconnect the lamp and the dynamo becomes much easier to turn. The marks are on one chain: no induced current, so no magnetic field around the coil, so nothing to oppose the movement of the coil.",
+   "replace": [
+    [
+     "The 2023 question",
+     "Harder to turn with a lamp"
+    ],
+    [
+     "Two explanations — either scores, so give both",
+     "The field that opposes the movement"
+    ],
+    [
+     "<p>The June 2023 report (Q10(a)(ii)): many said",
+     "<p>AQA's mark schemes for \"explain why the alternator (or dynamo) becomes much easier to turn when it is disconnected\" gave three marks, all for the field explanation: after disconnection there is <b>no induced current</b>; so there is <b>no magnetic field</b> around the coil; so nothing <b>opposes the movement of the coil</b>. With the lamp connected it runs the other way: there is an induced current in the coil, the current produces a magnetic field around the coil, and this field opposes the movement of the coil. The energy explanation in the table is true, but those AQA mark schemes gave it no mark.</p><p>An Edexcel paper asked it the first way round (why is the dynamo harder to turn with the lamp connected?). The June 2023 report (Q10(a)(ii)): many said"
+    ],
+    [
+     " (the induced current's field opposes the change causing it, 13.2) — the turning has to overcome this force",
+     " (the induced current's field opposes the change causing it); the turning has to overcome this force"
+    ],
+    [
+     "<p>The same idea is why a motor draws a large current when it starts and less once it is turning (its turning coil induces a pd that opposes the supply), and why an electric car's regenerative braking slows the car: the opposing force on the generator's coil is the braking force.</p>",
+     ""
+    ],
+    [
+     "With the lamp connected, the circuit has a low resistance, so the induced pd drives a <b>current</b>; the lamp <b>transfers energy</b> (lights up). By conservation of energy this energy must come from the <b>work done turning the handle</b>, so more effort is needed.",
+     "With the lamp connected the circuit is complete and has a low resistance, so there is an <b>induced current</b> in the coil."
+    ],
+    [
+     "Also, the induced current in the coil produces its own <b>magnetic field</b>, which interacts with the magnet's field to give a force on the coil that <b>opposes its rotation</b>.",
+     "The induced current produces its own <b>magnetic field</b> around the coil, and this field <b>opposes the movement of the coil</b>, so more force is needed to turn the handle."
+    ],
+    [
+     "so there is no opposing force and no energy to supply — the handle turns freely.",
+     "so there is no magnetic field around the coil to oppose its movement, and the handle turns freely."
+    ],
+    [
+     "A current now flows: the lamp needs energy, which comes from extra work turning the handle, and the current's field opposes the motion",
+     "The induced current produces a magnetic field that opposes the movement of the coil"
+    ],
+    [
+     "which is why current flows.",
+     "which is why there is now a current. The induced current in the coil has its own magnetic field, and that field opposes the movement of the coil."
+    ],
+    [
+     "Say where the energy goes or what opposes the motion.",
+     "Say what opposes the movement of the coil."
+    ],
+    [
+     "Explain the extra effort by conservation of energy",
+     "Explain why the dynamo is easier to turn when the lamp is disconnected"
+    ],
+    [
+     "A current flows: the lamp needs energy, which comes from extra work turning the handle; and the induced current's field opposes the coil's motion.",
+     "There is an induced current in the coil. It produces a magnetic field around the coil, and this field opposes the movement of the coil."
+    ],
+    [
+     "no opposing field, almost no energy transferred.",
+     "no magnetic field around the coil to oppose its movement."
+    ]
    ]
   },
   {
@@ -1447,6 +1943,45 @@
    "tags": [
     "H",
     "P"
+   ],
+   "blurb": "AQA's six-mark question in this part of the course asked how a loudspeaker converts the current in a circuit to a sound wave. The top level needed a detailed explanation, in a logical order, linking the variations in current to the pressure variations of the sound wave. The microphone has been set as shorter questions, so both chains are here side by side.",
+   "replace": [
+    [
+     "so the cone vibrates and produces a sound wave of that frequency.",
+     "so the cone vibrates and makes the air molecules move, producing the pressure variations (compressions and rarefactions) of a sound wave of that frequency."
+    ],
+    [
+     "and the cone vibrates, producing sound of that frequency.",
+     "and the cone vibrates and makes the air molecules move, producing the pressure variations (compressions and rarefactions) of a sound wave of that frequency."
+    ],
+    [
+     "The microphone is the one to practise.",
+     "On that Edexcel question the microphone was the weaker half."
+    ],
+    [
+     "<p>The June 2023 report (Q10(c)): Level 1 gave basic facts;",
+     "<p>AQA's six-mark question asked how a loudspeaker converts current in an electrical circuit to a sound wave. Six-mark questions are marked in three levels, and the top level here needed a detailed explanation linking the variations in current to the pressure variations of a sound wave, in a logical sequence. So carry the answer on past the cone: the varying current makes the coil vibrate, the coil makes the cone vibrate, the cone makes the air molecules move, and the molecules bunch together (compressions) and spread apart (rarefactions). A larger current gives a larger force.</p><p>An Edexcel paper set the comparison of the two devices. The June 2023 report (Q10(c)): Level 1 gave basic facts;"
+    ],
+    [
+     "so the cone vibrates and makes a <b>sound wave of that frequency</b></td>",
+     "so the cone vibrates and makes the air molecules move, producing the pressure variations of a <b>sound wave of that frequency</b></td>"
+    ],
+    [
+     "closed circuit",
+     "complete circuit"
+    ],
+    [
+     "(electromagnetic induction); a current",
+     "(the generator effect); a current"
+    ],
+    [
+     "<li>Six-mark questions are marked in three levels. The top level (5–6 marks) needs the field interaction for the speaker AND induction from a coil moving in a field for the microphone; one device may be thinner than the other if both are there.</li>",
+     "<li>Six-mark questions are marked in three levels. On the Edexcel comparison question the top level (5–6 marks) needed the field interaction for the speaker AND induction from a coil moving in a field for the microphone. AQA's six-mark question was on the loudspeaker alone, and its top level needed the variations in current linked to the pressure variations of the sound wave.</li>"
+    ],
+    [
+     "Know what Level 3 needs for each device",
+     "Link the variations in current to the pressure variations of the sound wave"
+    ]
    ]
   },
   {
@@ -1459,7 +1994,27 @@
    "tags": [
     "H",
     "P"
-   ]
+   ],
+   "replace": [
+    [
+     "The 2025 three-marker (N5) is",
+     "The 2025 three-marker (see <a href='#aqa-magnetism/transformer'>the transformer</a>) is"
+    ],
+    [
+     "in the primary coil produces a <b>changing magnetic field</b> in the iron core.",
+     "in the primary coil causes a <b>changing magnetic field</b> around the primary coil and in the iron core."
+    ],
+    [
+     "in the primary produces a <b>changing magnetic field</b> in the core.",
+     "in the primary causes a <b>changing magnetic field</b> around the primary coil and in the core."
+    ]
+   ],
+   "questionTags": {
+    "ei-t5-q4": [
+     "H",
+     "P"
+    ]
+   }
   },
   {
    "from": "electromagnetic-induction",

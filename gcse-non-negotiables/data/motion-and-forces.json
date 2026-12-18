@@ -1341,7 +1341,7 @@
                 "300 000 000 m/s"
               ],
               "correct": 1,
-              "explain": "About 340 m/s. The last option is the speed of light."
+              "explain": "About 340 m/s. 300 000 000 m/s is the speed of light."
             },
             {
               "id": "t2-n7-q3",
@@ -2607,7 +2607,7 @@
                 "Every force has an equal and opposite force"
               ],
               "correct": 1,
-              "explain": "All three parts are needed: at rest or constant velocity, unless, resultant force. The first option misses the resultant and the at-rest case; the others are the second and third laws."
+              "explain": "All three parts are needed: at rest or constant velocity, unless, resultant force. \"Objects keep moving unless a force acts\" misses the resultant and the at-rest case; the other two are the second and third laws."
             },
             {
               "id": "t2-kw-q5",

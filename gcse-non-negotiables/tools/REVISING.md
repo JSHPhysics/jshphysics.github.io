@@ -26,7 +26,13 @@ A reference that starts `aqa-` (`aqa-forces / hooke-nn / fm-n3-q2`) was
 copied from the AQA course. Its sections are borrowed from the Edexcel
 pages, so the question id is the Edexcel one and the fix goes in the
 Edexcel module; `grep -n '"hooke-nn"' tools/build_aqa.py` shows which
-Edexcel page the section comes from.
+Edexcel page the section comes from. If the comment is about wording that
+only the AQA page has (a sentence about AQA's mark scheme, an AQA term
+such as "deformation"), the text is a replacement pair in
+`tools/aqa_adj_<page>.py`: change it there, not in the Edexcel module.
+When an Edexcel edit touches a sentence an AQA pair replaces,
+`python3 tools/build_aqa.py` stops with "replacement text not found";
+bring the pair's first half up to date with the new Edexcel text.
 
 Module prefixes: `kc_` Topic 1, `mf_` 2, `en_` 3+8, `wv_` 4, `le_` 5,
 `ra_` 6, `as_` 7, `fe_` 9 (10–15 follow when written).

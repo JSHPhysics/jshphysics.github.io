@@ -6,7 +6,7 @@
  "spec": "AQA 4.4 · Paper 1",
  "order": 1040,
  "figure": "half-life",
- "lede": "Everything in AQA topic 4.4, in spec order. Background radiation, the uses of radiation and fission and fusion (4.4.3 and 4.4.4) are Physics only. Sections marked <b>H</b> are Higher tier only; <b>P</b> is Physics only (not Combined Science: Trilogy).",
+ "lede": "Everything in AQA topic 4.4, in spec order. Background radiation, the medical uses of radiation and fission and fusion (4.4.3 and 4.4.4) are Physics only. Sections marked <b>H</b> are Higher tier only; <b>P</b> is Physics only (not Combined Science: Trilogy).",
  "howto": [
   "Use the picker under the heading to see one part of the topic at a time.",
   "Start with the non-negotiables. Do not move on from a section until every practice question is green.",
@@ -14,7 +14,7 @@
   "Do the practice questions <b>before</b> opening the hint or walkthrough. Write every calculation in EWAU layout on paper first, then type the answer to check it.",
   "For \"explain\" and \"state what is meant by\" questions, write your answer in full sentences, then compare it with the model answer word by word.",
   "Fill in the traffic-light self-check at the end of each section. Anything red or amber is what to revise next.",
-  "These sections are shared with the Edexcel course. Where a section says what a mark scheme or an examiners' report said, it is an <b>Edexcel</b> one. The physics is the same for AQA, but an AQA mark scheme may word its marks differently.",
+  "These sections are shared with the Edexcel course. Where a section says what a mark scheme or an examiners' report said and does not name the exam board, it is an <b>Edexcel</b> one. Where AQA's mark schemes word a mark differently, the section says so and names AQA.",
   "Some symbols differ from the AQA equation sheet: these pages write distance and extension as $x$ where AQA writes $s$ and $e$."
  ],
  "bands": [
@@ -673,20 +673,12 @@
    "#aqa-forces/levers-hard'"
   ],
   [
-   "#forces-and-their-effects/winch'",
-   "#aqa-forces/winch'"
-  ],
-  [
    "#forces-and-matter/pressure-hard'",
    "#aqa-forces/pressure-hard'"
   ],
   [
    "#forces-and-matter/pressure-graphs'",
    "#aqa-forces/pressure-graphs'"
-  ],
-  [
-   "#forces-and-matter/upthrust-hard'",
-   "#aqa-forces/upthrust-hard'"
   ],
   [
    "#forces-and-matter/floating-words'",
@@ -969,10 +961,6 @@
    "#aqa-magnetism/field-diagrams-mag'"
   ],
   [
-   "#magnetism-and-motor-effect/earth-magnet'",
-   "#aqa-magnetism/earth-magnet'"
-  ],
-  [
    "#magnetism-and-motor-effect/electromagnet-practical'",
    "#aqa-magnetism/electromagnet-practical'"
   ],
@@ -1139,6 +1127,14 @@
   [
    "Topic 1",
    "the Skills page"
+  ],
+  [
+   "the the ",
+   "the "
+  ],
+  [
+   "The the ",
+   "The "
   ]
  ],
  "sections": [
@@ -1152,8 +1148,28 @@
    "omit": [
     "ra-n1-q5"
    ],
-   "note": "AQA does not need the positron: leave that row of the table.",
-   "noteTitle": "For AQA"
+   "replace": [
+    [
+     "; the nucleus about $1 \\times 10^{-15}$ m. The 2022 report: converting 0.15 nm to $1.5 \\times 10^{-10}$ m \"was difficult\" — nano is $10^{-9}$.",
+     "; the nucleus about $1 \\times 10^{-15}$ m. AQA gives the sizes as radii: the radius of an atom is about $1 \\times 10^{-10}$ m, and the radius of a nucleus is less than 1/10 000 of the radius of the atom. In 2022 an Edexcel examiners' report said that converting 0.15 nm to $1.5 \\times 10^{-10}$ m \"was difficult\": nano is $10^{-9}$."
+    ],
+    [
+     "<tr><td><b>Positron</b></td><td>same as an electron</td><td>+1</td><td>emitted in β⁺ decay</td></tr>",
+     ""
+    ],
+    [
+     "Recall the relative masses and charges of the proton, neutron, electron and positron",
+     "State the relative masses and charges of the proton, neutron and electron"
+    ],
+    [
+     "Relative masses and charges: p, n, e, e⁺?",
+     "Relative masses and charges: p, n, e?"
+    ],
+    [
+     " Positron 1/1836, +1.",
+     ""
+    ]
+   ]
   },
   {
    "from": "radioactivity",
@@ -1169,6 +1185,16 @@
    "spec": "4.4.1.1",
    "subtopic": [
     "s1"
+   ],
+   "replace": [
+    [
+     "(the Bohr model, T1)",
+     "(the Bohr model)"
+    ],
+    [
+     "The June 2024 scheme (Q8(b)): ionisation is the <b>loss (or gain) of electrons</b> from atoms; \"knocking electrons out\" accepted.",
+     "In June 2024 an Edexcel mark scheme gave ionisation as the <b>loss (or gain) of electrons</b> from atoms, and accepted \"knocking electrons out\"."
+    ]
    ]
   },
   {
@@ -1178,8 +1204,54 @@
    "subtopic": [
     "s2"
    ],
-   "note": "AQA does not need beta-plus (β⁺) radiation: leave that column of the table. On an AQA paper a beta particle is always a fast electron (beta-minus).",
-   "noteTitle": "For AQA"
+   "note": "On an AQA paper a beta particle is always a high-speed electron ejected from the nucleus. Edexcel calls it beta-minus, so this page uses both names for the same thing.",
+   "noteTitle": "For AQA",
+   "replace": [
+    [
+     "<th>Beta-minus β⁻</th><th>Beta-plus β⁺</th>",
+     "<th>Beta β (beta-minus)</th>"
+    ],
+    [
+     "<td>a <b>positron</b> emitted from the nucleus</td>",
+     ""
+    ],
+    [
+     "<td>${}^{0}_{+1}\\mathrm{e}$</td>",
+     ""
+    ],
+    [
+     "<td>−1</td><td>+1</td><td>0</td><td>0</td>",
+     "<td>−1</td><td>0</td><td>0</td>"
+    ],
+    [
+     "<td>medium</td><td>medium</td>",
+     "<td>medium</td>"
+    ],
+    [
+     "<td>as β⁻ (but soon annihilates)</td>",
+     ""
+    ],
+    [
+     "<td>small and singly charged</td><td></td>",
+     "<td>small and singly charged</td>"
+    ],
+    [
+     " or when (N7). All of alpha, β⁻, β⁺ and gamma are",
+     " or when. Alpha, beta and gamma are all"
+    ],
+    [
+     "beta particles (minus or plus), gamma rays",
+     "beta particles, gamma rays"
+    ],
+    [
+     "The June 2024 scheme (Q8(a)): the charge on an alpha particle is",
+     "The charge on an alpha particle is"
+    ],
+    [
+     "was a mark on its own in June 2019 (Q8(a)(ii)).",
+     "was a mark on its own in an Edexcel mark scheme in June 2019."
+    ]
+   ]
   },
   {
    "from": "radioactivity",
@@ -1195,8 +1267,42 @@
    "omitFacts": [
     "Beta-plus"
    ],
-   "note": "AQA asks for decay equations for alpha and beta (beta-minus) decay only. It does not need beta-plus (β⁺) decay: leave that row of the table.",
-   "noteTitle": "For AQA"
+   "note": "AQA calls beta-minus decay simply beta decay. AQA writes 'mass number' and 'atomic number' in words; this page shortens them to A and Z. AQA does not ask you to work out which element is formed. You balance the mass numbers and the atomic numbers, and you may have to write the symbol for the alpha or beta particle yourself.",
+   "noteTitle": "For AQA",
+   "replace": [
+    [
+     "\\beta^{+}: Z-1",
+     "\\text{neutron}: A-1"
+    ],
+    [
+     "<tr><td><b>Beta-plus β⁺</b></td><td>a <b>proton turns into a neutron</b> and a positron; the positron is emitted</td><td><b>0</b></td><td><b>−1</b></td><td>${}^{A}_{Z}\\mathrm{X} \\rightarrow {}^{A}_{Z-1}\\mathrm{Y} + {}^{0}_{+1}\\mathrm{e}$</td></tr>",
+     ""
+    ],
+    [
+     "Two things the examiners' reports pick out. <b>β⁺ is not just β⁻ in reverse — think it through</b>: in June 2025 \"a common error was to describe beta-minus emission\" when β⁺ was asked — a proton becomes a neutron and a <b>positron</b> is emitted, so Z goes <b>down</b> by one. And the beta symbol needs its charge:",
+     "The beta symbol needs its charge:"
+    ],
+    [
+     " the June 2024 scheme gave a mark for writing β with",
+     " in June 2024 an Edexcel mark scheme gave a mark for writing β with"
+    ],
+    [
+     "<b>Gamma after a decay</b> (6.21):",
+     "<b>Gamma after a decay</b>:"
+    ],
+    [
+     "The five decays",
+     "The four decays"
+    ],
+    [
+     "Describe β⁻ decay (neutron → proton + electron) and β⁺ decay (proton → neutron + positron)",
+     "Describe beta decay: a neutron turns into a proton and an electron is emitted"
+    ],
+    [
+     "State the effect of α, β⁻, β⁺, γ and neutron emission",
+     "State the effect of α, β, γ and neutron emission"
+    ]
+   ]
   },
   {
    "from": "radioactivity",
@@ -1212,7 +1318,42 @@
    "spec": "4.4.2.4",
    "subtopic": [
     "s2"
-   ]
+   ],
+   "replace": [
+    [
+     "or <b>damage the DNA</b> in a cell so that it <b>mutates</b>; a mutated cell that keeps dividing is",
+     "or <b>damage the DNA</b> in a cell so that the DNA <b>mutates</b>; a cell with mutated DNA that keeps dividing is"
+    ],
+    [
+     "\"it is dangerous\" or \"it makes you ill\" score nothing.</p>",
+     "\"it is dangerous\" or \"it makes you ill\" score nothing. An AQA mark scheme credited \"DNA / genetic mutation\" and ignored \"mutates cells\"; it also ignored \"death\".</p>"
+    ],
+    [
+     "<b>Medical staff and patients</b> (6.31): staff wear <b>film badges</b> to monitor their dose, stand behind",
+     "<b>Medical staff and patients</b>: staff have their dose monitored, stand behind"
+    ],
+    [
+     "The 2022 report: two precautions must be <b>different kinds</b> — \"gloves and masks\" scored one, because gloves are protective clothing and masks (and goggles) are <b>ignored</b>; protective clothing <i>and</i> shielding <i>or</i> limited time <i>or</i> distance scored two. Lead was credited; aluminium ignored.",
+     "</p><p>One AQA question asked about the two hazards separately. To <b>reduce the dose</b>, an AQA mark scheme credited: increase the distance between the source and the person, limit the exposure time, use tongs, wear a lead apron, keep the source in its box unless in use, stand behind a safety screen, point the source away. To <b>avoid contamination</b> it credited: wear gloves, an apron or a lab coat, or handle the source with tongs; it also allowed no eating or drinking and not touching the source with bare hands. \"Wear PPE\" or \"protective clothing\" with no item named was ignored, and so were a mask, safety glasses and a hazmat suit."
+    ],
+    [
+     "many cells are <b>damaged or mutated</b> (risk of cancer), and the source <b>cannot be shielded or removed</b> once inside.",
+     "many cells are <b>damaged</b> and their DNA may mutate (risk of cancer), and this goes on <b>until the radioactive material is removed</b> or excreted from the body."
+    ],
+    [
+     " / <b>film badge</b> to monitor the dose. (Two different kinds of precaution.)",
+     "."
+    ],
+    [
+     ", film badge to monitor dose.",
+     ", dose monitored."
+    ]
+   ],
+   "questionTags": {
+    "ra-n8-q6": [
+     "P"
+    ]
+   }
   },
   {
    "from": "radioactivity",
@@ -1223,20 +1364,93 @@
    ],
    "tags": [
     "P"
+   ],
+   "replace": [
+    [
+     "from natural and artificial sources",
+     "from natural and man-made sources"
+    ],
+    [
+     "<th>Artificial</th>",
+     "<th>Man-made</th>"
+    ],
+    [
+     "(the largest artificial share); nuclear industry and weapons-test fallout (tiny)",
+     "(the largest man-made share); fallout from nuclear weapons testing and nuclear accidents (tiny)"
+    ],
+    [
+     " <b>Photographic film</b> is <b>darkened</b> (fogged) by ionising radiation, the more radiation the darker — film badges worn by radiographers show the dose they have received.",
+     ""
+    ],
+    [
+     "<b>Measuring the background count</b> (June 2024 Q8(c), 3 marks):",
+     "<b>Measuring the background count:</b>"
+    ],
+    [
+     "Describe how a GM tube and photographic film detect radiation",
+     "Describe how a GM tube detects radiation"
+    ],
+    [
+     " A Geiger–Müller tube counts it; photographic film darkens in it.",
+     " A Geiger–Müller tube counts it."
+    ],
+    [
+     "medical is the biggest artificial source",
+     "medical is the biggest man-made source"
+    ]
+   ],
+   "omit": [
+    "ra-n5-q5"
+   ],
+   "omitFacts": [
+    "Two detectors of radiation"
    ]
   },
   {
    "from": "radioactivity",
    "id": "uses-radioactivity",
-   "spec": "4.4.3.3",
+   "spec": "4.4.2, 4.4.3.3",
    "subtopic": [
+    "s2",
     "s3"
    ],
-   "tags": [
-    "P"
+   "tags": [],
+   "note": "AQA names two medical uses, and they are Physics only: exploring internal organs (tracers) and controlling or destroying unwanted tissue. The other uses here are practice at choosing the best source for a job, which is for Combined Science too. How the hazard of a source depends on its half-life is Physics only.",
+   "noteTitle": "For AQA",
+   "replace": [
+    [
+     "long half-life means it never needs replacing",
+     "long half-life means the count rate at the detector stays almost constant"
+    ],
+    [
+     "<tr><td><b>Diagnosing cancer</b> (PET, tracers)</td><td>β⁺ → gamma</td><td>short</td><td>T6</td></tr>",
+     ""
+    ],
+    [
+     "ionising radiation <b>kills the tumour cells</b>; T5",
+     "ionising radiation <b>kills the tumour cells</b>"
+    ],
+    [
+     "a <b>long</b> half-life means the activity stays almost constant for the life of the alarm — it does not need replacing.",
+     "a <b>long</b> half-life means the count rate at the detector stays almost constant. With a short half-life the count rate would fall quickly, and once it fell below the level that sets the alarm off, the alarm would sound all the time with no smoke. AQA's mark scheme for a question on this said that \"so you don't have to replace the source\" was insufficient."
+    ],
+    [
+     "<b>sterilises</b> the instrument (Nov 2021 Q9(b));",
+     "<b>sterilises</b> the instrument;"
+    ],
+    [
+     "Describe the spec uses: smoke alarms, irradiating food, sterilising equipment, tracers, gauging, diagnosing and treating cancer",
+     "Describe these uses: smoke alarms, irradiating food, sterilising equipment, tracers, gauging and treating cancer"
+    ]
    ],
-   "note": "AQA does not name PET scanners. It asks about two medical uses: exploring internal organs (tracers) and controlling or destroying unwanted tissue.",
-   "noteTitle": "For AQA"
+   "questionTags": {
+    "ra-n9-q2": [
+     "P"
+    ],
+    "ra-n9-q5": [
+     "P"
+    ]
+   }
   },
   {
    "from": "radioactivity",
@@ -1249,8 +1463,23 @@
    "omitFacts": [
     "positron"
    ],
-   "note": "AQA does not need the positron: leave that row of the table.",
-   "noteTitle": "For AQA"
+   "note": "AQA papers ask \"What is meant by…\" or \"What does … mean?\" where this page says \"State what is meant by…\". The answer wanted is the same.",
+   "noteTitle": "For AQA",
+   "replace": [
+    [
+     "<tr><td><b>Positron</b></td><td>The antiparticle of the electron: same mass, charge <b>+1</b>; emitted in β⁺ decay.</td><td>\"a positive electron in the shell\"</td></tr>",
+     ""
+    ],
+    [
+     "from natural (and some artificial) sources",
+     "from natural (and some man-made) sources"
+    ]
+   ],
+   "questionTags": {
+    "ra-kw-q5": [
+     "P"
+    ]
+   }
   },
   {
    "from": "radioactivity",
@@ -1258,6 +1487,40 @@
    "spec": "4.4.1.3",
    "subtopic": [
     "s1"
+   ],
+   "replace": [
+    [
+     "a few are deflected, and very few bounce back.",
+     "a few are deflected, and very few are deflected through large angles."
+    ],
+    [
+     "(The June 2022 scheme, Q8(b)(ii), gave a mark each for three observations",
+     "(In June 2022 an Edexcel mark scheme gave a mark each for three observations"
+    ],
+    [
+     "\"Bounce back\" and \"repelled\" were allowed; \"refracted\" and anything about electrons ignored.)",
+     "It allowed \"repelled\", and ignored \"refracted\" and anything about electrons.) Never write that an alpha particle hits or bounces off the nucleus: in a question on why one path curved more than another, AQA's mark scheme said that any mention of the alpha particle colliding with the nucleus scores zero. The positive nucleus repels the positive alpha particle, so a force is exerted on the alpha particle (away from the nucleus), so the alpha particle accelerates away from the nucleus and its path curves. The closer it passes to the nucleus, the stronger the force."
+    ],
+    [
+     "very few (about 1 in 8000) bounce back",
+     "very few (about 1 in 8000) turn back"
+    ],
+    [
+     "it must have met something with a",
+     "it must have been repelled by something with a"
+    ],
+    [
+     "<li>Electrons are in <b>fixed orbits (energy levels) at set distances</b> from the nucleus,",
+     "<li>Electrons orbit the nucleus at <b>specific distances</b> (energy levels),"
+    ],
+    [
+     "<li>Because this <b>agreed with experimental observations</b> (e.g. atoms emit light only at particular frequencies) that free orbits could not explain.</li>",
+     "<li>Because Bohr's calculations <b>agreed with experimental observations</b>.</li>"
+    ],
+    [
+     "Very few bounced back →",
+     "Very few deflected through large angles →"
+    ]
    ]
   },
   {
@@ -1267,7 +1530,66 @@
    "subtopic": [
     "s2",
     "s3"
-   ]
+   ],
+   "replace": [
+    [
+     "The June 2022 report (kidney scan, 6-hour tracer): \"too fast / too slow\" scored nothing on its own; the credited answers were",
+     "In June 2022 an Edexcel examiners' report, on a kidney scan with a 6-hour tracer, said that \"too fast / too slow\" scored nothing on its own; the credited answers were"
+    ],
+    [
+     "The June 2023 scheme (RTG on a Mars rover): \"long half-life\" + a reason — the mission lasts years, the source cannot be replaced.",
+     "In June 2023 an Edexcel mark scheme, for the power source of a Mars rover, wanted \"long half-life\" with a reason: the mission lasts years and the source cannot be replaced."
+    ],
+    [
+     "<th>Danger (6.30)</th>",
+     "<th>Danger</th>"
+    ],
+    [
+     "so a <b>high dose rate</b> now — but it soon decays away.</li>",
+     "so a <b>high dose rate</b> now — but the activity <b>decreases quickly</b>, so the risk of harm does too.</li>"
+    ],
+    [
+     "but it <b>stays radioactive for years</b>, so the hazard (and the need to store it securely) lasts.",
+     "but the activity <b>decreases slowly</b>, so the risk of harm (and the need to store it securely) lasts for years."
+    ],
+    [
+     "It stays radioactive for <b>thousands of years</b>, so",
+     "Its activity decreases slowly and the risk of harm lasts for <b>thousands of years</b>, so"
+    ],
+    [
+     "the patient would be left <b>radioactive / exposed for days</b> after the scan",
+     "the activity would decrease slowly, so the patient would be <b>exposed for days</b> after the scan"
+    ],
+    [
+     "high dose rate while it lasts, but it <b>does not stay</b> radioactive",
+     "high activity, so a large dose each second while it lasts; the activity <b>decreases quickly</b>, so the risk of harm does too"
+    ],
+    [
+     "medical tracers, PET, leak detection",
+     "medical tracers, leak detection"
+    ],
+    [
+     "<p><b>Precautions follow the half-life:</b>",
+     "<p>The word to use is <b>activity</b>. AQA's mark scheme for a question on which isotope is the biggest risk gave marks for \"greatest activity\" and for the greatest dose of radiation absorbed each second, and ignored \"shortest half-life\". Another AQA mark scheme, for a question on waste with a shorter half-life, gave marks for \"activity decreases quickly\" and \"risk of harm decreases quickly\", and ignored \"the waste is radioactive for less time\".</p><p><b>Precautions follow the half-life:</b>"
+    ]
+   ],
+   "questionTags": {
+    "ra-t2-q1": [
+     "P"
+    ],
+    "ra-t2-q2": [
+     "P"
+    ],
+    "ra-t2-q4": [
+     "P"
+    ],
+    "ra-t2-q5": [
+     "P"
+    ],
+    "ra-t2-q6": [
+     "P"
+    ]
+   }
   },
   {
    "from": "radioactivity",
@@ -1275,7 +1597,18 @@
    "spec": "4.4.2.3",
    "subtopic": [
     "s2"
-   ]
+   ],
+   "questionTags": {
+    "ra-t3-q5": [
+     "H"
+    ],
+    "ra-t3-q5a": [
+     "H"
+    ],
+    "ra-t3-q5b": [
+     "H"
+    ]
+   }
   },
   {
    "from": "radioactivity",
@@ -1283,7 +1616,42 @@
    "spec": "4.4.2.4",
    "subtopic": [
     "s2"
-   ]
+   ],
+   "replace": [
+    [
+     "<b>Irradiation vs contamination</b> — the June 2024 marks: irradiation",
+     "<b>Irradiation vs contamination:</b> irradiation"
+    ],
+    [
+     "<b>Precautions, by situation</b> (give <i>different kinds</i>):",
+     "<b>Precautions, by situation</b> (say which hazard each one reduces):"
+    ],
+    [
+     "film badge (dose monitored), ",
+     "dose monitored, "
+    ],
+    [
+     "full protective suit and breathing apparatus against contamination,",
+     "gloves and overalls against contamination,"
+    ],
+    [
+     "damaging and mutating cells.",
+     "damaging cells and mutating their DNA."
+    ],
+    [
+     "giving different kinds",
+     "saying which hazard each one reduces"
+    ],
+    [
+     "\"stops when the source is removed\", \"different kinds of precaution\".",
+     "\"stops when the source is removed\", and a precaution that fits the hazard."
+    ]
+   ],
+   "questionTags": {
+    "ra-t4-q5": [
+     "P"
+    ]
+   }
   },
   {
    "from": "radioactivity",
@@ -1299,6 +1667,105 @@
    "spec": "4.4.4.1",
    "subtopic": [
     "s4"
+   ],
+   "replace": [
+    [
+     "\\text{2–3 } n + \\text{energy}",
+     "\\text{2–3 } n + \\gamma\\text{ rays} + \\text{energy}"
+    ],
+    [
+     "\\text{moderator slows; control rods absorb}",
+     "\\text{control rods absorb neutrons}"
+    ],
+    [
+     "<b>Fission</b> (6.38P): a <b>U-235 nucleus absorbs a slow neutron</b>, becomes unstable (U-236), and <b>splits into two smaller daughter nuclei</b> plus <b>two or three neutrons</b>, <b>releasing energy</b> — mostly as kinetic energy of the fragments. Nuclear reactions (fission, fusion and radioactive decay) are all energy sources (6.37P).",
+     "<b>Fission</b>: a <b>U-235 nucleus absorbs a neutron</b>, becomes unstable (U-236), and <b>splits into two smaller daughter nuclei</b>, roughly equal in size, plus <b>two or three neutrons</b> and <b>gamma rays</b>, <b>releasing energy</b>. All of the fission products have kinetic energy. Write <b>nucleus</b> every time, not atom: AQA's mark scheme for one \"describe fission\" question said that a description in terms of only atoms negates the first two marking points. Another gave the gamma rays a mark of their own."
+    ],
+    [
+     "<b>Chain reaction</b> (6.39P):",
+     "<b>Chain reaction</b>:"
+    ],
+    [
+     "The June 2025 report (Q4(c)) wanted a \"well-structured explanation\" of what happens when one neutron meets one uranium nucleus: absorbed → unstable → splits into two daughter nuclei → releases neutrons → releases energy.",
+     "Give the steps in order: neutron absorbed → nucleus unstable → splits into two smaller nuclei → two or three neutrons and gamma rays emitted → energy released."
+    ],
+    [
+     "The 6-marker, in order",
+     "A long answer, in order"
+    ],
+    [
+     "<tr><td><b>Moderator</b> (graphite or water)</td><td><b>slows down</b> the fast neutrons released by fission</td><td><b>slow neutrons are far more likely to be absorbed</b> by U-235 and cause fission; fast ones mostly bounce off</td></tr>",
+     ""
+    ],
+    [
+     "<tr><td><b>Coolant</b> (water or gas)</td><td>carries the thermal energy out of the core</td><td>the kinetic energy of the fission fragments heats the fuel; the coolant transfers it to the boiler</td></tr>",
+     ""
+    ],
+    [
+     "the <b>fission products are radioactive</b> (6.42P), with long half-lives",
+     "the <b>fission products are radioactive</b>, with long half-lives"
+    ],
+    [
+     "<p><b>Moderator vs control rods</b> is the examiner's recurring complaint: in 2022 \"most candidates did not recognise that control rods absorb neutrons\" and confused them with the moderator. <b>Moderator slows; control rods absorb.</b> The June 2023 6-marker on this (Q10(c)): the indicative content has three strands — chain reaction, control rods, moderator — so cover all three: \"neutrons hit other U-235 nuclei; control rods absorb neutrons to reduce the number of fissions; the moderator slows neutrons so they are more likely to cause fission\".</p><p><b>The energy chain</b> (2022 Q4(b)(iii), \"few gained both marks\"): nuclear store of the fuel → <b>kinetic energy of the fission fragments</b> → <b>thermal store of the fuel and coolant</b> (by heating) → <b>steam</b> → <b>kinetic energy of the turbine</b> → generator (electrically). Start with the fragments, not the coolant.</p>",
+     "<p><b>Control rods:</b> AQA's mark scheme for a question on moving them gave one mark for \"lowering the control rods increases the number of neutrons absorbed\" and one for \"(so) energy released decreases\". Raising them does the opposite.</p>"
+    ],
+    [
+     ", including the roles of the moderator and the control rods. (6 marks)",
+     ", including the role of the control rods. (6 marks)"
+    ],
+    [
+     "splits into two daughter nuclei, releasing <b>two or three neutrons</b> and energy.",
+     "splits into two daughter nuclei, releasing <b>two or three neutrons</b>, gamma rays and energy."
+    ],
+    [
+     "<b>Moderator:</b> the neutrons are released fast; the moderator (graphite / water) <b>slows them down</b>, because <b>slow neutrons are much more likely to be absorbed</b> by U-235 and cause fission.",
+     "<b>Why it must be controlled:</b> every fission releases energy, so if the number of fissions each second kept growing, the energy released each second would grow with it."
+    ],
+    [
+     "so <b>fewer fissions</b> happen.",
+     "so <b>fewer fissions</b> happen and the <b>energy released decreases</b>."
+    ],
+    [
+     "<b>Energy out:</b> the energy heats the coolant, which makes steam for the turbine and generator.",
+     "<b>Energy out:</b> the energy released is used to heat water, making steam for the turbine and generator."
+    ],
+    [
+     "…releasing <b>two or three neutrons</b> and <b>energy</b> (mostly kinetic energy of the fragments).",
+     "…releasing <b>two or three neutrons</b>, <b>gamma rays</b> and <b>energy</b>."
+    ],
+    [
+     "The moderator would melt",
+     "The control rods would melt"
+    ],
+    [
+     "splits into two daughter nuclei and two or more neutrons, releases energy",
+     "splits into two daughter nuclei and two or three neutrons, emits gamma rays, releases energy"
+    ],
+    [
+     "Explain the jobs of the moderator and the control rods — and keep them apart",
+     "Explain how moving the control rods changes the energy released"
+    ],
+    [
+     "Describe the energy chain from fission to electricity, and state that the products are radioactive",
+     "Draw and interpret a diagram of a chain reaction, and state that the fission products are radioactive"
+    ],
+    [
+     "A slow neutron splits a uranium-235 nucleus into two smaller nuclei",
+     "A uranium-235 nucleus absorbs a neutron and splits into two smaller nuclei"
+    ],
+    [
+     "Absorbs a slow neutron → unstable → splits into two daughter nuclei + 2 or 3 neutrons + energy.",
+     "Absorbs a neutron → unstable → splits into two daughter nuclei + 2 or 3 neutrons + gamma rays + energy."
+    ]
+   ],
+   "omit": [
+    "ra-t7-q2",
+    "ra-t7-q4",
+    "ra-t7-q7"
+   ],
+   "omitFacts": [
+    "Moderator vs control rods",
+    "Energy chain in a reactor"
    ]
   },
   {
@@ -1307,7 +1774,78 @@
    "spec": "4.4.4.2",
    "subtopic": [
     "s4"
-   ]
+   ],
+   "replace": [
+    [
+     "Fusion, fission, and the obstacle",
+     "Fusion and fission"
+    ],
+    [
+     "The June 2025 report: \"the most common errors were to use the words <b>'atoms' or 'particles' instead of 'nuclei'</b>\". Say nuclei.",
+     "Say <b>nuclei</b>, not atoms."
+    ],
+    [
+     "\\text{small nuclei join} \\rightarrow \\text{larger nucleus} + \\text{energy}",
+     "\\text{light nuclei join} \\rightarrow \\text{heavier nucleus} + \\text{energy}"
+    ],
+    [
+     "\\text{needs very high temperature and pressure}",
+     "\\text{some of the mass} \\rightarrow \\text{energy}"
+    ],
+    [
+     "<b>Fusion</b> (6.43P): <b>two small nuclei</b> (e.g. hydrogen isotopes) <b>join to form a larger nucleus</b> (helium). The product has slightly <b>less mass</b> than the parts; the <b>lost mass is released as energy</b>.",
+     "<b>Fusion</b>: <b>two light nuclei</b> (e.g. hydrogen isotopes) <b>join to form a heavier nucleus</b> (helium). <b>Some of the mass</b> of the nuclei is <b>converted to energy</b>."
+    ],
+    [
+     "<tr><td>Started by</td><td>absorbing a neutron</td><td>extreme temperature and pressure</td></tr>",
+     ""
+    ],
+    [
+     "<td>helium (not radioactive), neutrons</td>",
+     "<td>helium, neutrons; little radioactive waste, with shorter half-lives</td>"
+    ],
+    [
+     "<p><b>Why it needs high temperature and pressure</b> (6.45P): nuclei are <b>positively charged</b>, so they <b>repel</b> each other electrostatically. To get close enough to fuse they need enough <b>kinetic energy to overcome that repulsion</b> — moving extremely <b>fast</b> (very <b>high temperature</b>, millions of kelvin) — and must be crowded <b>close together</b> (very <b>high pressure / density</b>). At low temperature and pressure they never get near enough. The schemes mark \"high energy\" and \"to overcome the (force of) repulsion\" as separate points (June 2018 Q10(a)(i), Nov 2020 Q4(c)).</p><p><b>$E = mc^2$</b> is not on the equation list but has been <b>supplied</b> in five of the nine series (2018, 2019, 2023, 2024, 2025): the mass lost in fusion becomes energy. Rearrange to $m = E \\div c^2$ with $c = 3.0 \\times 10^8$ m/s. June 2025 Q10(b)(ii): the Sun radiates $3.9 \\times 10^{26}$ J each second, so $m = 3.9 \\times 10^{26} \\div (3.0 \\times 10^8)^2 = 4.3 \\times 10^9$ <b>kg</b> each second — the <b>unit</b> was part of the evaluation mark (\"$4.3 \\times 10^9$ with no unit or the wrong unit scores 1 mark\"), and every year's guidance says a power-of-ten slip costs the last mark only.</p><p><b>Why no fusion power station yet</b> (6.46P): those conditions are <b>very hard to create and contain</b> on Earth — no material can hold a gas at millions of degrees, so it is confined by magnetic fields; so far the energy put in to reach the conditions is <b>about as much as</b> the energy got out, so it is not yet <b>practical or economic</b>.</p>",
+     ""
+    ],
+    [
+     "<li>Two <b>small nuclei join</b> (fuse) to form a <b>larger nucleus</b>…</li><li>…with a <b>loss of mass</b> that is released as <b>energy</b>.</li>",
+     "<li>Two <b>light nuclei join</b> (fuse) to form a <b>heavier nucleus</b>…</li><li>…and <b>some of the mass</b> of the nuclei is <b>converted to energy</b>.</li>"
+    ],
+    [
+     "<li>Fusion needs <b>very high temperature and pressure</b> to start; fission is started by a nucleus <b>absorbing a neutron</b>. (Or: fission products are radioactive; fusion's helium is not.)</li>",
+     "<li>Fission is started by a nucleus <b>absorbing a neutron</b>; fusion is not. (Or: fusion releases more energy from each kilogram of fuel.)</li>"
+    ],
+    [
+     "Explain why fusion needs high temperature and pressure (electrostatic repulsion between protons)",
+     "State that in fusion some of the mass is converted to energy"
+    ],
+    [
+     "Relate the conditions for fusion to the difficulty of a practical fusion power station",
+     "Name a fuel used for fission (uranium or plutonium)"
+    ],
+    [
+     "Fusion: small nuclei join, needs extreme T and P, powers stars.",
+     "Fusion: light nuclei join, some mass is converted to energy, powers stars."
+    ],
+    [
+     "Two small NUCLEI join to form a larger nucleus; mass is lost and released as energy.",
+     "Two light NUCLEI join to form a heavier nucleus; some of the mass is converted to energy."
+    ]
+   ],
+   "omit": [
+    "ra-t8-q2",
+    "ra-t8-q5"
+   ],
+   "omitParts": [
+    1
+   ],
+   "omitFacts": [
+    "Why does fusion need high temperature",
+    "Why no fusion power station yet"
+   ],
+   "title": "Fusion: light nuclei join and mass becomes energy",
+   "blurb": "Fusion is two light nuclei joining to form a heavier nucleus. Some of the mass is converted to energy. It is the energy source of stars."
   },
   {
    "from": "radioactivity",
@@ -1315,6 +1853,16 @@
    "spec": "4.4.4.1, 4.1.3",
    "subtopic": [
     "s4"
+   ],
+   "replace": [
+    [
+     "<b>No carbon dioxide</b> (or other greenhouse gas) produced while generating — does not add to climate change",
+     "<b>No carbon dioxide</b> produced while generating — does not cause global warming. Name carbon dioxide: an AQA mark scheme said \"no greenhouse gases\" was insufficient"
+    ],
+    [
+     "The Nov 2020 indicative content also credits: running out of fossil fuels;",
+     "In November 2020 an Edexcel mark scheme also credited: running out of fossil fuels;"
+    ]
    ]
   }
  ],

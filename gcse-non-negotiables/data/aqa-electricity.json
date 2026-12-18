@@ -14,7 +14,7 @@
   "Do the practice questions <b>before</b> opening the hint or walkthrough. Write every calculation in EWAU layout on paper first, then type the answer to check it.",
   "For \"explain\" and \"state what is meant by\" questions, write your answer in full sentences, then compare it with the model answer word by word.",
   "Fill in the traffic-light self-check at the end of each section. Anything red or amber is what to revise next.",
-  "These sections are shared with the Edexcel course. Where a section says what a mark scheme or an examiners' report said, it is an <b>Edexcel</b> one. The physics is the same for AQA, but an AQA mark scheme may word its marks differently.",
+  "These sections are shared with the Edexcel course. Where a section says what a mark scheme or an examiners' report said and does not name the exam board, it is an <b>Edexcel</b> one. Where AQA's mark schemes word a mark differently, the section says so and names AQA.",
   "Some symbols differ from the AQA equation sheet: these pages write distance and extension as $x$ where AQA writes $s$ and $e$."
  ],
  "bands": [
@@ -673,20 +673,12 @@
    "#aqa-forces/levers-hard'"
   ],
   [
-   "#forces-and-their-effects/winch'",
-   "#aqa-forces/winch'"
-  ],
-  [
    "#forces-and-matter/pressure-hard'",
    "#aqa-forces/pressure-hard'"
   ],
   [
    "#forces-and-matter/pressure-graphs'",
    "#aqa-forces/pressure-graphs'"
-  ],
-  [
-   "#forces-and-matter/upthrust-hard'",
-   "#aqa-forces/upthrust-hard'"
   ],
   [
    "#forces-and-matter/floating-words'",
@@ -969,10 +961,6 @@
    "#aqa-magnetism/field-diagrams-mag'"
   ],
   [
-   "#magnetism-and-motor-effect/earth-magnet'",
-   "#aqa-magnetism/earth-magnet'"
-  ],
-  [
    "#magnetism-and-motor-effect/electromagnet-practical'",
    "#aqa-magnetism/electromagnet-practical'"
   ],
@@ -1139,6 +1127,14 @@
   [
    "Topic 1",
    "the Skills page"
+  ],
+  [
+   "the the ",
+   "the "
+  ],
+  [
+   "The the ",
+   "The "
   ]
  ],
  "sections": [
@@ -1148,7 +1144,23 @@
    "spec": "4.2.1.1",
    "subtopic": [
     "s1"
-   ]
+   ],
+   "replace": [
+    [
+     "named in the specification (10.2). The long",
+     "named in the specification. The long"
+    ],
+    [
+     "Thirteen symbols to draw from memory",
+     "Thirteen symbols and the fuse to draw from memory"
+    ],
+    [
+     "diode, LED, thermistor and LDR",
+     "diode, LED, thermistor, LDR and fuse"
+    ]
+   ],
+   "note": "AQA also asks for the fuse symbol: a rectangle with the wire drawn straight through it. AQA draws the LED and the LDR inside a circle. An AQA mark scheme allowed an LED drawn without the circle.",
+   "noteTitle": "For AQA"
   },
   {
    "from": "electricity-and-circuits",
@@ -1164,6 +1176,16 @@
    "spec": "4.2.1.2",
    "subtopic": [
     "s1"
+   ],
+   "replace": [
+    [
+     "<p><b>Closed circuit</b> (10.10): a current",
+     "<p><b>Closed circuit</b>: a current"
+    ],
+    [
+     "<p><b>Conservation of current</b> (10.11): charge",
+     "<p><b>Conservation of current</b>: charge"
+    ]
    ]
   },
   {
@@ -1172,6 +1194,12 @@
    "spec": "4.2.1.3",
    "subtopic": [
     "s1"
+   ],
+   "replace": [
+    [
+     "<b>Changing resistance changes current</b> (10.12): for",
+     "<b>Changing resistance changes current</b>: for"
+    ]
    ]
   },
   {
@@ -1180,6 +1208,24 @@
    "spec": "4.2.1.4",
    "subtopic": [
     "s1"
+   ],
+   "replace": [
+    [
+     "(T3 explains why that raises the resistance)",
+     "(<a href='#aqa-electricity/iv-explain'>Explaining the I–V curves, and the gradient trap</a> says why that raises the resistance)"
+    ],
+    [
+     "The June 2024 scheme (Q8(b)(ii)):",
+     "The June 2024 Edexcel scheme (Q8(b)(ii)):"
+    ],
+    [
+     "the resistance statement must be there, not just the gradient.</p>",
+     "the resistance statement must be there, not just the gradient. In an AQA question a student predicted that doubling the potential difference across a lamp would give four times the power. To explain why the current does not double, AQA's mark scheme accepted <b>the resistance of the filament lamp increases</b> or <b>current is not proportional to potential difference</b>; it ignored \"the graph is not a straight line\" and \"the graph is not linear\".</p>"
+    ],
+    [
+     "connected between a transformer and a battery being charged",
+     "connected between an a.c. supply and a battery being charged"
+    ]
    ]
   },
   {
@@ -1188,6 +1234,12 @@
    "spec": "4.2.1.4",
    "subtopic": [
     "s1"
+   ],
+   "replace": [
+    [
+     "— the pd sharing — is in T5.</p>",
+     "— the pd sharing — is in <a href='#aqa-electricity/sensing-circuits'>Sensing circuits: how an LDR or thermistor switches something</a>.</p>"
+    ]
    ]
   },
   {
@@ -1201,6 +1253,10 @@
     [
      "<p>Edexcel asks you to <b>calculate</b>",
      "<p>The exam asks you to <b>calculate</b>"
+    ],
+    [
+     "in <b>series</b> circuits (10.15) and to <b>explain</b> parallel ones (10.14): you",
+     "in <b>series</b> circuits and to <b>explain</b> parallel ones: you"
     ]
    ]
   },
@@ -1210,6 +1266,36 @@
    "spec": "4.2.3.1, 4.2.3.2",
    "subtopic": [
     "s3"
+   ],
+   "replace": [
+    [
+     "(thermal) (10.32).</p>",
+     "(thermal).</p>"
+    ],
+    [
+     "<b>Why the switch and fuse are in the live wire</b> (10.39): opening",
+     "<b>Why the switch and fuse are in the live wire</b>: opening"
+    ],
+    [
+     "<p><b>Live to earth</b> (10.41): there",
+     "<p><b>Live to earth</b>: there"
+    ],
+    [
+     "carries the current <b>to</b> the appliance from the supply; the dangerous one",
+     "carries the <b>alternating potential difference</b> from the supply; the dangerous one"
+    ],
+    [
+     "That is also why water (a conductor) and mains electricity are kept apart.</p>",
+     "That is also why water (a conductor) and mains electricity are kept apart. A person standing on the floor is at <b>earth potential</b> (0 V), so touching a live wire puts a large potential difference across them. A live wire can be dangerous even when a switch in the circuit is open, because the wire on the supply side of the switch is still live.</p>"
+    ],
+    [
+     "<li>A person touching the wire <b>connects live to earth</b>, so a <b>large current flows through them</b> — an electric shock.</li>",
+     "<li>The person is at <b>earth potential</b> (0 V), so touching the wire puts a <b>large potential difference</b> across them and a <b>large current flows through them</b> to earth — an electric shock.</li>"
+    ],
+    [
+     "Live carries the current to the appliance at 230 V;",
+     "Live carries the alternating potential difference from the supply (230 V);"
+    ]
    ]
   },
   {
@@ -1218,6 +1304,36 @@
    "spec": "4.2.4.1, 4.2.4.2",
    "subtopic": [
     "s4"
+   ],
+   "replace": [
+    [
+     "The June 2025 report (Q3(b)):",
+     "The June 2025 Edexcel report (Q3(b)):"
+    ],
+    [
+     "the June 2023 report (Q8(b)(i))",
+     "the June 2023 Edexcel report (Q8(b)(i))"
+    ],
+    [
+     "energy transferred $= P \\times t$ (10.42) — the higher",
+     "energy transferred $= P \\times t$ — the higher"
+    ],
+    [
+     "$P = I \\times V$ (10.30: the power transferred",
+     "$P = I \\times V$ (the power transferred"
+    ],
+    [
+     "<tr><td>current, pd and time</td><td>$E = I \\times V \\times t$</td></tr>",
+     "<tr><td>current, pd and time</td><td>$P = I \\times V$, then $E = P \\times t$ (in one line: $E = I \\times V \\times t$)</td></tr>"
+    ],
+    [
+     "</table><p>Why $P = IV$: each coulomb",
+     "</table><p>AQA's equation sheet gives $P = VI$ and $E = Pt$, but not $E = IVt$. Use them one after the other: find the power, then the energy. An AQA mark scheme for a five-mark calculation gave a mark for the power found in the first step, so write it down.</p><p>Why $P = IV$: each coulomb"
+    ],
+    [
+     "$P = I^2 \\times R$ and $E = I \\times V \\times t$, choosing by what is given",
+     "$P = I^2 \\times R$ and $E = P \\times t$ one after the other, choosing by what is given"
+    ]
    ]
   },
   {
@@ -1226,6 +1342,16 @@
    "spec": "4.2.4.2",
    "subtopic": [
     "s4"
+   ],
+   "replace": [
+    [
+     "add up to the pd of the source (N6).",
+     "add up to the pd of the source (see <a href='#aqa-electricity/circuits-nn'>Series and parallel circuits: the rules</a>)."
+    ],
+    [
+     "— the same as 10.27's $E = I \\times V \\times t$ (N10).</p>",
+     "— which is $E = P \\times t$ with $P = I \\times V$ (see <a href='#aqa-electricity/power-nn'>Power and energy: the four equations</a>).</p>"
+    ]
    ]
   },
   {
@@ -1234,6 +1360,24 @@
    "spec": "4.2.4.2",
    "subtopic": [
     "s4"
+   ],
+   "replace": [
+    [
+     "so the electrons collide more often (T3).",
+     "so the electrons collide more often (see <a href='#aqa-electricity/iv-explain'>Explaining the I–V curves, and the gradient trap</a>)."
+    ],
+    [
+     "heats the resistor</b> (10.22). Why (10.24): the free",
+     "heats the resistor</b>. Why: the free"
+    ],
+    [
+     "to the surroundings (10.23). That",
+     "to the surroundings. That"
+    ],
+    [
+     "<b>Reducing the waste</b> (10.25): energy",
+     "<b>Reducing the waste</b>: energy"
+    ]
    ]
   },
   {
@@ -1242,6 +1386,24 @@
    "spec": "4.2.4.3",
    "subtopic": [
     "s4"
+   ],
+   "replace": [
+    [
+     "the 2022 scheme's route",
+     "the 2022 Edexcel scheme's route"
+    ],
+    [
+     "<p><b>Where</b> (13.9): a",
+     "<p><b>Where</b>: a"
+    ],
+    [
+     "<p><b>Why</b> (13.8), as a chain:",
+     "<p><b>Why</b>, as a chain:"
+    ],
+    [
+     "\"it is more efficient\" alone is a conclusion, not a reason.</p>",
+     "\"it is more efficient\" alone is a conclusion, not a reason. An AQA mark scheme gave three marks for this explanation: a very high potential difference means very low currents; so less thermal energy is transferred to the surroundings; which increases the efficiency of power transmission. Write all three.</p>"
+    ]
    ]
   },
   {
@@ -1253,6 +1415,20 @@
     "s2",
     "s3",
     "s4"
+   ],
+   "replace": [
+    [
+     "A component whose current is <b>proportional to the pd</b> across it (constant resistance)",
+     "A component whose current is <b>directly proportional to the pd</b> across it at <b>constant temperature</b> (constant resistance)"
+    ],
+    [
+     "The brown wire at <b>230 V</b> (alternating) that carries the current to the appliance; the switch and fuse are in it.",
+     "The brown wire, at about <b>230 V</b>, that carries the alternating potential difference from the supply; the switch and fuse are in it."
+    ],
+    [
+     "<li>Live: at <b>230 V</b>, carries the current <b>to</b> the appliance.</li>",
+     "<li>Live: at <b>230 V</b>, carries the alternating potential difference <b>from the supply</b>.</li>"
+    ]
    ]
   },
   {
@@ -1261,6 +1437,28 @@
    "spec": "4.2.5.1",
    "subtopic": [
     "s5"
+   ],
+   "replace": [
+    [
+     "The June 2023 report (Q1(a)(ii)):",
+     "The June 2023 Edexcel report (Q1(a)(ii)):"
+    ],
+    [
+     "The June 2023 scheme (Q1(b), 2 marks, any two):",
+     "The June 2023 Edexcel scheme (Q1(b), 2 marks, any two):"
+    ],
+    [
+     "<i>and</i> friction as the cause.</p>",
+     "<i>and</i> friction as the cause. An AQA mark scheme gave three marks for explaining why a cloth became positively charged: electrons are transferred from the cloth to the rod; electrons are negatively charged; so there are more positive charges than negative charges on the cloth. \"More protons than electrons\" on its own was ignored, and any mention of positive charge being transferred scored 0 for the whole answer.</p>"
+    ],
+    [
+     "The balloon has <b>gained electrons</b>, so it has an excess of negative charge; the jumper has <b>lost</b> the same number and is left <b>positively charged</b>.",
+     "<b>Electrons are negatively charged</b>, so the balloon, which has <b>gained electrons</b>, has an excess of negative charge; the jumper has <b>lost</b> the same number, so it has more positive charges than negative charges and is left <b>positively charged</b>."
+    ],
+    [
+     "<li>The rod has <b>gained electrons</b> (negative); the cloth has <b>lost</b> the same number and is <b>positive</b>.</li>",
+     "<li><b>Electrons are negatively charged</b>, so the rod, which has <b>gained electrons</b>, is negative; the cloth has <b>lost</b> the same number, so it has <b>more positive charges than negative charges</b> and is <b>positive</b>.</li>"
+    ]
    ]
   },
   {
@@ -1269,6 +1467,20 @@
    "spec": "4.2.5.1",
    "subtopic": [
     "s5"
+   ],
+   "replace": [
+    [
+     "around each charge (N7).",
+     "around each charge (see <a href='#aqa-electricity/electric-fields'>Electric fields: the definition and the diagram</a>)."
+    ],
+    [
+     "(by induction, N3)",
+     "(by induction: see <a href='#aqa-electricity/static-phenomena'>Explaining shocks, lightning and attraction by induction</a>)"
+    ],
+    [
+     "<b>accelerates away</b> (T1).",
+     "<b>accelerates away</b> (see <a href='#aqa-electricity/electron-force-chains'>Two chains to write: electrons, and force → acceleration</a>)."
+    ]
    ]
   },
   {
@@ -1277,6 +1489,16 @@
    "spec": "4.2.5.1",
    "subtopic": [
     "s5"
+   ],
+   "replace": [
+    [
+     "lightning — discharges it (T3).",
+     "lightning — discharges it (see <a href='#aqa-electricity/sparks'>Sparks and shocks: from a build-up of charge to a flow through the air</a>)."
+    ],
+    [
+     "Three things the spec names — shocks",
+     "Three things to explain — shocks"
+    ]
    ]
   },
   {
@@ -1285,6 +1507,63 @@
    "spec": "4.2.5.2",
    "subtopic": [
     "s5"
+   ],
+   "title": "Electric fields: the definition and the diagram",
+   "replace": [
+    [
+     "and a spark jumps (T7).",
+     "and a spark jumps (see <a href='#aqa-electricity/fields-explain'>Explaining static with the field idea</a>)."
+    ],
+    [
+     "The June 2024 scheme (Q1(b), 1 mark):",
+     "The June 2024 Edexcel scheme (Q1(b), 1 mark):"
+    ],
+    [
+     "(the 2024 scheme's mark for Q1(c)(i))",
+     "(the 2024 Edexcel scheme's mark for Q1(c)(i))"
+    ],
+    [
+     "radial around a point charge, parallel and evenly spaced between two plates, arrows from positive to negative.",
+     "radial around a charged sphere, with arrows away from a positive charge and towards a negative one."
+    ],
+    [
+     "Draw the field around a point charge and between parallel plates, with directions",
+     "Draw the field around an isolated charged sphere, with its direction"
+    ],
+    [
+     "<figcaption>The two field patterns the spec asks for.</figcaption>",
+     "<figcaption>Two field patterns. AQA asks you to draw only the first: the field around an isolated charged sphere.</figcaption>"
+    ],
+    [
+     "<p><b>Definition</b> (11.9P): an electric field",
+     "<p><b>Definition</b>: an electric field"
+    ],
+    [
+     "<table class='tbl'><tr><th>Point charge</th><th>Parallel plates</th></tr><tr><td><b>radial</b>: straight lines out from (or in to) the charge, evenly spaced round it; arrows outwards for +, inwards for −; the field gets <b>weaker with distance</b> as the lines spread</td><td><b>uniform</b>: straight, <b>parallel</b>, <b>equally spaced</b> lines from the + plate to the − plate, at right angles to the plates; the <b>same strength</b> everywhere between them (the lines bulge only at the edges)</td></tr></table>",
+     "<p>The field around a point charge (an isolated charged sphere) is <b>radial</b>: straight lines out from (or in to) the charge, evenly spaced round it; arrows outwards for +, inwards for −; the field gets <b>weaker with distance</b> as the lines spread.</p>"
+    ],
+    [
+     "the field is uniform",
+     "the field is the same everywhere"
+    ],
+    [
+     "<p>The June 2025 scheme (Q4(a)): straight lines with arrows <b>from the positive plate to the negative plate</b> — 2 marks; correct lines with the arrows the wrong way — 1. The schemes ask for <b>at least three</b> straight lines (2025: two); draw four or five, equally spaced, straight (June 2022 Q1(a): \"do not allow curved lines\"), with an arrowhead on each.</p>",
+     ""
+    ],
+    [
+     "<p><b>Why fields explain static</b> (11.10P): a charged",
+     "<p><b>Why fields explain static</b>: a charged"
+    ],
+    [
+     "A student draws field lines between parallel plates that cross each other.",
+     "A student draws a field diagram in which two field lines cross each other."
+    ]
+   ],
+   "omit": [
+    "se-n7-q3"
+   ],
+   "omitFacts": [
+    "Field between parallel plates"
    ]
   },
   {
@@ -1293,6 +1572,39 @@
    "spec": "4.2.5",
    "subtopic": [
     "s5"
+   ],
+   "replace": [
+    [
+     "Has <b>gained electrons</b> (more electrons than protons).",
+     "Has <b>gained electrons</b>, so it has more negative charges than positive charges."
+    ],
+    [
+     "Has <b>lost electrons</b> (fewer electrons than protons).",
+     "Has <b>lost electrons</b>, so it has more positive charges than negative charges."
+    ],
+    [
+     "<tr><td><b>Bonding (bonding line)</b></td><td>A <b>conductor connecting</b> two objects so that they stay at the <b>same potential</b> and no spark can jump between them.</td><td>\"a safety wire\"</td></tr>",
+     ""
+    ],
+    [
+     "<tr><td><b>Uniform field</b></td><td>A field with the <b>same strength and direction everywhere</b>: parallel, equally spaced lines (between parallel plates).</td><td>\"a straight field\"</td></tr>",
+     ""
+    ],
+    [
+     "Define earthing, discharge, spark and bonding",
+     "Define earthing, discharge and spark"
+    ],
+    [
+     "Define electric field, field line, uniform and radial fields",
+     "Define electric field, field line and radial field"
+    ]
+   ],
+   "omit": [
+    "se-kw-q6"
+   ],
+   "omitFacts": [
+    "bonding (bonding line)",
+    "uniform field"
    ]
   },
   {
@@ -1301,16 +1613,44 @@
    "spec": "4.2.1.4 · RP 4",
    "subtopic": [
     "s1"
-   ]
+   ],
+   "replace": [
+    [
+     "The June 2024 scheme (Q8(a)) gave",
+     "The June 2024 Edexcel scheme (Q8(a)) gave"
+    ],
+    [
+     "The June 2022 report (Q2(c),",
+     "The June 2022 Edexcel report (Q2(c),"
+    ],
+    [
+     "<figcaption>The circuit for 10.17a. The variable resistor",
+     "<figcaption>The circuit. The variable resistor"
+    ],
+    [
+     "— draw and label every component.</p>",
+     "— draw and label every component.</p><p>AQA marks the six-mark method in levels, not one point at a time. An AQA question showed a lamp's results from −6 V to +6 V in steps of 1 V and asked for the method. Its mark scheme said that an answer in the top level needs a circuit that would work and a way to get the negative values. Its list of points also had the range of potential difference used (0 to 6 V), the interval (1 V), repeat readings with a mean, and discarding anomalies.</p>"
+    ]
+   ],
+   "note": "AQA's required practical 4 covers a diode as well as the resistor and the filament lamp.",
+   "noteTitle": "For AQA"
   },
   {
    "from": "electricity-and-circuits",
    "id": "series-parallel-practical",
-   "spec": "4.2.2 · RP 3",
+   "spec": "4.2.2",
    "subtopic": [
     "s2"
    ],
-   "title": "Testing series and parallel circuits"
+   "title": "Testing series and parallel circuits",
+   "replace": [
+    [
+     "explain the <b>design</b> of such circuits (10.16): every",
+     "explain the <b>design</b> of such circuits: every"
+    ]
+   ],
+   "note": "This is not AQA's required practical 3. Required practical 3 measures resistance: how it changes with the length of a wire, and the total resistance of resistors in series and in parallel. The meter rules here are the ones it needs.",
+   "noteTitle": "For AQA"
   },
   {
    "from": "electricity-and-circuits",
@@ -1318,6 +1658,24 @@
    "spec": "4.2.1.4",
    "subtopic": [
     "s1"
+   ],
+   "replace": [
+    [
+     "(electron–ion collisions, N9)",
+     "(electron–ion collisions: see <a href='#aqa-electricity/heating-effect'>The heating effect of a current</a>)"
+    ],
+    [
+     "The 2024 scheme accepted",
+     "The 2024 Edexcel scheme accepted"
+    ],
+    [
+     "the current is <b>proportional</b> to the pd — double the pd",
+     "the current is <b>directly proportional</b> to the pd — double the pd"
+    ],
+    [
+     "→ ions vibrate more → more collisions → resistance ↑.</p>",
+     "→ ions vibrate more → more collisions → resistance ↑. An AQA mark scheme gave three marks for: the current increases; this causes the temperature of the filament to increase; so the resistance increases. \"The resistance increases and then levels off\" did not score.</p>"
+    ]
    ]
   },
   {
@@ -1331,6 +1689,10 @@
     [
      "go beyond what Edexcel asks you to calculate",
      "go beyond what the exam asks you to calculate"
+    ],
+    [
+     "(the June 2024 3-marker, N6)",
+     "(the June 2024 3-marker in <a href='#aqa-electricity/circuits-nn'>Series and parallel circuits: the rules</a>)"
     ]
    ]
   },
@@ -1340,6 +1702,12 @@
    "spec": "4.2.1.4",
    "subtopic": [
     "s1"
+   ],
+   "replace": [
+    [
+     "<p><b>Exploring the variation</b> (10.21): to",
+     "<p><b>Exploring the variation</b>: to"
+    ]
    ]
   },
   {
@@ -1348,6 +1716,12 @@
    "spec": "4.2.4",
    "subtopic": [
     "s4"
+   ],
+   "replace": [
+    [
+     "<p><b>Power ratings and stored energy</b> (10.42): a 3 kW kettle",
+     "<p><b>Power ratings and stored energy</b>: a 3 kW kettle"
+    ]
    ]
   },
   {
@@ -1356,6 +1730,20 @@
    "spec": "4.2.3.2",
    "subtopic": [
     "s3"
+   ],
+   "replace": [
+    [
+     "the normal current (T6).",
+     "the normal current (see <a href='#aqa-electricity/power-hard'>Energy and power the hard way: ratings, fuses and time</a>)."
+    ],
+    [
+     "<th>The chain (one mark a link)</th>",
+     "<th>The chain</th>"
+    ],
+    [
+     "a person (or water) touching the live provides a <b>path to earth</b>",
+     "a person touching the live is at <b>earth potential</b> (0 V), so there is a large pd across them and they provide a <b>path to earth</b>"
+    ]
    ]
   },
   {
@@ -1373,15 +1761,67 @@
    "spec": "4.2.4.3",
    "subtopic": [
     "s4"
-   ]
+   ],
+   "replace": [
+    [
+     " The Foundation version says it in words; the Higher Physics version (13.11P) names $P = IV$ and $P = I^2R$ and can put numbers in.",
+     " Say it in words, or name $P = IV$ and $P = I^2R$ and put numbers in."
+    ],
+    [
+     "Add the equations for the Higher Physics version",
+     "Add the equations $P = IV$ and $P = I^2R$ when the question gives numbers"
+    ],
+    [
+     "<tr><td>why use <b>a.c.</b> in the grid?</td><td>transformers only work with a.c. (a changing field is needed to induce a pd) → a.c. lets the pd be stepped up and down</td></tr>",
+     ""
+    ],
+    [
+     "<p><b>With the equations</b> (13.11P, Higher Physics): $P = IV$",
+     "<p><b>With the equations</b>: $P = IV$"
+    ],
+    [
+     "used (the transmission-loss section, Higher Physics).</p>",
+     "used.</p>"
+    ]
+   ],
+   "omitFacts": [
+    "Why must the grid use a.c."
+   ],
+   "omit": [
+    "ei-t7-q2"
+   ],
+   "questionTags": {
+    "ei-t7-q3": [],
+    "ei-t7-q4": []
+   }
   },
   {
    "from": "electricity-and-circuits",
    "id": "planning-electricity",
-   "spec": "4.2.1 · RP 3, RP 4",
+   "spec": "4.2.1.4 · RP 4",
    "subtopic": [
     "s1"
-   ]
+   ],
+   "replace": [
+    [
+     " (T6 there), applied",
+     ", applied"
+    ],
+    [
+     " Any six of the seven points for the six marks.",
+     " AQA marks a six-mark method in levels, so the plan has to work as a whole and be in a sensible order."
+    ],
+    [
+     "<p><b>6 marks</b> — one mark per row.</p>",
+     "<p><b>6 marks</b>, marked in levels: the plan has to work as a whole.</p>"
+    ],
+    [
+     "<ul><li>Any six of the seven points.</li></ul>",
+     "<ul><li>An AQA question showed a lamp's results from −6 V to +6 V in steps of 1 V and asked for the method. Its mark scheme said that the top level needs a circuit that would work and a way to get the negative values. Its list of points also had the range and the interval of the potential difference and discarding anomalies.</li></ul>"
+    ]
+   ],
+   "note": "The thermistor investigation is not an AQA required practical, but AQA can still ask you to plan it.",
+   "noteTitle": "For AQA"
   },
   {
    "from": "static-electricity",
@@ -1389,6 +1829,59 @@
    "spec": "4.2.5.1",
    "subtopic": [
     "s5"
+   ],
+   "title": "Two chains to write: electrons, and force → acceleration",
+   "replace": [
+    [
+     "is <b>induced</b>, T2)",
+     "is <b>induced</b>: see <a href='#aqa-electricity/induction-explain'>Induction: why a neutral object is attracted</a>)"
+    ],
+    [
+     "the first mark is that <b>X is in Y's electric field</b> (2018 2H Q4(c)(i), 2025 Q4(b)(ii)); and the schemes credit",
+     "the first mark in Edexcel's schemes is that <b>X is in Y's electric field</b> (2018 2H Q4(c)(i), 2025 Q4(b)(ii)); and they credit"
+    ],
+    [
+     "The moving-apart chain is about a force: 'they repel' on its own is not an explanation — the examiners want the force named, its direction given, and the acceleration that follows.",
+     "The moving-apart chain is about a force: say the charges are the same, say that like charges repel, then name the force, give its direction and say that the object accelerates."
+    ],
+    [
+     "<th>The chain (one mark a link)</th>",
+     "<th>The chain</th>"
+    ],
+    [
+     "→ the rod has <b>gained electrons</b> so it is <b>negative</b> → the cloth has <b>lost</b> them so it is <b>positive</b>, by the same amount",
+     "→ <b>electrons are negatively charged</b>, so the rod, which has gained them, is <b>negative</b> → the cloth has <b>lost</b> them, so it has <b>more positive charges than negative charges</b>: it is <b>positive</b>, by the same amount"
+    ],
+    [
+     "\"They repel\" names the rule but not what happens to the object: a <b>resultant force</b>",
+     "\"They repel\" names the rule. The rest of the chain says what happens to the object: a <b>resultant force</b>"
+    ],
+    [
+     "So \"they repel, so the ball moves away\" leaves out the force.",
+     "So after \"they repel\", name the force on the ball."
+    ],
+    [
+     "add that it moves until the <b>thread's pull balances</b> the repulsion.</p>",
+     "add that it moves until the <b>thread's pull balances</b> the repulsion. An AQA mark scheme gave marks for saying that both objects have the same charge and that like charges repel, and the wrong sign of charge did not score. So state the sign and the rule first, then finish the chain.</p>"
+    ],
+    [
+     "; \"it <b>repels</b>\" with no force or direction.</p>",
+     ".</p>"
+    ],
+    [
+     "<p><b>3 marks</b> — one mark per row.</p>",
+     "<p><b>3 marks.</b> The chain, one link per row.</p>"
+    ],
+    [
+     "Which answer gains all the marks for \"explain why the two charged balls move apart\"?",
+     "Which answer gives the whole chain for \"explain why the two charged balls move apart\"?"
+    ]
+   ],
+   "omit": [
+    "se-t1-q5"
+   ],
+   "omitFacts": [
+    "Why is 'they repel so it moves away' not enough"
    ]
   },
   {
@@ -1405,6 +1898,20 @@
    "spec": "4.2.5.1, 4.2.5.2",
    "subtopic": [
     "s5"
+   ],
+   "replace": [
+    [
+     "pulls electrons off air molecules; the air becomes a conductor for an instant.</p>",
+     "pulls electrons off air molecules (the air is <b>ionised</b>); the air becomes a conductor for an instant.</p>"
+    ],
+    [
+     "The object is left <b>discharged</b>.</p>",
+     "The object is left <b>discharged</b>. An AQA mark scheme, for a spark between a negatively charged rod and an earthed conductor, gave three marks for: the large potential difference between the two objects; causes electrons to move through the air; from the rod to the conductor. Saying that the earthed conductor is positively charged did not score.</p>"
+    ],
+    [
+     "(through the air), discharging the object.</li>",
+     "(through the air), for example from a negatively charged object to an earthed conductor, discharging the object.</li>"
+    ]
    ]
   },
   {
@@ -1413,6 +1920,42 @@
    "spec": "4.2.5.2",
    "subtopic": [
     "s5"
+   ],
+   "replace": [
+    [
+     "the 2025 scheme (Q4(a)) gave 1 of 2 marks",
+     "the 2025 Edexcel scheme (Q4(a)) gave 1 of 2 marks"
+    ],
+    [
+     "<tr><td>parallel plates: lines <b>straight, parallel, equally spaced</b>, at right angles to the plates, from the + plate to the − plate</td><td>the field is <b>uniform</b></td><td>lines fanning out or curving in the middle, unequal gaps (the 2025 guidance: lines \"do not have to touch plates\", and curved ends at the edges are ignored)</td></tr>",
+     ""
+    ],
+    [
+     "— next to a point charge, or between the plates rather than at their edges. Two like charges side by side: the lines curve away from each other and there is one point midway between them where the field is zero; a positive and a negative: the lines run from one to the other.</p>",
+     "— next to the charge.</p>"
+    ],
+    [
+     "Draw the field between two oppositely charged parallel plates",
+     "Show the field getting weaker with distance by letting the lines spread out"
+    ],
+    [
+     "A negative charge is placed in a uniform field whose lines point",
+     "A negative charge is placed in an electric field whose lines point"
+    ],
+    [
+     " plates: straight, parallel, equally spaced;",
+     ""
+    ]
+   ],
+   "omitParts": [
+    1
+   ],
+   "omit": [
+    "se-t6-q3",
+    "se-t6-q5"
+   ],
+   "omitFacts": [
+    "What did the 2025 scheme give for plate field lines"
    ]
   },
   {
@@ -1421,6 +1964,38 @@
    "spec": "4.2.5.2",
    "subtopic": [
     "s5"
+   ],
+   "replace": [
+    [
+     "In June 2018 (2H Q4(c)(i)) the mark scheme gave",
+     "In June 2018 (2H Q4(c)(i)) the Edexcel mark scheme gave"
+    ],
+    [
+     "<p><b>3 marks</b> — one mark per row.</p>",
+     "<p><b>3 marks.</b> One step per row.</p>"
+    ],
+    [
+     "<tr><td>a lightning conductor's point</td><td>the field is <b>strongest at a sharp point</b> (lines bunched), so the air breaks down there first and the strike is led to the conductor rather than the building</td></tr>",
+     ""
+    ],
+    [
+     ", so in a fields question \"repel\" earns nothing extra.</li>",
+     ".</li>"
+    ],
+    [
+     "it pulls <b>electrons off air molecules</b>, the air <b>conducts</b>",
+     "it pulls <b>electrons off air molecules</b> (the air is <b>ionised</b>), the air <b>conducts</b>"
+    ],
+    [
+     "it <b>pulls electrons off the air molecules</b>, so the air becomes a <b>conductor</b>.",
+     "it <b>pulls electrons off the air molecules</b> (the air is <b>ionised</b>), so the air becomes a <b>conductor</b>."
+    ]
+   ],
+   "omit": [
+    "se-t7-q5"
+   ],
+   "omitFacts": [
+    "Why is the field strongest at a sharp point"
    ]
   }
  ],

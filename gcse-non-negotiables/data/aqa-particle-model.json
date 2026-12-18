@@ -14,7 +14,7 @@
   "Do the practice questions <b>before</b> opening the hint or walkthrough. Write every calculation in EWAU layout on paper first, then type the answer to check it.",
   "For \"explain\" and \"state what is meant by\" questions, write your answer in full sentences, then compare it with the model answer word by word.",
   "Fill in the traffic-light self-check at the end of each section. Anything red or amber is what to revise next.",
-  "These sections are shared with the Edexcel course. Where a section says what a mark scheme or an examiners' report said, it is an <b>Edexcel</b> one. The physics is the same for AQA, but an AQA mark scheme may word its marks differently.",
+  "These sections are shared with the Edexcel course. Where a section says what a mark scheme or an examiners' report said and does not name the exam board, it is an <b>Edexcel</b> one. Where AQA's mark schemes word a mark differently, the section says so and names AQA.",
   "Some symbols differ from the AQA equation sheet: these pages write distance and extension as $x$ where AQA writes $s$ and $e$."
  ],
  "bands": [
@@ -673,20 +673,12 @@
    "#aqa-forces/levers-hard'"
   ],
   [
-   "#forces-and-their-effects/winch'",
-   "#aqa-forces/winch'"
-  ],
-  [
    "#forces-and-matter/pressure-hard'",
    "#aqa-forces/pressure-hard'"
   ],
   [
    "#forces-and-matter/pressure-graphs'",
    "#aqa-forces/pressure-graphs'"
-  ],
-  [
-   "#forces-and-matter/upthrust-hard'",
-   "#aqa-forces/upthrust-hard'"
   ],
   [
    "#forces-and-matter/floating-words'",
@@ -969,10 +961,6 @@
    "#aqa-magnetism/field-diagrams-mag'"
   ],
   [
-   "#magnetism-and-motor-effect/earth-magnet'",
-   "#aqa-magnetism/earth-magnet'"
-  ],
-  [
    "#magnetism-and-motor-effect/electromagnet-practical'",
    "#aqa-magnetism/electromagnet-practical'"
   ],
@@ -1139,6 +1127,14 @@
   [
    "Topic 1",
    "the Skills page"
+  ],
+  [
+   "the the ",
+   "the "
+  ],
+  [
+   "The the ",
+   "The "
   ]
  ],
  "sections": [
@@ -1148,6 +1144,16 @@
    "spec": "4.3.1.1",
    "subtopic": [
     "s1"
+   ],
+   "replace": [
+    [
+     "in <b>random directions</b>, colliding with each other and the walls",
+     "in <b>random directions</b>, with a <b>range of speeds</b>, colliding with each other and the walls"
+    ],
+    [
+     "Fast, in straight lines, in random directions; far apart;",
+     "Fast, in straight lines, in random directions, with a range of speeds; far apart;"
+    ]
    ]
   },
   {
@@ -1156,6 +1162,12 @@
    "spec": "4.3.1.1",
    "subtopic": [
     "s1"
+   ],
+   "replace": [
+    [
+     "unless the question says otherwise — and for sensible rounding.",
+     "unless the question says otherwise."
+    ]
    ]
   },
   {
@@ -1165,7 +1177,45 @@
    "subtopic": [
     "s1"
    ],
-   "title": "The density required practical: regular solid, irregular solid, liquid"
+   "title": "The density required practical: regular solid, irregular solid, liquid",
+   "replace": [
+    [
+     "A liquid: pour a measured volume into a cylinder on a balance. When the question gives you a measuring cylinder, describe that method: in 2023 a displacement can scored nothing.",
+     "A liquid: pour a measured volume into a cylinder on a balance. An object too big for the cylinder goes in a displacement can, and the water that overflows is measured."
+    ],
+    [
+     "But \"describing a <b>displacement (Eureka) can</b> … scored nothing\" — the question had given a measuring cylinder, and the can is a different method (collect the overflow and measure that; useful for an object too big for a cylinder, but not the one asked for); and measurements not relevant to volume, such as the metal's mass, were ignored — as were \"repeat and average\", spillage and the meniscus: in that 2-mark volume question only the before-reading, full immersion and the subtraction scored.",
+     "Measurements not relevant to volume, such as the metal's mass, were ignored, as were spillage and the meniscus: in that 2-mark volume question only the before-reading, full immersion and the subtraction scored. An object too big for the measuring cylinder goes in a <b>displacement can</b>: fill the can until water runs from the spout and stops, lower the object in, collect the water that overflows in a measuring cylinder and read its volume. That volume is the volume of the object."
+    ],
+    [
+     "for each. The June 2023 report (Q3(d),",
+     "for each. Edexcel's June 2023 report (Q3(d),"
+    ],
+    [
+     "The June 2024 scheme (Q3(d)) had students",
+     "Edexcel's June 2024 mark scheme (Q3(d)) had students"
+    ],
+    [
+     "with a ruler (or vernier callipers)",
+     "with a ruler (or a micrometer or vernier callipers, which have a higher resolution)"
+    ],
+    [
+     " The mark scheme ignored \"repeat and average\".</li></ul>",
+     "</li></ul>"
+    ],
+    [
+     "In 2019 and 2023 the mark schemes for the density method ignored 'repeat the readings' on its own; measuring at several places along a side checks it is uniform, and a larger block makes the percentage error smaller.",
+     "Measuring at several places along a side checks it is uniform, and a larger block makes the percentage error smaller. Repeat the readings and calculate a mean. In an AQA question that asked why repeat readings give more accurate data, the mark scheme gave three reasons: a mean can be calculated, the effect of random errors is reduced and anomalous results can be identified."
+    ],
+    [
+     "The eureka-can trap?",
+     "Volume of an irregular solid too big for a measuring cylinder?"
+    ],
+    [
+     "When the question gives a measuring cylinder, describe that method: in 2023 a displacement can scored nothing there.",
+     "Use a displacement can: fill it until water stops running from the spout, lower the object in, collect the water that overflows in a measuring cylinder and read its volume."
+    ]
+   ]
   },
   {
    "from": "particle-model",
@@ -1189,6 +1239,12 @@
    "spec": "4.3.2.1 to 4.3.2.3",
    "subtopic": [
     "s2"
+   ],
+   "replace": [
+    [
+     "<b>The difference</b> (14.7): specific",
+     "<b>The difference</b>: specific"
+    ]
    ]
   },
   {
@@ -1197,6 +1253,20 @@
    "spec": "4.1.1.3, 4.3.2.2, 4.3.2.3",
    "subtopic": [
     "s2"
+   ],
+   "replace": [
+    [
+     "using Δθ (a change, the same in °C or K) and keeping",
+     "using Δθ (a change in temperature, in °C) and keeping"
+    ],
+    [
+     "(final − initial); the same number in °C or K — and if",
+     "(final − initial), in °C — and if"
+    ],
+    [
+     "Δθ is the change, same in °C or K.",
+     "Δθ is the change in temperature, in °C."
+    ]
    ]
   },
   {
@@ -1205,6 +1275,40 @@
    "spec": "4.3.3.1",
    "subtopic": [
     "s3"
+   ],
+   "replace": [
+    [
+     "<b>Why a gas has a pressure</b> (14.12):",
+     "<b>Why a gas has a pressure</b>:"
+    ],
+    [
+     "<b>Heating a fixed mass of gas at constant volume</b> (14.13): the particles gain kinetic energy and move <b>faster</b> (the average speed rises); so they <b>collide with the walls more often</b> (more collisions per second) <b>and harder</b> (each collision exerts a larger force); so the <b>total force</b> on the walls increases; so the <b>pressure increases</b>.",
+     "<b>Heating a fixed mass of gas at constant volume</b>: the particles have a higher <b>mean kinetic energy</b> and move <b>faster</b>; so there are <b>more collisions with the walls each second</b>, and a <b>greater force in each collision</b>; so there is a <b>greater force on the same area</b> of wall; so the <b>pressure increases</b>. Write that the particles of a gas move faster. In one AQA question about a gas that was heated, the mark scheme did not accept 'the particles vibrate more'."
+    ],
+    [
+     "The chain needs <b>both</b> \"more frequent\" and \"harder\" (greater force per collision) for full marks",
+     "The chain needs <b>both</b> \"more collisions each second\" and \"a greater force in each collision\" for full marks"
+    ],
+    [
+     "Write the chain in the mark-scheme words: faster → more frequent and harder collisions → greater force → greater pressure",
+     "Write the chain in the words AQA credits: higher mean kinetic energy of the particles → more collisions with the walls each second → greater force in each collision → greater force on the same area → greater pressure"
+    ],
+    [
+     "So they <b>collide with the walls</b> of the can <b>more frequently</b> and with <b>more force</b> each time (harder).",
+     "So there are <b>more collisions with the walls</b> of the can <b>each second</b>, and a <b>greater force in each collision</b>."
+    ],
+    [
+     "<li>The particles move <b>faster</b> (greater average speed / kinetic energy).</li><li>So they hit the walls <b>more often</b> and <b>harder</b> (greater force per collision).</li><li>The volume is constant, so the total force per unit area — the <b>pressure</b> — <b>increases</b>.</li>",
+     "<li>The particles have a higher <b>mean kinetic energy</b> (they move faster).</li><li>So there are <b>more collisions with the walls each second</b>, and a <b>greater force in each collision</b>.</li><li>The volume is constant, so there is a greater force on the same area of wall: the <b>pressure increases</b>.</li>"
+    ],
+    [
+     "Particles faster → collide with the walls more often and harder → greater total force → pressure increases.",
+     "Higher mean kinetic energy of the particles (faster) → more collisions with the walls each second → greater force in each collision → greater force on the same area → pressure increases."
+    ],
+    [
+     "The mean size of the momentum of the particles",
+     "The mean kinetic energy of the particles"
+    ]
    ]
   },
   {
@@ -1213,6 +1317,36 @@
    "spec": "4.3.3.2",
    "subtopic": [
     "s3"
+   ],
+   "replace": [
+    [
+     "<b>Compressing and expanding</b> (14.16P, 14.17P):",
+     "<b>Compressing and expanding</b>:"
+    ],
+    [
+     "$P_1 V_1 = P_2 V_2$ (14.19P), pressure",
+     "$P_1 V_1 = P_2 V_2$, pressure"
+    ],
+    [
+     "14.17P: a net force at right angles to any surface.",
+     "The pressure of a gas produces a net force at right angles to any surface."
+    ],
+    [
+     "<b>The volume chain</b> (14.18P), at constant temperature so the particles' <b>speed is unchanged</b>: a smaller volume means the particles have <b>less distance to travel between the walls</b>,",
+     "<b>The volume chain</b>, at constant temperature so the particles' <b>speed is unchanged</b>: a smaller volume means the particles are <b>closer together</b> and have <b>less distance to travel between the walls</b>,"
+    ],
+    [
+     "but there are more of them on a smaller area, so the <b>force per unit area</b> — the pressure — <b>increases</b>.",
+     "but there are more of them, so there is a larger total force on a smaller area: the <b>force per unit area</b> — the pressure — <b>increases</b>."
+    ],
+    [
+     "<li>The particles' <b>speed is unchanged</b> (same temperature), but they have <b>less distance to travel between the walls</b>…</li>",
+     "<li>The particles are <b>closer together</b> in the smaller volume. Their <b>speed is unchanged</b> (same temperature), but they have <b>less distance to travel between the walls</b>…</li>"
+    ],
+    [
+     "Less distance between walls → more frequent collisions (same speed, not harder) → higher pressure.",
+     "Particles closer together → more frequent collisions with the walls (same speed, not harder) → larger total force on a smaller area → higher pressure."
+    ]
    ]
   },
   {
@@ -1231,8 +1365,16 @@
     "absolute zero",
     "kelvin scale"
    ],
-   "note": "AQA does not need absolute zero or the kelvin scale: leave those two rows of the table.",
-   "noteTitle": "For AQA"
+   "replace": [
+    [
+     "<tr><td><b>Absolute zero</b></td><td>The <b>lowest possible temperature</b>, <b>−273 °C</b> (0 K), at which the particles have the <b>least possible movement</b> (energy).</td><td>\"when everything freezes\"</td></tr><tr><td><b>Kelvin scale</b></td><td>The temperature scale that starts at <b>absolute zero</b>: $T(\\text{K}) = \\theta(°\\text{C}) + 273$; the same size of degree as Celsius.</td><td>a scale with a different degree size</td></tr>",
+     ""
+    ],
+    [
+     "Define gas pressure, absolute zero, the kelvin scale and a thermal insulator",
+     "Define gas pressure and a thermal insulator"
+    ]
+   ]
   },
   {
    "from": "particle-model",
@@ -1249,6 +1391,26 @@
    "spec": "4.3.1.1",
    "subtopic": [
     "s1"
+   ],
+   "omit": [
+    "pm-t2-q3"
+   ],
+   "omitFacts": [
+    "Volume from an upthrust"
+   ],
+   "replace": [
+    [
+     "want a reading off a measuring-cylinder scale, or hand you a volume from an upthrust and expect you to carry it into $\\rho = m/V$. And the rounding mark is real.",
+     "or want a reading off a measuring-cylinder scale that you then carry into $\\rho = m/V$."
+    ],
+    [
+     "Carry a volume found earlier (from a difference, or from an upthrust) into the density",
+     "Carry a volume found earlier (from a difference of two readings) into the density"
+    ],
+    [
+     "<p><b>The upthrust route</b> (Topic 15 meets Topic 14, June 2025 Q9(a)): weigh an object in air and in water: the reading falls because of the <b>upthrust</b> — the block's <b>apparent loss in weight</b> in the liquid — which is <b>equal to the weight of liquid displaced</b> (the 2-mark explanation in June 2025 Q9(a)(i)); so the mass of water displaced $= \\text{upthrust} \\div g$, and its volume = that mass ÷ 1000 kg/m³ — and that is the <b>volume of the object</b>. Then $\\rho = m \\div V$ for the object (the mass from its weight in air). The scheme gave $1.43 \\times 10^{-4}$ m³ and $4.9 \\times 10^3$ kg/m³, with error carried forward from the volume into the density.</p>",
+     ""
+    ]
    ]
   },
   {
@@ -1257,6 +1419,40 @@
    "spec": "4.3.1.1 · RP 5",
    "subtopic": [
     "s1"
+   ],
+   "title": "Planning the density practical: the method, and mass against volume",
+   "omit": [
+    "pm-t3-q2"
+   ],
+   "replace": [
+    [
+     "A method question on density wants the measuring-cylinder method, named apparatus and the subtraction",
+     "A method question on density wants named apparatus, the readings and the subtraction"
+    ],
+    [
+     "The June 2023 report: the measuring-cylinder method",
+     "Edexcel's June 2023 report: the measuring-cylinder method"
+    ],
+    [
+     " — and when the question gives a measuring cylinder, that is the method to describe: in 2023 a displacement can scored nothing. The seven-step",
+     ". For an irregular solid AQA's practical uses displacement: in a measuring cylinder, or with a displacement can when the object is too big for one. The seven-step"
+    ],
+    [
+     "; the <b>displacement (eureka) can</b> \"scored nothing\" — the question had given a measuring cylinder, and the can is a different method, fine for an object too big for a cylinder but not the one asked for — and measurements \"not relevant to volume, such as the metal's mass\" earned nothing in a volume question.</p>",
+     "; measurements \"not relevant to volume, such as the metal's mass\" earned nothing in a volume question. An object too big for the measuring cylinder goes in a <b>displacement can</b>: fill the can until water runs from the spout and stops, lower the object in, collect the water that overflows in a measuring cylinder and read its volume. That volume is the volume of the object.</p>"
+    ],
+    [
+     "(\"Repeat and average\" is ignored in the density method schemes, 2019 and 2023.)",
+     "Repeat the readings and calculate a mean. In an AQA question that asked why repeat readings give more accurate data, the mark scheme gave three reasons: a mean can be calculated, the effect of random errors is reduced and anomalous results can be identified."
+    ],
+    [
+     "Repeat each reading and take a mean. Write it, but in 2019 and 2023 the mark schemes for the density method ignored it. The accuracy marks are eye level, full immersion and a right-sized cylinder.",
+     "Repeat each reading and calculate a mean. This reduces the effect of random errors and lets you identify anomalous results."
+    ],
+    [
+     " The mark schemes for this method ignore \"repeat and average\".</li></ul>",
+     "</li></ul>"
+    ]
    ]
   },
   {
@@ -1282,7 +1478,62 @@
    "subtopic": [
     "s2"
    ],
-   "title": "The specific heat capacity required practical: the 6-marker and the melting-ice graph"
+   "title": "The specific heat capacity required practical: the method with an electric heater",
+   "blurb": "Required practical 1: heat a measured mass of a material with an electric heater, measure the energy supplied and the temperature rise, and calculate the specific heat capacity. This section uses water. What an answer needs is the temperature change, the energy supplied, and how $c$ comes out of them.",
+   "note": "AQA's required practical 1 is to find the specific heat capacity of one or more materials. This section uses water; the same measurements (mass, temperature change, energy supplied) and the same equation give $c$ for any other material.",
+   "noteTitle": "For AQA",
+   "omit": [
+    "pm-t6-q2"
+   ],
+   "omitFacts": [
+    "Melting-ice half"
+   ],
+   "replace": [
+    [
+     "<p><b>The melting-ice half</b>: crushed ice in a beaker, thermometer in, heat gently (or let it stand), record the temperature every minute. The temperature rises to 0 °C and then <b>stays at 0 °C while the ice melts</b>, though energy is still going in; once it has all melted, the water warms. The flat section is the evidence that a change of state happens at a constant temperature.</p>",
+     ""
+    ],
+    [
+     "Describe the melting-ice half and sketch its graph",
+     "Say how to reduce the energy transferred to the surroundings, and what that energy does to the value of $c$"
+    ],
+    [
+     "<p>The June 2024 scheme (Q9(d), 6 marks):",
+     "<p>Edexcel's June 2024 mark scheme (Q9(d), 6 marks):"
+    ],
+    [
+     "<p><b>6 marks</b> — one mark per row.</p>",
+     "<p><b>6 marks</b> — the points an answer needs.</p>"
+    ],
+    [
+     "\\Delta Q = E = P t \\text{ (or } I V t\\text{)}",
+     "\\Delta Q = E = P t \\text{ (with } P = V I\\text{)}"
+    ],
+    [
+     "energy on the joulemeter or $E = I V t$ with an ammeter, voltmeter and stopwatch",
+     "energy on the joulemeter, or $P = V I$ from an ammeter and voltmeter and then $E = P t$ with a stopwatch"
+    ],
+    [
+     "or from the ammeter and voltmeter readings: $E = I V t$.",
+     "or from the ammeter and voltmeter readings and the time: $P = V I$, then $E = P t$."
+    ],
+    [
+     "with a stopwatch so that $E = I V t$)",
+     "with a stopwatch so that $P = V I$ and then $E = P t$)"
+    ],
+    [
+     "(joulemeter or $I V t$)",
+     "(joulemeter, or $P = V I$ then $E = P t$)"
+    ],
+    [
+     "take readings every minute and use the gradient of the graph — in \"improve the method\" questions \"repeat the readings\" is <b>ignored</b> (2018, 2020); lid, lagging, stirrer, heater fully under the water and a larger temperature rise are what score",
+     "repeat the experiment and calculate a mean value of $c$ (this reduces the effect of random errors and shows up anomalous results), or take readings every minute and use the gradient of the graph"
+    ],
+    [
+     " The mark schemes for this method ignore \"repeat\".</td>",
+     "</td>"
+    ]
+   ]
   },
   {
    "from": "particle-model",
@@ -1290,6 +1541,28 @@
    "spec": "4.3.3.1, 4.3.3.2",
    "subtopic": [
     "s3"
+   ],
+   "replace": [
+    [
+     "particles move <b>faster</b> → collide with the walls <b>more often</b> and <b>harder</b> (greater force each) → greater total force on the walls → <b>pressure up</b>",
+     "particles have a higher mean kinetic energy and move <b>faster</b> → <b>more collisions with the walls each second</b> and a <b>greater force in each collision</b> → greater force on the same area of wall → <b>pressure up</b>"
+    ],
+    [
+     "<li>The particles gain energy and move <b>faster</b>.</li><li>They collide with the walls <b>more often</b> and <b>harder</b> (a greater force in each collision).</li>",
+     "<li>The particles have a higher <b>mean kinetic energy</b> and move <b>faster</b>.</li><li>There are <b>more collisions with the walls each second</b>, and a <b>greater force in each collision</b>.</li>"
+    ],
+    [
+     "particles have <b>less distance to travel</b> between the walls → collide",
+     "particles are <b>closer together</b>, with <b>less distance to travel</b> between the walls → collide"
+    ],
+    [
+     "→ more collisions per second on a smaller area → <b>pressure up</b>",
+     "→ larger total force on a smaller area → <b>pressure up</b>"
+    ],
+    [
+     "they simply have less distance to travel between the walls.",
+     "they are closer together, with less distance to travel between the walls."
+    ]
    ]
   },
   {
@@ -1298,6 +1571,20 @@
    "spec": "4.3.3.3",
    "subtopic": [
     "s3"
+   ],
+   "replace": [
+    [
+     "energy is transferred <b>to</b> the gas</td>",
+     "energy is transferred <b>to</b> the gas, so its <b>internal energy</b> increases</td>"
+    ],
+    [
+     "The spec statement is 14.20P: \"explain why doing work on a gas can increase its temperature, including a bicycle pump\" — Higher Physics only.",
+     "The AQA specification (4.3.3.3, Higher tier, Physics only) says that doing work on a gas increases the internal energy of the gas and can cause an increase in its temperature."
+    ],
+    [
+     "Work is done on the gas; particles rebound from the moving piston faster; their KE and the temperature rise.",
+     "Work is done on the gas, so its internal energy increases; particles rebound from the moving piston faster; their kinetic energy and the temperature rise."
+    ]
    ]
   }
  ],

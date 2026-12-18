@@ -71,9 +71,11 @@ HOWTO = [
     "Do the practice questions <b>before</b> opening the hint or walkthrough. Write every calculation in EWAU layout on paper first, then type the answer to check it.",
     "For \"explain\" and \"state what is meant by\" questions, write your answer in full sentences, then compare it with the model answer word by word.",
     "Fill in the traffic-light self-check at the end of each section. Anything red or amber is what to revise next.",
-    "These sections are shared with the Edexcel course. Where a section says what a mark scheme or an examiners' report said, it is an <b>Edexcel</b> one. The physics is the same for AQA, but an AQA mark scheme may word its marks differently.",
+    "These sections are shared with the Edexcel course. Where a section says what a mark scheme or an examiners' report said and does not name the exam board, it is an <b>Edexcel</b> one. Where AQA's mark schemes word a mark differently, the section says so and names AQA.",
     "Some symbols differ from the AQA equation sheet: these pages write distance and extension as $x$ where AQA writes $s$ and $e$.",
 ]
+
+G_LINE = ["These questions use $g = 10$ N/kg. AQA papers give the value in the question, usually 9.8 N/kg: in the exam, use the value the question gives."]
 
 TAGS_LINE = " Sections marked <b>H</b> are Higher tier only; <b>P</b> is Physics only (not Combined Science: Trilogy)."
 
@@ -100,6 +102,9 @@ WORDING = [
     ("Core practical", "Required practical"),
     ("core practical", "required practical"),
 ]
+
+# after a topic number has become a name: "the Topic 11 chain" -> "the the Electricity topic chain"
+TIDY = [("the the ", "the "), ("The the ", "The ")]
 
 SEVEN_STEPS = [("Edexcel marks the 6-mark", "Examiners mark the 6-mark")]
 
@@ -149,6 +154,7 @@ TOPICS.append({
 
 TOPICS.append({
     "id": "aqa-energy",
+    "howto_extra": G_LINE,
     "title": "Energy",
     "subtitle": "Energy stores and systems, power, conservation and dissipation, efficiency, energy resources",
     "spec": "AQA 4.1 · Paper 1",
@@ -234,7 +240,7 @@ TOPICS.append({
         B("static-electricity", "electric-fields", "4.2.5.2", "s5"),
         B("static-electricity", "keywords-static", "4.2.5", "s5"),
         B("electricity-and-circuits", "iv-practical", "4.2.1.4 · RP 4", "s1"),
-        B("electricity-and-circuits", "series-parallel-practical", "4.2.2 · RP 3", "s2",
+        B("electricity-and-circuits", "series-parallel-practical", "4.2.2", "s2",
           title="Testing series and parallel circuits"),
         B("electricity-and-circuits", "iv-explain", "4.2.1.4", "s1"),
         B("electricity-and-circuits", "circuits-hard", "4.2.2", "s2",
@@ -244,7 +250,7 @@ TOPICS.append({
         B("electricity-and-circuits", "mains-safety", "4.2.3.2", "s3"),
         B("electricity-and-circuits", "electron-model", "4.2.1, 4.2.4", ["s1", "s4"]),
         B("electromagnetic-induction", "grid-chain", "4.2.4.3", "s4"),
-        B("electricity-and-circuits", "planning-electricity", "4.2.1 · RP 3, RP 4", "s1"),
+        B("electricity-and-circuits", "planning-electricity", "4.2.1.4 · RP 4", "s1"),
         B("static-electricity", "electron-force-chains", "4.2.5.1", "s5"),
         B("static-electricity", "induction-explain", "4.2.5.1", "s5"),
         B("static-electricity", "sparks", "4.2.5.1, 4.2.5.2", "s5"),
@@ -303,7 +309,7 @@ TOPICS.append({
     "spec": "AQA 4.4 · Paper 1",
     "order": 1040,
     "figure": "half-life",
-    "lede": "Everything in AQA topic 4.4, in spec order. Background radiation, the uses of radiation and fission and fusion (4.4.3 and 4.4.4) are Physics only.",
+    "lede": "Everything in AQA topic 4.4, in spec order. Background radiation, the medical uses of radiation and fission and fusion (4.4.3 and 4.4.4) are Physics only.",
     "subtopics": [
         {"id": "s1", "label": "4.4.1", "title": "Atoms and isotopes"},
         {"id": "s2", "label": "4.4.2", "title": "Atoms and nuclear radiation"},
@@ -326,7 +332,7 @@ TOPICS.append({
         B("radioactivity", "half-life-nn", "4.4.2.3", "s2"),
         B("radioactivity", "dangers-precautions", "4.4.2.4", "s2"),
         B("radioactivity", "background", "4.4.3.1", "s3", tags=P),
-        B("radioactivity", "uses-radioactivity", "4.4.3.3", "s3", tags=P,
+        B("radioactivity", "uses-radioactivity", "4.4.2, 4.4.3.3", ["s2", "s3"], tags=P,
           note="AQA does not name PET scanners. It asks about two medical uses: exploring internal organs (tracers) and controlling or destroying unwanted tissue."),
         B("radioactivity", "keywords-radioactivity", "4.4", ["s1", "s2"], omit_facts=["positron"],
           note="AQA does not need the positron: leave that row of the table."),
@@ -343,6 +349,7 @@ TOPICS.append({
 
 TOPICS.append({
     "id": "aqa-forces",
+    "howto_extra": G_LINE,
     "title": "Forces",
     "subtitle": "Forces and their interactions, work, elasticity, moments, pressure, motion, Newton's laws, stopping and momentum",
     "spec": "AQA 4.5 · Paper 2",
@@ -427,10 +434,8 @@ TOPICS.append({
         B("forces-and-matter", "spring-plan", "4.5.3 · RP 6", "s3"),
         B("forces-and-their-effects", "moments-hard", "4.5.4", "s4"),
         B("forces-and-their-effects", "levers-hard", "4.5.4", "s4"),
-        B("forces-and-their-effects", "winch", "4.5.4", "s4"),
         B("forces-and-matter", "pressure-hard", "4.5.5.1", "s5"),
         B("forces-and-matter", "pressure-graphs", "4.5.5", "s5"),
-        B("forces-and-matter", "upthrust-hard", "4.5.5.1.2", "s5", tags=HP),
         B("forces-and-matter", "floating-words", "4.5.5.1.2", "s5", tags=HP),
         B("motion-and-forces", "graphs-hard", "4.5.6.1.4, 4.5.6.1.5", "s6"),
         B("motion-and-forces", "curved-graphs", "4.5.6.1.4, 4.5.6.1.5", "s6", tags=H),
@@ -443,7 +448,7 @@ TOPICS.append({
         B("motion-and-forces", "planning-practical", "4.5.6.2.2 · RP 7", "s6", name="planning-trolley", replace=SEVEN_STEPS),
         B("motion-and-forces", "reaction-time", "4.5.6.3.2", "s6"),
         B("motion-and-forces", "braking-v-squared", "4.5.6.3.1, 4.5.6.3.4", "s6"),
-        B("motion-and-forces", "estimation", "4.5.6.1.5, 4.5.6.3.4", "s6", name="estimation-motion"),
+        B("motion-and-forces", "estimation", "4.5.6.2.2, 4.5.6.3.4", "s6", name="estimation-motion"),
         B("motion-and-forces", "conservation-momentum", "4.5.7.2", "s7"),
         B("motion-and-forces", "force-momentum", "4.5.7.3", "s7", tags=HP),
     ],
@@ -545,13 +550,12 @@ TOPICS.append({
         B("electromagnetic-induction", "transformer", "4.7.3.4", "s3", tags=HP),
         B("electromagnetic-induction", "turns-ratio", "4.7.3.4", "s3", tags=HP),
         B("electromagnetic-induction", "transformer-power", "4.7.3.4", "s3", tags=HP),
-        B("electromagnetic-induction", "transmission-loss", "4.7.3.4, 4.2.4.3", "s3", tags=HP),
+        B("electromagnetic-induction", "transmission-loss", "4.2.4.3, 4.7.3.4", "s3", tags=HP),
         B("electromagnetic-induction", "keywords-induction", "4.7.3", "s3", tags=HP),
 
         B("magnetism-and-motor-effect", "magnet-force-chains", "4.7.1.1", "s1"),
         B("magnetism-and-motor-effect", "magnet-test", "4.7.1.1", "s1"),
         B("magnetism-and-motor-effect", "field-diagrams-mag", "4.7.1.2, 4.7.2.1", ["s1", "s2"]),
-        B("magnetism-and-motor-effect", "earth-magnet", "4.7.1.2", "s1"),
         B("magnetism-and-motor-effect", "electromagnet-practical", "4.7.2.1", "s2"),
         B("magnetism-and-motor-effect", "flhr-diagrams", "4.7.2.2", "s2"),
         B("magnetism-and-motor-effect", "motor-force-hard", "4.7.2.2", "s2"),
@@ -600,8 +604,82 @@ TOPICS.append({
 
 # ---------------------------------------------------------------------
 
+def load_adjustments():
+    """The AQA adjustments made after reading AQA's own papers.
+
+    Each tools/aqa_adj_<name>.py holds ADJ = {page id: {section id: {...}}},
+    where the section id is the one the AQA page shows and the inner keys
+    are omit, omit_facts, omit_parts, replace, question_tags (added to what
+    the entry above already has) and tags, note, blurb, title (which take
+    its place)."""
+    import glob
+    import importlib.util
+    merged = {}
+    for path in sorted(glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), "aqa_adj_*.py"))):
+        spec = importlib.util.spec_from_file_location(os.path.basename(path)[:-3], path)
+        module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+        for page, sections in module.ADJ.items():
+            for section, change in sections.items():
+                merged.setdefault(page, {}).setdefault(section, []).append((os.path.basename(path), change))
+    return merged
+
+
+ADJ_LISTS = {"omit": "omit", "omit_facts": "omitFacts", "omit_parts": "omitParts", "replace": "replace"}
+ADJ_VALUES = {"tags": "tags", "note": "note", "blurb": "blurb", "title": "title"}
+
+
+def apply_adjustments(topic, adjustments):
+    """Merge the adjustment files into a page's entries. Returns problems."""
+    problems = []
+    wanted = adjustments.get(topic["id"], {})
+    shown = {entry.get("as", entry["id"]): entry for entry in topic["sections"] if "from" in entry}
+    for section, changes in wanted.items():
+        entry = shown.get(section)
+        if entry is None:
+            problems.append(f"{topic['id']}: adjustment for a section the page does not have: {section}")
+            continue
+        for filename, change in changes:
+            for key, value in change.items():
+                if key in ADJ_LISTS:
+                    target = entry.setdefault(ADJ_LISTS[key], [])
+                    for item in value:
+                        item = list(item) if key == "replace" else item
+                        if item not in target:
+                            target.append(item)
+                elif key == "question_tags":
+                    entry.setdefault("questionTags", {}).update(value)
+                elif key in ADJ_VALUES:
+                    entry[ADJ_VALUES[key]] = value
+                    if key == "note":
+                        entry["noteTitle"] = "For AQA"
+                        if not value:       # "" takes the note away
+                            del entry["note"], entry["noteTitle"]
+                else:
+                    problems.append(f"{filename}: {section}: unknown key {key}")
+    return problems
+
+
+def check_replacements(topic_id, entry, original, facts):
+    """Every replacement must find its text, or an Edexcel edit has silently undone it."""
+    problems = []
+    def escaped(text):
+        return json.dumps(text, ensure_ascii=False)[1:-1]
+    section_text = json.dumps(original, ensure_ascii=False)
+    card_texts = [json.dumps(card, ensure_ascii=False) for card in facts if card.get("section") == entry["id"]]
+    for find, put in entry.get("replace", []):
+        find_e, put_e = escaped(find), escaped(put)
+        hit = find_e in section_text or any(find_e in card for card in card_texts)
+        if not hit:
+            problems.append(f"{topic_id}: {entry.get('as', entry['id'])}: replacement text not found: {find[:70]!r}")
+        section_text = section_text.replace(find_e, put_e)
+        card_texts = [card.replace(find_e, put_e) for card in card_texts]
+    return problems
+
+
 def main():
     sources = {}
+    adjustments = load_adjustments()
 
     def source(topic_id):
         if topic_id not in sources:
@@ -625,6 +703,9 @@ def main():
 
     failed = False
     for topic in TOPICS:
+        for problem in apply_adjustments(topic, adjustments):
+            print(problem)
+            failed = True
         bands = [{"id": band_id, "prefix": band_id[0].upper(), "title": BANDS[band_id], "blurb": topic["bands"][band_id]}
                  for band_id in ("nn", "tricky")]
         sections = []
@@ -635,6 +716,9 @@ def main():
                     print(f"{topic['id']}: no section {entry['from']}/{entry['id']}")
                     failed = True
                     continue
+                for problem in check_replacements(topic["id"], entry, original, source(entry["from"]).get("facts", [])):
+                    print(problem)
+                    failed = True
             sections.append(entry)
         # the non-negotiables first, then the tricky bits, each in the order written above
         def band_of(entry):
@@ -658,9 +742,9 @@ def main():
             "order": topic["order"],
             "figure": topic["figure"],
             "lede": topic["lede"] + TAGS_LINE,
-            "howto": (["Use the picker under the heading to see one part of the topic at a time."] if topic.get("subtopics") else []) + HOWTO,
+            "howto": (["Use the picker under the heading to see one part of the topic at a time."] if topic.get("subtopics") else []) + HOWTO + topic.get("howto_extra", []),
             "bands": bands,
-            "replace": [list(pair) for pair in links + WORDING + TOPIC_NAMES],
+            "replace": [list(pair) for pair in links + WORDING + TOPIC_NAMES + TIDY],
             "sections": ordered,
             "types": topic.get("types", []),
         }

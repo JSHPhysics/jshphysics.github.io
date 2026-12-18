@@ -89,7 +89,7 @@ section_keywords = section(
                    "Velocity is speed in a stated (given) direction. \"How fast\" and distance ÷ time define speed; \"a vector\" says what kind of quantity it is, not what it is."),
             choice("t2-kw-q4", "Which statement of <i>Newton's first law</i> is complete?",
                    ["Objects keep moving unless a force acts", "An object stays at rest or at constant velocity unless a resultant force acts on it", "Force equals mass times acceleration", "Every force has an equal and opposite force"], 1,
-                   "All three parts are needed: at rest or constant velocity, unless, resultant force. The first option misses the resultant and the at-rest case; the others are the second and third laws."),
+                   "All three parts are needed: at rest or constant velocity, unless, resultant force. \"Objects keep moving unless a force acts\" misses the resultant and the at-rest case; the other two are the second and third laws."),
             written("t2-kw-q5", "State what is meant by the <i>resultant force</i> on an object. (1)",
                     marks(["The <b>single force</b> that would have the <b>same effect</b> as all the forces acting on the object together."]), lines=2),
             written("t2-kw-q6", "State the difference between <i>mass</i> and <i>weight</i>. (2)",
