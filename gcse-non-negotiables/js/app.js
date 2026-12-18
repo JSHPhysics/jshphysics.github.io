@@ -37,8 +37,11 @@
   // Fraction of the stored answer within which an entry counts as correct
   const DEFAULT_TOLERANCE = 0.02;
 
-  // All loaded topics, in sidebar order
+  // The topics of the course on show, in sidebar order
   let topics = [];
+
+  // Every loaded topic, whichever course it belongs to
+  let allTopics = [];
 
   // Sibling sites (A-level and GCSE) can share one origin, so each page
   // names its own localStorage prefix on <html data-storage="...">
@@ -46,6 +49,63 @@
 
   // Current filter choice: one of BOARDS or "all"
   let board = readStorage(STORAGE_PREFIX + "board") || "all";
+
+  // A site may offer the same material arranged for more than one course
+  // (the GCSE site: Edexcel and AQA). config.courses lists them:
+  //   { label, prompt, default, options: [{ id, label, lede, printSubtitle }] }
+  // A topic file names its course in `course`; a file without one belongs
+  // to the default course. With no config.courses every topic is shown.
+  let course = readStorage(STORAGE_PREFIX + "course") || "";
+
+  function courseOptions() {
+    return config.courses && Array.isArray(config.courses.options) ? config.courses.options : [];
+  }
+
+  function defaultCourse() {
+    const options = courseOptions();
+    if (options.length === 0) {
+      return "";
+    }
+    return config.courses.default || options[0].id;
+  }
+
+  function currentCourse() {
+    return courseOptions().find(function (option) {
+      return option.id === course;
+    }) || null;
+  }
+
+  function topicCourse(topic) {
+    return topic.course || defaultCourse();
+  }
+
+  // Text that a course may override: the lede and the booklet's subtitle
+  function courseText(key) {
+    const option = currentCourse();
+    return option && option[key] ? option[key] : config[key];
+  }
+
+  // Put the chosen course's topics on show
+  function applyCourse() {
+    const options = courseOptions();
+    if (options.length === 0) {
+      course = "";
+      topics = allTopics.slice();
+      return;
+    }
+    if (!currentCourse()) {
+      course = defaultCourse();
+    }
+    topics = allTopics.filter(function (topic) {
+      return topicCourse(topic) === course;
+    });
+  }
+
+  function setCourse(courseId) {
+    course = courseId;
+    writeStorage(STORAGE_PREFIX + "course", course);
+    applyCourse();
+  }
 
   // Merge a loaded config over the defaults and re-derive what depends on it
   function applyConfig(loaded) {
@@ -163,10 +223,163 @@
       return response.json();
     });
 
-    topics = await Promise.all(loads);
-    topics.sort(function (a, b) {
+    allTopics = await Promise.all(loads);
+    allTopics.sort(function (a, b) {
       return a.order - b.order;
     });
+    allTopics.forEach(resolveBorrowed);
+    applyCourse();
+  }
+
+  /* ===================================================================
+     Borrowed sections
+     A topic file may take a section from another topic file in place of
+     writing it again: an entry of `sections` shaped
+       { from: "<topic id>", id: "<section id>", ...changes }
+     becomes a copy of that section. The changes a borrower may make:
+       as            — the id the copy goes by on this page
+       band, title, spec, tags, subtopic, blurb — replace the original's
+                       (tags: [] removes them)
+       omit          — ids of questions and embedded types to leave out
+       omitParts     — positions (from 0) of whole parts to leave out
+       questionTags  — { questionId: tags } to re-tag single questions
+       omitFacts     — flashcards to leave out: each entry is some text of
+                       the card's question
+       note          — a line of HTML shown first in the copy, saying what
+                       differs on this course (noteTitle: its heading)
+       replace       — [[find, with], ...] applied to all of the copy's text
+     The topic's own `replace` list applies, after the section's, to every
+     section it borrows.
+     Borrowed with a section come the calculation types it embeds and the
+     flashcards filed under it, so a question keeps its id (and a student's
+     progress) on every page that shows it.
+     =================================================================== */
+
+  function replaceAll(text, pairs) {
+    (pairs || []).forEach(function (pair) {
+      text = text.split(pair[0]).join(pair[1]);
+    });
+    return text;
+  }
+
+  function copyWithReplacements(value, pairs) {
+    return JSON.parse(replaceAll(JSON.stringify(value), (pairs || []).map(function (pair) {
+      // the pairs are matched against JSON text, so escape them the same way
+      return [JSON.stringify(pair[0]).slice(1, -1), JSON.stringify(pair[1]).slice(1, -1)];
+    })));
+  }
+
+  function borrowSection(entry, source, pairs) {
+    const section = copyWithReplacements(source, pairs);
+    section.id = entry.as || entry.id;
+    section.borrowed = { topic: entry.from, section: entry.id };
+    ["band", "title", "spec", "tags", "subtopic", "blurb"].forEach(function (key) {
+      if (key in entry) {
+        section[key] = entry[key];
+      }
+    });
+    if (!("subtopic" in entry)) {
+      delete section.subtopic;
+    }
+    const noteHtml = entry.note || "";
+    const omit = new Set(entry.omit || []);
+    const omitParts = new Set(entry.omitParts || []);
+    const retag = entry.questionTags || {};
+    function keep(question) {
+      if (retag[question.id]) {
+        question.tags = retag[question.id];
+      }
+      return !omit.has(question.id);
+    }
+    section.parts = section.parts.filter(function (part, partIndex) {
+      if (omitParts.has(partIndex)) {
+        return false;
+      }
+      if (part.kind === "types") {
+        part.ids = part.ids.filter(function (typeId) {
+          return !omit.has(typeId);
+        });
+        return part.ids.length > 0;
+      }
+      if (part.kind === "practice") {
+        part.questions = part.questions.filter(keep);
+        part.questions.forEach(function (question) {
+          if (question.type === "group") {
+            question.parts = question.parts.filter(keep);
+          }
+        });
+        return part.questions.length > 0;
+      }
+      return true;
+    });
+    if (noteHtml) {
+      section.parts.unshift({ kind: "explain", title: entry.noteTitle || "On this course", html: "<p>" + noteHtml + "</p>" });
+    }
+    return section;
+  }
+
+  function resolveBorrowed(topic) {
+    if (!Array.isArray(topic.sections) || !topic.sections.some(function (entry) { return entry.from; })) {
+      return;
+    }
+    const facts = [];
+    const ownFacts = topic.facts || [];
+    topic.sections = topic.sections.map(function (entry) {
+      if (!entry.from) {
+        ownFacts.forEach(function (item) {
+          if (item.section === entry.id) {
+            facts.push(item);
+          }
+        });
+        return entry;
+      }
+      const sourceTopic = allTopics.find(function (candidate) {
+        return candidate.id === entry.from;
+      });
+      const source = sourceTopic && (sourceTopic.sections || []).find(function (candidate) {
+        return candidate.id === entry.id && !candidate.from;
+      });
+      if (!source) {
+        return null;
+      }
+      const pairs = (entry.replace || []).concat(topic.replace || []);
+      const section = borrowSection(entry, source, pairs);
+      sectionTypeIds(section).forEach(function (typeId) {
+        const type = sourceTopic.types.find(function (candidate) {
+          return candidate.id === typeId;
+        });
+        if (type && topic.types.indexOf(type) < 0) {
+          topic.types.push(type);
+        }
+      });
+      (sourceTopic.facts || []).forEach(function (item) {
+        const dropped = (entry.omitFacts || []).some(function (text) {
+          return item.q.indexOf(text) >= 0;
+        });
+        if (item.section === entry.id && !dropped) {
+          const card = copyWithReplacements(item, pairs);
+          card.section = section.id;
+          facts.push(card);
+        }
+      });
+      return section;
+    }).filter(Boolean);
+    ownFacts.forEach(function (item) {
+      if (facts.indexOf(item) < 0) {
+        facts.push(item);
+      }
+    });
+    topic.facts = facts;
+  }
+
+  function sectionTypeIds(section) {
+    const ids = [];
+    (section.parts || []).forEach(function (part) {
+      if (part.kind === "types") {
+        ids.push.apply(ids, part.ids);
+      }
+    });
+    return ids;
   }
 
   /* ===================================================================
@@ -427,6 +640,13 @@
 
   function findTopic(topicId) {
     return topics.find(function (topic) {
+      return topic.id === topicId;
+    }) || null;
+  }
+
+  // A topic of any course (a shared link may name another course's page)
+  function findAnyTopic(topicId) {
+    return allTopics.find(function (topic) {
       return topic.id === topicId;
     }) || null;
   }
@@ -774,6 +994,30 @@
     }
   }
 
+  // The course switch on the home page (Edexcel / AQA on the GCSE site)
+  function renderCoursePicker(container) {
+    if (!container) {
+      return;
+    }
+    container.innerHTML = "";
+    courseOptions().forEach(function (option) {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.textContent = option.label;
+      button.setAttribute("data-course", option.id);
+      button.setAttribute("aria-pressed", course === option.id ? "true" : "false");
+      button.addEventListener("click", function () {
+        if (course === option.id) {
+          return;
+        }
+        setCourse(option.id);
+        lastTopicId = null;
+        renderRoute(false);
+      });
+      container.appendChild(button);
+    });
+  }
+
   /* ===================================================================
      Views: home
      =================================================================== */
@@ -801,7 +1045,10 @@
     html += "<section class=\"hero" + (heroPlayed ? "" : " animate") + "\">";
     html += "<h1>" + title + "</h1>";
     html += "<div class=\"dimline\"><span class=\"tag\">" + totalTypes + " calculations</span><span class=\"rule\"></span><span class=\"tag tag-end\">" + totalQuestions + " questions</span></div>";
-    html += "<p class=\"lede\">" + escapeHtml(config.lede) + "</p>";
+    html += "<p class=\"lede\">" + escapeHtml(courseText("lede")) + "</p>";
+    if (courseOptions().length > 1) {
+      html += "<div class=\"hero-controls course-controls\"><span class=\"label\">" + escapeHtml(config.courses.prompt || config.courses.label || "Course") + "</span><div class=\"seg\" id=\"course-seg\" role=\"group\" aria-label=\"" + escapeHtml(config.courses.label || "Course") + "\"></div></div>";
+    }
     html += "<div class=\"hero-controls\"><span class=\"label\">" + escapeHtml(config.filter.prompt) + "</span><div class=\"seg\" id=\"hero-seg\" role=\"group\" aria-label=\"" + escapeHtml(config.filter.label) + "\"></div></div>";
     html += "</section>";
 
@@ -848,6 +1095,7 @@
     document.body.classList.add("is-home");
 
     renderBoardPicker(document.getElementById("hero-seg"));
+    renderCoursePicker(document.getElementById("course-seg"));
     heroPlayed = true;
     watchCards();
     wireTopicCards();
@@ -954,7 +1202,7 @@
     if (hasSubtopics(topic)) {
       const chosen = topicSubtopic(topic);
       html += "<div class=\"subtopic-bar\"><span class=\"label\">Show</span><div class=\"seg\" id=\"subtopic-seg\" role=\"group\" aria-label=\"Sub-topic\">";
-      html += "<button type=\"button\" data-subtopic=\"all\" aria-pressed=\"" + (chosen === "all" ? "true" : "false") + "\">Both</button>";
+      html += "<button type=\"button\" data-subtopic=\"all\" aria-pressed=\"" + (chosen === "all" ? "true" : "false") + "\">" + (topic.subtopics.length > 2 ? "All" : "Both") + "</button>";
       topic.subtopics.forEach(function (subtopic) {
         html += "<button type=\"button\" data-subtopic=\"" + escapeHtml(subtopic.id) + "\" aria-pressed=\"" + (chosen === subtopic.id ? "true" : "false") + "\">" + escapeHtml(subtopic.label) + "</button>";
       });
@@ -2337,7 +2585,15 @@
         renderSearch(query);
         return;
       }
-      const topic = findTopic(route.topicId);
+      let topic = findTopic(route.topicId);
+      if (!topic && route.topicId) {
+        // A link to a page of another course switches to that course
+        const elsewhere = findAnyTopic(route.topicId);
+        if (elsewhere) {
+          setCourse(topicCourse(elsewhere));
+          topic = findTopic(route.topicId);
+        }
+      }
       if (topic) {
         renderTopic(topic, route.typeId);
       } else {
@@ -2400,7 +2656,7 @@
 
     let html = "";
     html += "<div class=\"p-cover\"><h1>" + escapeHtml(config.title) + "</h1>";
-    html += "<div class=\"p-sub\">" + (chosen.length > 1 ? escapeHtml(config.printSubtitle) : escapeHtml(chosen[0].title)) + "</div>";
+    html += "<div class=\"p-sub\">" + (chosen.length > 1 ? escapeHtml(courseText("printSubtitle")) : escapeHtml(chosen[0].title)) + "</div>";
     html += "<div class=\"p-meta\">" + escapeHtml(boardLabel) + (answersMode === "none" ? ". Questions only." : ". Answers at the back.") + "</div>";
     html += "<div class=\"p-name\">Name <span></span></div></div>";
 
@@ -2806,6 +3062,7 @@
     findQuestion: findQuestion,
     buildBooklet: buildBooklet,
     getTopics: function () { return topics; },
+    getCourse: function () { return course; },
     resetAll: function () {
       progress = {};
       collapsed = new Set();

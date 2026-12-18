@@ -14,10 +14,18 @@ import sys
 # the files being validated when it exists, else the A-level boards
 VALID_BOARDS = {"AQA", "OCR A", "OCR B", "Edexcel", "WJEC"}
 
+# The course ids config.json offers (empty: the site has one course), and
+# the folder the file being validated sits in (borrowed sections are
+# looked up in its sibling files)
+VALID_COURSES = set()
+DATA_DIR = "."
+
 
 def load_board_tags(path):
     """Set VALID_BOARDS from the config.json in the same folder as `path`."""
-    global VALID_BOARDS
+    global VALID_BOARDS, VALID_COURSES, DATA_DIR
+    DATA_DIR = os.path.dirname(os.path.abspath(path))
+    VALID_COURSES = set()
     config_path = os.path.join(os.path.dirname(os.path.abspath(path)), "config.json")
     if os.path.exists(config_path):
         with open(config_path, encoding="utf-8") as handle:
@@ -25,6 +33,7 @@ def load_board_tags(path):
         options = config.get("filter", {}).get("options")
         if options:
             VALID_BOARDS = set(options)
+        VALID_COURSES = {option.get("id") for option in (config.get("courses") or {}).get("options") or []}
 
 # kebab-case identifiers only
 KEBAB = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
@@ -280,6 +289,10 @@ def validate_file(path):
     if not isinstance(topic.get("order"), int):
         problems.append("order: must be an integer")
 
+    if "course" in topic and topic["course"] not in VALID_COURSES:
+        problems.append(f"course: {topic['course']!r} is not a course id in config.json")
+    check_replace(problems, "replace", topic.get("replace"))
+
     types = topic.get("types")
     has_notes = bool(topic.get("sections")) or bool(topic.get("placeholder"))
     if not isinstance(types, list):
@@ -421,6 +434,9 @@ def check_sections(problems, topic, type_ids):
         if not isinstance(section, dict):
             problems.append(f"{where}: must be an object")
             continue
+        if "from" in section:
+            check_borrowed(problems, where, section, topic, band_ids if bands else None, subtopic_ids, seen_section_ids, placed_types)
+            continue
         sid = section.get("id")
         if not isinstance(sid, str) or not KEBAB.match(sid):
             problems.append(f"{where}.id: must be kebab-case, got {sid!r}")
@@ -499,6 +515,111 @@ def check_sections(problems, topic, type_ids):
                 check_rich(problems, f"facts[{index}].a", item.get("a"), min_len=1)
                 if item.get("section") is not None and item["section"] not in seen_section_ids:
                     problems.append(f"facts[{index}].section: '{item['section']}' is not a section id")
+
+
+def check_replace(problems, where, pairs):
+    """A replace list: [[find, with], ...], every find non-empty."""
+    if pairs is None:
+        return
+    ok = isinstance(pairs, list) and all(
+        isinstance(pair, list) and len(pair) == 2 and all(isinstance(text, str) for text in pair) and pair[0]
+        for pair in pairs)
+    if not ok:
+        problems.append(f"{where}: must be a list of [find, with] pairs of strings")
+
+
+_SOURCE_CACHE = {}
+
+
+def load_source(topic_id):
+    """The topic file a section is borrowed from, or None."""
+    if topic_id not in _SOURCE_CACHE:
+        path = os.path.join(DATA_DIR, f"{topic_id}.json")
+        try:
+            with open(path, encoding="utf-8") as handle:
+                _SOURCE_CACHE[topic_id] = json.load(handle)
+        except Exception:
+            _SOURCE_CACHE[topic_id] = None
+    return _SOURCE_CACHE[topic_id]
+
+
+BORROW_KEYS = {"from", "id", "as", "band", "title", "spec", "tags", "subtopic", "blurb",
+               "omit", "omitParts", "omitFacts", "questionTags", "replace", "note", "noteTitle"}
+
+
+def check_borrowed(problems, where, entry, topic, band_ids, subtopic_ids, seen_section_ids, placed_types):
+    """A section taken from another topic file: { from, id, ...changes }."""
+    unknown = set(entry) - BORROW_KEYS
+    if unknown:
+        problems.append(f"{where}: a borrowed section cannot set {sorted(unknown)}")
+    source_topic = load_source(entry.get("from")) if isinstance(entry.get("from"), str) else None
+    if source_topic is None:
+        problems.append(f"{where}.from: no topic file '{entry.get('from')}'")
+        return
+    if source_topic.get("id") == topic.get("id"):
+        problems.append(f"{where}.from: a topic cannot borrow from itself")
+        return
+    source = next((section for section in source_topic.get("sections") or []
+                   if section.get("id") == entry.get("id") and "from" not in section), None)
+    if source is None:
+        problems.append(f"{where}: '{entry.get('from')}' has no section '{entry.get('id')}' of its own")
+        return
+    sid = entry.get("as", entry.get("id"))
+    if not isinstance(sid, str) or not KEBAB.match(sid):
+        problems.append(f"{where}.as: must be kebab-case, got {sid!r}")
+    elif sid in seen_section_ids:
+        problems.append(f"{where}: section id '{sid}' is used twice on this page (give one of them an `as`)")
+    else:
+        seen_section_ids.add(sid)
+    if "title" in entry:
+        check_rich(problems, f"{where}.title", entry["title"], min_len=3)
+    if band_ids is not None and entry.get("band", source.get("band")) not in band_ids:
+        problems.append(f"{where}.band: '{entry.get('band', source.get('band'))}' is not a band id")
+    check_tags(problems, where, entry.get("tags"))
+    if "subtopic" in entry:
+        names = entry["subtopic"]
+        if not isinstance(names, list) or not names or any(name not in subtopic_ids for name in names):
+            problems.append(f"{where}.subtopic: must list ids from the topic's subtopics, got {names!r}")
+    check_replace(problems, f"{where}.replace", entry.get("replace"))
+    if "note" in entry:
+        check_rich(problems, f"{where}.note", entry["note"], min_len=10)
+
+    question_ids = set(section_question_ids({"sections": [source]}))
+    for part in source.get("parts") or []:
+        if part.get("kind") == "practice":
+            question_ids.update(question.get("id") for question in part.get("questions") or [])
+    type_ids = [type_id for part in source.get("parts") or [] if part.get("kind") == "types" for type_id in part.get("ids") or []]
+    omit = entry.get("omit") or []
+    if not isinstance(omit, list):
+        problems.append(f"{where}.omit: must be a list of question or type ids")
+        omit = []
+    for item in omit:
+        if item not in question_ids and item not in type_ids:
+            problems.append(f"{where}.omit: '{item}' is not a question or embedded type of {entry['from']}/{entry['id']}")
+    omit_parts = entry.get("omitParts") or []
+    if not isinstance(omit_parts, list) or any(not isinstance(i, int) or i < 0 or i >= len(source.get("parts") or []) for i in omit_parts):
+        problems.append(f"{where}.omitParts: must list part positions of the borrowed section")
+    cards = [item.get("q", "") for item in source_topic.get("facts") or [] if item.get("section") == entry.get("id")]
+    for text in entry.get("omitFacts") or []:
+        if not isinstance(text, str) or not any(text in card for card in cards):
+            problems.append(f"{where}.omitFacts: no flashcard of {entry['from']}/{entry['id']} contains {text!r}")
+    retag = entry.get("questionTags") or {}
+    if not isinstance(retag, dict):
+        problems.append(f"{where}.questionTags: must be an object of question id to tags")
+        retag = {}
+    for question_id, tags in retag.items():
+        if question_id not in question_ids:
+            problems.append(f"{where}.questionTags: '{question_id}' is not a question of {entry['from']}/{entry['id']}")
+        check_tags(problems, f"{where}.questionTags[{question_id}]", tags)
+    own_types = {ctype.get("id") for ctype in topic.get("types") or []}
+    for type_id in type_ids:
+        if type_id in omit:
+            continue
+        if type_id in own_types:
+            problems.append(f"{where}: borrowed type '{type_id}' clashes with a type of this file")
+        elif type_id in placed_types:
+            problems.append(f"{where}: type '{type_id}' is embedded by two sections on this page")
+        placed_types.add(type_id)
 
 
 def section_question_ids(topic):

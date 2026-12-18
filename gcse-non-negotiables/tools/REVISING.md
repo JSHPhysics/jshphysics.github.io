@@ -22,6 +22,12 @@ Question ids are stable and never renumbered: `fe-t7-q3d` is Topic 9
 `<type>-w` (worked) and `<type>-p1` … `-p6`. Find the Python that owns it
 with grep: `grep -rn "fe-t7-q3d" tools/`.
 
+A reference that starts `aqa-` (`aqa-forces / hooke-nn / fm-n3-q2`) was
+copied from the AQA course. Its sections are borrowed from the Edexcel
+pages, so the question id is the Edexcel one and the fix goes in the
+Edexcel module; `grep -n '"hooke-nn"' tools/build_aqa.py` shows which
+Edexcel page the section comes from.
+
 Module prefixes: `kc_` Topic 1, `mf_` 2, `en_` 3+8, `wv_` 4, `le_` 5,
 `ra_` 6, `as_` 7, `fe_` 9 (10–15 follow when written).
 
@@ -69,6 +75,12 @@ width and the booklet, and exits 1 on any failure.
 `--shots <dir> --sections a,b` saves screenshots of named sections to
 look at. Playwright with Chromium must be installed (`require('playwright')`
 from the directory you run in).
+
+If the section is also on an AQA page, the AQA page shows the change
+without a rebuild. Run `python3 tools/build_manifest.py` (it fails if the
+edit removed a question that `build_aqa.py` names in `omit` or
+`questionTags`) and run `check_topic.js` on that AQA page too. What the
+AQA course borrows, leaves out and re-tags is in `tools/aqa_notes.md`.
 
 ## 5. Record and push
 

@@ -18,5 +18,22 @@
     ],
     "defaultOption": "Higher",
     "none": "Nothing in this topic is on the {option} tier."
+  },
+  "courses": {
+    "label": "Exam board",
+    "prompt": "Show the course for my exam board",
+    "default": "edexcel",
+    "options": [
+      {
+        "id": "edexcel",
+        "label": "Edexcel"
+      },
+      {
+        "id": "aqa",
+        "label": "AQA",
+        "lede": "AQA GCSE Physics, topic by topic: the non-negotiables every student must do without thinking, the tricky bits where the marks go missing, and flashcards for the lot — with every calculation worked and practised, checked as you go.",
+        "printSubtitle": "AQA GCSE Physics revision, complete set"
+      }
+    ]
   }
 }

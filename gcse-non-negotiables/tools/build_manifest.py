@@ -71,6 +71,7 @@ def main():
             "order": topic["order"],
             "types": len(topic["types"]),
             "sections": len(topic.get("sections") or []),
+            **({"course": topic["course"]} if topic.get("course") else {}),
         })
 
     if failed:
@@ -88,6 +89,10 @@ def main():
 
     total_types = sum(entry["types"] for entry in entries)
     print(f"Wrote manifest with {len(entries)} topics, {total_types} types, {total_types * 7} questions.")
+    courses = sorted({entry.get("course", "") for entry in entries} - {""})
+    for course in courses:
+        count = sum(1 for entry in entries if entry.get("course") == course)
+        print(f"  of which {count} belong to the '{course}' course (their borrowed sections and types are counted in the files they come from).")
     return 0
 
 

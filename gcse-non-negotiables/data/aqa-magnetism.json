@@ -1,0 +1,1507 @@
+{
+ "id": "aqa-magnetism",
+ "course": "aqa",
+ "title": "Magnetism and electromagnetism",
+ "subtitle": "Magnets and fields, electromagnets, the motor effect, induced potential and transformers",
+ "spec": "AQA 4.7 · Paper 2",
+ "order": 1070,
+ "figure": "magnetism",
+ "lede": "Everything in AQA topic 4.7, in spec order. The whole of 4.7.3 (induced potential, generators, microphones and transformers) is Higher tier and Physics only. Sections marked <b>H</b> are Higher tier only; <b>P</b> is Physics only (not Combined Science: Trilogy).",
+ "howto": [
+  "Use the picker under the heading to see one part of the topic at a time.",
+  "Start with the non-negotiables. Do not move on from a section until every practice question is green.",
+  "Read each explanation, then cover it and say it back. For an equation, write it out with every symbol labelled and its unit.",
+  "Do the practice questions <b>before</b> opening the hint or walkthrough. Write every calculation in EWAU layout on paper first, then type the answer to check it.",
+  "For \"explain\" and \"state what is meant by\" questions, write your answer in full sentences, then compare it with the model answer word by word.",
+  "Fill in the traffic-light self-check at the end of each section. Anything red or amber is what to revise next.",
+  "These sections are shared with the Edexcel course. Where a section says what a mark scheme or an examiners' report said, it is an <b>Edexcel</b> one. The physics is the same for AQA, but an AQA mark scheme may word its marks differently.",
+  "Some symbols differ from the AQA equation sheet: these pages write distance and extension as $x$ where AQA writes $s$ and $e$."
+ ],
+ "bands": [
+  {
+   "id": "nn",
+   "prefix": "N",
+   "title": "The non-negotiables",
+   "blurb": "Poles, fields, the field of a current, the motor effect and the induction chain. If any of these is not yet green, it comes before anything in the second band."
+  },
+  {
+   "id": "tricky",
+   "prefix": "T",
+   "title": "The tricky bits",
+   "blurb": "The explanation chains, field diagrams, Fleming's left-hand rule on diagrams, the motor, generators and the transformer questions."
+  }
+ ],
+ "replace": [
+  [
+   "#key-concepts/si-units'",
+   "#aqa-skills/si-units'"
+  ],
+  [
+   "#key-concepts/prefixes-nn'",
+   "#aqa-skills/prefixes-nn'"
+  ],
+  [
+   "#key-concepts/converting'",
+   "#aqa-skills/converting'"
+  ],
+  [
+   "#key-concepts/sig-figs'",
+   "#aqa-skills/sig-figs'"
+  ],
+  [
+   "#key-concepts/standard-form-nn'",
+   "#aqa-skills/standard-form-nn'"
+  ],
+  [
+   "#key-concepts/rearranging-nn'",
+   "#aqa-skills/rearranging-nn'"
+  ],
+  [
+   "#key-concepts/proportion'",
+   "#aqa-skills/proportion'"
+  ],
+  [
+   "#key-concepts/ewau'",
+   "#aqa-skills/ewau'"
+  ],
+  [
+   "#key-concepts/keywords-ws'",
+   "#aqa-skills/keywords-ws'"
+  ],
+  [
+   "#key-concepts/reading-questions'",
+   "#aqa-skills/reading-questions'"
+  ],
+  [
+   "#key-concepts/multi-step'",
+   "#aqa-skills/multi-step'"
+  ],
+  [
+   "#key-concepts/graph-skills'",
+   "#aqa-skills/graph-skills'"
+  ],
+  [
+   "#key-concepts/proportionality'",
+   "#aqa-skills/proportionality'"
+  ],
+  [
+   "#key-concepts/planning-practical'",
+   "#aqa-skills/planning-practical'"
+  ],
+  [
+   "#key-concepts/evaluating-methods'",
+   "#aqa-skills/evaluating-methods'"
+  ],
+  [
+   "#key-concepts/estimation'",
+   "#aqa-skills/estimation'"
+  ],
+  [
+   "#energy-and-work/stores-pathways'",
+   "#aqa-energy/stores-pathways'"
+  ],
+  [
+   "#energy-and-work/ke'",
+   "#aqa-energy/ke'"
+  ],
+  [
+   "#forces-and-matter/energy-stored'",
+   "#aqa-energy/energy-stored'"
+  ],
+  [
+   "#energy-and-work/gpe'",
+   "#aqa-energy/gpe'"
+  ],
+  [
+   "#energy-and-work/power-nn'",
+   "#aqa-energy/power-nn'"
+  ],
+  [
+   "#energy-and-work/conservation'",
+   "#aqa-energy/conservation'"
+  ],
+  [
+   "#energy-and-work/sankey'",
+   "#aqa-energy/sankey'"
+  ],
+  [
+   "#energy-and-work/dissipation'",
+   "#aqa-energy/dissipation'"
+  ],
+  [
+   "#energy-and-work/insulation'",
+   "#aqa-energy/insulation'"
+  ],
+  [
+   "#particle-model/insulation'",
+   "#aqa-energy/thermal-insulation'"
+  ],
+  [
+   "#forces-and-their-effects/lubrication'",
+   "#aqa-energy/lubrication'"
+  ],
+  [
+   "#energy-and-work/efficiency-nn'",
+   "#aqa-energy/efficiency-nn'"
+  ],
+  [
+   "#energy-and-work/resources'",
+   "#aqa-energy/resources'"
+  ],
+  [
+   "#energy-and-work/keywords-energy'",
+   "#aqa-energy/keywords-energy'"
+  ],
+  [
+   "#energy-and-work/store-changes'",
+   "#aqa-energy/store-changes'"
+  ],
+  [
+   "#energy-and-work/gpe-ke'",
+   "#aqa-energy/gpe-ke'"
+  ],
+  [
+   "#energy-and-work/ke-traps'",
+   "#aqa-energy/ke-traps'"
+  ],
+  [
+   "#energy-and-work/power-hard'",
+   "#aqa-energy/power-hard'"
+  ],
+  [
+   "#energy-and-work/efficiency-hard'",
+   "#aqa-energy/efficiency-hard'"
+  ],
+  [
+   "#energy-and-work/energy-graphs'",
+   "#aqa-energy/energy-graphs'"
+  ],
+  [
+   "#energy-and-work/explain-dissipation'",
+   "#aqa-energy/explain-dissipation'"
+  ],
+  [
+   "#energy-and-work/resources-trends'",
+   "#aqa-energy/resources-trends'"
+  ],
+  [
+   "#energy-and-work/energy-chains'",
+   "#aqa-energy/energy-chains'"
+  ],
+  [
+   "#energy-and-work/planning-energy'",
+   "#aqa-energy/planning-energy'"
+  ],
+  [
+   "#electricity-and-circuits/circuit-symbols'",
+   "#aqa-electricity/circuit-symbols'"
+  ],
+  [
+   "#electricity-and-circuits/charge-current'",
+   "#aqa-electricity/charge-current'"
+  ],
+  [
+   "#electricity-and-circuits/charge-nn'",
+   "#aqa-electricity/charge-nn'"
+  ],
+  [
+   "#electricity-and-circuits/ohm-nn'",
+   "#aqa-electricity/ohm-nn'"
+  ],
+  [
+   "#electricity-and-circuits/iv-characteristics'",
+   "#aqa-electricity/iv-characteristics'"
+  ],
+  [
+   "#electricity-and-circuits/ldr-thermistor'",
+   "#aqa-electricity/ldr-thermistor'"
+  ],
+  [
+   "#electricity-and-circuits/circuits-nn'",
+   "#aqa-electricity/circuits-nn'"
+  ],
+  [
+   "#electricity-and-circuits/mains'",
+   "#aqa-electricity/mains'"
+  ],
+  [
+   "#electricity-and-circuits/power-nn'",
+   "#aqa-electricity/power-nn'"
+  ],
+  [
+   "#electricity-and-circuits/pd-energy'",
+   "#aqa-electricity/pd-energy'"
+  ],
+  [
+   "#electricity-and-circuits/heating-effect'",
+   "#aqa-electricity/heating-effect'"
+  ],
+  [
+   "#electromagnetic-induction/national-grid'",
+   "#aqa-electricity/national-grid'"
+  ],
+  [
+   "#electricity-and-circuits/keywords-electricity'",
+   "#aqa-electricity/keywords-electricity'"
+  ],
+  [
+   "#static-electricity/charging-friction'",
+   "#aqa-electricity/charging-friction'"
+  ],
+  [
+   "#static-electricity/charge-forces'",
+   "#aqa-electricity/charge-forces'"
+  ],
+  [
+   "#static-electricity/static-phenomena'",
+   "#aqa-electricity/static-phenomena'"
+  ],
+  [
+   "#static-electricity/electric-fields'",
+   "#aqa-electricity/electric-fields'"
+  ],
+  [
+   "#static-electricity/keywords-static'",
+   "#aqa-electricity/keywords-static'"
+  ],
+  [
+   "#electricity-and-circuits/iv-practical'",
+   "#aqa-electricity/iv-practical'"
+  ],
+  [
+   "#electricity-and-circuits/series-parallel-practical'",
+   "#aqa-electricity/series-parallel-practical'"
+  ],
+  [
+   "#electricity-and-circuits/iv-explain'",
+   "#aqa-electricity/iv-explain'"
+  ],
+  [
+   "#electricity-and-circuits/circuits-hard'",
+   "#aqa-electricity/circuits-hard'"
+  ],
+  [
+   "#electricity-and-circuits/sensing-circuits'",
+   "#aqa-electricity/sensing-circuits'"
+  ],
+  [
+   "#electricity-and-circuits/power-hard'",
+   "#aqa-electricity/power-hard'"
+  ],
+  [
+   "#electricity-and-circuits/mains-safety'",
+   "#aqa-electricity/mains-safety'"
+  ],
+  [
+   "#electricity-and-circuits/electron-model'",
+   "#aqa-electricity/electron-model'"
+  ],
+  [
+   "#electromagnetic-induction/grid-chain'",
+   "#aqa-electricity/grid-chain'"
+  ],
+  [
+   "#electricity-and-circuits/planning-electricity'",
+   "#aqa-electricity/planning-electricity'"
+  ],
+  [
+   "#static-electricity/electron-force-chains'",
+   "#aqa-electricity/electron-force-chains'"
+  ],
+  [
+   "#static-electricity/induction-explain'",
+   "#aqa-electricity/induction-explain'"
+  ],
+  [
+   "#static-electricity/sparks'",
+   "#aqa-electricity/sparks'"
+  ],
+  [
+   "#static-electricity/field-diagrams'",
+   "#aqa-electricity/field-diagrams'"
+  ],
+  [
+   "#static-electricity/fields-explain'",
+   "#aqa-electricity/fields-explain'"
+  ],
+  [
+   "#particle-model/three-states'",
+   "#aqa-particle-model/three-states'"
+  ],
+  [
+   "#particle-model/density-nn'",
+   "#aqa-particle-model/density-nn'"
+  ],
+  [
+   "#particle-model/density-practical'",
+   "#aqa-particle-model/density-practical'"
+  ],
+  [
+   "#particle-model/density-states'",
+   "#aqa-particle-model/density-states'"
+  ],
+  [
+   "#particle-model/changes-of-state'",
+   "#aqa-particle-model/changes-of-state'"
+  ],
+  [
+   "#particle-model/shc-slh-defined'",
+   "#aqa-particle-model/shc-slh-defined'"
+  ],
+  [
+   "#particle-model/thermal-equations'",
+   "#aqa-particle-model/thermal-equations'"
+  ],
+  [
+   "#particle-model/gas-pressure'",
+   "#aqa-particle-model/gas-pressure'"
+  ],
+  [
+   "#particle-model/compressing-gas'",
+   "#aqa-particle-model/compressing-gas'"
+  ],
+  [
+   "#particle-model/keywords-particle'",
+   "#aqa-particle-model/keywords-particle'"
+  ],
+  [
+   "#particle-model/motion-words'",
+   "#aqa-particle-model/motion-words'"
+  ],
+  [
+   "#particle-model/density-hard'",
+   "#aqa-particle-model/density-hard'"
+  ],
+  [
+   "#particle-model/density-plan'",
+   "#aqa-particle-model/density-plan'"
+  ],
+  [
+   "#particle-model/heating-cooling-graphs'",
+   "#aqa-particle-model/heating-cooling-graphs'"
+  ],
+  [
+   "#particle-model/shc-vs-slh'",
+   "#aqa-particle-model/shc-vs-slh'"
+  ],
+  [
+   "#particle-model/water-practical'",
+   "#aqa-particle-model/water-practical'"
+  ],
+  [
+   "#particle-model/explaining-pressure'",
+   "#aqa-particle-model/explaining-pressure'"
+  ],
+  [
+   "#particle-model/work-on-gas'",
+   "#aqa-particle-model/work-on-gas'"
+  ],
+  [
+   "#radioactivity/atom'",
+   "#aqa-atomic-structure/atom'"
+  ],
+  [
+   "#radioactivity/isotopes'",
+   "#aqa-atomic-structure/isotopes'"
+  ],
+  [
+   "#radioactivity/electrons-ions'",
+   "#aqa-atomic-structure/electrons-ions'"
+  ],
+  [
+   "#radioactivity/radiation-types'",
+   "#aqa-atomic-structure/radiation-types'"
+  ],
+  [
+   "#radioactivity/decays'",
+   "#aqa-atomic-structure/decays'"
+  ],
+  [
+   "#radioactivity/half-life-nn'",
+   "#aqa-atomic-structure/half-life-nn'"
+  ],
+  [
+   "#radioactivity/dangers-precautions'",
+   "#aqa-atomic-structure/dangers-precautions'"
+  ],
+  [
+   "#radioactivity/background'",
+   "#aqa-atomic-structure/background'"
+  ],
+  [
+   "#radioactivity/uses-radioactivity'",
+   "#aqa-atomic-structure/uses-radioactivity'"
+  ],
+  [
+   "#radioactivity/keywords-radioactivity'",
+   "#aqa-atomic-structure/keywords-radioactivity'"
+  ],
+  [
+   "#radioactivity/atomic-model'",
+   "#aqa-atomic-structure/atomic-model'"
+  ],
+  [
+   "#radioactivity/choosing-source'",
+   "#aqa-atomic-structure/choosing-source'"
+  ],
+  [
+   "#radioactivity/half-life-hard'",
+   "#aqa-atomic-structure/half-life-hard'"
+  ],
+  [
+   "#radioactivity/contamination-explain'",
+   "#aqa-atomic-structure/contamination-explain'"
+  ],
+  [
+   "#radioactivity/tumours'",
+   "#aqa-atomic-structure/tumours'"
+  ],
+  [
+   "#radioactivity/fission-reactor'",
+   "#aqa-atomic-structure/fission-reactor'"
+  ],
+  [
+   "#radioactivity/fusion'",
+   "#aqa-atomic-structure/fusion'"
+  ],
+  [
+   "#radioactivity/nuclear-power'",
+   "#aqa-atomic-structure/nuclear-power'"
+  ],
+  [
+   "#forces-and-their-effects/vectors-scalars-nn'",
+   "#aqa-forces/vectors-scalars-nn'"
+  ],
+  [
+   "#forces-and-their-effects/force-types'",
+   "#aqa-forces/force-types'"
+  ],
+  [
+   "#motion-and-forces/weight'",
+   "#aqa-forces/weight'"
+  ],
+  [
+   "#astronomy/weight-elsewhere-nn'",
+   "#aqa-forces/weight-elsewhere-nn'"
+  ],
+  [
+   "#forces-and-their-effects/resultant-line'",
+   "#aqa-forces/resultant-line'"
+  ],
+  [
+   "#forces-and-their-effects/free-body'",
+   "#aqa-forces/free-body'"
+  ],
+  [
+   "#energy-and-work/work'",
+   "#aqa-forces/work'"
+  ],
+  [
+   "#forces-and-matter/two-forces'",
+   "#aqa-forces/two-forces'"
+  ],
+  [
+   "#forces-and-matter/elastic-inelastic'",
+   "#aqa-forces/elastic-inelastic'"
+  ],
+  [
+   "#forces-and-matter/hooke-nn'",
+   "#aqa-forces/hooke-nn'"
+  ],
+  [
+   "#forces-and-matter/linear-nonlinear'",
+   "#aqa-forces/linear-nonlinear'"
+  ],
+  [
+   "#forces-and-matter/spring-practical'",
+   "#aqa-forces/spring-practical'"
+  ],
+  [
+   "#forces-and-their-effects/moment-nn'",
+   "#aqa-forces/moment-nn'"
+  ],
+  [
+   "#forces-and-their-effects/balance-nn'",
+   "#aqa-forces/balance-nn'"
+  ],
+  [
+   "#forces-and-their-effects/levers-gears'",
+   "#aqa-forces/levers-gears'"
+  ],
+  [
+   "#forces-and-matter/pressure-nn'",
+   "#aqa-forces/pressure-nn'"
+  ],
+  [
+   "#forces-and-matter/fluid-pressure'",
+   "#aqa-forces/fluid-pressure'"
+  ],
+  [
+   "#forces-and-matter/depth-density'",
+   "#aqa-forces/depth-density'"
+  ],
+  [
+   "#forces-and-matter/liquid-pressure'",
+   "#aqa-forces/liquid-pressure'"
+  ],
+  [
+   "#forces-and-matter/upthrust-floating'",
+   "#aqa-forces/upthrust-floating'"
+  ],
+  [
+   "#forces-and-matter/atmospheric-height'",
+   "#aqa-forces/atmospheric-height'"
+  ],
+  [
+   "#forces-and-matter/keywords-matter'",
+   "#aqa-forces/keywords-matter'"
+  ],
+  [
+   "#motion-and-forces/scalars-vectors'",
+   "#aqa-forces/scalars-vectors'"
+  ],
+  [
+   "#motion-and-forces/speed-nn'",
+   "#aqa-forces/speed-nn'"
+  ],
+  [
+   "#motion-and-forces/typical-speeds'",
+   "#aqa-forces/typical-speeds'"
+  ],
+  [
+   "#motion-and-forces/measuring-speed'",
+   "#aqa-forces/measuring-speed'"
+  ],
+  [
+   "#motion-and-forces/dt-graphs'",
+   "#aqa-forces/dt-graphs'"
+  ],
+  [
+   "#motion-and-forces/acceleration-nn'",
+   "#aqa-forces/acceleration-nn'"
+  ],
+  [
+   "#motion-and-forces/suvat'",
+   "#aqa-forces/suvat'"
+  ],
+  [
+   "#motion-and-forces/vt-graphs'",
+   "#aqa-forces/vt-graphs'"
+  ],
+  [
+   "#motion-and-forces/newton-first'",
+   "#aqa-forces/newton-first'"
+  ],
+  [
+   "#motion-and-forces/f-ma'",
+   "#aqa-forces/f-ma'"
+  ],
+  [
+   "#motion-and-forces/core-practical'",
+   "#aqa-forces/trolley-practical'"
+  ],
+  [
+   "#motion-and-forces/newton-third'",
+   "#aqa-forces/newton-third'"
+  ],
+  [
+   "#forces-and-their-effects/force-pairs'",
+   "#aqa-forces/force-pairs'"
+  ],
+  [
+   "#motion-and-forces/stopping-distance-nn'",
+   "#aqa-forces/stopping-distance-nn'"
+  ],
+  [
+   "#motion-and-forces/keywords'",
+   "#aqa-forces/keywords-motion'"
+  ],
+  [
+   "#forces-and-their-effects/keywords-forces-effects'",
+   "#aqa-forces/keywords-forces-effects'"
+  ],
+  [
+   "#motion-and-forces/momentum-nn'",
+   "#aqa-forces/momentum-nn'"
+  ],
+  [
+   "#forces-and-their-effects/scale-resultant'",
+   "#aqa-forces/scale-resultant'"
+  ],
+  [
+   "#forces-and-their-effects/resolving'",
+   "#aqa-forces/resolving'"
+  ],
+  [
+   "#forces-and-their-effects/equilibrium-triangle'",
+   "#aqa-forces/equilibrium-triangle'"
+  ],
+  [
+   "#forces-and-their-effects/resultant-motion'",
+   "#aqa-forces/resultant-motion'"
+  ],
+  [
+   "#forces-and-their-effects/friction-explain'",
+   "#aqa-forces/friction-explain'"
+  ],
+  [
+   "#astronomy/weight-hard'",
+   "#aqa-forces/weight-hard'"
+  ],
+  [
+   "#energy-and-work/work-hard'",
+   "#aqa-forces/work-hard'"
+  ],
+  [
+   "#forces-and-matter/extension-not-length'",
+   "#aqa-forces/extension-not-length'"
+  ],
+  [
+   "#forces-and-matter/fx-graphs-hard'",
+   "#aqa-forces/fx-graphs-hard'"
+  ],
+  [
+   "#forces-and-matter/spring-plan'",
+   "#aqa-forces/spring-plan'"
+  ],
+  [
+   "#forces-and-their-effects/moments-hard'",
+   "#aqa-forces/moments-hard'"
+  ],
+  [
+   "#forces-and-their-effects/levers-hard'",
+   "#aqa-forces/levers-hard'"
+  ],
+  [
+   "#forces-and-their-effects/winch'",
+   "#aqa-forces/winch'"
+  ],
+  [
+   "#forces-and-matter/pressure-hard'",
+   "#aqa-forces/pressure-hard'"
+  ],
+  [
+   "#forces-and-matter/pressure-graphs'",
+   "#aqa-forces/pressure-graphs'"
+  ],
+  [
+   "#forces-and-matter/upthrust-hard'",
+   "#aqa-forces/upthrust-hard'"
+  ],
+  [
+   "#forces-and-matter/floating-words'",
+   "#aqa-forces/floating-words'"
+  ],
+  [
+   "#motion-and-forces/graphs-hard'",
+   "#aqa-forces/graphs-hard'"
+  ],
+  [
+   "#motion-and-forces/curved-graphs'",
+   "#aqa-forces/curved-graphs'"
+  ],
+  [
+   "#motion-and-forces/kinematics-route'",
+   "#aqa-forces/kinematics-route'"
+  ],
+  [
+   "#motion-and-forces/resultant-acceleration'",
+   "#aqa-forces/resultant-acceleration'"
+  ],
+  [
+   "#motion-and-forces/third-law-trap'",
+   "#aqa-forces/third-law-trap'"
+  ],
+  [
+   "#motion-and-forces/circular-motion'",
+   "#aqa-forces/circular-motion'"
+  ],
+  [
+   "#motion-and-forces/inertial-mass'",
+   "#aqa-forces/inertial-mass'"
+  ],
+  [
+   "#motion-and-forces/core-practical-analysis'",
+   "#aqa-forces/trolley-practical-analysis'"
+  ],
+  [
+   "#motion-and-forces/planning-practical'",
+   "#aqa-forces/planning-trolley'"
+  ],
+  [
+   "#motion-and-forces/reaction-time'",
+   "#aqa-forces/reaction-time'"
+  ],
+  [
+   "#motion-and-forces/braking-v-squared'",
+   "#aqa-forces/braking-v-squared'"
+  ],
+  [
+   "#motion-and-forces/estimation'",
+   "#aqa-forces/estimation-motion'"
+  ],
+  [
+   "#motion-and-forces/conservation-momentum'",
+   "#aqa-forces/conservation-momentum'"
+  ],
+  [
+   "#motion-and-forces/force-momentum'",
+   "#aqa-forces/force-momentum'"
+  ],
+  [
+   "#waves/what-is-a-wave'",
+   "#aqa-waves/what-is-a-wave'"
+  ],
+  [
+   "#waves/transverse-longitudinal'",
+   "#aqa-waves/transverse-longitudinal'"
+  ],
+  [
+   "#waves/wave-words'",
+   "#aqa-waves/wave-words'"
+  ],
+  [
+   "#waves/period-nn'",
+   "#aqa-waves/period-nn'"
+  ],
+  [
+   "#waves/wave-equations'",
+   "#aqa-waves/wave-equations'"
+  ],
+  [
+   "#waves/measuring-wave-speed'",
+   "#aqa-waves/measuring-wave-speed'"
+  ],
+  [
+   "#waves/boundaries'",
+   "#aqa-waves/boundaries'"
+  ],
+  [
+   "#light-and-em/reflection'",
+   "#aqa-waves/reflection'"
+  ],
+  [
+   "#waves/sound-ear'",
+   "#aqa-waves/sound-ear'"
+  ],
+  [
+   "#waves/keywords-waves'",
+   "#aqa-waves/keywords-waves'"
+  ],
+  [
+   "#light-and-em/em-waves'",
+   "#aqa-waves/em-waves'"
+  ],
+  [
+   "#light-and-em/spectrum'",
+   "#aqa-waves/spectrum'"
+  ],
+  [
+   "#light-and-em/refraction'",
+   "#aqa-waves/refraction'"
+  ],
+  [
+   "#light-and-em/dangers'",
+   "#aqa-waves/dangers'"
+  ],
+  [
+   "#light-and-em/uses'",
+   "#aqa-waves/uses'"
+  ],
+  [
+   "#light-and-em/colour'",
+   "#aqa-waves/colour'"
+  ],
+  [
+   "#light-and-em/keywords-light'",
+   "#aqa-waves/keywords-light'"
+  ],
+  [
+   "#light-and-em/thermal-radiation'",
+   "#aqa-waves/thermal-radiation'"
+  ],
+  [
+   "#waves/wave-graphs-hard'",
+   "#aqa-waves/wave-graphs-hard'"
+  ],
+  [
+   "#waves/explain-wave-types'",
+   "#aqa-waves/explain-wave-types'"
+  ],
+  [
+   "#waves/wave-refraction'",
+   "#aqa-waves/wave-refraction'"
+  ],
+  [
+   "#waves/echo-distances'",
+   "#aqa-waves/echo-distances'"
+  ],
+  [
+   "#waves/seismic'",
+   "#aqa-waves/seismic'"
+  ],
+  [
+   "#waves/core-practical-waves'",
+   "#aqa-waves/waves-practical'"
+  ],
+  [
+   "#waves/planning-waves'",
+   "#aqa-waves/planning-waves'"
+  ],
+  [
+   "#light-and-em/ray-practical'",
+   "#aqa-waves/ray-practical'"
+  ],
+  [
+   "#light-and-em/refraction-explain'",
+   "#aqa-waves/refraction-explain'"
+  ],
+  [
+   "#light-and-em/absorb-transmit'",
+   "#aqa-waves/absorb-transmit'"
+  ],
+  [
+   "#light-and-em/radio-atoms'",
+   "#aqa-waves/radio-atoms'"
+  ],
+  [
+   "#light-and-em/em-calc-hard'",
+   "#aqa-waves/em-calc-hard'"
+  ],
+  [
+   "#light-and-em/lens-diagrams'",
+   "#aqa-waves/lens-diagrams'"
+  ],
+  [
+   "#light-and-em/radiation-practical'",
+   "#aqa-waves/radiation-practical'"
+  ],
+  [
+   "#light-and-em/thermal-balance'",
+   "#aqa-waves/thermal-balance'"
+  ],
+  [
+   "#magnetism-and-motor-effect/poles'",
+   "#aqa-magnetism/poles'"
+  ],
+  [
+   "#magnetism-and-motor-effect/permanent-induced'",
+   "#aqa-magnetism/permanent-induced'"
+  ],
+  [
+   "#magnetism-and-motor-effect/field-lines'",
+   "#aqa-magnetism/field-lines'"
+  ],
+  [
+   "#magnetism-and-motor-effect/compass-earth'",
+   "#aqa-magnetism/compass-earth'"
+  ],
+  [
+   "#magnetism-and-motor-effect/wire-field'",
+   "#aqa-magnetism/wire-field'"
+  ],
+  [
+   "#magnetism-and-motor-effect/solenoid'",
+   "#aqa-magnetism/solenoid'"
+  ],
+  [
+   "#magnetism-and-motor-effect/motor-effect'",
+   "#aqa-magnetism/motor-effect'"
+  ],
+  [
+   "#magnetism-and-motor-effect/flhr'",
+   "#aqa-magnetism/flhr'"
+  ],
+  [
+   "#magnetism-and-motor-effect/motor-force-nn'",
+   "#aqa-magnetism/motor-force-nn'"
+  ],
+  [
+   "#magnetism-and-motor-effect/keywords-magnetism'",
+   "#aqa-magnetism/keywords-magnetism'"
+  ],
+  [
+   "#electromagnetic-induction/inducing-pd'",
+   "#aqa-magnetism/inducing-pd'"
+  ],
+  [
+   "#electromagnetic-induction/induced-size-direction'",
+   "#aqa-magnetism/induced-size-direction'"
+  ],
+  [
+   "#electromagnetic-induction/alternator-dynamo'",
+   "#aqa-magnetism/alternator-dynamo'"
+  ],
+  [
+   "#electromagnetic-induction/speaker-microphone'",
+   "#aqa-magnetism/speaker-microphone'"
+  ],
+  [
+   "#electromagnetic-induction/transformer'",
+   "#aqa-magnetism/transformer'"
+  ],
+  [
+   "#electromagnetic-induction/turns-ratio'",
+   "#aqa-magnetism/turns-ratio'"
+  ],
+  [
+   "#electromagnetic-induction/transformer-power'",
+   "#aqa-magnetism/transformer-power'"
+  ],
+  [
+   "#electromagnetic-induction/transmission-loss'",
+   "#aqa-magnetism/transmission-loss'"
+  ],
+  [
+   "#electromagnetic-induction/keywords-induction'",
+   "#aqa-magnetism/keywords-induction'"
+  ],
+  [
+   "#magnetism-and-motor-effect/magnet-force-chains'",
+   "#aqa-magnetism/magnet-force-chains'"
+  ],
+  [
+   "#magnetism-and-motor-effect/magnet-test'",
+   "#aqa-magnetism/magnet-test'"
+  ],
+  [
+   "#magnetism-and-motor-effect/field-diagrams-mag'",
+   "#aqa-magnetism/field-diagrams-mag'"
+  ],
+  [
+   "#magnetism-and-motor-effect/earth-magnet'",
+   "#aqa-magnetism/earth-magnet'"
+  ],
+  [
+   "#magnetism-and-motor-effect/electromagnet-practical'",
+   "#aqa-magnetism/electromagnet-practical'"
+  ],
+  [
+   "#magnetism-and-motor-effect/flhr-diagrams'",
+   "#aqa-magnetism/flhr-diagrams'"
+  ],
+  [
+   "#magnetism-and-motor-effect/motor-force-hard'",
+   "#aqa-magnetism/motor-force-hard'"
+  ],
+  [
+   "#magnetism-and-motor-effect/dc-motor'",
+   "#aqa-magnetism/dc-motor'"
+  ],
+  [
+   "#electromagnetic-induction/induction-chain-exam'",
+   "#aqa-magnetism/induction-chain-exam'"
+  ],
+  [
+   "#electromagnetic-induction/dynamo-harder'",
+   "#aqa-magnetism/dynamo-harder'"
+  ],
+  [
+   "#electromagnetic-induction/output-graphs'",
+   "#aqa-magnetism/output-graphs'"
+  ],
+  [
+   "#electromagnetic-induction/mic-vs-speaker'",
+   "#aqa-magnetism/mic-vs-speaker'"
+  ],
+  [
+   "#electromagnetic-induction/transformer-six'",
+   "#aqa-magnetism/transformer-six'"
+  ],
+  [
+   "#electromagnetic-induction/transformer-hard'",
+   "#aqa-magnetism/transformer-hard'"
+  ],
+  [
+   "#electromagnetic-induction/induction-practical'",
+   "#aqa-magnetism/induction-practical'"
+  ],
+  [
+   "#astronomy/solar-system'",
+   "#aqa-space/solar-system'"
+  ],
+  [
+   "#astronomy/star-cycles'",
+   "#aqa-space/star-cycles'"
+  ],
+  [
+   "#astronomy/orbits'",
+   "#aqa-space/orbits'"
+  ],
+  [
+   "#astronomy/circular-orbits'",
+   "#aqa-space/circular-orbits'"
+  ],
+  [
+   "#astronomy/redshift'",
+   "#aqa-space/redshift'"
+  ],
+  [
+   "#astronomy/keywords-astronomy'",
+   "#aqa-space/keywords-astronomy'"
+  ],
+  [
+   "#astronomy/star-balance'",
+   "#aqa-space/star-balance'"
+  ],
+  [
+   "#astronomy/orbit-explain'",
+   "#aqa-space/orbit-explain'"
+  ],
+  [
+   "Topic 1, T6",
+   "the Skills page"
+  ],
+  [
+   "Topic 1 (T6 there)",
+   "the Skills page"
+  ],
+  [
+   "(Topic 12 T7)",
+   "(the d.c. motor section)"
+  ],
+  [
+   "(Topic 11 T1)",
+   "(the static electricity sections)"
+  ],
+  [
+   "the Topic 6 page",
+   "the Atomic structure page"
+  ],
+  [
+   "Core practical 14.11",
+   "The specific heat capacity practical"
+  ],
+  [
+   "Core practical",
+   "Required practical"
+  ],
+  [
+   "core practical",
+   "required practical"
+  ],
+  [
+   "Topic 15",
+   "the Forces topic"
+  ],
+  [
+   "Topic 14",
+   "the Particle model topic"
+  ],
+  [
+   "Topic 13",
+   "the Magnetism topic"
+  ],
+  [
+   "Topic 12",
+   "the Magnetism topic"
+  ],
+  [
+   "Topic 11",
+   "the Electricity topic"
+  ],
+  [
+   "Topic 10",
+   "the Electricity topic"
+  ],
+  [
+   "Topic 9",
+   "the Forces topic"
+  ],
+  [
+   "Topic 8",
+   "the Forces topic"
+  ],
+  [
+   "Topic 7",
+   "the Space physics topic"
+  ],
+  [
+   "Topic 6",
+   "the Atomic structure topic"
+  ],
+  [
+   "Topic 5",
+   "the Waves topic"
+  ],
+  [
+   "Topic 4",
+   "the Waves topic"
+  ],
+  [
+   "Topic 3",
+   "the Energy topic"
+  ],
+  [
+   "Topic 2",
+   "the Forces topic"
+  ],
+  [
+   "Topic 1",
+   "the Skills page"
+  ]
+ ],
+ "sections": [
+  {
+   "from": "magnetism-and-motor-effect",
+   "id": "poles",
+   "spec": "4.7.1.1",
+   "subtopic": [
+    "s1"
+   ]
+  },
+  {
+   "from": "magnetism-and-motor-effect",
+   "id": "permanent-induced",
+   "spec": "4.7.1.1",
+   "subtopic": [
+    "s1"
+   ]
+  },
+  {
+   "from": "magnetism-and-motor-effect",
+   "id": "field-lines",
+   "spec": "4.7.1.2",
+   "subtopic": [
+    "s1"
+   ]
+  },
+  {
+   "from": "magnetism-and-motor-effect",
+   "id": "compass-earth",
+   "spec": "4.7.1.2",
+   "subtopic": [
+    "s1"
+   ]
+  },
+  {
+   "from": "magnetism-and-motor-effect",
+   "id": "wire-field",
+   "spec": "4.7.2.1",
+   "subtopic": [
+    "s2"
+   ]
+  },
+  {
+   "from": "magnetism-and-motor-effect",
+   "id": "solenoid",
+   "spec": "4.7.2.1",
+   "subtopic": [
+    "s2"
+   ]
+  },
+  {
+   "from": "magnetism-and-motor-effect",
+   "id": "motor-effect",
+   "spec": "4.7.2.2",
+   "subtopic": [
+    "s2"
+   ]
+  },
+  {
+   "from": "magnetism-and-motor-effect",
+   "id": "flhr",
+   "spec": "4.7.2.2",
+   "subtopic": [
+    "s2"
+   ]
+  },
+  {
+   "from": "magnetism-and-motor-effect",
+   "id": "motor-force-nn",
+   "spec": "4.7.2.2",
+   "subtopic": [
+    "s2"
+   ]
+  },
+  {
+   "from": "magnetism-and-motor-effect",
+   "id": "keywords-magnetism",
+   "spec": "4.7.1, 4.7.2",
+   "subtopic": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "from": "electromagnetic-induction",
+   "id": "inducing-pd",
+   "spec": "4.7.3.1",
+   "subtopic": [
+    "s3"
+   ],
+   "tags": [
+    "H",
+    "P"
+   ]
+  },
+  {
+   "from": "electromagnetic-induction",
+   "id": "induced-size-direction",
+   "spec": "4.7.3.1",
+   "subtopic": [
+    "s3"
+   ],
+   "tags": [
+    "H",
+    "P"
+   ]
+  },
+  {
+   "from": "electromagnetic-induction",
+   "id": "alternator-dynamo",
+   "spec": "4.7.3.2",
+   "subtopic": [
+    "s3"
+   ],
+   "tags": [
+    "H",
+    "P"
+   ]
+  },
+  {
+   "from": "electromagnetic-induction",
+   "id": "speaker-microphone",
+   "spec": "4.7.2.4, 4.7.3.3",
+   "subtopic": [
+    "s2",
+    "s3"
+   ],
+   "tags": [
+    "H",
+    "P"
+   ]
+  },
+  {
+   "from": "electromagnetic-induction",
+   "id": "transformer",
+   "spec": "4.7.3.4",
+   "subtopic": [
+    "s3"
+   ],
+   "tags": [
+    "H",
+    "P"
+   ]
+  },
+  {
+   "from": "electromagnetic-induction",
+   "id": "turns-ratio",
+   "spec": "4.7.3.4",
+   "subtopic": [
+    "s3"
+   ],
+   "tags": [
+    "H",
+    "P"
+   ]
+  },
+  {
+   "from": "electromagnetic-induction",
+   "id": "transformer-power",
+   "spec": "4.7.3.4",
+   "subtopic": [
+    "s3"
+   ],
+   "tags": [
+    "H",
+    "P"
+   ]
+  },
+  {
+   "from": "electromagnetic-induction",
+   "id": "transmission-loss",
+   "spec": "4.7.3.4, 4.2.4.3",
+   "subtopic": [
+    "s3"
+   ],
+   "tags": [
+    "H",
+    "P"
+   ]
+  },
+  {
+   "from": "electromagnetic-induction",
+   "id": "keywords-induction",
+   "spec": "4.7.3",
+   "subtopic": [
+    "s3"
+   ],
+   "tags": [
+    "H",
+    "P"
+   ]
+  },
+  {
+   "from": "magnetism-and-motor-effect",
+   "id": "magnet-force-chains",
+   "spec": "4.7.1.1",
+   "subtopic": [
+    "s1"
+   ]
+  },
+  {
+   "from": "magnetism-and-motor-effect",
+   "id": "magnet-test",
+   "spec": "4.7.1.1",
+   "subtopic": [
+    "s1"
+   ]
+  },
+  {
+   "from": "magnetism-and-motor-effect",
+   "id": "field-diagrams-mag",
+   "spec": "4.7.1.2, 4.7.2.1",
+   "subtopic": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "from": "magnetism-and-motor-effect",
+   "id": "earth-magnet",
+   "spec": "4.7.1.2",
+   "subtopic": [
+    "s1"
+   ]
+  },
+  {
+   "from": "magnetism-and-motor-effect",
+   "id": "electromagnet-practical",
+   "spec": "4.7.2.1",
+   "subtopic": [
+    "s2"
+   ]
+  },
+  {
+   "from": "magnetism-and-motor-effect",
+   "id": "flhr-diagrams",
+   "spec": "4.7.2.2",
+   "subtopic": [
+    "s2"
+   ]
+  },
+  {
+   "from": "magnetism-and-motor-effect",
+   "id": "motor-force-hard",
+   "spec": "4.7.2.2",
+   "subtopic": [
+    "s2"
+   ]
+  },
+  {
+   "from": "magnetism-and-motor-effect",
+   "id": "dc-motor",
+   "spec": "4.7.2.3",
+   "subtopic": [
+    "s2"
+   ],
+   "tags": [
+    "H"
+   ]
+  },
+  {
+   "from": "electromagnetic-induction",
+   "id": "induction-chain-exam",
+   "spec": "4.7.3.1",
+   "subtopic": [
+    "s3"
+   ],
+   "tags": [
+    "H",
+    "P"
+   ]
+  },
+  {
+   "from": "electromagnetic-induction",
+   "id": "dynamo-harder",
+   "spec": "4.7.3.1, 4.7.3.2",
+   "subtopic": [
+    "s3"
+   ],
+   "tags": [
+    "H",
+    "P"
+   ]
+  },
+  {
+   "from": "electromagnetic-induction",
+   "id": "output-graphs",
+   "spec": "4.7.3.2",
+   "subtopic": [
+    "s3"
+   ],
+   "tags": [
+    "H",
+    "P"
+   ]
+  },
+  {
+   "from": "electromagnetic-induction",
+   "id": "mic-vs-speaker",
+   "spec": "4.7.2.4, 4.7.3.3",
+   "subtopic": [
+    "s2",
+    "s3"
+   ],
+   "tags": [
+    "H",
+    "P"
+   ]
+  },
+  {
+   "from": "electromagnetic-induction",
+   "id": "transformer-six",
+   "spec": "4.7.3.4",
+   "subtopic": [
+    "s3"
+   ],
+   "tags": [
+    "H",
+    "P"
+   ]
+  },
+  {
+   "from": "electromagnetic-induction",
+   "id": "transformer-hard",
+   "spec": "4.7.3.4",
+   "subtopic": [
+    "s3"
+   ],
+   "tags": [
+    "H",
+    "P"
+   ]
+  },
+  {
+   "from": "electromagnetic-induction",
+   "id": "induction-practical",
+   "spec": "4.7.3.1",
+   "subtopic": [
+    "s3"
+   ],
+   "tags": [
+    "H",
+    "P"
+   ]
+  }
+ ],
+ "types": [],
+ "subtopics": [
+  {
+   "id": "s1",
+   "label": "4.7.1",
+   "title": "Permanent and induced magnetism, magnetic forces and fields"
+  },
+  {
+   "id": "s2",
+   "label": "4.7.2",
+   "title": "The motor effect"
+  },
+  {
+   "id": "s3",
+   "label": "4.7.3",
+   "title": "Induced potential, transformers and the National Grid (Higher tier, Physics only)"
+  }
+ ]
+}

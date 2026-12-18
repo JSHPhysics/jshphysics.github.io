@@ -136,6 +136,10 @@ function checkPlainMaths() {
   const data = JSON.parse(fs.readFileSync(file, "utf8"));
   const problems = [];
   (data.sections || []).forEach(function (section) {
+    if (section.from) {
+      // a borrowed section is checked in the topic file it comes from
+      return;
+    }
     proseFields(section).forEach(function (pair) {
       plainMathsIn(pair[1]).forEach(function (hit) { problems.push(section.id + " / " + pair[0] + ": " + hit); });
     });

@@ -358,3 +358,65 @@ sections take their embedded calculation types, their flashcards and their
 share of the progress count with them, and the booklet prints what is
 shown. Section numbers run over the visible sections, as they do under the
 tier filter.
+
+### Courses and borrowed sections
+
+A site can arrange the same material for more than one course. The GCSE
+site has two, Edexcel and AQA, chosen with the switch on the home page.
+`data/config.json` lists them:
+
+```json
+"courses": {
+  "label": "Exam board",
+  "prompt": "Show the course for my exam board",
+  "default": "edexcel",
+  "options": [
+    { "id": "edexcel", "label": "Edexcel" },
+    { "id": "aqa", "label": "AQA", "lede": "…", "printSubtitle": "…" }
+  ]
+}
+```
+
+A topic file names its course in `"course"`; a file without one belongs to
+the default course. Only the chosen course's topics are shown, searched and
+printed. A link to a page of the other course (`#waves/wave-words` while
+AQA is chosen) switches course. An option's `lede` and `printSubtitle`
+replace the site's while that course is chosen. A site without `courses`
+shows every topic, as before.
+
+A topic file can take sections from another topic file where the two
+courses share the physics. An entry of `sections` shaped
+
+```json
+{ "from": "waves", "id": "wave-words", "spec": "4.6.1.2", "subtopic": ["s1"] }
+```
+
+is replaced, when the page loads, by a copy of that section. With it come
+the calculation types it embeds and the flashcards filed under it. The
+copy keeps every question id, so progress is shared between the courses
+and a `# ref` quoted from either page finds the same question. Edit the
+section where it is written (the Edexcel module); the borrower follows.
+
+| Field | Effect |
+|---|---|
+| `from`, `id` | The topic file and the section to take. Required. The section must be written in that file, not borrowed by it. |
+| `as` | The id the copy goes by on this page. Needed when two borrowed sections share an id. |
+| `band`, `title`, `spec`, `tags`, `blurb` | Replace the original's. `"tags": []` removes its H and P badges. Without `band`, the original's band is used, so the borrowing file needs a band with that id. |
+| `subtopic` | The borrowing topic's sub-topics for this section. The original's are never carried over. |
+| `omit` | Ids of questions (group parts included) and embedded types to leave out. |
+| `omitParts` | Positions, counted from 0, of whole parts to leave out. |
+| `omitFacts` | Flashcards to leave out: each entry is some text from the card's question. |
+| `questionTags` | `{ "question-id": ["H"] }` re-tags single questions. |
+| `note` | A line of HTML shown as the first part of the copy, for what differs on this course ("AQA does not need beta-plus decay"). `noteTitle` sets its heading; the default is "On this course". |
+| `replace` | `[["find", "with"], …]`, applied in order to all the text of the copy (and its flashcards). |
+
+The topic file's own top-level `replace` list is applied, after the
+entry's, to every section the file borrows: use it for wording that
+differs across the whole course ("core practical" → "required practical")
+and for links, which are written `#topic-id/section-id'`.
+
+`validate.py` checks that the source section exists, that every id named
+in `omit`, `questionTags` and `omitFacts` is in it, and that ids do not
+clash on the page. A borrowing file's own sections, questions and types
+follow the usual rules and their ids must still be unique across the site.
+The AQA files are written by `tools/build_aqa.py`.
