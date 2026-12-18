@@ -72,18 +72,18 @@ s = section(
         explain(
             "The sheet, and how to use it",
             "<p>Calculation questions on an AQA paper say <b>\"Use the Physics Equations Sheet.\"</b> The equation sheet you are given lists the equations in words and in symbols. "
-            "The skill being tested is <b>selection</b>: reading the question, listing the quantities it gives and the one it wants, and finding the equation that holds exactly those.</p>"
+            "You are tested on choosing the equation: read the question, list the quantities it gives and the one it wants, and find the equation that holds exactly those.</p>"
             "<ol class='list'>"
             r"<li>Write down the symbol for each quantity given, with its value: $m = \ldots$, $h = \ldots$ Write the unknown with a question mark: $E_p = ?$</li>"
             "<li>Scan the sheet for an equation with <b>those symbols and no other unknown</b>.</li>"
             "<li>The value of $g$ is <b>printed in the question</b> (\"gravitational field strength = 9.8 N/kg\"). Use the value you are given.</li>"
             "<li>If no single equation has them all, the question has two steps: find an equation that gives a quantity the second equation needs (see <a href='#aqa-skills/multi-step'>Multi-step calculations</a>).</li>"
             "<li>Copy the equation down as it is printed before you put any numbers in.</li></ol>"
-            "<p>Scanning the whole sheet under time pressure is slow, so it pays to know what is on it. Here it is by topic. Atomic structure (4.4) and Space physics (4.8) have no equations on the sheet.</p>"
+            "<p>Scanning the whole sheet under time pressure is slow, so get to know what is on it, topic by topic. Atomic structure (4.4) and Space physics (4.8) have no equations on the sheet.</p>"
             + SHEET_TABLE +
             "<p>A few questions give you an equation that is not on the sheet, printed in the question itself. Treat it the same way: list what you have, substitute, rearrange.</p>"
             "<p>A question may also ask you to write down the equation which links three named quantities, for one mark. Find it on the sheet and copy it. An AQA mark scheme gave that mark for the words (wave speed = frequency × wavelength) and allowed the symbols ($v = f \\lambda$).</p>"
-            "<p>Look through your own copy of the sheet before the exam. The layout on the real sheet is the one you need to be able to find your way around.</p>",
+            "<p>Look through your own copy of the sheet before the exam, because its layout is the one you will be searching.</p>",
         ),
         explain(
             "AQA's symbols, and the letters that mean two things",
@@ -112,7 +112,6 @@ s = section(
                 r"Scan the sheet for an equation with $k$, $e$ and an energy. $F = k e$ has $k$ and $e$ but gives a force. $E_e = \tfrac{1}{2} k e^2$ is the one.",
                 r"Convert first: $e = " + fmt(w_e_cm) + r"$ cm $= " + fmt(w_e) + r"$ m.",
                 r"Substitute: $E_e = \tfrac{1}{2} \times " + str(w_k) + r" \times " + fmt(w_e) + r"^2 = " + "{:.2f}".format(w_Ee) + r"$ J.",
-                "The method each time: list the symbols given, then find the equation that holds exactly those and the unknown.",
             ],
         ),
         practice("Choosing the equation", [
@@ -202,13 +201,13 @@ COMMAND_TABLE = (
     "<tr><td><b>Compare</b></td><td>How two or more things are similar and how they differ. Every point must mention both. With data, say <b>how much</b> bigger or smaller.</td><td>\"Compare the two atoms.\" <i>Both have 6 protons; carbon-14 has 2 more neutrons than carbon-12.</i></td></tr>"
     "<tr><td><b>Suggest</b></td><td>Apply what you know to a situation you have not met. A sensible, practical idea scores, even if it is not one you were taught.</td><td>\"Suggest one way to reduce the risk.\" <i>Do the experiment standing up.</i></td></tr>"
     "<tr><td><b>Use</b> (the graph, the data, Figure 2, the equations sheet)</td><td>The answer must come from that source. Values read from it should appear in your working.</td><td>\"Use data from the table in your answer.\"</td></tr>"
-    "<tr><td><b>Complete</b> / <b>Draw</b> / <b>Sketch</b></td><td>Complete: fill in what is missing in a diagram, table or sentence. Draw: an accurate diagram or line. Sketch: the right shape with the key features.</td><td>\"Complete the ray diagram.\"</td></tr>"
+    "<tr><td><b>Complete</b> / <b>Draw</b> / <b>Sketch</b></td><td>Complete: fill in what is missing in a diagram, table or sentence. Draw: an accurate diagram or line. Sketch: the right shape with the main features.</td><td>\"Complete the ray diagram.\"</td></tr>"
     "<tr><td><b>Show…</b></td><td>\"Show how you worked out your answer\" and \"Show on the graph how you obtained your answer\" mean the working or the lines on the graph carry marks of their own.</td><td>\"Show how you determine your estimate.\"</td></tr></table>"
 )
 
 s = section(
     "aq-how-aqa-marks", "tricky", "How AQA marks: calculations, command words and levels", "WS 3.3, WS 4.1, MS 3c",
-    blurb="A calculation is marked one step at a time, so a slip costs one mark and the rest can still score. Written answers are marked on particular points, or by levels in the 4-mark and 6-mark questions. Knowing which is which tells you what to write down.",
+    blurb="A calculation is marked one step at a time, so a slip costs one mark and the rest can still score. Written answers are marked on particular points, or by levels in the 4-mark and 6-mark questions.",
     checklist=[
         "Set out a calculation so that the conversion, substitution, rearrangement and answer each show",
         "Give the unit, the significant figures or standard form when the question asks for them",
@@ -228,18 +227,18 @@ s = section(
             "<tr><td><b>Unit, significant figures or standard form</b></td><td>a separate mark, <b>only when the question asks</b>: \"Give the unit\", \"Give your answer to 2 significant figures\", \"Give your answer in standard form\"</td><td>These marks can be earned with a wrong number. AQA mark schemes allowed \"a calculated value correctly rounded to 2 sig figs\", a unit \"consistent with their numerical answer\" (2300 kJ/kg in place of 2 300 000 J/kg), and standard form for an incorrectly calculated value.</td></tr></table>"
             "<p>The schemes also say that the correct final answer scores all the marks. The working is there for the day you press the wrong key: each line you wrote down can still score, and a wrong number on its own cannot.</p>"
             "<p>In a two-step calculation the value from the first step feeds the second. If the first value is wrong, the scheme allows a correct substitution of \"their calculated value\" in the second step. So finish the question even when you doubt your first answer.</p>"
-            "<p>When the answer line asks for a number of significant figures, write the unrounded value first and then the rounded one. They are two separate marks.</p>",
+            "<p>When the answer line asks for a number of significant figures, write the unrounded value first and then the rounded one, because each has its own mark.</p>",
         ),
         explain(
             "Short written answers: what counts and what does not",
-            "<p>A written answer is marked against a list of points. AQA's mark schemes sort what students write in four ways, and it helps to know them.</p>"
+            "<p>A written answer is marked against a list of points. AQA's mark schemes sort what students write in four ways.</p>"
             "<table class='tbl'><tr><th>The answer is…</th><th>What that means</th><th>Examples from AQA mark schemes</th></tr>"
             "<tr><td><b>Allowed</b></td><td>different words from the expected answer, but the same physics: it scores</td><td>\"Parallax error\" was allowed for \"random error\" when a student's eye was not level with a scale.</td></tr>"
             "<tr><td><b>Insufficient</b></td><td>true, but too vague to earn the mark</td><td>\"Human error\", \"wastes less energy\", \"measuring the angle incorrectly\" and \"reduces impact\" were each marked as insufficient. Say what went wrong, where the energy goes, or which quantity is reduced.</td></tr>"
             "<tr><td><b>Ignored</b></td><td>earns nothing and costs nothing; the rest of the answer is still marked</td><td>\"Fair test\" was ignored where the mark was for saying that two variables had been changed at once. \"Wear safety goggles\" was ignored as a way to reduce the risk from a cube of hot water.</td></tr>"
             "<tr><td><b>Not accepted</b></td><td>wrong physics: it loses the mark, even beside a correct point</td><td>\"Inversely proportional\" was not accepted as a description of a curve on which one quantity fell as the other rose, quickly at first and then more gradually. \"Use cold water\" was not accepted as a safety improvement, because the experiment needs the water hot.</td></tr></table>"
-            "<p><b>Marks that depend on each other.</b> In a question that asks which of several metals conducts best and for a reason, the reason mark depends on choosing the right metal. In a method question, the mark for \"divide the distance by the time\" depended on having said how the distance and the time were measured. Make the choice or the measurement clear before you give the reason or the calculation.</p>"
-            "<p><b>Lists.</b> If the question asks for <b>two</b> reasons, give two. Extra answers do not earn extra marks, and a wrong extra answer puts a right one at risk.</p>",
+            "<p>Some marks depend on each other. In a question that asks which of several metals conducts best and for a reason, the reason mark depends on choosing the right metal. In a method question, the mark for \"divide the distance by the time\" depended on having said how the distance and the time were measured. Make the choice or the measurement clear before you give the reason or the calculation.</p>"
+            "<p>If the question asks for <b>two</b> reasons, give two. Extra answers do not earn extra marks, and a wrong extra answer puts a right one at risk.</p>",
             tone="warn",
         ),
         explain(
@@ -257,11 +256,11 @@ s = section(
             "<tr><td>4 marks, when marked by levels: explain</td><td>Level 2 (3–4), Level 1 (1–2)</td><td>Relevant points \"identified, given in detail and logically linked to form a clear account\". At Level 1 \"there are attempts at logically linking. The resulting account is not fully clear.\"</td></tr>"
             "<tr><td>4 marks, when marked by levels: describe</td><td>Level 2 (3–4), Level 1 (1–2)</td><td>Facts, events or processes \"identified and given in detail to form an accurate account\". At Level 1 they are \"simply stated but their relevance is not clear\".</td></tr>"
             "<tr><td>4 marks, when marked by levels: compare</td><td>Level 2 (3–4), Level 1 (1–2)</td><td>\"The way(s) in which they are similar / different is made clear and (where appropriate) the magnitude of the similarity / difference is noted.\"</td></tr></table>"
-            "<p>What this means for your answer:</p>"
-            "<ul><li><b>Order matters.</b> Write the steps or the links in the order they happen. A method must be one that would work if someone followed it.</li>"
-            "<li><b>Link the points.</b> \"The current increases, <b>so</b> the force on the coil increases, <b>so</b> the cone moves further\" is a linked account. Three separate facts are Level 1.</li>"
-            "<li><b>Use the numbers</b> in a compare question: \"twice as far\", \"30 m more\".</li>"
-            "<li><b>Cover everything the question names.</b> If it asks about two things, an answer about one of them cannot reach the top level.</li></ul>"
+            "<p>To reach the top level:</p>"
+            "<ul><li>Write the steps or the links in the order they happen. A method must be one that would work if someone followed it.</li>"
+            "<li>Link the points: \"The current increases, <b>so</b> the force on the coil increases, <b>so</b> the cone moves further\" is a linked account, and three separate facts are Level 1.</li>"
+            "<li>Use the numbers in a compare question: \"twice as far\", \"30 m more\".</li>"
+            "<li>Cover everything the question names. If it asks about two things, an answer about one of them cannot reach the top level.</li></ul>"
             "<p>For the method questions, the seven steps in <a href='#aqa-skills/planning-practical'>Planning a practical: the 6-mark method question</a> give you the order.</p>",
         ),
         worked(
@@ -380,7 +379,7 @@ RP_TABLE = (
 
 s = section(
     "aq-required-practicals", "nn", "The ten required practicals: what each one is and where to find it", "8.2 · RP 1 to 10",
-    blurb="AQA names ten practicals that every Physics student carries out, and the papers set questions on them. This is the list, with the section that covers each one.",
+    blurb="AQA names ten practicals that every Physics student carries out, and the papers set questions on them. Each one has a section on its topic page.",
     checklist=[
         "Name the ten required practicals and say what each one finds out",
         "State what is measured in each practical and which equation or graph uses the measurements",
@@ -395,11 +394,11 @@ s = section(
         ),
         explain(
             "What the questions ask, whichever practical it is",
-            "<ul><li><b>The variables.</b> The independent variable is the one you change, the dependent variable is the one you measure, and the control variables are kept the same. The definitions are in <a href='#aqa-skills/keywords-ws'>Key words: the definitions that score</a>.</li>"
-            "<li><b>The method.</b> \"Describe a method\" for 6 marks is marked by levels on whether the plan would work and is in a logical order: <a href='#aqa-skills/planning-practical'>Planning a practical: the 6-mark method question</a>.</li>"
-            "<li><b>The measurements.</b> Resolution, zero error, random error, repeats and uncertainty: <a href='#aqa-skills/aq-ws-marks'>Working scientifically inside topic questions</a>.</li>"
-            "<li><b>The improvement.</b> What to change and why: <a href='#aqa-skills/evaluating-methods'>Evaluating a method: accuracy, precision and errors</a>.</li>"
-            "<li><b>The results.</b> Plotting, the line of best fit, the gradient and what the shape shows: <a href='#aqa-skills/graph-skills'>Graph skills: plotting, best fit, gradient</a>.</li></ul>",
+            "<ul><li>The variables: the independent variable is the one you change, the dependent variable is the one you measure, and the control variables are kept the same. The definitions are in <a href='#aqa-skills/keywords-ws'>Key words: the definitions that score</a>.</li>"
+            "<li>The method: \"Describe a method\" for 6 marks is marked by levels on whether the plan would work and is in a logical order: <a href='#aqa-skills/planning-practical'>Planning a practical: the 6-mark method question</a>.</li>"
+            "<li>The measurements (resolution, zero error, random error, repeats and uncertainty): <a href='#aqa-skills/aq-ws-marks'>Working scientifically inside topic questions</a>.</li>"
+            "<li>The improvement, with what to change and why: <a href='#aqa-skills/evaluating-methods'>Evaluating a method: accuracy, precision and errors</a>.</li>"
+            "<li>The results (plotting, the line of best fit, the gradient and what the shape shows): <a href='#aqa-skills/graph-skills'>Graph skills: plotting, best fit, gradient</a>.</li></ul>",
         ),
         practice("Which practical, which measurements", [
             choice("aq-sk-rp-q1", "In the required practical on force and acceleration, the force on a trolley is changed and the acceleration is measured. Which quantity must be kept the same?",
@@ -475,7 +474,7 @@ z_true = round(z_read - z_zero, 2)              # 12.45
 
 s = section(
     "aq-ws-marks", "tricky", "Working scientifically inside topic questions", "WS 1.1, 1.2, 1.6, 3.4, 3.7",
-    blurb="AQA sets one-mark and two-mark questions about how science works in the middle of questions on space, waves, density or forces: why a theory changed, why peer review matters, what kind of error was made, what the uncertainty is. Each has a particular answer.",
+    blurb="AQA sets one-mark and two-mark questions about how science works in the middle of questions on space, waves, density or forces: why a theory changed, why peer review matters, what kind of error was made, what the uncertainty is. Each has a particular answer that scores.",
     checklist=[
         "Explain why scientists replace a model or theory, with an example",
         "Give a reason why peer review is important",
@@ -488,20 +487,20 @@ s = section(
         explain(
             "Models, predictions and peer review",
             "<p><b>A scientific model</b> is an idea used to explain observations and data. Two models can both be in use, because one model may not explain every observation: light is described as a wave in some situations and as a stream of particles in others.</p>"
-            "<p><b>Why a model or theory is replaced.</b> An AQA mark scheme gave four marks for this chain, with an example:</p>"
+            "<p>An AQA mark scheme gave four marks for this chain, with an example, as the explanation of why a model or theory is replaced:</p>"
             "<ol><li>There is <b>new evidence</b> (new observations or data from experiments).</li>"
             "<li>The new evidence <b>cannot be explained by the existing model</b>, or predictions made with the old model turn out to be wrong.</li>"
             "<li>The <b>new model explains the new evidence</b>, or its predictions turn out to be correct.</li>"
             "<li><b>An example:</b> the nuclear model of the atom replacing the plum pudding model (alpha particles bouncing back from gold foil could not be explained by the plum pudding model); the Big Bang theory replacing other theories of how the universe began.</li></ol>"
             "<p>The one-mark version, \"Give the reason why scientists sometimes have to change a theory\", is the first two steps in one sentence: <i>there are new observations or evidence that do not fit the current theory</i>.</p>"
-            "<p><b>Why data supports a prediction.</b> When measured values are <b>very close to</b> the predicted values, the data supports the prediction, and so it provides evidence that the equation or model used to make the prediction works. For a prediction of direct proportionality, the data supports it when the graph is a <b>straight line through the origin</b>.</p>"
+            "<p>Data supports a prediction when the measured values are <b>very close to</b> the predicted values. It then provides evidence that the equation or model used to make the prediction works. For a prediction of direct proportionality, the data supports it when the graph is a <b>straight line through the origin</b>.</p>"
             "<p><b>Peer review</b> is the checking of a scientist's new results and methods by other scientists who work in the same field, before the work is published. An AQA mark scheme gave the mark for any one of these reasons why it matters:</p>"
             "<ul><li>it detects <b>false claims</b></li><li>it detects <b>inaccurate data</b> or mistakes</li><li>it detects <b>bias</b></li><li>it <b>checks the validity</b> of new data</li><li>it helps scientists reach a <b>consensus</b> (agreement)</li></ul>"
-            "<p>The same scheme ignored \"shows the data is accurate\" and \"proves a theory\". Peer review checks the work. It cannot prove that a theory is true. Reports of science in newspapers and online are not peer reviewed, so they may be oversimplified, inaccurate or biased.</p>",
+            "<p>The same scheme ignored \"shows the data is accurate\" and \"proves a theory\". Peer review checks the work but cannot prove that a theory is true. Reports of science in newspapers and online are not peer reviewed, so they may be oversimplified, inaccurate or biased.</p>",
         ),
         explain(
             "Measurement marks: resolution, zero error, random error, repeats",
-            "<p>The definitions are in <a href='#aqa-skills/keywords-ws'>Key words: the definitions that score</a>. This is how AQA sets them inside a practical question, and what its mark schemes credited.</p>"
+            "<p>The definitions are in <a href='#aqa-skills/keywords-ws'>Key words: the definitions that score</a>. AQA sets them inside practical questions like these, and its mark schemes credited the answers shown.</p>"
             "<table class='tbl'><tr><th>The question</th><th>What scores</th><th>What does not</th></tr>"
             "<tr><td>\"What is the <b>resolution</b> of the thermometer?\"</td><td>The size of the smallest division on its scale, with the unit: 0.1 °C, 1 mm, 1°.</td><td>the largest reading on the scale (that is the range)</td></tr>"
             "<tr><td>\"Explain why this instrument is <b>not suitable</b>.\" (2)</td><td>State its resolution, then the consequence. A protractor has a resolution of 1°, <b>so</b> it could not be used to measure the difference between the results, which were less than 1° apart. A metre rule has a lower resolution than a micrometer, <b>so</b> the measurement of a small width is less accurate.</td><td>\"The resolution is too low\" on its own was ignored, and \"fewer decimal places\" was marked as insufficient: say what the resolution is, or which instrument's is lower.</td></tr>"
@@ -519,7 +518,7 @@ s = section(
             r"<p>Every measurement has some uncertainty. For a set of repeated readings AQA uses the range of the readings about the mean:</p>"
             r"<p>$$\text{uncertainty} = \pm\dfrac{\text{range}}{2} = \pm\dfrac{\text{largest value} - \text{smallest value}}{2}$$</p>"
             "<p>The question says \"Calculate the uncertainty\" or \"Estimate the uncertainty. Show how you determine your estimate.\" It is two marks: one for the range (or the mean), one for the uncertainty. The answer line already has the ± sign printed.</p>"
-            "<p>A wider spread means a larger uncertainty. That is the link to use when a question asks why a change makes results worse. An AQA mark scheme on a ray box with a wide beam gave one mark for \"it is harder to judge where the centre of a wider ray is\" and one for \"causing a larger uncertainty in the measurements\".</p>",
+            "<p>A wider spread means a larger uncertainty, which is the link to use when a question asks why a change makes results worse. An AQA mark scheme on a ray box with a wide beam gave one mark for \"it is harder to judge where the centre of a wider ray is\" and one for \"causing a larger uncertainty in the measurements\".</p>",
         ),
         worked(
             "Uncertainty from repeated readings",

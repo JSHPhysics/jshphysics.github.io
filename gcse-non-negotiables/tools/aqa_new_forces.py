@@ -102,11 +102,11 @@ s = section(
         explain(
             "One point for the whole weight",
             diagram(com_svg(), 600, 165, "The weight arrow starts at the centre of mass and points straight down.") +
-            "<p>Gravity pulls on every part of an object. You do not draw thousands of small arrows. "
+            "<p>Gravity pulls on every part of an object. "
             "The <b>centre of mass</b> is <b>the point at which the weight of the object may be considered to act</b>, "
-            "so the whole weight is drawn as <b>one arrow</b>, starting at that point and pointing straight down.</p>"
+            "so the whole weight is drawn as one arrow, starting at that point and pointing straight down.</p>"
             "<p>An AQA mark scheme gave the mark for \"the point at which weight may be considered to act\" or for "
-            "\"the point where the mass appears to be concentrated\". Either sentence is a full answer.</p>"
+            "\"the point where the mass appears to be concentrated\".</p>"
             "<table class='tbl'><tr><th>Object</th><th>Where its centre of mass is</th></tr>"
             "<tr><td>A uniform ruler, plank or beam</td><td>at the middle of its length</td></tr>"
             "<tr><td>A uniform disc, ball or cube</td><td>at its centre</td></tr>"
@@ -118,7 +118,7 @@ s = section(
             "The newtonmeter",
             "<p>Weight is measured with a <b>calibrated spring-balance</b>, also called a <b>newtonmeter</b>. "
             "The object hangs from a spring (or sits on one), the spring stretches (or compresses), and a pointer reads the force on a scale marked in newtons.</p>"
-            "<p>Two properties of the spring make this work. Each one is a statement with its reason:</p>"
+            "<p>Two properties of the spring make this work. In an answer, give the property and then its reason:</p>"
             "<table class='tbl'><tr><th>Property of the spring</th><th>Why it matters</th></tr>"
             "<tr><td>It <b>deforms elastically</b></td><td>so it <b>returns to its original length</b> when the force is removed, and the pointer goes back to zero ready for the next reading</td></tr>"
             "<tr><td>Its extension (or compression) is <b>directly proportional to the force</b></td><td>so the instrument has a <b>linear scale</b>: equal steps of force are equal distances apart, which makes it easy to calibrate</td></tr></table>"
@@ -135,7 +135,7 @@ s = section(
                 r"Mass of one plum $= \dfrac{" + fmt(com_w_mass) + "}{" + str(com_w_n) + "} = " + fmt(com_w_each) + "$ kg.",
                 r"$W = m\,g = " + fmt(com_w_each) + r" \times 9.8$",
                 r"$W = " + fmt(com_w_weight) + "$ N.",
-                "You can also find the weight of all " + str(com_w_n) + " plums first and then divide by " + str(com_w_n) + ". The answer is the same.",
+                "You can also find the weight of all " + str(com_w_n) + " plums first and then divide by " + str(com_w_n) + ", which gives the same answer.",
             ],
         ),
         practice("Centre of mass and weight", [
@@ -200,7 +200,7 @@ in_a_child = sf(in_force / in_child)
 s = section(
     INERTIA, "nn", "Inertia", "4.5.6.2.1",
     equations=[r"\text{inertia: the tendency to continue at rest or in uniform motion}"],
-    blurb="Objects keep doing what they are already doing. That tendency has a name, and the definition is worth a mark.",
+    blurb="Objects tend to keep doing what they are already doing. The tendency is called inertia, and its definition is worth a mark.",
     tags=["H"],
     checklist=[
         "State what is meant by inertia",
@@ -212,17 +212,17 @@ s = section(
             "What inertia is",
             "<p><b>Inertia</b> is <b>the tendency of an object to continue in its state of rest or of uniform motion</b>.</p>"
             "<p>\"Uniform motion\" means a constant velocity: the same speed in the same direction. "
-            "So inertia is Newton's first law seen from the object's side. With no resultant force an object at rest stays at rest and a moving object keeps the same velocity "
+            "This is the behaviour Newton's first law describes: with no resultant force an object at rest stays at rest and a moving object keeps the same velocity "
             "(<a href='#aqa-forces/newton-first'>Newton's first law and resultant force</a>).</p>"
             "<p>An AQA mark scheme gave the mark for \"the tendency of an object to continue in its state of rest or motion\", and also allowed \"how difficult it is to change the velocity of an object\".</p>"
             "<table class='tbl'><tr><th>What you see</th><th>The inertia explanation</th></tr>"
             "<tr><td>A bus brakes and the standing passengers lurch forwards</td><td>the passengers tend to continue moving at the velocity they had; the braking force acts on the bus, and only friction from the floor acts on them</td></tr>"
             "<tr><td>A bus pulls away and the passengers seem to fall backwards</td><td>the passengers tend to stay at rest while the bus accelerates forwards under them</td></tr>"
             "<tr><td>A loaded trolley is harder to get moving than an empty one, and harder to stop</td><td>the loaded trolley has more mass, so it has more inertia</td></tr></table>"
-            "<p><b>More mass means more inertia.</b> The same resultant force changes the velocity of a large mass more slowly than the velocity of a small mass. "
+            "<p>More mass means more inertia. The same resultant force changes the velocity of a large mass more slowly than the velocity of a small mass. "
             "The measure of this is the <b>inertial mass</b>, which has its own section: "
             "<a href='#aqa-forces/inertial-mass'>Inertial mass</a>.</p>"
-            "<p>Inertia is not a force. Do not write that \"the force of inertia pushes the passenger forwards\". Nothing pushes the passenger forwards: the passenger carries on, and the bus slows down.</p>",
+            "<p>Inertia is not a force, so do not write that \"the force of inertia pushes the passenger forwards\". The passenger carries on at the same velocity while the bus slows down.</p>",
         ),
         worked(
             "Two masses, one force",
@@ -333,7 +333,7 @@ s = section(
             "Why the brakes get hot",
             "<p>When the driver presses the brake pedal, a friction force acts between the brakes and the wheel. "
             "<b>Work is done by this friction force.</b> The work done reduces the kinetic energy of the vehicle and <b>increases the internal (thermal) energy of the brakes</b>, so the <b>temperature of the brakes increases</b>.</p>"
-            "<p>The answer has two marks and they are the two halves of that sentence. An AQA mark scheme gave one mark for \"work is done due to friction (in the brakes)\" and one for \"an increase in the internal / thermal energy (of the brakes)\". "
+            "<p>An AQA mark scheme for this 2-mark answer gave one mark for \"work is done due to friction (in the brakes)\" and one for \"an increase in the internal / thermal energy (of the brakes)\". "
             "It ignored \"friction\" on its own, so the word friction needs the words <b>work is done</b> beside it.</p>"
             "<p>The link between this and the braking distance is in <a href='#aqa-forces/braking-v-squared'>Braking distance and speed squared</a>.</p>",
         ),
@@ -349,7 +349,7 @@ s = section(
             "<p><b>Large decelerations are dangerous</b> for two reasons the specification names:</p>"
             "<ul><li>the <b>brakes may overheat</b>: a large braking force does work at a high rate, so the temperature of the brakes rises a long way and they stop working properly;</li>"
             "<li>the driver may <b>lose control</b> of the vehicle: the tyres cannot provide a friction force that large, so the wheels lock and the vehicle skids.</li></ul>"
-            "<p>A large deceleration also means a large force on the people inside. That part of the story is in "
+            "<p>A large deceleration also means a large force on the people inside, which is covered in "
             "<a href='#aqa-forces/force-momentum'>Force = change in momentum ÷ time, and safety features</a> (Higher tier, Physics only).</p>"
             "<p><b>Two routes to a braking distance.</b> When a question gives the mass, the speed and a constant braking force, you can find the deceleration from $F = m\\,a$ and then use $v^2 - u^2 = 2\\,a\\,s$. "
             "Or you can find the kinetic energy and set it equal to the work done, $F\\,s$. Both give the same distance. An AQA mark scheme for a 6-mark question of this kind accepted either route.</p>",
@@ -362,7 +362,7 @@ s = section(
             [
                 "<b>(a)</b> The <b>gradient is less after 20 s</b> (the line is less steep once the velocity has fallen to 12 m/s)…",
                 "…so the <b>deceleration is smaller</b>…",
-                "…so the <b>braking force is smaller</b>. Each link starts with \"so\": gradient, then deceleration, then force.",
+                "…so the <b>braking force is smaller</b>. Write the \"so\" each time: the gradient gives the deceleration, and the deceleration gives the force.",
                 r"<b>(b)</b> The maximum deceleration is on the <b>steepest section</b>, from 0 s to 20 s. Gradient $= \dfrac{24 - 12}{20 - 0} = " + fmt(br_w_d1) + "$ m/s². "
                 r"(After 20 s it is $\dfrac{12 - 0}{60 - 20} = " + fmt(br_w_d2) + "$ m/s².)",
                 r"<b>(c)</b> $F = m\,a = " + tex(br_w_mass) + r" \times " + fmt(br_w_d1) + " = " + tex(br_w_f1) + "$ N. After 20 s the force is half of this, $" + tex(br_w_f2) + "$ N.",
@@ -406,7 +406,7 @@ s = section(
                     [r"<b>Route 1.</b> $F = m\,a$: $" + tex(br_t_force) + " = " + tex(br_t_mass) + r" \times a$, so $a = " + fmt(sf(br_t_a)) + "$ m/s² (to 3 s.f.; keep the unrounded value).",
                      r"$v^2 - u^2 = 2\,a\,s$: $0^2 - " + str(br_t_speed) + r"^2 = 2 \times (-" + fmt(sf(br_t_a, 4)) + r") \times s$, so $s = \dfrac{" + tex(br_t_speed ** 2) + r"}{2 \times " + fmt(sf(br_t_a, 4)) + "} = " + fmt(br_t_s) + "$ m.",
                      r"<b>Route 2.</b> $E_k = \tfrac{1}{2}\,m\,v^2 = \tfrac{1}{2} \times " + tex(br_t_mass) + r" \times " + str(br_t_speed) + "^2 = " + tex(int(br_t_ek)) + "$ J.",
-                     r"Work done by the brakes $= E_k$: $" + tex(int(br_t_ek)) + " = " + tex(br_t_force) + r" \times s$, so $s = " + fmt(br_t_s) + "$ m. The two routes agree."]),
+                     r"Work done by the brakes $= E_k$: $" + tex(int(br_t_ek)) + " = " + tex(br_t_force) + r" \times s$, so $s = " + fmt(br_t_s) + "$ m, the same distance as Route 1."]),
             numeric("aq-fo-br-q6", "Estimate the braking force needed to stop a family car travelling at motorway speed in a distance of " + str(br_e_dist) + " m. "
                     "Use these typical values: mass of the car " + str(br_e_mass) + " kg, motorway speed " + str(br_e_speed) + " m/s.",
                     br_e_force, "N", "The work done by the brakes is equal to the kinetic energy of the car.",
@@ -531,15 +531,15 @@ s = section(
             "Three steps, each worth a mark",
             "<p>The distance travelled is the area under a velocity–time graph "
             "(<a href='#aqa-forces/vt-graphs'>Velocity–time graphs</a>). Under a straight line you split the area into rectangles and triangles. "
-            "Under a <b>curve</b> you count squares.</p>"
+            "Under a curve you count squares.</p>"
             "<table class='tbl'><tr><th>Step</th><th>What to do</th><th>What to write</th></tr>"
             "<tr><td>1</td><td>Find what <b>one square</b> is worth: its width in seconds × its height in m/s. Read both from the axis scales.</td><td>\"each square represents $10 \\times 5 = 50$ m\"</td></tr>"
             "<tr><td>2</td><td><b>Count the squares</b> under the line. Count every whole square. Count a part square if half or more of it is under the line, and leave it out if less than half is.</td><td>\"number of squares below the line = 23\"</td></tr>"
             "<tr><td>3</td><td><b>Multiply</b> the two.</td><td>\"distance $= 23 \\times 50 = 1150$ m\"</td></tr></table>"
             "<p>Write all three lines. An AQA mark scheme for a 3-mark question of this kind gave one mark for the number of squares, one for the value of each square and one for the distance. "
             "It accepted a count one square either side of its own, because part squares are judged by eye. On the graphs in this section a count two either side is still marked correct.</p>"
-            "<p>Two things go wrong. The first is forgetting step 1 and giving the number of squares as the distance. "
-            "The second is counting the squares above the line as well as below. A pencil dot in each square as you count it stops you counting one twice.</p>"
+            "<p>The two common mistakes are giving the number of squares as the distance (forgetting step 1) "
+            "and counting the squares above the line as well as below. A pencil dot in each square as you count it stops you counting one twice.</p>"
             "<p>The answer is an <b>estimate</b> because the part squares do not fit the curve exactly. Smaller squares give a better estimate, since less of the area is in part squares.</p>",
         ),
         worked(
@@ -588,7 +588,7 @@ s = section(
                     ]), lines=4),
             choice("aq-fo-sq-q5", "A student counts 18 squares under a velocity–time curve. Each square is 20 s wide and 5 m/s tall. What is the student's estimate of the distance?",
                    ["18 m", "450 m", "1800 m", "72 m"], 2,
-                   "One square represents $20 \\times 5 = 100$ m, so 18 squares represent $18 \\times 100 = 1800$ m. The number of squares on its own is not a distance."),
+                   "One square represents $20 \\times 5 = 100$ m, so 18 squares represent $18 \\times 100 = 1800$ m. An answer of 18 m leaves out the value of one square."),
         ]),
     ],
 )
@@ -632,7 +632,7 @@ rp_u_mean = sf(sum(rp_u_vals) / 3)
 s = section(
     RP7, "tricky", "Required practical 7 with a stopwatch and a ruler", "4.5.6.2.2 · RP 7",
     equations=[r"\text{mean velocity} = \dfrac{s}{t}", r"\text{final velocity} = 2 \times \text{mean velocity}", r"a = \dfrac{\Delta v}{t}", r"\text{uncertainty} = \pm\tfrac{1}{2} \times \text{range}"],
-    blurb="The same trolley and hanging masses, but timed by hand over a measured distance. The questions are short: name the force, find the acceleration, give the uncertainty, and say what tilting the runway does.",
+    blurb="This version uses the same trolley and hanging masses, timed by hand over a measured distance. The short questions ask you to name the force, find the acceleration, give the uncertainty and say what tilting the runway does.",
     checklist=[
         "Name the force that acts through the string, and a control variable",
         "Describe how to calculate the acceleration from the distance travelled and the time taken",
@@ -643,7 +643,7 @@ s = section(
         explain(
             "The force, and what is kept the same",
             "<p>The method with light gates is in <a href='#aqa-forces/trolley-practical'>Required practical: force, mass and acceleration</a>. "
-            "This section is the version with a <b>stopwatch</b> and a <b>metre rule</b>, and the short questions that go with it.</p>"
+            "This section is the version with a stopwatch and a metre rule, and the short questions that go with it.</p>"
             "<table class='tbl'><tr><th>Question</th><th>Answer</th></tr>"
             "<tr><td>What name is given to the force that acts through the string?</td><td><b>Tension</b></td></tr>"
             "<tr><td>The force is changed. Give one control variable.</td><td>The <b>(combined) mass of the trolley and the mass hanger</b>. An AQA mark scheme also allowed the mass or the weight of the trolley.</td></tr>"
@@ -651,13 +651,13 @@ s = section(
         ),
         explain(
             "Acceleration from a distance and a time",
-            "<p>The trolley is held still, then released. It moves with a constant acceleration. You measure the <b>distance</b> $s$ it travels along the runway and the <b>time</b> $t$ it takes. Three steps turn these into an acceleration:</p>"
+            "<p>The trolley is held still, then released. It moves with a constant acceleration. You measure the distance $s$ it travels along the runway and the time $t$ it takes. Three steps turn these into an acceleration:</p>"
             "<table class='tbl'><tr><th>Step</th><th>In words</th><th>In symbols</th></tr>"
             "<tr><td>1</td><td><b>Divide the distance travelled by the time taken</b> to give the <b>mean velocity</b></td><td>mean velocity $= \\dfrac{s}{t}$</td></tr>"
             "<tr><td>2</td><td><b>Double the mean velocity</b> to give the <b>maximum (final) velocity</b></td><td>$v = 2 \\times \\dfrac{s}{t}$</td></tr>"
             "<tr><td>3</td><td><b>Divide the change in velocity by the time taken</b> to give the acceleration</td><td>$a = \\dfrac{\\Delta v}{t} = \\dfrac{v - 0}{t}$</td></tr></table>"
-            "<p><b>Why double?</b> The trolley starts from rest and gains velocity at a steady rate, so its mean velocity is half way between zero and its final velocity. The final velocity is twice the mean.</p>"
-            "<p>The mistake to avoid is stopping after step 1 and dividing the mean velocity by the time. That gives half the real acceleration.</p>"
+            "<p>The mean velocity is doubled because the trolley starts from rest and gains velocity at a steady rate, so its mean velocity is half way between zero and its final velocity.</p>"
+            "<p>If you stop after step 1 and divide the mean velocity by the time, you get half the real acceleration.</p>"
             "<p>An AQA mark scheme gave one mark for each of the three steps. It allowed \"speed\" for \"velocity\" throughout.</p>",
         ),
         explain(
@@ -837,7 +837,7 @@ s = section(
             "Three forces, not two",
             diagram(bottom_svg(), 660, 276, "An object at rest on the bottom of a tank: upthrust and normal contact force act upwards, weight acts downwards.") +
             "<p>An object that is denser than the liquid sinks, because its weight is greater than the upthrust "
-            "(<a href='#aqa-forces/floating-words'>Floating and sinking: by forces and by density</a>). The story does not end there. When the object reaches the bottom it stops, so the forces on it must balance.</p>"
+            "(<a href='#aqa-forces/floating-words'>Floating and sinking: by forces and by density</a>). When the object reaches the bottom it stops, so the forces on it must balance.</p>"
             "<table class='tbl'><tr><th>Force on the object</th><th>Direction</th><th>From</th></tr>"
             "<tr><td><b>Weight</b></td><td>downwards</td><td>the Earth's gravity</td></tr>"
             "<tr><td><b>Upthrust</b></td><td>upwards</td><td>the liquid: it is still there, because the object is still in the liquid</td></tr>"
@@ -854,7 +854,7 @@ s = section(
             diagram(tubes_svg(), 660, 256, "Four tubes of different shape joined at the bottom: the liquid stands at the same height in each.") +
             "<p>Pour a liquid into a container made of several tubes joined at the bottom. Whatever the tubes look like (wide, narrow, leaning or funnel-shaped), "
             "the liquid settles at the <b>same height in every tube</b>.</p>"
-            "<p><b>Why.</b> The pressure in a liquid at rest depends only on the <b>depth</b> below the surface, the density and $g$: $p = h\\,\\rho\\,g$. The width and shape of the tube are not in the equation. "
+            "<p>This happens because the pressure in a liquid at rest depends only on the <b>depth</b> below the surface, the density and $g$: $p = h\\,\\rho\\,g$. The width and shape of the tube are not in the equation. "
             "At the bottom, where the tubes join, the pressure from each tube must be the same. If one tube were filled higher, the pressure under it would be greater and liquid would flow away from it until the heights were equal.</p>"
             "<p>In a \"complete the diagram\" question, draw the surface in each tube as a horizontal line at the height of the level you are given. In a leaning tube the surface is still horizontal.</p>",
         ),
@@ -981,7 +981,7 @@ s = section(
             "<td>area = length × width</td><td>$p = \\dfrac{F}{A}$ gives the pressure</td><td>$p = h\\,\\rho\\,g$ gives the density (or the depth)</td></tr></table>"
             "<p><b>Marking.</b> AQA's mark schemes for two questions like these gave one mark for each line: a substitution, a rearrangement or an evaluated answer, six in all. "
             "A value that was calculated wrongly in one line could still be used correctly in the next line for that line's mark. In one of them the correct final answer on its own scored all six. "
-            "So write each line down. If you slip early on, the later lines can still score.</p>"
+            "So write each line down.</p>"
             "<p><b>Units.</b> Distances and extensions in metres, areas in m², pressures in pascals. When a question says \"Give the unit\" for a pressure, write <b>Pa</b> with a capital P; "
             "an AQA mark scheme accepted Pa, pascals or N/m² and did not accept \"pa\".</p>"
             "<p>The single steps are in <a href='#aqa-forces/moment-nn'>Moment of a force: the turning effect</a>, "
@@ -1052,7 +1052,7 @@ s = section(
                     ch_5_f2, "N", "What stays the same when the brick is moved? What does that leave the force depending on?",
                     [r"$F = p\,A$ and $p = h\,\rho\,g$, so $F = h\,\rho\,g\,A$. With $\rho$, $g$ and $A$ unchanged, $F$ is directly proportional to $h$.",
                      r"$F = " + str(ch_5_f1) + r" \times \dfrac{" + fmt(ch_5_h2) + "}{" + fmt(ch_5_h1) + "} = " + tex(ch_5_exact) + "$ N",
-                     r"To 3 significant figures: $F = " + tex(ch_5_f2) + "$ N. (The long way round is to find the density from the first depth and use it at the second. It gives the same answer.)"],
+                     r"To 3 significant figures: $F = " + tex(ch_5_f2) + "$ N. (Finding the density from the first depth and using it at the second gives the same answer.)"],
                     tags=["H", "P"]),
         ]),
     ],

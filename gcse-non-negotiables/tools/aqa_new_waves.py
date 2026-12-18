@@ -380,16 +380,16 @@ s = section(
     parts=[
         explain(
             "What the words mean",
-            "<p>All objects absorb and emit infrared radiation, whatever their temperature. A <b>perfect black body</b> is the limiting case. You can say what it is in three ways, and they all describe the same object:</p>"
+            "<p>All objects absorb and emit infrared radiation, whatever their temperature. A <b>perfect black body</b> is the extreme case. Each of these three statements describes it:</p>"
             "<ul><li>it <b>absorbs all of the radiation incident on it</b> (incident means falling on it);</li>"
             "<li>it does <b>not reflect or transmit any</b> radiation;</li>"
             "<li>it is the <b>best possible emitter</b> of radiation.</li></ul>"
             "<p>AQA has asked what is meant by a perfect black body for one mark, and its mark scheme accepted any one of those three statements.</p>"
-            "<p><b>Why the best absorber is the best emitter.</b> A good absorber of radiation is also a good emitter. A matt black surface shows both in the "
+            "<p>A good absorber of radiation is also a good emitter. A matt black surface shows both in the "
             "<a href='#aqa-waves/radiation-practical'>required practical on surfaces</a>. A perfect black body absorbs everything, so nothing can emit better at the same temperature.</p>"
-            "<p><b>Black does not mean dark.</b> The name is about absorbing. A perfect black body still emits, and how much it emits at each wavelength depends only on its temperature "
+            "<p>The name is about absorbing, and a perfect black body is not always dark. It still emits, and how much it emits at each wavelength depends only on its temperature "
             "(<a href='#aqa-waves/thermal-radiation'>Every body radiates: intensity and wavelength</a>). If it is hot enough it glows.</p>"
-            "<p><b>Reflected fraction.</b> A question may define a quantity for you, such as the fraction of the incident radiation that a surface reflects. For a perfect black body that fraction is 0, because it reflects nothing.</p>",
+            "<p>A question may define a quantity for you, such as the fraction of the incident radiation that a surface reflects. For a perfect black body that fraction is 0, because it reflects nothing.</p>",
         ),
         explain(
             "A small hole in a hollow container",
@@ -397,7 +397,7 @@ s = section(
             "<p>Make a small hole in the side of a closed tin can and the hole looks black, even if the inside of the can is shiny. The explanation has two steps:</p>"
             "<ol><li>Light that goes in through the hole is <b>reflected many times</b> inside the can before it meets the hole again.</li>"
             "<li>At <b>each reflection some of the light (energy) is absorbed</b>, so very little light leaves through the hole.</li></ol>"
-            "<p>AQA's mark scheme gave one mark for each of those two steps. The hole absorbs nearly all the radiation that falls on it, so the hole behaves almost like a perfect black body. The can itself does not.</p>",
+            "<p>AQA's mark scheme gave one mark for each of those two steps. The hole absorbs nearly all the radiation that falls on it, so the hole (and not the can) behaves almost like a perfect black body.</p>",
         ),
         worked(
             "Why an opening looks black",
@@ -405,7 +405,6 @@ s = section(
             [
                 "Light that enters the spy-hole is <b>reflected many times</b> by the walls inside the kiln before it can reach the hole again.",
                 "At <b>each reflection some of the light is absorbed</b>, so very little light comes back out of the hole, and the hole looks black.",
-                "Check: the answer says <b>many</b> reflections and says that energy is <b>absorbed at each one</b>. Both ideas are needed for both marks.",
             ],
         ),
         practice("The perfect black body", [
@@ -628,7 +627,7 @@ def cube_table(rows):
 
 s = section(
     "aq-rp10-quality", "tricky", "Required practical 10: risk, precision and resolution", "4.6.2.2 · RP 10",
-    blurb="Around the Leslie cube AQA asks about the experiment as an experiment: how to cut the risk from boiling water, what must be kept the same, what would show the readings are precise, and what a coarser detector would do to the conclusion.",
+    blurb="AQA has asked four things about the Leslie cube experiment: how to cut the risk from boiling water, what must be kept the same, what would show the readings are precise, and what a coarser detector would do to the conclusion.",
     checklist=[
         "Suggest a sensible way to reduce the risk from the boiling water",
         "State the control variable: the distance between each side of the cube and the detector",
@@ -653,7 +652,7 @@ s = section(
             "<tr><td>How would a detector with a <b>coarser resolution</b> affect the conclusion?</td>"
             "<td>Work out what the detector would read for each surface. If two readings become the same, the experiment can no longer tell those two surfaces apart, so a conclusion that ranks them cannot be made.</td>"
             "<td>\"The conclusion is wrong\" without the readings. An AQA mark scheme said that was insufficient.</td></tr></table>"
-            "<p><b>Why standing up?</b> If the cube is knocked over, a student who is standing can step back. A seated student gets the water in the lap.</p>"
+            "<p>Standing up helps because, if the cube is knocked over, a student who is standing can step back, while a seated student gets the water in the lap.</p>"
             "<p><b>Resolution</b> is the smallest change in a quantity that an instrument can show. A detector with a resolution of 1 °C shows 72.4 °C and 71.8 °C both as 72 °C.</p>",
         ),
         worked(
@@ -756,7 +755,7 @@ SN_D = sf(0.5 * SN_V * SN_T * 1e-3, 3)
 s = section(
     "aq-ps-gap-trace", "tricky", "The P–S time gap, and reading an ultrasound trace", "4.6.1.5",
     equations=[r"s = vt", r"\text{distance to earthquake} \propto \text{time between P and S arriving}", r"\text{depth} = \tfrac{1}{2} \times v \times t"],
-    blurb="Two cases where the time comes from an instrument, not from the question. A seismometer records a P-wave and then an S-wave, and the gap between them gives the distance to the earthquake. An oscilloscope shows two ultrasound pulses, and the gap between them gives a depth.",
+    blurb="In both halves of this section the time has to be read from an instrument. A seismometer records a P-wave and then an S-wave, and the gap between them gives the distance to the earthquake. An oscilloscope shows two ultrasound pulses, and the gap between them gives a depth.",
     tags=["H", "P"],
     checklist=[
         "Describe how the time between the P-wave and the S-wave arriving depends on the distance to the earthquake",
@@ -773,9 +772,9 @@ s = section(
             "<ul><li>the time for each wave to arrive is $t = \\dfrac{s}{v}$, so both times are proportional to the distance $s$;</li>"
             "<li>so the <b>time between the two waves arriving is directly proportional to the distance</b> from the earthquake to the seismometer.</li></ul>"
             "<p>AQA asked for this relationship for two marks. Its mark scheme gave both marks for saying that the distance is directly proportional to the time between the two waves arriving, "
-            "and one mark for saying only that a greater distance means a greater time, or that there is a positive correlation. \"Directly proportional\" is the stronger statement: double the distance, double the gap.</p>"
-            "<p>This is how a seismometer station finds how far away an earthquake was without knowing when it happened: it only needs the gap.</p>"
-            "<p><b>Units.</b> Seismic speeds are usually given in km/s. Use km with km/s to get a time in seconds, or convert to m/s ($\\times 1000$) when a wavelength in metres is wanted from $v = f\\lambda$. "
+            "and one mark for saying only that a greater distance means a greater time, or that there is a positive correlation. \"Directly proportional\" says more: if the distance doubles, the gap doubles.</p>"
+            "<p>A seismometer station can therefore find how far away an earthquake was from the gap alone, without knowing when the earthquake happened.</p>"
+            "<p>Seismic speeds are usually given in km/s. Use km with km/s to get a time in seconds, or convert to m/s ($\\times 1000$) when a wavelength in metres is wanted from $v = f\\lambda$. "
             "In an AQA mark scheme for a wavelength calculation, a speed left in km/s still earned the substitution and rearrangement marks; only the final answer mark needed the converted value.</p>",
         ),
         worked(
@@ -786,7 +785,7 @@ s = section(
                 "P-wave: $t = \\dfrac{s}{v} = \\dfrac{" + fmt(PW_D) + "}{" + fmt(PW_VP) + "} = " + fmt(PW_TP) + "$ s. (km divided by km/s gives seconds.)",
                 "S-wave: $t = \\dfrac{" + fmt(PW_D) + "}{" + fmt(PW_VS) + "} = " + fmt(PW_TS) + "$ s.",
                 "Time between them $= " + fmt(PW_TS) + " - " + fmt(PW_TP) + " = " + fmt(PW_GAP) + "$ s.",
-                "At " + fmt(2 * PW_D) + " km both travel times double, so the gap doubles: $" + fmt(PW_GAP2) + "$ s. Twice the distance gives twice the gap, which is what directly proportional means.",
+                "At " + fmt(2 * PW_D) + " km both travel times double, so the gap doubles: $" + fmt(PW_GAP2) + "$ s.",
             ],
         ),
         explain(
@@ -794,14 +793,14 @@ s = section(
             diagram(trace_svg(UW_FIRST, UW_SECOND, str(UW_BASE) + " μs"), 480, 230,
                     "The screen of an oscilloscope connected to an ultrasound probe on a steel block. The first pulse is the one sent into the block. The second is its reflection from a crack.") +
             "<p>Ultrasound is partly reflected at a boundary, such as a crack inside a metal block. A probe on the surface sends in a pulse and detects the reflection, and both pulses appear on a screen "
-            "(the idea, and the halving, are in <a href='#aqa-waves/echo-distances'>Echoes and ultrasound: the distance is half</a>). The new skill is getting the time from the screen:</p>"
+            "(the idea, and the halving, are in <a href='#aqa-waves/echo-distances'>Echoes and ultrasound: the distance is half</a>). To get the time from the screen and use it:</p>"
             "<ol><li><b>Count the divisions</b> between the start of the transmitted pulse and the start of the reflected pulse.</li>"
             "<li><b>Multiply by the time for each division</b> (printed beside the screen, often in μs).</li>"
             "<li><b>Convert</b>: 1 μs $= 1 \\times 10^{-6}$ s; 1 ms $= 1 \\times 10^{-3}$ s.</li>"
             "<li>The pulse went to the crack and back, so <b>depth</b> $= \\tfrac{1}{2} \\times v \\times t$.</li>"
             "<li>Round as the question asks (often 2 significant figures).</li></ol>"
             "<p>AQA set this for four marks: one for the time from the trace, one for the substitution with the half, one for the calculated value and one for rounding it to 2 significant figures. "
-            "Its mark scheme gave three of the four marks to an answer that was correct except for the halving, and it let the later marks be scored when the squares were miscounted. So show every line.</p>",
+            "Its mark scheme gave three of the four marks to an answer that was correct except for the halving, and it let the later marks be scored when the squares were miscounted, so it pays to show every line.</p>",
         ),
         worked(
             "Depth of a crack from the trace",
@@ -905,7 +904,7 @@ BAL_GRAPH = graph(
 s = section(
     "aq-clouds-night", "tricky", "Clouds at night and the Earth's temperature", "4.6.3.2",
     equations=[r"\text{emits more than it absorbs} \rightarrow \text{cools}", r"\text{absorbs more than it emits} \rightarrow \text{warms}"],
-    blurb="The same radiation balance, used on weather and climate. At night the ground emits more radiation than it absorbs, so it cools; cloud sends some of that radiation back. Over two centuries the Earth has emitted a little less than it absorbs, so it has warmed.",
+    blurb="This section uses the radiation balance on weather and climate. At night the ground emits more radiation than it absorbs, so it cools; cloud sends some of that radiation back. Over two centuries the Earth has emitted a little less than it absorbs, so it has warmed.",
     tags=["H", "P"],
     checklist=[
         "Explain why the Earth's surface cools at night, by comparing radiation emitted with radiation absorbed",
@@ -924,13 +923,13 @@ s = section(
             "Under a clear sky there is nothing to send it back, so <b>a larger proportion of the radiation is emitted into space</b>. The air under the clear sky cools faster.</p>"
             "<p>AQA set this for three marks and its mark scheme gave one for each of those three points: more is emitted than absorbed at night; cloud reflects radiation; "
             "where there is no cloud a larger proportion is emitted into space.</p>"
-            "<p><b>In the daytime the same cloud works the other way.</b> It reflects radiation from the Sun back into space before it reaches the ground, so less is absorbed and a cloudy day is cooler than a clear one. "
+            "<p>In the daytime the same cloud works the other way. It reflects radiation from the Sun back into space before it reaches the ground, so less is absorbed and a cloudy day is cooler than a clear one. "
             "Say which radiation you mean: from the Sun coming down, or from the surface going up.</p>",
         ),
         explain(
             "When the question defines a new quantity",
             "<p>These questions often start by defining something you have not met and then ask you to use it. One AQA question defined the <b>albedo</b> of an object: a measure of how much of the Sun's radiation the object reflects, "
-            "compared with the total that falls on it. A perfect reflector has an albedo of 1.0 and a perfect absorber has an albedo of 0.0. You are not expected to know the word, only to use the definition:</p>"
+            "compared with the total that falls on it. A perfect reflector has an albedo of 1.0 and a perfect absorber has an albedo of 0.0. The word is not in the specification, so the question gives the definition and you use it:</p>"
             "<table class='tbl'><tr><th>Surface</th><th>Fraction reflected</th><th>What that means</th></tr>"
             "<tr><td>a <a href='#aqa-waves/aq-black-body'>perfect black body</a></td><td>0</td><td>absorbs all the radiation incident on it</td></tr>"
             "<tr><td>the Earth's surface, on average</td><td>about 0.3</td><td>absorbs most of what reaches it</td></tr>"

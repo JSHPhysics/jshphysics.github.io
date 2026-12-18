@@ -104,3 +104,5 @@ A separate reader checked the built sections cold against the papers and the spe
 | 8 | A Unicode superscript in the hint of `aq-atom-tan-q1`. | Now `$10^{9}$`. |
 | 9 | The right option of `aq-atom-tan-q7` was twice the length of the others. | Shortened to "one of the neutrons splitting another large nucleus"; two distractors lengthened by a word or two. |
 | 10 | The fourth checklist line of `aq-atomic-decay-grid` was narrower than its practice. | Now "Explain why alpha and beta decays in the ratio one to two give a nucleus of the same element". |
+
+Text put through the humanizer skill on 2026-12-18: 14 strings changed.

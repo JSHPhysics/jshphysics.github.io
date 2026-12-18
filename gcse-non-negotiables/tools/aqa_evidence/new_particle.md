@@ -90,3 +90,5 @@ A separate blind check (8 findings; no wrong stored answer, correct index or AQA
 | 8 | `aq-pm-hg-q9` was close to the AQA hazard item | Re-set on wax melted in a tube standing in very hot water, with new options. |
 
 Both tiers pass `check_topic.js` after the changes.
+
+Text put through the humanizer skill on 2026-12-18: 9 strings changed.

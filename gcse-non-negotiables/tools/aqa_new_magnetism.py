@@ -220,7 +220,7 @@ DEVICE_CHAIN = [
     "There is a <b>current in the solenoid</b> (the circuit is complete).",
     "The current <b>creates a magnetic field</b>: the solenoid, and any iron core in it, is magnetised.",
     "The magnetic field <b>attracts the iron part</b> (a bolt, an armature), so there is a force on the iron part towards the solenoid.",
-    "The iron part <b>moves</b>, and its movement does the job: it frees a door, pushes two contacts together, or swings a hammer.",
+    "The iron part moves, and its movement does the job: it frees a door, pushes two contacts together, or swings a hammer.",
 ]
 
 s = section(
@@ -245,7 +245,7 @@ s = section(
             "<tr><td>the <b>job</b> the movement does</td><td>pulls a bolt out of a door frame, pushes two contacts together, makes a hammer hit a gong</td></tr></table>"
             "<p>The explanation is then the same four steps for every device:</p>"
             + chain_list(DEVICE_CHAIN) +
-            "<p>AQA set this for a door lock worked by a solenoid, for three marks. The mark scheme gave one mark for a current in the solenoid or circuit, one for the current creating a magnetic field (it allowed \"the solenoid is magnetised\"), and one for the field attracting the bolt. Start with the current. \"The switch is closed\" is in the question, so it is not yet an answer.</p>"
+            "<p>AQA set this for a door lock worked by a solenoid, for three marks. The mark scheme gave one mark for a current in the solenoid or circuit, one for the current creating a magnetic field (it allowed \"the solenoid is magnetised\"), and one for the field attracting the bolt. Start your answer with the current: the question has already told you that the switch is closed.</p>"
             "<p><b>Switched off</b>, run the steps backwards: no current, so no magnetic field (iron loses its magnetism quickly), so no force from the solenoid on the iron part, so the spring pushes it back.</p>"
             "<p>The moving part is <b>iron</b> because iron is a magnetic material that is magnetised easily and loses its magnetism easily. Copper, brass and aluminium are not magnetic, so the coil would not attract them. An iron part is attracted whichever way round the battery is connected: reversing the current swaps the poles of the solenoid, and the iron is attracted to either pole.</p>",
         ),
@@ -256,7 +256,7 @@ s = section(
             + diagram(relay_svg(), 640, 260, "A relay. The armature turns on its pivot: the electromagnet pulls its lower end in, so its upper end pushes the contacts together.")
             + "<p><b>The relay</b> is a switch worked by an electromagnet. Closing the switch in circuit 1 gives a current in the coil, the iron core is magnetised and attracts the lower end of the iron armature. The armature turns on its pivot, its upper end pushes the two contacts together, and circuit 2 is complete. A small current in circuit 1 switches on a large current in circuit 2, so the switch a person touches, and the wires to it, carry only the small current.</p>"
             + diagram(bell_svg(), 640, 275, "An electric bell. The current reaches the coil through the contact screw and the springy strip, so the circuit is broken each time the armature is pulled across.")
-            + "<p><b>The bell</b> has one more idea: the armature is part of its own circuit. Follow the current from the battery: through the contact screw, into the springy strip, along the strip to the coil and back to the battery.</p>"
+            + "<p>In <b>the bell</b> the armature is part of its own circuit. Follow the current from the battery: through the contact screw, into the springy strip, along the strip to the coil and back to the battery.</p>"
             "<ol class='steps'><li>The switch is pressed, so there is a current in the coil and the electromagnet attracts the iron armature.</li>"
             "<li>The armature moves towards the electromagnet and the hammer hits the gong.</li>"
             "<li>The strip has moved away from the contact screw, so the circuit is broken and the current stops.</li>"
@@ -271,7 +271,7 @@ s = section(
                 "The current <b>creates a magnetic field</b> around the solenoid.",
                 "The field <b>attracts the iron bolt</b>, so the bolt is pulled out of the door frame (the force from the solenoid is larger than the force from the spring).",
                 "(b) There is <b>no current</b> in the solenoid, so there is <b>no magnetic field</b> and no force attracting the bolt.",
-                "The <b>spring pushes the bolt back</b> into the door frame.",
+                "The spring <b>pushes the bolt back</b> into the door frame.",
             ],
         ),
         practice("Explaining devices", [
@@ -310,7 +310,7 @@ s = section(
                     marks([
                         "The nails <b>become induced magnets</b> (they are magnetised by the field of the solenoid).",
                         "They are magnetised the same way round, so they have the <b>same polarity at each end</b>: like poles are side by side, so there is a force of repulsion on each nail, away from the other.",
-                    ]) + "<p>For a question like this, AQA's mark scheme ignored \"they repel\" on its own, because that only repeats that the nails move apart, and it did not accept \"they become charged\".</p>", lines=3,
+                    ]) + "<p>For a question like this, AQA's mark scheme ignored \"they repel\" on its own, because the question has already said that the nails move apart, and it did not accept \"they become charged\".</p>", lines=3,
                     hint="What does the field of the solenoid do to each piece of iron?"),
             choice("aq-mag-dev-q7", "The battery in the door lock is turned round, so the current in the solenoid is in the opposite direction. The switch is closed. What happens to the iron bolt?",
                    ["It is pulled out of the door frame, as before", "It is pushed further into the door frame", "It does not move", "It moves in and out again and again"], 0,
@@ -401,13 +401,13 @@ s = section(
             r"<tr><td>$B$, $I$, $l$, a <b>mass</b> and a <b>time</b>; asks for a velocity</td><td>$F = BIl$ for the force on the wire</td><td>$a = F \div m$ (mass in kg), then $\Delta v = a t$</td></tr>"
             r"<tr><td>a <b>moment</b> and a distance from a pivot, with $I$ and $l$; asks for $B$ (Physics only)</td><td>$M = F d$, so $F = M \div d$ for the force on the wire</td><td>$B = F \div (I l)$, unit T</td></tr>"
             r"<tr><td><b>turns</b> on both coils, one potential difference and a <b>power</b>; asks for a current (Physics only)</td><td>$\dfrac{V_p}{V_s} = \dfrac{n_p}{n_s}$ for the missing potential difference</td><td>$V_s I_s = V_p I_p$, where each side is a power</td></tr></table>"
-            "<p>The quantity that links the two equations is the one you are not asked for: the force in the first two chains, a potential difference in the third. Work it out, write it down with its unit, and carry it into the next equation.</p>"
+            "<p>The quantity that links the two equations is the one you are not asked for: the force in the first two chains, a potential difference in the third. Write its value down with its unit, then carry it into the next equation.</p>"
             + diagram(rails_svg(), 560, 220, "A metal rod resting on two rails, seen from above. The current in the rod is at right angles to the magnetic field, so there is a force on the rod along the rails.")
             + r"<p><b>How the marks fall.</b> AQA set a rod on rails for 6 marks: the substitution into $F = BIl$, the force, the mass in kg, the substitution into $F = ma$, the acceleration, and the velocity each had a mark. The mark scheme said the $F = ma$ marks could still be given when the mass was not converted or the force was wrong. So a slip on line 2 costs one mark if lines 3 to 6 are written out, and all of them if only a final answer is written. The scheme's answer was the unrounded value, with the value to 2 or 3 significant figures allowed.</p>"
             + diagram(balance_svg(), 560, 210, "A current balance. The force on the wire in the magnetic field turns the bar one way; a small weight on the other side turns it back until it balances.")
             + r"<p><b>The current balance (Physics only).</b> When the bar balances, the moment of the weight about the pivot equals the moment of the force on the wire. If the question gives that moment, divide it by the distance from the pivot to <b>the wire</b> to get the force on the wire. In AQA's question (6 marks) the last mark was for the unit: the mark scheme accepted tesla or T and did not accept a lower-case t.</p>"
             r"<p><b>The assumption.</b> $F = BIl$ is for a conductor at right angles to the field. Asked to state one assumption in a calculation with it, write that <b>the wire is at right angles to the magnetic field</b>. An AQA mark scheme also allowed: the field is uniform, the current is constant, the wire is straight.</p>"
-            r"<p><b>The transformer pair</b> is taught, with a worked example, in <a href='#aqa-magnetism/transformer-hard'>Transformer calculations the hard way</a>. The Physics Equations Sheet writes the turns as $n_p$ and $n_s$ (this page also uses $N_p$ and $N_s$; they mean the same) and the power equation as $V_s I_s = V_p I_p$. AQA's 5-mark questions state that the transformer is 100% efficient, which is what lets you write power output = power input. The mark schemes accepted either route: the potential difference from the turns and then the current from the power, or a current from the power first.</p>",
+            r"<p><b>The transformer pair</b> is taught, with a worked example, in <a href='#aqa-magnetism/transformer-hard'>Transformer calculations the hard way</a>. The Physics Equations Sheet writes the turns as $n_p$ and $n_s$ (this page also uses $N_p$ and $N_s$; they mean the same) and the power equation as $V_s I_s = V_p I_p$. AQA's 5-mark questions state that the transformer is 100% efficient, so power output = power input. The mark schemes accepted either route: the potential difference from the turns and then the current from the power, or a current from the power first.</p>",
         ),
         worked(
             "Force, then acceleration, then velocity",
@@ -539,18 +539,18 @@ s = section(
             "<tr><td>3</td><td>5 to 6</td><td>a <b>detailed</b> explanation <b>linking variations in current to the pressure variations of a sound wave</b>, in a <b>logical sequence</b></td></tr>"
             "<tr><td>2</td><td>3 to 4</td><td>a number of relevant points, but not made precisely; a link between the loudspeaker and a sound wave is made</td></tr>"
             "<tr><td>1</td><td>1 to 2</td><td>some relevant points, but fragmented, with no logical structure</td></tr></table>"
-            "<p>So an answer that stops at \"the cone moves and makes a sound\" has not reached the sound wave, and an answer that only describes sound has not explained the loudspeaker. Write both halves.</p>"
+            "<p>An answer that stops at \"the cone moves and makes a sound\" has not reached the sound wave, and an answer that only describes sound has not explained the loudspeaker, so write both halves.</p>"
             "<p><b>First half: current to force.</b> This is the standard explanation (the figure is in <a href='#aqa-magnetism/speaker-microphone'>Loudspeaker and microphone</a>):</p>"
             + chain_list(SPEAKER_CHAIN) +
             "<p><b>Second half: coil to sound wave.</b></p>"
             + chain_list(AIR_CHAIN)
             + diagram(sound_svg(), 640, 205, "The cone pushes the air in front of it. Where the molecules are bunched together the pressure is higher (a compression); where they are spread apart it is lower (a rarefaction).")
-            + "<p><b>The links.</b> \"Variations\" is the word to notice in the question. Say what each change in the current does:</p>"
+            + "<p><b>The links.</b> The top level asks for the variations in the current to be linked to the sound wave, so say what each change in the current does:</p>"
             "<table class='tbl'><tr><th>The current…</th><th>so the force on the coil…</th><th>so the sound wave…</th></tr>"
             "<tr><td>reverses direction</td><td>reverses direction: the coil moves out, then in</td><td>has a compression, then a rarefaction</td></tr>"
             "<tr><td>is larger</td><td>is larger: the coil and cone move further</td><td>has larger pressure variations (a louder sound)</td></tr>"
             "<tr><td>varies more times each second (a higher frequency)</td><td>changes direction more often: the cone vibrates at the frequency of the current</td><td>has the same, higher frequency (a higher pitch)</td></tr></table>"
-            "<p><b>Headphones</b> are small moving-coil loudspeakers held close to the ear. The specification names them, and the explanation is the same one.</p>",
+            "<p><b>Headphones</b> are small moving-coil loudspeakers held close to the ear. AQA's specification names them, and they are explained in the same way.</p>",
         ),
         worked(
             "A Level 3 answer",

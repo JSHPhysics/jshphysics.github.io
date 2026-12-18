@@ -122,3 +122,5 @@ A second agent, given the built page and the papers but not this file, checked t
 The checker also noted that the live page lists the borrowed section id `insulation` twice. That is in `build_aqa.py`, not in these sections, and was left for the coordinator.
 
 After the fixes: `build_aqa.py` and `build_manifest.py` pass; `check_topic.js aqa-energy` passes on Higher and on Foundation.
+
+Text put through the humanizer skill on 2026-12-18: 16 strings changed.

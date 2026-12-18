@@ -128,3 +128,5 @@ A separate agent checked the built sections blind (only the JSON, the specificat
 | 12 | μ in unit text (μs, μm) outside `$…$` | Left as it is, as instructed: these are units in plain text, like m/s |
 
 Rebuilt and re-run after the fixes: `check_topic.js aqa-waves` and `--filter Foundation` both pass.
+
+Text put through the humanizer skill on 2026-12-18: 19 strings changed.

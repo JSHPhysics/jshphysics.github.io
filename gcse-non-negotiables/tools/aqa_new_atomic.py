@@ -127,18 +127,18 @@ s = section(
     parts=[
         explain(
             "Boxes",
-            r"<p>The rules for each decay are in <a href='#aqa-atomic-structure/decays'>Decay equations: what each decay does to A and Z</a>. This section is about the two ways AQA asks you to use them, and it needs alpha and beta decay only.</p>"
+            r"<p>The rules for each decay are in <a href='#aqa-atomic-structure/decays'>Decay equations: what each decay does to A and Z</a>. AQA asks you to use them in two ways, for alpha and beta decay only.</p>"
             r"<p>AQA prints the element symbols for you and writes the particles as $" + ALPHA + r"$ for alpha and $" + BETA + r"$ for beta. Your job is the missing numbers. Add up the top numbers on the right and they must equal the top number on the left. Do the same for the bottom numbers.</p>"
             r"<p>$$" + nuclide(226, 88, "Ra") + r" \rightarrow " + nuclide("\\,?\\,", 86, "Rn") + " + " + ALPHA + r"$$</p>"
             r"<p>Top: $226 = \,? + 4$, so the box is 222. Bottom, as a check: $88 = 86 + 2$.</p>"
             r"<p>$$" + nuclide(131, 53, "I") + r" \rightarrow " + nuclide(131, "\\,?\\,", "Xe") + " + " + BETA + r"$$</p>"
-            r"<p>Bottom: $53 = \,? + (-1)$, so the box is 54. The $-1$ on the beta particle is what makes the atomic number go up.</p>"
+            r"<p>Bottom: $53 = \,? + (-1)$, so the box is 54. The atomic number goes up because the beta particle carries $-1$.</p>"
             r"<p>Put each number in its own box. An AQA mark scheme for a beta decay with two boxes gave one mark for each number and accepted them in that order only, so the right two numbers in the wrong boxes scored nothing.</p>",
         ),
         explain(
             "The grid",
             diagram(grid_svg(), 520, 290, "Nucleus W decays by alpha emission to X. X decays by beta emission to Y, and Y by beta emission to Z.")
-            + r"<p>On a grid with <b>atomic number</b> along the bottom and <b>mass number</b> up the side, every nucleus is one point.</p>"
+            + r"<p>On a grid with atomic number along the bottom and mass number up the side, every nucleus is one point.</p>"
             r"<table class='tbl'><tr><th>You are asked for</th><th>What to do on the grid</th></tr>"
             r"<tr><td>the number of neutrons</td><td>read both numbers for the point, then mass number − atomic number</td></tr>"
             r"<tr><td>two nuclei of the same element</td><td>find two points with the <b>same atomic number</b> (one directly above the other)</td></tr>"
@@ -153,7 +153,7 @@ s = section(
                 r"<b>The alpha decay:</b> one alpha decay <b>decreases the atomic number by 2</b> (90 to 88).",
                 r"<b>The beta decays:</b> each beta decay increases the atomic number by 1, so two beta decays <b>increase the atomic number by 2</b> (88 to 90).",
                 r"<b>So:</b> the atomic number of Z is the <b>same as the atomic number of W</b>, and the atomic number decides the element. (The mass number has fallen by 4, so Z is a different isotope of that element.)",
-                r"AQA's mark scheme for an explanation like this gave the last mark only when the first two had been scored. The conclusion needs both changes written down first.",
+                r"AQA's mark scheme for an explanation like this gave the last mark only when the first two had been scored, so write down both changes before the conclusion.",
             ],
         ),
         practice("Boxes and the grid", [
@@ -262,7 +262,7 @@ s = section(
             r"<tr><td>the plum pudding model and the nuclear model</td><td>In the plum pudding model the positive charge is <b>spread through the whole atom</b>, with the electrons embedded in it. In the nuclear model the positive charge and most of the mass are <b>concentrated in a nucleus at the centre</b>, with the electrons orbiting it, so most of the atom is empty space.</td></tr>"
             r"<tr><td>the nuclear model and the Bohr model</td><td>In the Bohr model the electrons orbit the nucleus <b>at specific distances</b>. (In the nuclear model they could orbit at any distance.)</td></tr></table>"
             r"<p>AQA's mark scheme for the second of these gave the mark for electrons orbiting at specific distances, and allowed &quot;energy levels&quot; or &quot;shells&quot; in place of &quot;specific distances&quot;.</p>"
-            r"<p>The general point, which can be asked about any of these steps: <b>new experimental evidence may lead to a scientific model being changed or replaced</b>. The old model could not explain the new evidence and the new model could.</p>",
+            r"<p>A question on any of these steps can ask why the model changed: <b>new experimental evidence may lead to a scientific model being changed or replaced</b>. The old model could not explain the new evidence and the new model could.</p>",
         ),
         worked(
             "Putting discoveries in order",
@@ -352,15 +352,15 @@ s = section(
     parts=[
         explain(
             "Dose, occupation and location",
-            r"<p><b>Radiation dose</b> is measured in <b>sieverts (Sv)</b>. A sievert is a very large dose, so questions use millisieverts: $1000$ mSv $= 1$ Sv. You are given the unit and do not need to learn it.</p>"
+            r"<p>Radiation dose is measured in <b>sieverts (Sv)</b>. A sievert is a very large dose, so questions use millisieverts: $1000$ mSv $= 1$ Sv. You are given the unit and do not need to learn it.</p>"
             r"<p>Everyone receives a dose from <a href='#aqa-atomic-structure/background'>background radiation</a> all the time. How big it is depends on two things.</p>"
             r"<table class='tbl'><tr><th></th><th>Higher dose</th><th>Why</th></tr>"
             r"<tr><td><b>Occupation</b></td><td>pilots and cabin crew</td><td>cosmic rays come from space; high in the air there is less atmosphere above the aircraft to absorb them</td></tr>"
             r"<tr><td></td><td>workers in nuclear power stations, people who work with X-rays or radioactive sources in hospitals</td><td>they work near sources of nuclear radiation or X-rays</td></tr>"
             r"<tr><td><b>Location</b></td><td>people living where the rocks are more radioactive (granite, for example)</td><td>rocks are a natural source of background radiation</td></tr>"
             r"<tr><td></td><td>people living at high altitude, or near the site of a nuclear accident or weapons test</td><td>more cosmic rays; fallout is a man-made source</td></tr></table>"
-            r"<p><b>The calculation</b> is always the same idea: total dose = dose in each hour (or day, or year) × number of hours (or days, or years). To compare two people, work out one person's total dose first, then divide it by the other person's dose each day.</p>"
-            r"<p>Watch the time units. One person's dose is often given for each hour and the other's for each day.</p>",
+            r"<p>In every calculation, total dose = dose in each hour (or day, or year) × number of hours (or days, or years). To compare two people, work out one person's total dose first, then divide it by the other person's dose each day.</p>"
+            r"<p>Check the time units: one person's dose is often given for each hour and the other's for each day.</p>",
         ),
         worked(
             "Days for the same dose",
@@ -369,7 +369,7 @@ s = section(
                 r"<b>Total dose on the flight:</b> $" + fmt(W_FLIGHT_RATE) + r" \times " + str(W_FLIGHT_HOURS) + " = " + fmt(W_FLIGHT_DOSE) + r"$ mSv",
                 r"<b>Divide by the dose each day:</b> $\dfrac{" + fmt(W_FLIGHT_DOSE) + "}{" + fmt(W_DAY_DOSE) + "}$",
                 r"<b>Answer:</b> $= " + fmt(W_DAYS) + r"$ days",
-                r"There is more than one route. An AQA mark scheme for a question like this gave the first mark for the total dose in the stated time, and also accepted finding the worker's dose each hour first, or dividing one person's dose each hour by the other person's dose each day and multiplying by the number of hours.",
+                r"An AQA mark scheme for a question like this gave the first mark for the total dose in the stated time, and also accepted finding the worker's dose each hour first, or dividing one person's dose each hour by the other person's dose each day and multiplying by the number of hours.",
             ],
         ),
         practice("Dose", [
@@ -465,7 +465,7 @@ s = section(
             r"<tr><td>1</td><td>1 : 2</td><td>$\tfrac{1}{2}$</td></tr><tr><td>2</td><td>1 : 4</td><td>$\tfrac{1}{4}$</td></tr>"
             r"<tr><td>3</td><td>1 : 8</td><td>$\tfrac{1}{8}$</td></tr><tr><td>4</td><td>1 : 16</td><td>$\tfrac{1}{16}$</td></tr>"
             r"<tr><td>5</td><td>1 : 32</td><td>$\tfrac{1}{32}$</td></tr></table>"
-            r"<p><b>Three steps, and each one is worth writing down.</b></p>"
+            r"<p>Write down each of these three steps.</p>"
             r"<ol class='list'><li><b>Number of half-lives</b> = time ÷ half-life. Write it as a line of working.</li>"
             r"<li><b>Halve</b> that many times to go forwards in time, or <b>double</b> that many times to go back to the start. Show the halving or doubling, for example $\times 2 \times 2 \times 2$.</li>"
             r"<li><b>Answer</b>, as the ratio, the fraction or the amount the question asks for.</li></ol>"
@@ -570,7 +570,7 @@ s = section(
     "aq-atomic-half-life-hazard", "tricky", "Half-life and hazard: activity, then dose", "4.4.3.2",
     equations=[r"\text{shorter half-life} \rightarrow \text{greater activity} \rightarrow \text{greater dose each second}",
                r"\text{shorter half-life} \rightarrow \text{activity decreases quickly} \rightarrow \text{risk of harm decreases quickly}"],
-    blurb="Half-lives run from a fraction of a second to billions of years. A question on the hazard is answered through the activity: say what the half-life does to the activity, then what the activity does to the dose or the risk. Restating the half-life scores nothing.",
+    blurb="Half-lives run from a fraction of a second to billions of years. A question on the hazard is answered through the activity: say what the half-life does to the activity, then what the activity does to the dose or the risk.",
     tags=["P"],
     checklist=[
         "Pick out the shortest and longest half-life from data in standard form",
@@ -586,8 +586,8 @@ s = section(
             r"<tr><td>Which is the biggest risk to a person nearby <b>now</b>?</td><td>name the isotope with the shortest half-life → it has the <b>greatest activity</b> (emits the most radiation each second) → so the person absorbs the <b>greatest dose</b> of radiation each second</td></tr>"
             r"<tr><td>Why is waste with a shorter half-life less of a problem <b>later</b>?</td><td>its <b>activity decreases quickly</b> → so the <b>risk of harm decreases quickly</b> (it does not need to be stored or monitored for as long)</td></tr>"
             r"<tr><td>Why must waste with a long half-life be stored for so long?</td><td>its activity decreases slowly → it stays a risk of harm for a very long time</td></tr></table>"
-            r"<p>The word that earns the marks is <b>activity</b>. An AQA mark scheme for a question on which isotope is the biggest risk gave the first mark for naming the isotope, and the marks for &quot;greatest activity&quot; and &quot;greatest dose of radiation absorbed&quot; only if the right isotope had been named. It ignored &quot;shortest half-life&quot; as a reason. Saying so only repeats the table. Another AQA mark scheme ignored &quot;the waste is radioactive for less time&quot;.</p>"
-            r"<p><b>Standard form.</b> The half-lives are often given as a table in standard form. Compare the powers of ten first: $4.0 \times 10^{-3}$ s is far shorter than $1.5 \times 10^{1}$ s. Only compare the numbers in front when the powers are equal.</p>"
+            r"<p>Use the word <b>activity</b>. An AQA mark scheme for a question on which isotope is the biggest risk gave the first mark for naming the isotope, and the marks for &quot;greatest activity&quot; and &quot;greatest dose of radiation absorbed&quot; only if the right isotope had been named. It ignored &quot;shortest half-life&quot; as a reason. Saying so only repeats the table. Another AQA mark scheme ignored &quot;the waste is radioactive for less time&quot;.</p>"
+            r"<p>The half-lives are often given as a table in standard form. Compare the powers of ten first: $4.0 \times 10^{-3}$ s is far shorter than $1.5 \times 10^{1}$ s. Only compare the numbers in front when the powers are equal.</p>"
             r"<p>How the half-life is matched to a job is in <a href='#aqa-atomic-structure/choosing-source'>Choosing a source: type and half-life, with reasons</a>.</p>",
         ),
         explain(
@@ -828,7 +828,7 @@ s = section(
             r"<ol class='list'><li>the nucleus <b>splitting into two fragments</b> and releasing <b>two or three neutrons</b>;</li>"
             r"<li><b>at least one</b> of those neutrons shown being <b>absorbed by another large nucleus</b>, which then splits;</li>"
             r"<li><b>two or three more neutrons</b> released from that second fission.</li></ol>"
-            r"<p>Draw the fragments smaller than the nucleus they came from and roughly equal in size, draw the neutrons as small dots with arrows, and label what each shape is. A drawing that stops after the first fission shows fission but not a chain.</p>",
+            r"<p>Draw the fragments smaller than the nucleus they came from and roughly equal in size, draw the neutrons as small dots with arrows, and label what each shape is.</p>",
         ),
         worked(
             "Completing the diagram",

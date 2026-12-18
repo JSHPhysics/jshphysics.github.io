@@ -302,7 +302,7 @@ s = section(
             "<tr><td>resistors in <b>series</b></td><td>the total resistance is the <b>sum</b>: $R_{total} = R_1 + R_2$. Each resistor added increases the total.</td></tr>"
             "<tr><td>resistors in <b>parallel</b></td><td>the total resistance is <b>less than the smallest</b> resistor. Each resistor added decreases the total.</td></tr>"
             "<tr><td>$n$ <b>identical</b> resistors in parallel</td><td>the total resistance is inversely proportional to $n$: two give half the resistance of one, three give a third.</td></tr></table>"
-            "<p>You are not asked to calculate the total resistance of resistors in parallel, only to say that it goes down and why. The rules themselves are in <a href='#aqa-electricity/circuits-nn'>Series and parallel circuits: the rules</a>.</p>",
+            "<p>You have to say that the total resistance of resistors in parallel goes down, and why, but AQA does not ask you to calculate it. The rules are in <a href='#aqa-electricity/circuits-nn'>Series and parallel circuits: the rules</a>.</p>",
             graph=PAR_GRAPH,
         ),
         explain(
@@ -405,7 +405,7 @@ shock_ma = sf(shock_v / shock_r * 1000, 2)    # 5.0 mA
 
 s = section(
     MS_ID, "nn", "Mains situations: an earthed person, an open switch and a short circuit", "4.2.3.2, 4.2.2",
-    blurb="Three situations to explain with potential difference. A person is at earth potential, so a live wire puts about 230 V across them. A switch that is open stops the current but leaves one side of itself live. A connection with almost no resistance takes the current away from whatever it is connected across.",
+    blurb="Each of these three situations is explained with potential difference. A person is at earth potential, so a live wire puts about 230 V across them. A switch that is open stops the current but leaves one side of itself live. A connection with almost no resistance takes the current away from whatever it is connected across.",
     checklist=[
         "Explain why touching a live wire gives an earthed person an electric shock",
         "Explain why a live wire can be dangerous when a switch in the circuit is open",
@@ -417,7 +417,7 @@ s = section(
             diagram(mains_svg(), 720, 215, "Left: with the switch open the wire from the supply to the switch is still at 230 V. Right: closing a switch connected across the variable resistor short-circuits it.") +
             "<table class='tbl'><tr><th>Situation</th><th>The explanation, link by link</th></tr>"
             "<tr><td><b>A person touches a live wire</b> (an electrician changing a switch with the mains still connected)</td><td>The wire is <b>live</b>, at about 230 V. The person is <b>earthed</b> (at earth potential, 0 V). So there is a <b>large potential difference</b> between the live wire and the person, which causes a current through the person: an electric shock.</td></tr>"
-            "<tr><td><b>The switch is open</b> (the lamp is off)</td><td>The open switch breaks the circuit, so there is no current. The wire between the supply and the switch is still connected to the supply, so it is <b>still live</b>. Touching it puts about 230 V across you. Off at the switch does not mean disconnected from the mains.</td></tr>"
+            "<tr><td><b>The switch is open</b> (the lamp is off)</td><td>The open switch breaks the circuit, so there is no current. The wire between the supply and the switch is still connected to the supply, so it is <b>still live</b>. Touching it puts about 230 V across you, because switching off at the switch does not disconnect the circuit from the mains.</td></tr>"
             "<tr><td><b>A switch in parallel with a component</b> is closed</td><td>The closed switch has (effectively) <b>zero resistance</b>, so the potential difference across the component is effectively zero and the current in the component is <b>(almost) zero</b>. The switch has made a <b>short circuit</b>. The rest of the circuit now has less resistance, so the current from the supply increases.</td></tr></table>"
             "<p>An AQA mark scheme gave three marks for the first chain: one wire in the switch is live; the electrician is earthed (or at earth potential); so there will be a large potential difference between the live wire and the electrician. It allowed \"one wire is at a potential of 230 V\" for the first mark.</p>"
             "<p>In the mains, a short circuit is a live wire touching the neutral wire or anything earthed. The resistance of that path is very low, so the current is very large and the wires get hot enough to start a fire. What the fuse and the earth wire then do is in <a href='#aqa-electricity/mains-safety'>Mains safety explained: the chains the marks are on</a>.</p>",
@@ -445,7 +445,7 @@ s = section(
                    "The open switch disconnects the lamp from the live wire, so everything after the switch is no longer live. The wire that brings the supply to the switch is still connected to it, so it is still at about 230 V."),
             written(MS_ID + "-q3", "A homeowner turns a light off at the wall switch and then takes the switch apart to repair it. Explain why this is dangerous. (2)",
                     marks([
-                        "The switch being open only stops the current; the wire from the supply to the switch is <b>still live</b> (about 230 V).",
+                        "The open switch stops the current, but the wire from the supply to the switch is <b>still live</b> (about 230 V).",
                         "The homeowner is at earth potential, so touching that wire puts a <b>large potential difference</b> across them and they get an electric shock. The circuit must be disconnected from the mains supply first.",
                     ]), lines=3),
             group(MS_ID + "-q4", "A 9.0 V battery is connected in series with an ammeter, a 30 Ω fixed resistor and a variable resistor set to 60 Ω. A switch is connected in parallel with the variable resistor, as in the right-hand drawing above.", [
@@ -526,7 +526,7 @@ s = section(
             "<tr><td>a <b>milliammeter</b> in place of the ammeter</td><td>the currents are small, so they are read in mA</td></tr>"
             "<tr><td><b>small steps</b> of potential difference, such as 0.1 V</td><td>the current changes a lot over a small range of potential difference, so wide steps would miss the shape</td></tr>"
             "<tr><td><b>reverse the connections</b> to the supply and repeat</td><td>to show that the current stays at zero in the reverse direction</td></tr></table>"
-            "<p><b>The result:</b> in the forward direction there is almost no current at first, then the current rises steeply. In the reverse direction the current is zero, because a diode has a <b>very high resistance in the reverse direction</b>. The current in a diode flows in one direction only. The graph is in <a href='#aqa-electricity/iv-characteristics'>I–V characteristics: resistor, filament lamp, diode</a>.</p>"
+            "<p>In the forward direction there is almost no current at first, then the current rises steeply. In the reverse direction the current is zero, because a diode has a <b>very high resistance in the reverse direction</b>. The current in a diode flows in one direction only. The graph is in <a href='#aqa-electricity/iv-characteristics'>I–V characteristics: resistor, filament lamp, diode</a>.</p>"
             "<p>An AQA mark scheme for a six-mark method for the filament lamp in this practical listed: ammeter in series, voltmeter in parallel, a variable resistor (or a variable power pack, or a variable number of cells) to vary the current and the potential difference, a stated range and interval of potential difference, reversing the connections to the power supply for the negative values, repeat readings with a mean, and discarding anomalies. For the top level it needed a circuit that would work, if one was drawn, and a way of getting the negative values. For the diode, add the protective resistor and use the smaller steps.</p>",
         ),
         worked(
@@ -658,7 +658,7 @@ wp_r = sf(wp_p_mw / 1000 / wp_i ** 2, 2)           # 0.20 Ω
 s = section(
     SC, "tricky", "Sensor circuits with numbers, and answers in the units asked for", "4.2.1.4, 4.2.2, 4.2.4",
     equations=[r"R_{total} = R_1 + R_2", r"V = IR", r"P = VI", r"P = I^2R", r"Q = It", r"E = QV"],
-    blurb="A thermistor or LDR question with numbers has three stages: read the resistance from a graph, find the current in the series circuit, then find the potential difference across one component. The same papers give data in mW, ms, μC and kV and ask for answers in standard form or to a stated number of significant figures.",
+    blurb="A thermistor or LDR question with numbers has three stages: read the resistance from a graph, find the current in the series circuit, then find the potential difference across one component. AQA also gives data in mW, ms, μC and kV and asks for answers in standard form or to a stated number of significant figures.",
     checklist=[
         "Read the resistance of a thermistor or LDR from a graph and use it in a series circuit",
         "Find the potential difference across one component, by current or by ratio",
@@ -674,7 +674,7 @@ s = section(
             "<li><b>Add</b> the two resistances: $R_{total} = R_1 + R_2$.</li>"
             "<li><b>Current:</b> use $V = IR$ with the potential difference of the <b>supply</b> and the <b>total</b> resistance.</li>"
             "<li><b>Potential difference across one component:</b> use $V = IR$ again with that current and the resistance of <b>that component</b>.</li></ol>"
-            "<p><b>The ratio route.</b> Components in series share the potential difference of the supply in proportion to their resistances. A component with a quarter of the total resistance has a quarter of the supply's potential difference. Both routes give the same answer, and an AQA mark scheme for a five-mark question of this kind set out both.</p>"
+            "<p>You can also work by ratio. Components in series share the potential difference of the supply in proportion to their resistances. A component with a quarter of the total resistance has a quarter of the supply's potential difference. Both routes give the same answer, and an AQA mark scheme for a five-mark question of this kind set out both.</p>"
             "<p>A value read from a graph is marked with a tolerance. The same scheme allowed a small range for the thermistor's resistance and for the final answer, and a student who misread the graph could still score the later marks for correct working.</p>",
             graph=TH_GRAPH,
         ),
@@ -705,9 +705,9 @@ s = section(
             "<tr><td>μC</td><td>micro, $\\times 10^{-6}$</td><td>$3.0\\ \\mu\\text{C} = 3.0 \\times 10^{-6}$ C</td></tr>"
             "<tr><td>kV, kΩ, kW, kJ</td><td>kilo, $\\times 10^{3}$</td><td>$2.5\\ \\text{kV} = 2500$ V</td></tr>"
             "<tr><td>MJ, MW</td><td>mega, $\\times 10^{6}$</td><td>$1.8\\ \\text{MJ} = 1\\,800\\,000$ J</td></tr></table>"
-            "<p><b>Convert first</b>, on a line of its own, then substitute. In AQA mark schemes for four-mark calculations the conversion was the first mark, and the marks for substitution, rearrangement and the answer could still be given to a student who had not converted. So a forgotten prefix costs a mark, and the rest of the working still counts if it is written down.</p>"
-            "<p><b>Standard form.</b> A very small or very large answer is written as a number between 1 and 10 multiplied by a power of ten: $0.0000020\\ \\text{C} = 2.0 \\times 10^{-6}$ C. On a calculator, enter $3.0 \\times 10^{-6}$ with the $\\times 10^x$ key and put the number in brackets when you divide by it.</p>"
-            "<p><b>Significant figures.</b> When the question says \"give your answer to 2 significant figures\", the rounding is a mark of its own. Write the unrounded value from your calculator first, then the rounded one: $1.2857 \\times 10^{-3}$ A, then $1.3 \\times 10^{-3}$ A.</p>",
+            "<p>Convert first, on a line of its own, then substitute. In AQA mark schemes for four-mark calculations the conversion was the first mark, and the marks for substitution, rearrangement and the answer could still be given to a student who had not converted. So a forgotten prefix costs a mark, and the rest of the working still counts if it is written down.</p>"
+            "<p>In standard form, a very small or very large answer is written as a number between 1 and 10 multiplied by a power of ten: $0.0000020\\ \\text{C} = 2.0 \\times 10^{-6}$ C. On a calculator, enter $3.0 \\times 10^{-6}$ with the $\\times 10^x$ key and put the number in brackets when you divide by it.</p>"
+            "<p>When the question says \"give your answer to 2 significant figures\", the rounding is a mark of its own. Write the unrounded value from your calculator first, then the rounded one: $1.2857 \\times 10^{-3}$ A, then $1.3 \\times 10^{-3}$ A.</p>",
         ),
         worked(
             "A power in milliwatts",
@@ -798,7 +798,7 @@ SF = "aq-el-sphere-field"
 
 s = section(
     SF, "nn", "The field of an isolated charged sphere", "4.2.5.2",
-    blurb="The one field pattern AQA asks you to draw: straight lines out from a positively charged sphere, or in to a negatively charged one. The spreading of the lines is what tells you the field gets weaker with distance, and so does the force on a second charged object.",
+    blurb="AQA asks you to draw one field pattern: straight lines out from a positively charged sphere, or in to a negatively charged one. The lines spread out, which shows that the field, and the force on a second charged object, get weaker with distance.",
     tags=["P"],
     checklist=[
         "Draw the electric field pattern for an isolated positively or negatively charged sphere",
@@ -815,7 +815,7 @@ s = section(
             "<li>Space the lines <b>evenly</b> round the sphere.</li>"
             "<li>Put an <b>arrow</b> on each line: <b>away from</b> a positively charged sphere, <b>towards</b> a negatively charged one. The arrow is the direction of the force on a positive charge placed there.</li>"
             "<li>Check that no two lines touch or cross.</li></ol>"
-            "<p>The lines are close together at the surface and further apart further out. That is how the drawing shows that the field is <b>strongest close to the sphere</b> and gets weaker with distance. You do not have to draw anything extra to show it.</p>",
+            "<p>The lines are close together at the surface and further apart further out, which shows that the field is <b>strongest close to the sphere</b> and gets weaker with distance. You do not have to draw anything extra to show it.</p>",
         ),
         explain(
             "What the field does",

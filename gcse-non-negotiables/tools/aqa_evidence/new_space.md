@@ -99,3 +99,5 @@ The blind check (`review/blind-aqa-space.md`) found no wrong stored answer, corr
 11. **Neptune group.** The stem and part (b) now name the theory of gravity; part (c) opens "Scientists publish new results so that other scientists can check them. This is called peer review."
 
 The new drawings were not re-photographed after findings 4 and 5; the positions were checked by arithmetic.
+
+Text put through the humanizer skill on 2026-12-18: 19 strings changed.

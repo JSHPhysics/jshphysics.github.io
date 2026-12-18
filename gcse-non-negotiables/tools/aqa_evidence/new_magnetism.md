@@ -129,3 +129,5 @@ A separate agent checked the built sections blind (11 findings). All were accept
 
 After the fixes: `build_aqa.py` exits 0; `check_topic.js aqa-magnetism` passes on the default tier
 and with `--filter Foundation`; `validate.py data/aqa-magnetism.json` is OK. No id changed.
+
+Text put through the humanizer skill on 2026-12-18: 11 strings changed.

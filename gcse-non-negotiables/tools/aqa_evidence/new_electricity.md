@@ -99,3 +99,5 @@ A separate agent read the built sections cold against the specification and the 
 | 9 | T junctions had no dots. | Junction dots added to the diode circuit, the short-circuit drawing and the ohmmeter rails. |
 
 Also, at the coordinator's request, whole-number answers with a wrong whole number inside the default 2% were given a tolerance of 0.001: `aq-el-fuse-led-diode-q7b` (200 Ω), `aq-el-sensor-calcs-q2a` (6000 Ω), `-q6` (120 kV) and `-q7` (3.26 × 10⁷ C; the unrounded 32 608 696 still passes). The graph-reading chain `-q1a` to `-q1c` keeps its wider tolerances on purpose. No id changed. The drawings were rendered and looked at again; both tiers pass `check_topic.js`.
+
+Text put through the humanizer skill on 2026-12-18: 12 strings changed.

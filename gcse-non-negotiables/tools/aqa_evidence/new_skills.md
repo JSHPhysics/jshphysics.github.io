@@ -119,3 +119,5 @@ A separate agent checked the built sections blind (10 findings; no wrong stored 
 | 10 | Zero-error row read as one scheme | Fixed: "In another AQA mark scheme, 'zero the balance' was ignored…". |
 
 No finding was disputed. Rebuilt; `check_topic.js aqa-skills` passes on Higher and on Foundation.
+
+Text put through the humanizer skill on 2026-12-18: 27 strings changed.

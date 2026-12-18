@@ -52,7 +52,7 @@ s = section(
     parts=[
         explain(
             "Two stores inside the system",
-            "<p>The particles of a substance are moving, so they have <b>kinetic energy</b>. They also attract each other, so energy is stored in the way they are arranged: their <b>potential energy</b>. Add both together for <b>every</b> particle in the system and you have its <b>internal energy</b>.</p>"
+            "<p>The particles of a substance are moving, so they have <b>kinetic energy</b>. They also attract each other, so energy is stored in the way they are arranged: their <b>potential energy</b>. Add both together for every particle in the system and you have its <b>internal energy</b>.</p>"
             "<table class='tbl'><tr><th>What happens</th><th>Kinetic energy of the particles</th><th>Potential energy of the particles</th><th>Temperature</th><th>Internal energy</th></tr>"
             "<tr><td>Heated, no change of state</td><td><b>increases</b> (they move faster)</td><td>about the same</td><td>rises</td><td><b>increases</b></td></tr>"
             "<tr><td>Melting or boiling</td><td>no change</td><td><b>increases</b> (they are pulled out of their fixed positions, or apart)</td><td>constant</td><td><b>increases</b></td></tr>"
@@ -74,7 +74,7 @@ s = section(
             "Oil in a pan",
             "Cooking oil in a pan is heated from 20 °C to 150 °C. The oil stays liquid. Explain how the internal energy of the oil changes. (2 marks)",
             [
-                "Decide which case this is. The temperature rises and there is no change of state, so the change is in the <b>kinetic</b> energy of the particles.",
+                "The temperature rises and there is no change of state, so the change is in the <b>kinetic</b> energy of the particles.",
                 "First mark: the <b>mean kinetic energy of the particles</b> of the oil <b>increases</b> (the particles move faster).",
                 "Second mark: so the <b>internal energy</b> of the oil <b>increases</b>.",
             ],
@@ -136,7 +136,7 @@ worked_mass = round(worked_reading - worked_zero, 2)        # 4.68 g
 s = section(
     RP, "tricky", "Required practical 5: how good are the measurements?", "4.3.1.1 · RP 5",
     equations=[r"\text{corrected reading} = \text{reading} - \text{zero error}", r"\rho = \dfrac{m}{V}"],
-    blurb="Questions on the density practical often leave the method alone and ask about the measurements: the resolution of the instrument, a balance that does not read zero, where your eye was, the string holding the object, and what repeat readings are for. Each has a short answer with one or two words that carry the mark.",
+    blurb="Questions on the density practical often leave the method alone and ask about the measurements: the resolution of the instrument, a balance that does not read zero, where your eye was, the string holding the object, and what repeat readings are for. Each has a short answer, and one or two words in it carry the mark.",
     checklist=[
         "Compare two instruments by their resolution and say what that does to the accuracy of a measurement",
         "Correct readings for a zero error after they have been taken",
@@ -157,7 +157,7 @@ s = section(
         explain(
             "What AQA's mark schemes said",
             "<ul><li><b>Resolution.</b> When students compared a metre rule with a micrometer, an AQA mark scheme gave one mark for \"metre rule has a lower resolution\" and one for \"so is less accurate\". It said that \"fewer decimal places\" was insufficient. For a measuring cylinder that could not measure a very small volume, a scheme wanted the resolution stated as a value, or that the cylinder could not measure to 2 decimal places, and ignored \"the resolution is too low\".</li>"
-            "<li><b>Zero error.</b> When the readings had already been taken, an AQA mark scheme gave the mark for subtracting the zero reading from the measured value and ignored \"zero the balance\". Zeroing the balance is good practice before you start. It cannot correct a reading you have already written down.</li>"
+            "<li><b>Zero error.</b> When the readings had already been taken, an AQA mark scheme gave the mark for subtracting the zero reading from the measured value and ignored \"zero the balance\". Zeroing the balance before you start is good practice, but it cannot correct a reading you have already written down.</li>"
             "<li><b>Eye position.</b> An AQA mark scheme gave one mark for \"random error\", allowed \"a parallax error\", and said \"human error\" was insufficient. The second mark was for the reason: the eye position would not be the same each time. Systematic error was allowed only where the answer made clear that the student always looked from above (or always from below).</li>"
             "<li><b>String.</b> An AQA mark scheme allowed \"thin string would displace less water\" and ignored answers about the string absorbing water.</li>"
             "<li><b>Repeats.</b> Asked for two reasons for taking repeat readings, an AQA mark scheme listed \"calculate a mean\", \"reduces the effect of random errors\" and \"identify / remove anomalies\". It said \"reduces human error\" was insufficient.</li></ul>",
@@ -168,7 +168,7 @@ s = section(
             "A student finds the density of a small steel nut. With nothing on it the balance reads " + fmt(worked_zero) + " g. With the nut on it the balance reads " + fmt(worked_reading) + " g. The student lowers the nut into a measuring cylinder with a scale marked every 1 cm³. The true volume of the nut is 0.6 cm³. (a) Determine the correct mass of the nut. (b) Give one reason why the measuring cylinder cannot give an accurate value for the volume of the nut. (2 marks)",
             [
                 "(a) The balance has a zero error of " + fmt(worked_zero) + " g, so every reading is " + fmt(worked_zero) + " g too large. Subtract it: $" + fmt(worked_reading) + " - " + fmt(worked_zero) + " = " + fmt(worked_mass) + "$ g.",
-                "(b) Look at the scale: the <b>resolution</b> of the measuring cylinder is 1 cm³. A volume of 0.6 cm³ is smaller than one division, so the cylinder cannot measure it accurately.",
+                "(b) The scale is marked every 1 cm³, so the <b>resolution</b> of the measuring cylinder is 1 cm³. A volume of 0.6 cm³ is smaller than one division, so the cylinder cannot measure it accurately.",
                 "A way round it, if the question asks for an improvement: lower in ten identical nuts together and divide the rise in volume by ten, or use a measuring cylinder with a higher resolution.",
             ],
         ),
@@ -283,7 +283,7 @@ sol_m = sf(sol_E / sol_L, 2)                                # 0.0003 kg
 s = section(
     HG, "tricky", "Heating graphs and latent-heat experiments: comparing sections, and a value that is too high or too low", "4.3.2.2, 4.3.2.3",
     equations=[r"\Delta E = m c \Delta\theta", r"E = m L", r"P = \dfrac{E}{t}"],
-    blurb="With a heater of constant power, time on a heating graph stands for energy. A steeper slope means less energy for each degree; a longer flat part means more energy to change the state. The same reasoning runs a latent-heat experiment, where you may be asked whether the value of $L$ comes out too high or too low, and it lets you estimate the power of a burner from the mass of water it boils away.",
+    blurb="With a heater of constant power, time on a heating graph stands for energy. A steeper slope means less energy for each degree; a longer flat part means more energy to change the state. The same reasoning applies to a latent-heat experiment, where you may be asked whether the value of $L$ comes out too high or too low. It also lets you estimate the power of a burner from the mass of water it boils away.",
     checklist=[
         "Compare two specific heat capacities from the gradients of a heating graph, and two specific latent heats from the lengths of its flat parts",
         "Describe how a heating graph changes when more energy is transferred to the surroundings",
@@ -321,7 +321,7 @@ s = section(
             "<tr><td>Some energy was transferred to the surroundings</td><td><b>less energy</b> was transferred to the water than the value used for $E$</td><td>$E$ in the calculation is too large, so $L$ is <b>too high</b></td></tr>"
             "<tr><td>Some water evaporated before it reached 100 °C, or splashed out of the beaker</td><td>the <b>measured change in mass is too high</b> for the energy supplied (a smaller mass actually changed state at the boiling point)</td><td>$m$ in the calculation is too large, so $L$ is <b>too low</b></td></tr></table>"
             "<p>In an AQA question on this experiment, each explanation had two marks and the mark scheme made the second mark (too high, or too low) conditional on the first. A direction without the reason scored nothing.</p>"
-            "<p>A related question asks about <b>time</b>. If some energy goes to the surroundings while something is melting, the time taken to melt <b>increases</b>, because <b>more energy has to be transferred in total</b>. An AQA mark scheme gave the second mark only when the first was right.</p>"
+            "<p>A related question asks about time. If some energy goes to the surroundings while something is melting, the time taken to melt <b>increases</b>, because <b>more energy has to be transferred in total</b>. An AQA mark scheme gave the second mark only when the first was right.</p>"
             "<p>A <b>hazard</b> is the thing that could cause harm. Here it is the boiling water (or the hot heater). A burn is the injury and heatproof gloves are a precaution; neither is a hazard.</p>",
         ),
         worked(
@@ -439,7 +439,7 @@ def more_gas_svg():
 s = section(
     GAS, "tricky", "Pumping in more gas: more particles in the same volume at the same temperature", "4.3.3.1, 4.3.3.3",
     equations=[r"\text{more particles} \Rightarrow \text{more collisions with the walls each second} \Rightarrow \text{greater pressure}"],
-    blurb="There is a third way to raise the pressure of a gas: put more gas in. If the volume and the temperature stay the same, the particles are no faster and each collision is no harder. There are simply more particles, so the walls are hit more often. The explanation is short, and mentioning speed or kinetic energy spoils it.",
+    blurb="There is a third way to raise the pressure of a gas: put more gas in. If the volume and the temperature stay the same, the particles are no faster and each collision is no harder. There are more particles, so the walls are hit more often. Leave speed and kinetic energy out of the explanation.",
     tags=["H", "P"],
     checklist=[
         "Explain why adding gas to a container of fixed volume at constant temperature increases the pressure",
@@ -470,7 +470,7 @@ s = section(
             "Filling a tank",
             "A compressor pumps more air into a rigid steel tank. The temperature of the air in the tank does not change. Explain why the pressure in the tank increases. (2 marks)",
             [
-                "What is held constant? The tank is rigid, so the volume is fixed, and the temperature is constant. So the speed of the particles does not change. Only the number of particles changes.",
+                "The tank is rigid, so the volume is fixed. The temperature is constant, so the speed of the particles does not change. Only the number of particles changes.",
                 "First mark: there are <b>more air particles</b> in the tank.",
                 "Second mark: so there are <b>more collisions with the walls of the tank each second</b>, and the pressure increases.",
             ],

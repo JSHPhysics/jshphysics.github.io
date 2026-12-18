@@ -111,7 +111,7 @@ s = section(
         explain(
             "Three uses",
             "<p>The list of resources, and which are renewable, is in <a href='#aqa-energy/resources'>Energy resources</a>. This section is about comparing them. Start with what the energy is wanted for.</p>" + USES_TABLE +
-            "<p>You do not have to describe how a power station generates electricity. You do have to say why one resource suits a use better than another.</p>",
+            "<p>You do not have to describe how a power station generates electricity, only why one resource suits a use better than another.</p>",
         ),
         explain(
             "Reliability",
@@ -145,7 +145,7 @@ s = section(
                 r"<b>Energy stored in the battery:</b> $0.90 \times 420 = 378$ MJ.",
                 r"<b>Energy stored in the diesel:</b> $45 \times 60 = 2700$ MJ.",
                 "<b>Compare:</b> the diesel stores more energy than the battery, so (with the same efficiency) the diesel van has the greater range.",
-                "The third mark is the sentence. In an AQA question of this kind the comparison mark was given only when both calculations were correct, so two numbers with no conclusion would have scored 2 of the 3 marks.",
+                "The third mark is for the sentence that compares. In an AQA question of this kind it was given only when both calculations were correct, so two numbers with no conclusion would have scored 2 of the 3 marks.",
             ],
         ),
         practice("Comparing resources", [
@@ -262,7 +262,7 @@ s = section(
         explain(
             "Identifying an issue and dealing with it",
             "<p><b>What science can do.</b> Scientists measure, and the measurements show what is happening and why. Measurements of the atmosphere and of temperatures around the world show that burning fossil fuels releases carbon dioxide and that this causes global warming. Measurements near coal-fired power stations linked sulfur dioxide to acid rain.</p>"
-            "<p><b>What science cannot always do.</b> Knowing the cause does not remove it. Replacing the world's fossil-fuel power stations, cars and boilers needs decisions, money and agreement. The AQA specification names four kinds of consideration that can stand in the way.</p>" + LIMITS_TABLE +
+            "<p><b>What science cannot always do.</b> Knowing the cause does not remove it, because replacing the world's fossil-fuel power stations, cars and boilers needs decisions, money and agreement. The AQA specification names four kinds of consideration that can stand in the way.</p>" + LIMITS_TABLE +
             "<p>In an answer, give the <b>issue</b> that science has identified, then the <b>reason</b> it is hard to deal with, and say which kind of reason it is if the question asks.</p>",
         ),
         worked(
@@ -272,7 +272,7 @@ s = section(
                 "<b>Reason 1 (economic):</b> the barrage would cost a very large amount of money to build.",
                 "<b>Reason 2 (social):</b> people who live or fish there object, because the barrage would destroy the habitats of birds and fish.",
                 "Other answers work too. Political: the government has to decide to approve it and pay for it, and may prefer to spend the money elsewhere.",
-                "The science is not in doubt in any of these. The barrage would work. The reasons are about cost and about what people want.",
+                "In every one of these answers the barrage would work. The reasons are about cost and about what people want.",
             ],
         ),
         practice("Science and its limits", [
@@ -380,15 +380,15 @@ s = section(
         explain(
             "The chain",
             "<p>The single equations are in <a href='#aqa-energy/energy-stored'>The energy stored in a stretched spring</a>, <a href='#aqa-energy/gpe'>Gravitational potential energy</a> and <a href='#aqa-energy/ke'>Kinetic energy</a>. Those sections write the extension as $x$; the AQA equation sheet writes it as $e$, and this section does too. Here the answer to one equation is the starting number for the next.</p>" + CHAIN_TABLE +
-            r"<p>The word <b>maximum</b> in the question tells you to assume that all of the elastic potential energy is transferred. The mass does not go into $E_e$. It comes in at stage 3.</p>"
+            r"<p>The word <b>maximum</b> in the question tells you to assume that all of the elastic potential energy is transferred. The mass is not needed until stage 3.</p>"
             r"<p><b>Two springs.</b> Each spring stores $\tfrac{1}{2} k e^2$, so two identical springs store twice that. Do not double the extension: $e$ is squared, so doubling it would make the energy four times as big.</p>",
         ),
         explain(
             "Where the six marks are",
             r"<p>An AQA mark scheme for a pod launched upwards by two stretched cords gave the six marks like this: the substitution into $E_e = \tfrac{1}{2} k e^2$; the value of $E_e$ for one cord; the total for the two cords; the substitution into $E_p = m g h$; the rearrangement; the height. After a wrong value of $E_e$ the last three marks could still be earned by using that value correctly.</p>"
             r"<p>An AQA mark scheme for a toy launched by a spring, where the question said &quot;Give the unit&quot;, gave: the substitution into $E_e$; the value of $E_e$; the substitution into $E_k = \tfrac{1}{2} m v^2$; the rearrangement (or the value of $v^2$); the speed; and the sixth mark for the unit, m/s.</p>"
-            r"<p>So write every line. A student who writes only a wrong final answer has shown nothing that can be given a mark. A student who writes the value of $E_e$ and then goes wrong has two or three marks already.</p>"
-            r"<p>The same AQA scheme gave full marks for another route to the speed: the maximum force from $F = ke$, the maximum acceleration from $F = ma$, the mean acceleration as half the maximum, then $v^2 - u^2 = 2as$. The energy route is shorter.</p>",
+            r"<p>So write every line. A wrong final answer on its own shows nothing that can be given a mark, but a student who writes the value of $E_e$ and then goes wrong has two or three marks already.</p>"
+            r"<p>The same AQA scheme gave full marks for another route to the speed: the maximum force from $F = ke$, the maximum acceleration from $F = ma$, the mean acceleration as half the maximum, then $v^2 - u^2 = 2as$. That route takes more steps than the energy route.</p>",
         ),
         worked(
             "Two springs, to a height",
@@ -504,7 +504,7 @@ assert close(p7, 30)
 s = section(
     PC, "tricky", "Power in context: wind turbines, stairs and hills", "4.1.1.4",
     equations=[r"P = \dfrac{E}{t}", r"P = \dfrac{W}{t}", r"E_k = \tfrac{1}{2} m v^2", r"E_p = m g h"],
-    blurb="Three situations AQA has used to test power as energy transferred each second: the wind passing a turbine, a person running up stairs, and a cyclist on the level and on a hill. Each has an explanation that needs more than the equation.",
+    blurb="Three situations AQA has used to test power as energy transferred each second: the wind passing a turbine, a person running up stairs, and a cyclist on the level and on a hill. Each is asked as an explanation as well as a calculation.",
     checklist=[
         "Explain why the power of a wind turbine changes by a factor of eight when the wind speed doubles or halves",
         "Find the speed of the air from the power output and the mass of air passing each second",
@@ -516,9 +516,9 @@ s = section(
         explain(
             "Wind turbines: the factor of eight",
             r"<p>The power output of a wind turbine depends on the <b>kinetic energy of the air that passes the blades each second</b>. The kinetic energy of the air passing in one second is $E_k = \tfrac{1}{2} m v^2$, with $m$ the mass of air passing in that second. The power output is directly proportional to this.</p>"
-            r"<p>When the wind speed changes, <b>two</b> things in that equation change:</p><ul>"
-            r"<li>the <b>mass of air</b> passing the blades each second. Faster air means more of it arrives each second. Double the speed, double the mass.</li>"
-            r"<li>the <b>speed squared</b>. Double the speed, and $v^2$ is four times as great.</li></ul>"
+            r"<p>When the wind speed changes, two things in that equation change:</p><ul>"
+            r"<li>the <b>mass of air</b> passing the blades each second: faster air means more of it arrives each second, so doubling the speed doubles the mass;</li>"
+            r"<li>the <b>speed squared</b>: doubling the speed makes $v^2$ four times as great.</li></ul>"
             r"<p>Together: $2 \times 4 = 8$. Doubling the wind speed makes the power output <b>eight times</b> as great, and halving the wind speed cuts it to <b>one eighth</b>.</p>"
             r"<p>An AQA mark scheme for the effect of halving the wind speed gave three marks: the mass of air passing the turbine blades is halved, which decreases the kinetic energy by a factor of two; the lower speed decreases the kinetic energy by a factor of four; so the kinetic energy decreases by a factor of eight. It allowed &quot;power output&quot; in place of &quot;kinetic energy&quot; throughout. An answer that gives only the factor of four from $v^2$ has one of the two reasons.</p>",
         ),
@@ -533,8 +533,8 @@ s = section(
         explain(
             "A cyclist: steady speed and hills",
             r"<p><b>Steady speed on a level road.</b> The cyclist does work each second, and energy in the chemical store in the cyclist's body decreases. The kinetic energy is not changing, so all of that work is done against air resistance and friction. The work done by the cyclist equals the work done against the resistive forces.</p>"
-            r"<p><b>Uphill.</b> The cyclist's <b>maximum power output is constant</b>: the muscles cannot transfer energy any faster on a hill. Uphill, <b>additional work is done against gravity</b> each second, because the cyclist's gravitational potential energy is increasing. Less of the power is left to do work against air resistance, so the <b>maximum speed is lower</b>.</p>"
-            r"<p>An AQA mark scheme gave three marks for this: maximum speed is lower; because the maximum power output of the cyclist is constant; additional work is done against gravity (or the gravitational potential energy of the cyclist is increased). It did not accept &quot;additional work done against friction or air resistance&quot;: the hill does not add friction, it adds height.</p>",
+            r"<p><b>Uphill.</b> The cyclist's <b>maximum power output is constant</b>: the muscles cannot transfer energy any faster on a hill. On the hill, <b>additional work is done against gravity</b> each second, because the cyclist's gravitational potential energy is increasing. Less of the power is left to do work against air resistance, so the <b>maximum speed is lower</b>.</p>"
+            r"<p>An AQA mark scheme gave three marks for this: maximum speed is lower; because the maximum power output of the cyclist is constant; additional work is done against gravity (or the gravitational potential energy of the cyclist is increased). It did not accept &quot;additional work done against friction or air resistance&quot;: the extra work on a hill comes from gaining height.</p>",
         ),
         worked(
             "Speed of the wind from the power",
@@ -684,7 +684,7 @@ s = section(
     RP, "tricky", "Required practical 2: testing thermal insulators", "4.1.2.1 · RP 2",
     tags=["P"],
     equations=[r"\Delta E = m c \Delta\theta"],
-    blurb="Hot water in a can, insulation wrapped round it, and a stopwatch. AQA gives you the method and asks about it: which variable is which, how good the thermometer is, where the errors come from, and what the times tell you about thermal conductivity.",
+    blurb="You wrap insulation round a can of hot water and time how long the water takes to cool. AQA gives you the method and asks about it: which variable is which, how good the thermometer is, where the errors come from, and what the times tell you about thermal conductivity.",
     checklist=[
         "Describe the method: time how long hot water takes to cool by a fixed amount with each insulator",
         "Identify the independent, dependent and control variables for the material test and for the thickness test",
@@ -709,8 +709,8 @@ s = section(
             "<p>The same amount of energy leaves the water in every test. So:</p><ul>"
             "<li>a <b>shorter time</b> means a <b>higher rate of energy transfer</b> through the material, which means a <b>higher thermal conductivity</b>: a worse insulator;</li>"
             "<li>a <b>longer time</b> means a lower rate of energy transfer and a lower thermal conductivity: a better insulator.</li></ul>"
-            "<p>An AQA mark scheme for comparing two materials from their times gave one mark for \"(same) temperature decrease in a shorter time means a higher thermal conductivity\" (it allowed the converse) and one for \"the rate of energy transfer is higher\". The word that links the time to the conductivity is <b>rate</b>.</p>"
-            "<p>The same idea runs through other thermal conductivity experiments. If blocks of different metals each melt ice for one minute, the metal that melts the <b>greatest mass of ice</b> has the highest thermal conductivity.</p>",
+            "<p>An AQA mark scheme for comparing two materials from their times gave one mark for \"(same) temperature decrease in a shorter time means a higher thermal conductivity\" (it allowed the converse) and one for \"the rate of energy transfer is higher\". Link the time to the conductivity through the <b>rate</b> of energy transfer.</p>"
+            "<p>Other thermal conductivity experiments are read the same way. If blocks of different metals each melt ice for one minute, the metal that melts the <b>greatest mass of ice</b> has the highest thermal conductivity.</p>",
         ),
         explain(
             "The measurement questions",

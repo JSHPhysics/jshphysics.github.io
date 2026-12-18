@@ -121,3 +121,5 @@ A separate agent checked the built sections blind (13 findings). What was done w
 | 13 | Connected-tubes figure: tubes drawn full to the brim | Redrawn with the liquid level well below the tops of the tubes; rendered and looked at. |
 
 After these changes `check_topic.js aqa-forces` passes on Higher and on Foundation.
+
+Text put through the humanizer skill on 2026-12-18: 18 strings changed (25 edits).

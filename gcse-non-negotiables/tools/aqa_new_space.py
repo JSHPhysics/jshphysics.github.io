@@ -183,12 +183,12 @@ section_bb = section(
         explain(
             "What the theory says",
             "<p>The <b>Big Bang theory</b> is the accepted model of how the universe began. It says that the universe began from a <b>very small region</b> that was <b>extremely hot and dense</b>. Since then the universe, which means space itself, has been <b>expanding</b>.</p>"
-            "<p>When a question asks how the theory describes the universe at its beginning, the words that matter are <b>hot and dense</b>. An AQA mark scheme gave the mark for \"(extremely) hot and dense\" and ignored \"very small\", so an answer that only says the universe was very small does not score. Write all three: very small, extremely hot, extremely dense.</p>"
+            "<p>When a question asks how the theory describes the universe at its beginning, write <b>hot and dense</b>. An AQA mark scheme gave the mark for \"(extremely) hot and dense\" and ignored \"very small\", so an answer that only says the universe was very small does not score. Write all three: very small, extremely hot, extremely dense.</p>"
             "<p>Our solar system is a small part of the <b>Milky Way galaxy</b>. A galaxy is a collection of billions of stars, and the universe contains billions of galaxies. The evidence for the Big Bang comes from the light of those other galaxies.</p>",
         ),
         explain(
             "The evidence, one link at a time",
-            "<p><a href='#aqa-space/redshift'>Red-shift</a> has the first two links: the light from distant galaxies has an observed increase in wavelength, so those galaxies are moving away from us. This section carries the argument on to the Big Bang.</p>"
+            "<p><a href='#aqa-space/redshift'>Red-shift</a> has the first two links: the light from distant galaxies has an observed increase in wavelength, so those galaxies are moving away from us. Links 2 to 4 take the argument on to the Big Bang.</p>"
             "<table class='tbl'><tr><th>Link</th><th>What is observed or worked out</th><th>Words to use</th></tr>"
             "<tr><td>1</td><td>Light from distant galaxies shows red-shift.</td><td>there is an <b>observed increase in wavelength</b>, so the galaxies are <b>moving away</b> from us</td></tr>"
             "<tr><td>2</td><td>The further away the galaxy, the bigger the red-shift.</td><td>the <b>furthest galaxies are moving the fastest</b></td></tr>"
@@ -201,13 +201,13 @@ section_bb = section(
         explain(
             "The same evidence as a diagram",
             diagram(arrows_svg(), 600, 280, "Galaxies moving away from the Milky Way. Each arrow is the velocity of a galaxy relative to the Milky Way: the further the galaxy, the longer the arrow.") +
-            "<p>The arrows all point <b>away</b> from the Milky Way, and the galaxies that are <b>further away have longer arrows</b>, so they are moving away faster. It is the graph drawn as a picture, and the answer is the same two steps: the furthest galaxies are moving away the fastest, which suggests that at some time all the galaxies started at the same point.</p>"
-            "<p>The Milky Way is in the middle of the diagram only because the measurements are made from here. The diagram shows that the galaxies are moving apart. It does not show that we are at the centre of the universe.</p>",
+            "<p>The arrows all point <b>away</b> from the Milky Way, and the galaxies that are <b>further away have longer arrows</b>, so they are moving away faster. The diagram shows what the graph shows, and the answer has the same two steps: the furthest galaxies are moving away the fastest, which suggests that at some time all the galaxies started at the same point.</p>"
+            "<p>The Milky Way is in the middle of the diagram because the measurements are made from here. The diagram shows that the galaxies are moving apart, and it does not show that we are at the centre of the universe.</p>",
         ),
         explain(
             "Two galaxies' spectra against the Sun's",
             diagram(spectra_svg(worked_rows), 600, spectra_height(worked_rows), "The same pattern of dark lines in the visible spectrum of the Sun and of two distant galaxies. The dashed lines show where the Sun's lines are.") +
-            "<p>The spectrum of the Sun and of every galaxy is crossed by <b>dark lines</b> with the same pattern. The Sun is not moving away from us, so its lines are the reference. In a galaxy's spectrum, look at <b>which way</b> the whole pattern has moved and <b>how far</b>.</p>"
+            "<p>The spectrum of the Sun and of every galaxy is crossed by <b>dark lines</b> with the same pattern. The Sun is not moving away from us, so its lines are the reference. In a galaxy's spectrum, look at which way the whole pattern has moved and how far.</p>"
             "<table class='tbl'><tr><th>What you see</th><th>What it tells you</th></tr>"
             "<tr><td>the lines have moved towards the <b>red end</b></td><td>the wavelength of the lines has <b>increased</b> (red-shift), so the galaxy is <b>moving away</b> from us</td></tr>"
             "<tr><td>the lines have moved <b>further</b> in one galaxy than in another</td><td>that galaxy has the <b>greater red-shift</b></td></tr>"
@@ -221,7 +221,7 @@ section_bb = section(
             [
                 "<b>Both galaxies:</b> in both spectra the dark lines have moved towards the red end. Both show <b>red-shift</b> (the wavelength of the lines has increased), so <b>both galaxies are moving away from us</b>.",
                 "<b>Compare the shifts:</b> the lines of galaxy A have moved further than the lines of galaxy B, so <b>A shows a greater red-shift than B</b>.",
-                "<b>What that means:</b> so <b>galaxy A is travelling away from us faster than galaxy B</b>. (If the question asks for conclusions and not only velocities, add that A is further away from us than B.)",
+                "<b>What that means:</b> so <b>galaxy A is travelling away from us faster than galaxy B</b>. If the question asks for conclusions, also say that A is further away from us than B.",
             ],
         ),
         explain(
@@ -313,7 +313,7 @@ section_el = section(
     parts=[
         explain(
             "Fusion makes new elements",
-            "<p>In <b>nuclear fusion</b>, small (light) nuclei <b>join</b> to form a larger (heavier) nucleus, and energy is released. The larger nucleus has more protons, and the number of protons is what decides which element a nucleus is. So every fusion reaction makes a nucleus of a <b>different, heavier element</b>. That is how fusion processes lead to the formation of new elements. The life-cycle stages themselves are in <a href='#aqa-space/star-cycles'>The life cycles of stars</a>.</p>"
+            "<p>In <b>nuclear fusion</b>, small (light) nuclei <b>join</b> to form a larger (heavier) nucleus, and energy is released. The larger nucleus has more protons, and the number of protons is what decides which element a nucleus is. So every fusion reaction makes a nucleus of a <b>different, heavier element</b>. The stages of the life cycle are in <a href='#aqa-space/star-cycles'>The life cycles of stars</a>.</p>"
             "<table class='tbl'><tr><th>Where</th><th>What fusion makes there</th></tr>"
             "<tr><td><b>Main sequence star</b></td><td><b>hydrogen</b> nuclei fuse to form <b>helium</b> nuclei</td></tr>"
             "<tr><td><b>Red giant</b> or <b>red supergiant</b></td><td>helium nuclei fuse to form heavier elements; in the most massive stars fusion carries on, making heavier and heavier elements <b>up to iron</b></td></tr>"
@@ -396,7 +396,7 @@ section_cmp = section(
             "<tr><td><b>Then</b></td><td><b>expands</b> to become a <b>red giant</b></td><td><b>expands</b> to become a <b>red supergiant</b></td></tr>"
             "<tr><td><b>Then</b></td><td><b>contracts</b> (collapses) to become a <b>white dwarf</b></td><td><b>explodes</b> in a <b>supernova</b></td></tr>"
             "<tr><td><b>Finally</b></td><td><b>cools</b> to become a <b>black dwarf</b></td><td>becomes a <b>neutron star</b> or a <b>black hole</b></td></tr></table>"
-            "<p>The verbs carry marks. In an AQA three-mark question on what happens to a star the size of the Sun after the main sequence, the marks were for: it will <b>expand</b> to become a red giant, <b>collapse</b> to become a white dwarf, and <b>cool</b> to become a black dwarf. The stages had to be in the correct sequence to score all three marks. AQA prints the massive star's giant stage as \"red super giant\"; it is the same thing as a red supergiant.</p>",
+            "<p>Each stage needs its verb. In an AQA three-mark question on what happens to a star the size of the Sun after the main sequence, the marks were for: it will <b>expand</b> to become a red giant, <b>collapse</b> to become a white dwarf, and <b>cool</b> to become a black dwarf. The stages had to be in the correct sequence to score all three marks. AQA prints the massive star's giant stage as \"red super giant\"; it is the same thing as a red supergiant.</p>",
         ),
         worked(
             "The six-mark comparison",
@@ -407,17 +407,17 @@ section_cmp = section(
                 "<b>Pair 1:</b> after the main sequence both stars expand. The star like the Sun becomes a red giant, whereas the much more massive star becomes a red supergiant.",
                 "<b>Pair 2:</b> the star like the Sun then contracts to become a white dwarf, but the much more massive star explodes in a supernova.",
                 "<b>Pair 3:</b> the white dwarf cools to become a black dwarf, whereas the supernova leaves a neutron star or a black hole.",
-                "<b>Check:</b> the answer names every stage in order, says what is the same, and sets each difference side by side. That is what lifts it into the top level.",
+                "<b>Check:</b> the answer names every stage in order, says what is the same, and sets each difference side by side, which is what the top level asks for.",
             ],
         ),
         explain(
             "The temperature–luminosity diagram",
             diagram(tl_svg(compare_points), 600, 345, "Four groups of stars. A star's surface temperature and relative luminosity decide which group it is in. X, Y and Z are stars used in the practice questions.") +
-            "<p>Astronomers sort stars by two measurements. <b>Surface temperature</b> is on the horizontal axis. <b>Relative luminosity</b> is on the vertical axis: it compares the energy a star emits every second with the Sun's, so a star with a relative luminosity of 1 emits the same amount of energy every second as the Sun. You do not need to know this diagram. The question explains it, and the skill is reading it.</p>"
+            "<p>Astronomers sort stars by two measurements. <b>Surface temperature</b> is on the horizontal axis. <b>Relative luminosity</b> is on the vertical axis: it compares the energy a star emits every second with the Sun's, so a star with a relative luminosity of 1 emits the same amount of energy every second as the Sun. You do not need to learn this diagram: the question explains it, and you only have to read it.</p>"
             "<p>Two things to check before writing anything:</p>"
             "<ul><li>The temperature axis usually runs <b>backwards</b>: the temperature <b>decreases to the right</b>. A star that moves to the right is getting cooler.</li>"
-            "<li>The luminosity scale does not go up in equal steps. Each mark is 100 times the one below.</li></ul>"
-            "<p><b>Describing a change.</b> A star moves from one group to another during its life. For each move, name the two groups in order, then say what happens to <b>each</b> quantity: surface temperature (increases or decreases) and relative luminosity (increases or decreases). AQA set this for four marks, marked in two levels. The top level (3 to 4 marks) was for facts given in detail to form an accurate account, so naming the groups without saying how the temperature and the luminosity change stays in the lower level.</p>",
+            "<li>On the luminosity scale each mark is 100 times the one below, so the steps are not equal.</li></ul>"
+            "<p><b>Describing a change.</b> A star moves from one group to another during its life. For each move, name the two groups in order, then say what happens to each quantity: surface temperature (increases or decreases) and relative luminosity (increases or decreases). AQA set this for four marks, marked in two levels. The top level (3 to 4 marks) was for facts given in detail to form an accurate account, so naming the groups without saying how the temperature and the luminosity change stays in the lower level.</p>",
         ),
         worked(
             "The Sun's future from the diagram",
@@ -426,7 +426,7 @@ section_cmp = section(
                 "<b>The route:</b> the Sun goes from the main sequence to the red giants, and then from the red giants to the white dwarfs.",
                 "<b>Main sequence → red giant:</b> the red giants are to the right of the Sun and above it. So the Sun's surface temperature <b>decreases</b> and its relative luminosity <b>increases</b>.",
                 "<b>Red giant → white dwarf:</b> the white dwarfs are to the left of the red giants and far below them. So the surface temperature <b>increases</b> and the relative luminosity <b>decreases</b>.",
-                "<b>Check:</b> two moves, and two changes for each move. That is the detailed, accurate account the top level asks for.",
+                "<b>Check:</b> the answer has two moves and two changes for each move, which is the detail the top level asks for.",
             ],
         ),
         practice("Comparing life cycles and reading the diagram", [
@@ -466,8 +466,8 @@ section_cmp = section(
                     "<p><b>4 marks, marked in two levels.</b> A top-level answer has the moves in order with both changes for each:</p>" +
                     marks([
                         "Y goes from the <b>red giant</b> group to the <b>white dwarf</b> group.",
-                        "In that change its surface temperature <b>increases</b> (the white dwarfs are to the left)…",
-                        "…and its relative luminosity <b>decreases</b> (the white dwarfs are much lower on the diagram).",
+                        "In that change its surface temperature <b>increases</b> (the white dwarfs are to the left).",
+                        "Its relative luminosity <b>decreases</b> (the white dwarfs are much lower on the diagram).",
                         "As the white dwarf <b>cools</b> to become a black dwarf, its surface temperature <b>decreases</b> and its relative luminosity decreases further, until it no longer emits light.",
                     ]), lines=6),
         ]),
@@ -549,7 +549,7 @@ t_total_h = sf(t_orbits * t_period / 3600, 3)
 section_orb = section(
     ORB, "tricky", "Orbit calculations from a graph: complete orbits in 24 hours", "4.8.1.3",
     equations=[r"s = v\,t", r"24 \text{ h} = 86\,400 \text{ s}"],
-    blurb="A five-mark calculation that needs no new physics, only distance = speed × time used carefully: read the length of one orbit from a graph, find the time for one orbit, find how many fit into 24 hours, and round down.",
+    blurb="A five-mark calculation that uses only distance = speed × time: read the length of one orbit from a graph, find the time for one orbit, find how many fit into 24 hours, and round down.",
     tags=["P"],
     checklist=[
         "Read the length of one orbit from a graph",
@@ -566,7 +566,7 @@ section_orb = section(
             "<tr><td>2</td><td>Find the <b>time for one orbit</b>: $t = s \\div v$.</td><td>km with km/s gives seconds</td></tr>"
             "<tr><td>3</td><td>Put <b>24 hours</b> into the same unit: $24 \\times 60 \\times 60 = 86\\,400$ s.</td><td>dividing 24 by a time in seconds</td></tr>"
             "<tr><td>4</td><td><b>Divide</b>: number of orbits = time available ÷ time for one orbit. Then <b>round down</b>.</td><td>\"complete orbits\" means whole orbits finished</td></tr></table>"
-            "<p><b>The trap is the last step.</b> If the division gives 15.6, the satellite has finished 15 orbits and is part of the way round its sixteenth. The number of <b>complete</b> orbits is <b>15</b>. Rounding 15.6 to 16 in the usual way counts an orbit that has not been finished. In AQA's five-mark question the last mark was for this: the mark scheme gave five marks for the rounded-down answer and four for the answer rounded up.</p>"
+            "<p><b>Round down at the end.</b> If the division gives 15.6, the satellite has finished 15 orbits and is part of the way round its sixteenth. The number of <b>complete</b> orbits is <b>15</b>. Rounding 15.6 to 16 in the usual way counts an orbit that has not been finished. In AQA's five-mark question the last mark was for this: the mark scheme gave five marks for the rounded-down answer and four for the answer rounded up.</p>"
             "<p><b>Another route.</b> Find the total distance the satellite travels in 24 hours (speed × $86\\,400$ s), then divide by the length of one orbit. You can also work in km/h and hours throughout. AQA's mark scheme accepted these routes for full marks. Whichever you use, show each step: a slightly different graph reading was allowed as long as the working that followed was consistent with it.</p>",
             graph=orbit_graph,
         ),
@@ -650,7 +650,7 @@ NU = "aq-space-not-understood"
 section_nu = section(
     NU, "tricky", "What is not yet understood: faster expansion, dark matter and dark energy", "4.8.2",
     equations=[r"\text{new observations} \Rightarrow \text{theories change}"],
-    blurb="The Big Bang theory explains the red-shift of galaxies, but it is not finished. Observations since 1998 suggest the expansion is getting faster, and most of what the universe contains has not been identified. Questions here are about how scientists use observations, and why theories change.",
+    blurb="The Big Bang theory explains the red-shift of galaxies, but it is not finished. Observations since 1998 suggest the expansion is getting faster, and there is still much about the universe that is not understood. Questions here are about how scientists use observations, and why theories change.",
     tags=["P"],
     checklist=[
         "State what observations of supernovae since 1998 suggest about the expansion of the universe",
@@ -662,7 +662,7 @@ section_nu = section(
         explain(
             "Expanding ever faster",
             "<p><a href='#aqa-space/aq-space-big-bang'>The Big Bang and the expanding universe</a> gives the evidence that the universe is expanding. Gravity attracts every galaxy towards every other galaxy, so scientists expected gravity to <b>slow</b> the rate at which the galaxies move apart.</p>"
-            "<p>Since <b>1998</b>, observations of <b>supernovae</b> in distant galaxies suggest the opposite: distant galaxies are <b>receding ever faster</b>. The conclusion to write is that the universe is <b>expanding at an ever greater rate</b>. An AQA mark scheme gave the mark for \"expanding at (an ever) greater rate\" and allowed \"expanding faster\". \"The universe is expanding\" on its own says nothing new, because that was already known.</p>"
+            "<p>Since 1998, observations of <b>supernovae</b> in distant galaxies suggest the opposite: distant galaxies are <b>receding ever faster</b>. The conclusion to write is that the universe is <b>expanding at an ever greater rate</b>. An AQA mark scheme gave the mark for \"expanding at (an ever) greater rate\" and allowed \"expanding faster\". \"The universe is expanding\" on its own says nothing new, because that was already known.</p>"
             "<p>What is causing the expansion to get faster has not been explained. AQA's specification says that there is still much about the universe that is <b>not understood</b>, and names two examples: <b>dark mass</b> (usually called dark matter) and <b>dark energy</b>. You are not asked to explain either of them, only to give them as the examples.</p>",
         ),
         explain(
@@ -673,7 +673,7 @@ section_nu = section(
             "<tr><td>Why predicted values can be called accurate</td><td>the predicted values are <b>very close to the actual (measured) values</b></td></tr>"
             "<tr><td>Why a later discovery that matches a prediction is important</td><td>it <b>supports the prediction</b>, so it provides <b>evidence that the theory (or equation) is correct</b></td></tr>"
             "<tr><td>Why new observations and data should be peer reviewed</td><td>other scientists check the work, which <b>detects false claims</b>, <b>inaccurate data</b> (mistakes) or <b>bias</b></td></tr></table>"
-            "<p>For the peer review mark, an AQA mark scheme ignored \"shows the data is accurate\" and \"proves a theory\". Peer review checks the work. It cannot prove a theory.</p>",
+            "<p>For the peer review mark, an AQA mark scheme ignored \"shows the data is accurate\" and \"proves a theory\". Peer review checks the work and cannot prove a theory.</p>",
         ),
         worked(
             "Old prediction, new observation",
